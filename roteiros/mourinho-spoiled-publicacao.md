@@ -12,7 +12,7 @@ Vídeo: `video-production/mourinho-spoiled/out/mourinho-called-real-madrid-spoil
 ## Descrição (EN)
 Eleven days before his first official game back at Real Madrid, José Mourinho told Netflix that the dressing room he found in 2010 was spoiled: more holidays, training an hour later because of Madrid's traffic, no team hotel. Three months later, the same club had won ten games in a row, beaten Barcelona at the Camp Nou and scored five in one half against PSV.
 
-This is the story of a diagnosis made sixteen years ago, the war that cost him Iker Casillas, and the one rule he brought back in 2026: if you report at 9 a.m., it's 9 a.m. for everybody. Told through Mourinho's own words and Kylian Mbappé's.
+This is the story of a diagnosis made sixteen years ago, the war with his own dressing room that ended with Iker Casillas on the bench, and the one rule he brought back in 2026: if you report at 9 a.m., it's 9 a.m. for everybody. Told through Mourinho's own words and Kylian Mbappé's.
 
 Was Mourinho right to call Real Madrid spoiled? Tell me in the comments.
 

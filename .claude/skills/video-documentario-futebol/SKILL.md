@@ -210,3 +210,26 @@ Rode os dois comandos longos em segundo plano e acompanhe pelo log. O `.srt` sai
 - Para uma fala famosa dita no estádio, procure **vídeo de torcedor na arquibancada** (áudio do sistema de som + imagem própria) e use **legenda grande** — a fala continua no vídeo sem o sinal da transmissão. Imagem por cima: fotos/quadros congelados animados.
 - `build.py` aceita fala com áudio de uma fonte e imagens de pools: `C(FAN, ss, d, nome, papel, frases, pools="fg_ph+fan", cut=1.9)`.
 - Faça uma tabela fonte → dono provável → decisão no README antes de montar, e um `assert` no `build.py` proibindo as fontes removidas.
+
+## Lições do vídeo "Mourinho Called Real Madrid Spoiled" (nov/2026) — conferência de takes
+- **Trailer/teaser da Netflix**:
+  - O trailer corta a cada ~1 s e mistura outros entrevistados (Zlatan, Lampard, Terry, Drogba, Casillas). Uma "foto do Mourinho" tirada do trailer era o Zlatan.
+  - Antes de criar janelas, meça os cortes:
+    - `ffmpeg -vf "scale=320:-2,select='gt(scene\,0.22)',showinfo"`, com uma segunda passada em `0.15` no trecho;
+    - faça uma tira de 5 quadros por plano.
+  - Cada janela tem de ser **um plano só**, com a pessoa certa. O `allocate` nunca toca além da janela (câmera lenta máx. 1,25×).
+  - Os trailers da Netflix têm letterbox de 60 px e o logo NETFLIX em x 0,85–0,95 / y 0,10–0,15. Recorte `(0.78, 0.78, 0.03, 0.155)` e `zcap` 1,15, porque o recorte já amplia 1,28×.
+- **Escudo da Realmadrid TV** (coletivas, entrevistas, treinos): fica em x 0,83–0,89 / y 0,03–0,17.
+  - Recorte pela direita e mantenha o topo: `(0.80, 0.80, 0.02, 0.0)`.
+  - O recorte antigo `(0.86, 0.86, 0.04, 0.12)` cortava o topo da cabeça do Mourinho e ainda deixava a ponta do escudo.
+- **Coletiva com painel da UEFA**: use só o áudio, com fotos oficiais na tela (`SB(..., visual="@foto1,foto2,…")`).
+- **Falas cuja fonte já tem cortes para b-roll**:
+  - `SB(..., vcuts=(t…), broll=((t0, t1), …), punch=[t], tail=0.75)`:
+    - corta junto com a fonte;
+    - mantém o b-roll e o plano aberto sem zoom;
+    - faz o punch-in no tempo certo;
+    - deixa 0,75 s de imagem depois da voz (L-cut).
+  - Assim não fica um "flash" de 0,5 s no fim.
+- **Fala com objeto na mão** (folhas impressas do derby): `punch=False` e `zcap` 1,12, para o objeto ficar no quadro.
+- **Repetição de take inclui os fundos**: confira também o fundo desfocado de prints, recortes e citações.
+- **Rosto detectado errado** (mão no queixo → zoom na mesa): descarte a janela.

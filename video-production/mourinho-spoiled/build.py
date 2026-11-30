@@ -26,7 +26,7 @@ def pmeta(n):
         if face == "auto": face = faces.face_box(f)
         _meta[n] = {"w": w, "h": h, "face": face, "kind": "full" if w >= 1440 else ("print" if w / h >= 1.25 else "panel")}
     return _meta[n]
-FIX = {}
+FIX = {"mba_gk": {"face0": [0.355, 0.13, 0.07]}}   # detector picks the goalkeeper; frame Mbappé
 def obj_pos(n, pw, ph, ycen=0.36):
     """CSS background-position that puts the face at the centre of a pw x ph panel (eyes on the upper third)."""
     m = pmeta(n); f = m["face"]
@@ -204,7 +204,7 @@ SEQ = [
  L("n31", F(.5, "@barca_hug", cut=12), F(.5, "@psv_vini", cut=12)),
  L("n32", PLT(1, "versus", cols=[["2010", "War with the<br>dressing room"], ["2026", "Hard inside.<br>A shield outside."]], amp=0.03, sfx="whoosh")),
  SB(MBA, 502.3, 18.2, [(0.0, 1.9, "He's a guy who *knows how to win,*", None), (2.0, 9.2, "who knows how to keep a group *around him,*", None), (9.3, 18.1, "and who knows how to motivate a whole club, his whole group, *to go in the same direction* and win games.", None)],
-    l3=("Kylian Mbappé", "Real Madrid press conference · 7 September 2026")),
+    l3=("Kylian Mbappé", "Real Madrid press conference · 7 September 2026"), visual="@mba_cele,mba_group,mba_gk,mba_drib,mba_smile"),   # UEFA backdrop: audio only (as in the Espí video), official photos on screen
  # ---------------------------------------------------------------- 06 · the proof
  CARD("chapter", 4.4, num="06", date="October – November 2026", title="The<br>Proof", synopsis="The team that was supposed to collapse stops losing.", photo=ph("barca_bench"), pos=chap("barca_bench")),
  L("n33", F(1, "@psv_stadium", cut=12)),

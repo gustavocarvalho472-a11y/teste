@@ -51,7 +51,7 @@ In 2010 the captain asked for training an hour later because of Madrid's traffic
 1. **Subir como não listado** e esperar a verificação de direitos. Trechos de maior risco:
    - imagens do trailer e do teaser da Netflix: 0:00–0:06, 0:09–0:13, 0:32–0:41, 2:49–2:55, 3:06–3:10, 4:25–4:32, 8:11–8:16 e 8:25–8:33;
    - painel LaLiga nas coletivas de Betis e derby: 4:49–4:57, 5:09–5:21 e 5:44–5:59;
-   - painel da Champions na coletiva do Mbappé (feed da RMTV): 6:28–6:46.
+   - voz do Mbappé na coletiva com painel da Champions, 6:28–6:46 (só o áudio; na tela entram fotos oficiais do clube).
 2. Enviar o `.srt` em inglês.
 3. Colar título, descrição e tags; fixar o comentário; configurar a tela final.
 4. Responder os primeiros comentários com uma pergunta e dar coração.

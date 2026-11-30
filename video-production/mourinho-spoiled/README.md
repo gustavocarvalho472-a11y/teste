@@ -15,7 +15,7 @@ Publicação (títulos, descrição, tags, comentário): `roteiros/mourinho-spoi
 | mou_derby | Coletiva pós-derby 2–1 (20/09) | falas 27,2–39,35 (folhas impressas visíveis) e 529,25–544,55 | Médio: painel LaLiga ao fundo |
 | mou_alaves | Coletiva pós-Alavés 1–2 (28/11) | falas 495,85–503,75 e 760,45–765,35 | Baixo (fundo do clube) |
 | mou_previa_alaves | Coletiva antes do Alavés | b-roll | Baixo |
-| mbappe_rdp | Coletiva do Mbappé (realmadrid.com, 07/09) | fala 502,3–520,5 ("Es un tío que sabe ganar…") | Médio: painel com marcas da Champions (feed da RMTV, com o escudo da RMTV) |
+| mbappe_rdp | Coletiva do Mbappé (realmadrid.com, 07/09), painel da Champions | **só áudio** 502,3–520,5 ("Es un tío que sabe ganar…"); na tela, fotos oficiais do Mbappé (Barça e PSV) | Médio (áudio); imagem não usada, como no vídeo do Espí |
 | training_nov27 | Treino 27/11 (link do projeto espi) | b-roll | Baixo |
 
 Recortes de segurança (`build.py`):

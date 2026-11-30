@@ -38,8 +38,25 @@ Mourinho has used Espí almost only in the last 15 minutes, and it keeps working
 ## Tela final (5:44–5:53)
 Vídeo sugerido: "Arteta Was Right About Vinicius Jr… He Didn't Listen" (mesmo público de Real Madrid) + botão de inscrição.
 
-## Prompt alternativo para gerador de imagem (anexar as duas fotos de `assets/thumb/*_src`)
-YouTube thumbnail, 16:9, pure black background. In front, center: sharp close-up of the young footballer from photo 1 (Real Madrid white shirt), serious expression, crisp skin detail, thin lime-green (#C6FF00) rim light. Behind him, slightly to the right and higher: the older coach from photo 2, larger, black-and-white, faded to about 70% opacity, lit from behind by a soft lime-green glow. Huge white ultra-condensed bold sans-serif words on the sides: "WHY" on the left, "HIM?" on the right with the question mark in lime green, words not covering the eyes. Cinematic contrast, subtle film grain, no other text, no logos.
+## Prompts para gerador de imagem
+Fotos de referência (enviadas no chat): `video-production/espi/out/thumb_refs/` — 0 layout atual, 1 Espí de frente (sem fundo), 2 Mourinho (sem fundo), 3 Espí comemorando, 4 Endrick no banco.
+
+### 1 — Principal: WHY / HIM? (anexar 1 e 2; opcional 0 como layout)
+YouTube thumbnail, 16:9, 1280x720, pure black background.
+Foreground, center: photorealistic close-up of the young footballer from image 1. Keep his exact face, wet messy dark hair and white Real Madrid shirt. Serious expression, looking slightly to the side. Head and shoulders only, cropped at the chest. Thin lime-green (#C6FF00) rim light on his hair and on the edge of his face.
+Background, behind him to the right and a little higher: the older coach from image 2. Keep his exact face, grey hair and stern look straight into the camera. Larger than the player, black and white, about 70% opacity, fading into the black at the bottom, with a soft lime-green (#C6FF00) glow behind his head.
+Text: two huge words in white, ultra-condensed extra-bold sans-serif (like Barlow Condensed ExtraBold), all caps: "WHY" on the left side and "HIM?" on the right side, same size, in the lower half of the image so they never cover anyone's eyes. The question mark in lime green #C6FF00.
+Cinematic, high contrast, subtle film grain, soft dark vignette. No other text, no logos, no watermark, no borders.
+
+Para o título C ("Mourinho Was Right About Carlos Espí… Nobody Understood"): trocar WHY / HIM? por HE / KNEW (sem cor no ponto).
+
+### 2 — Ideia do roteiro: Mourinho à esquerda, Espí comemorando, Endrick ao fundo (anexar 2, 3 e 4)
+YouTube thumbnail, 16:9, 1280x720, dark background.
+Left: the coach from image 2, sharp, serious, looking straight into the camera, head and shoulders, black and white with a thin lime-green (#C6FF00) rim light.
+Right: the young footballer from image 3 celebrating a goal in the white Real Madrid shirt, sharp and in full color, from the waist up, slightly overlapping the coach.
+Background, small, between them: the player from image 4 sitting alone on the bench, heavily blurred and dark, like a forgotten figure.
+Text: "WHY HIM?" in huge white ultra-condensed extra-bold sans-serif letters (like Barlow Condensed ExtraBold), all caps, across the top of the image, with the question mark in lime green #C6FF00. The text must not cover any face.
+Cinematic, high contrast, subtle film grain, dark vignette. No other text, no logos, no watermark.
 
 ## Checklist
 1. Subir como **não listado** e esperar a verificação de direitos (trechos de maior risco: lances da LaLiga em 0:12–0:20 e o painel LaLiga da coletiva de 22/08).

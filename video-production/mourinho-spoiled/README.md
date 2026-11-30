@@ -1,0 +1,50 @@
+# Mourinho Called Real Madrid Spoiled. He Was Right. (EN, 8:53, estilo v3 Cinema + Revista)
+
+Roteiro aprovado pelo dono: doc "Roteiro — Mourinho Called Real Madrid Spoiled. And He Was Right." (Claude Docs, v2).
+Narração final em `lines.txt` (Kokoro `am_michael`, pronúncias em `tts_kokoro_onnx.py`). Roteiro com correções: `roteiros/mourinho-spoiled-he-was-right.md`.
+Publicação (títulos, descrição, tags, comentário): `roteiros/mourinho-spoiled-publicacao.md`.
+
+## Fontes de vídeo
+| Arquivo | Conteúdo | Uso | Risco |
+|---|---|---|---|
+| netflix_trailer_a | Trailer oficial de MOURINHO (Netflix), 151 s, letterbox de 60 px e logo NETFLIX em x 0,85–0,95 | fala 74,9–80,75 ("There are things that I don't accept…") + planos únicos medidos quadro a quadro | **Médio**: material da Netflix (trailer público). Zlatan, Lampard, Terry, Drogba e outros entrevistados NÃO usados |
+| nf_c3 | Teaser da sala de troféus (Netflix), 90 s | planos de b-roll do Mourinho hoje | Médio (Netflix) |
+| rmtv_0710 | Entrevista Realmadrid TV (10/07) | fala 4,2–12,05 ("Palabras no son suficientes…") + b-roll de Valdebebas (só planos sem fala) | Baixo |
+| rmtv_1908 | Entrevista Realmadrid TV na sala das Champions (19/08) | fala 135,6–158,1 ("…vengo con sentido común"), L-cut de 0,75 s no b-roll do treino | Baixo |
+| mou_betis | Coletiva pós-Betis 1–0 (04/09) | fala 186,75–194,25 ("son puros, son naif") + b-roll | Médio: painel LaLiga ao fundo |
+| mou_derby | Coletiva pós-derby 2–1 (20/09) | falas 27,2–39,35 (folhas impressas visíveis) e 529,25–544,55 | Médio: painel LaLiga ao fundo |
+| mou_alaves | Coletiva pós-Alavés 1–2 (28/11) | falas 495,85–503,75 e 760,45–765,35 | Baixo (fundo do clube) |
+| mou_previa_alaves | Coletiva antes do Alavés | b-roll | Baixo |
+| mbappe_rdp | Coletiva do Mbappé (realmadrid.com, 07/09) | fala 502,3–520,5 ("Es un tío que sabe ganar…") | Médio: painel com marcas da Champions (feed da RMTV, com o escudo da RMTV) |
+| training_nov27 | Treino 27/11 (link do projeto espi) | b-roll | Baixo |
+
+Recortes de segurança (`build.py`):
+- Netflix: `NFLX = (0.78, 0.78, 0.03, 0.155)`, que tira o letterbox e o logo.
+- Realmadrid TV: `RMTV = (0.80, 0.80, 0.02, 0.0)`. O escudo fica em x 0,83–0,89 e y 0,03–0,17; o recorte antigo cortava o topo da cabeça.
+
+## Fotos
+- **Galerias oficiais do Real Madrid** (`assets/rm/` → `assets/photos/p/`): Betis, derby, Barcelona, PSV e Alavés de 2026.
+- **Pinterest** (`assets/pin/` → `assets/photos/p/`): era 2010–13 (camisa bwin = Real 2007–13), Casillas, Bale, Tchouaméni e Mourinho 2026.
+- **Stills dos vídeos acima**, com o mesmo recorte de segurança:
+  - `nf_int` (trailer, 63,6 s);
+  - `nf_close` (teaser, 63 s);
+  - `rt2_still`;
+  - `der_still`.
+- **Fechamento** `mou_portrait`: retrato de estúdio (Pinterest `mouD_35`) composto à direita de um quadro preto 16:9.
+- **Prints reais** (`web_print.js`, Playwright, marca-texto aplicado na página):
+  - `assets/photos/web/gr_top.png` e `gr_body.png` (Gamereactor, 12/08/2026);
+  - `espn_comp.png` (ESPN, 25/09/2026).
+- **Tela final**: `assets/photos/web/next_espi.jpg`, a thumb do vídeo do Espí, no espaço do elemento "vídeo sugerido" do YouTube.
+
+## Checagem feita
+- **Nenhum take repetido**: `PHOTO repeats: {}`. Sem sobreposição de janelas de vídeo, contando fundos de citações, prints e recortes.
+- **Toda janela de vídeo é um plano único**: cortes medidos com `select=gt(scene,…)` e histograma; tiras de 5 quadros por plano.
+- **Nenhum logo e nenhuma tarja preta**: conferido nos stills e nas tiras.
+- **Falas**: cortes conferidos por ASR.
+
+## Comandos
+```bash
+python3 build.py && node gfx2.js build/v3 && BUILD=build/v3 python3 camsheet.py
+BUILD=build/v3 JOBS=4 python3 assemble3.py      # --reuse para remontar só o que mudou
+```
+Saída: `out/mourinho-called-real-madrid-spoiled-EN.mp4` + `.srt` (fora do git).

@@ -1,0 +1,12 @@
+node_modules/
+node_modules
+build/
+out/
+__pycache__/
+assets/real/
+assets/rm/
+assets/pin/
+assets/photos/
+assets/music/
+assets/thumb/*.png
+assets/thumb/*.jpg

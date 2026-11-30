@@ -361,19 +361,40 @@ def gerar_chuva(path, dur=150.0, sr=44100):
 FINAL_SUAVE = 180
 MUSICA_DB = -22  # trilha sintetizada; -90 desliga (ex.: narração que já tem música)
 CHUVA_DB = -90   # chuva sintetizada: desligada (o usuário ouviu como chiado, nov/2026); o nível antigo era -18
+# voz: "quente_sala" = menos agudo, mais corpo, de-esser e um leve ambiente de sala (opção C, escolhida pelo usuário
+# em nov/2026); "crua" deixa como veio da Suno
+VOZ = "quente_sala"
+VOZ_QUENTE = "highshelf=f=6500:g=-3,equalizer=f=220:t=q:w=0.9:g=1.5,lowpass=f=13000,deesser=i=0.35"
+
+def gerar_sala(path, sr=48000):
+    """Resposta de sala curta e quente (1,1 s, pré-atraso de 18 ms), estéreo, com energia normalizada."""
+    if os.path.exists(path): return path
+    rng = np.random.default_rng(3); n = int(1.1 * sr); t = np.arange(n) / sr
+    ir = rng.standard_normal((n, 2)) * np.exp(-t / 0.22)[:, None]
+    X = np.fft.rfft(ir, axis=0); f = np.fft.rfftfreq(n, 1 / sr); X *= (1 / (1 + (f / 4500) ** 2))[:, None]
+    ir = np.r_[np.zeros((int(0.018 * sr), 2)), np.fft.irfft(X, n, axis=0)]
+    ir /= np.sqrt((ir ** 2).sum(0)).max()
+    sf.write(path, ir.astype(np.float32), sr)
+    return path
 
 def mixar_audio(limite, total_video, path):
     """voz + trilha com ducking; nos últimos 3 min a trilha sobe e a voz fica baixinha; -14 LUFS."""
     musica = gerar_musica(math.ceil(total_video) + 2, f"{WORK}/musica.wav")
     T = total_video
     rampa = f"clip((t-{T - FINAL_SUAVE:.2f})/12,0,1)" if FINAL_SUAVE > 0 else "0"
-    fc = (f"[0:a]aresample=48000,aformat=channel_layouts=stereo,apad,atrim=0:{limite:.3f},"
+    entradas = ["-i", "audio/narracao.wav", "-i", musica]
+    if VOZ == "quente_sala":
+        entradas += ["-i", gerar_sala(f"{WORK}/sala.wav")]; k = len(entradas) // 2 - 1
+        fx = (f"{VOZ_QUENTE},asplit[vd][vw];[vw][{k}:a]afir=gtype=-1[vr];[vr]volume=-25dB[vrw];"
+              f"[vd][vrw]amix=inputs=2:normalize=0,")
+    else:
+        fx = ""
+    fc = (f"[0:a]aresample=48000,aformat=channel_layouts=stereo,{fx}apad,atrim=0:{limite:.3f},"
           f"volume='1-0.6*{rampa}':eval=frame,asplit=2[voz][sc];"
           f"[1:a]aresample=48000,atrim=0:{limite:.3f}," + (f"volume=-20dB,volume='{rampa}':eval=frame[mus];" if MUSICA_DB <= -80 else f"volume={MUSICA_DB}dB,volume='1+1.5*{rampa}':eval=frame[mus];") +
           f"[mus][sc]sidechaincompress=threshold=0.015:ratio=5:attack=120:release=1200:makeup=1[duck];")
-    entradas = ["-i", "audio/narracao.wav", "-i", musica]
     if CHUVA_DB > -80:
-        fc += (f"[2:a]aresample=48000,atrim=0:{limite:.3f},volume={CHUVA_DB}dB,afade=t=in:d=4[chuva];"
+        fc += (f"[{len(entradas) // 2}:a]aresample=48000,atrim=0:{limite:.3f},volume={CHUVA_DB}dB,afade=t=in:d=4[chuva];"
                f"[voz][duck][chuva]amix=inputs=3:normalize=0:duration=first[mix]")
         entradas += ["-stream_loop", "-1", "-i", gerar_chuva(f"{WORK}/chuva.wav")]
     else:

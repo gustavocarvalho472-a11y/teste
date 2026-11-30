@@ -1,0 +1,70 @@
+Crie 10 thumbnails para o meu canal de orações no YouTube, todas de uma vez. Elas devem seguir o mesmo padrão visual, para parecerem uma série, e ser feitas para ter o máximo de cliques.
+
+PADRÃO DE TODAS
+- Formato 16:9, 1920x1080. Foto cinematográfica realista, como cena de filme (não desenho).
+- Luz dourada e quente no personagem. Fundo um pouco mais escuro e desfocado (pouca profundidade de campo), para o rosto e o texto saltarem. Alto contraste, cores ricas, leve granulação de filme. Nada lavado nem escuro demais.
+- Um único personagem grande no quadro, com emoção clara no rosto. Mãos naturais e anatômicas.
+- Jesus é o mesmo personagem em todas: homem do Oriente Médio de uns 33 anos, cabelo castanho-escuro ondulado até os ombros, barba curta, pele morena, túnica de linho creme e manto marrom-claro, expressão serena, sem auréola. Crie primeiro essa referência e use como ingrediente em todas.
+- Mulheres: brasileiras, aparência natural, roupa simples e discreta, sem maquiagem pesada.
+- Texto em português, EXATAMENTE como está abaixo, com todos os acentos.
+  - Letras maiúsculas, fonte serifada elegante e grossa (estilo Cinzel ou Playfair Display Bold), branca, com sombra suave.
+  - A palavra entre asteriscos vai em itálico, na cor amarelo-dourado #F2D16B. Não escreva os asteriscos.
+  - A barra / marca a quebra de linha. Não escreva a barra.
+  - No máximo 2 linhas, bem grande (legível na tela do celular), ocupando uns 40% da largura, do lado oposto ao personagem.
+- Deixe livre o canto inferior direito, onde o YouTube mostra a duração. Quando o texto ficar do lado direito, coloque-o no alto ou no meio.
+- Nenhum outro texto, logotipo, marca d'água, moldura ou borda.
+- Revise cada imagem em tamanho pequeno, como no feed do celular. Se o texto sair com erro, sem acento ou difícil de ler, refaça.
+
+AS 10 THUMBS (nome do arquivo, cena, ângulo e texto)
+
+1. thumb_r01_ansiedade
+Cena: Jesus orando de olhos fechados, mãos juntas perto do queixo. Ao fundo, Alpes verdes e lago azul-turquesa numa manhã de sol.
+Ângulo: close no rosto, perfil 3/4, personagem à direita.
+Texto: DEUS CUIDA / DE *VOCÊ*
+
+2. thumb_r02_medo_do_futuro
+Cena: mulher de uns 28 anos, com a mão no peito, olhando o nascer do sol dourado sobre um vale com neblina.
+Ângulo: por cima do ombro, de costas em 3/4, rosto de perfil iluminado, personagem à direita.
+Texto: SEU AMANHÃ / É DE *DEUS*
+
+3. thumb_r03_crise_financeira
+Cena: Jesus orando com as mãos abertas para o alto num campo de trigo dourado ao pôr do sol, com o sol estourando atrás do ombro.
+Ângulo: de baixo para cima (contra-plongée), personagem à esquerda.
+Texto: DEUS VAI / *SUPRIR*
+
+4. thumb_r04_dividas
+Cena: Jesus ajoelhado numa pedra, orando diante de uma cachoeira nas Dolomitas. A névoa da água brilha na luz.
+Ângulo: plano médio de perfil, personagem à esquerda.
+Texto: SUA DÍVIDA NÃO / DEFINE *VOCÊ*
+
+5. thumb_r05_solidao
+Cena: mulher de uns 45 anos sentada num rochedo à beira-mar, de olhos fechados, com uma lágrima. Um raio de sol atravessa as nuvens e cai sobre ela.
+Ângulo: plano médio de lado, personagem à direita.
+Texto: DEUS NÃO TE / *ABANDONOU*
+
+6. thumb_r06_solidao_noite
+Cena: noite com céu estrelado e lua cheia grande. Jesus ajoelhado numa rocha, orando, iluminado pela lua, com um brilho dourado suave no rosto (rosto bem visível).
+Ângulo: plano médio de baixo para cima, personagem à direita.
+Texto: NÃO TEMA, / ESTOU *CONTIGO*
+
+7. thumb_r07_depressao
+Cena: mulher de uns 35 anos, de cabeça baixa e olhos fechados, com uma lágrima. Raios de luz atravessam a névoa de uma floresta e tocam o rosto dela (esperança).
+Ângulo: close de cima para baixo (plongée suave), personagem à esquerda.
+Texto: ELE ESTÁ / *PERTO*
+
+8. thumb_r08_sair_do_poco
+Cena: dentro de um cânion de pedra vermelha, olhando para cima. Jesus, na borda da rocha, estende a mão para baixo, em direção à câmera, com o nascer do sol atrás dele.
+Ângulo: de baixo para cima, como se quem vê estivesse no fundo do poço; personagem à direita.
+Texto: ELE TE TIRA / DO *POÇO*
+
+9. thumb_r09_cansaco
+Cena: Jesus sentado à beira de um riacho num campo com névoa da manhã. Ele olha direto para a câmera com um sorriso acolhedor e estende uma mão aberta para quem vê.
+Ângulo: plano médio na altura dos olhos, personagem à direita.
+Texto: VINDE A *MIM*
+
+10. thumb_r10_renovar_forcas
+Cena: Jesus orando no alto de uma montanha, acima de um mar de nuvens ao nascer do sol. Uma águia de asas abertas voa grande e perto dele.
+Ângulo: plano aberto épico, de lado; personagem e águia à esquerda.
+Texto: ASAS COMO / *ÁGUIAS*
+
+No fim, se der, faça uma segunda versão de cada thumb com outro ângulo, para eu testar no YouTube (Testar e comparar).

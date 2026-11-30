@@ -1,7 +1,7 @@
 # Mourinho Called Real Madrid Spoiled. He Was Right. — roteiro final (EN + PT)
 
 Base: doc "Roteiro — Mourinho Called Real Madrid Spoiled. And He Was Right." (v2, aprovado), com as correções de checagem abaixo.
-Vídeo: `video-production/mourinho-spoiled/out/mourinho-called-real-madrid-spoiled-EN.mp4` (8:53). Narração: `video-production/mourinho-spoiled/lines.txt`.
+Vídeo: `video-production/mourinho-spoiled/out/mourinho-called-real-madrid-spoiled-EN.mp4` (8:55). Narração: `video-production/mourinho-spoiled/lines.txt`.
 
 ## Correções em relação ao doc (checagem de fatos)
 - **Última temporada**: "termina sem título" virou "sem um título grande", porque a Supercopa de 2012 foi conquistada.

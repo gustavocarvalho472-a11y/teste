@@ -71,6 +71,7 @@ def plan(shot, i=0):
     # no face: drift / push on a point of interest
     fx, fy = shot.get("focus", (0.5, 0.5)); amp = 0.14 if kind == "photo" else 0.08
     amp = min(amp, zmax - 1.0) if zmax > 1.0 else 0.0
+    if kind == "photo" and amp < 0.05: amp = 0.06   # never a frozen photo: gentle push even past the resolution cap
     if move == "pan":
         z = 1.0 + max(amp, 0.0) + 0.04 if zmax >= 1.12 else zmax
         return {**shot, "z0": z, "z1": z, "fx0": 0.3, "fy0": fy, "fx1": 0.7, "fy1": fy, "frx": 0.5, "fry": 0.5}

@@ -18,6 +18,7 @@ RMTV = (0.80, 0.80, 0.02, 0.0)   # Realmadrid.tv crest bug sits at x 0.83-0.89, 
 NFLX = (0.78, 0.78, 0.03, 0.155)   # Netflix trailers: letterboxed 60px top/bottom, NETFLIX bug at x 0.85-0.95, y 0.10-0.15
 SAFE = {**{k: RMTV for k in (RT1, BET, DER, ALA, MBA, TRN, PRV)}, NFT: NFLX, NFS: NFLX, RT2: (0.86, 0.86, 0.02, 0.0)}   # RT2 bug at x 0.90-0.94
 WEB = f"{ROOT}/assets/photos/web"
+BANNED = [(NFT, 31.0, 32.5), (NFT, 39.4, 41.0), (NFT, 80.8, 83.5), (NFT, 89.8, 90.85), (NFT, 114.0, 115.2), (NFT, 125.4, 127.5)]
 _meta = {}
 def pmeta(n):
     if n not in _meta:
@@ -50,9 +51,9 @@ POOLS = {
  "nf_doc":  [V(NFS, 16.35, 19.3), V(NFT, 0.12, 2.42), V(NFS, 20.95, 24.6), V(NFS, 46.4, 51.5), V(NFT, 72.55, 74.52), V(NFS, 51.7, 54.75),
              V(NFT, 134.4, 135.95), V(NFS, 28.4, 31.3), V(NFT, 2.6, 3.86), V(NFS, 5.8, 9.7), V(NFT, 20.48, 22.45), V(NFT, 64.2, 65.7)],
  "leave":   [V(NFT, 131.98, 134.28), V(NFS, 0.15, 3.45)],                       # from behind, walking away
- "old_a":   [V(NFT, 39.45, 40.78), V(NFT, 125.5, 127.4), V(NFT, 31.1, 32.44), V(NFT, 114.12, 115.08)],   # the old Mourinho: Porto run, Inter at Camp Nou, Chelsea title, Inter treble
- "old_b":   [V(NFT, 11.7, 13.68), V(NFT, 89.86, 90.8)],                       # tunnel from behind, the 2010s Real bench
- "old_rm":  [V(NFT, 82.5, 83.46), V(NFT, 80.9, 82.45), V(NFT, 97.45, 99.28)],  # Real Madrid 2010-13: Bernabeu, the 2012 title toss
+ # the trailer's archive shots of UEFA / Premier League matches are banned (channel rule) -> see BANNED below; old moments come from photos
+ "old_b":   [V(NFT, 11.7, 13.68)],                                            # tunnel from behind (Netflix crew)
+ "old_rm":  [V(NFT, 97.45, 99.28)],                                           # the 2012 Liga title toss (San Mamés, LaLiga archive)
  "nf_cas":  [V(NFT, 90.9, 91.97), V(NFT, 88.96, 89.78)],                       # Casillas in the series, Casillas in goal (Spanair era)
  "rt1_v":   [V(RT1, 23.8, 26.3), V(RT1, 26.5, 28.65), V(RT1, 43.9, 46.2), V(RT1, 46.4, 48.55), V(RT1, 48.75, 51.6), V(RT1, 77.4, 79.9),
              V(RT1, 83.55, 86.2), V(RT1, 141.0, 143.5), V(RT1, 136.0, 138.5), V(RT1, 112.9, 115.7)],
@@ -136,11 +137,11 @@ def CTA(main, small="", icon="bell", a=0.8, b=-0.5): return ("cta", dict(main=ma
 def F(w, pools, *ovs, cut=None, **o): return {"w": w, "pools": pools, "ovs": ovs, "cut": cut, "o": o}
 def PLT(w, comp, states=None, focus=(0.5, 0.5), amp=0.05, sfx="whoosh", **p): return {"w": w, "plate": comp, "p": p, "states": states, "focus": focus, "amp": amp, "sfx": sfx}
 def L(i, *parts, music=None, pad=0.0): return {"line": i, "parts": parts, "music": music, "pad": pad}
-def SB(src, ss, d, phrases, l3=None, slate=None, visual=None, punch=True, tail=0.0, vcuts=(), broll=(), zcap=9.0):
+def SB(src, ss, d, phrases, l3=None, slate=None, visual=None, punch=True, tail=0.0, vcuts=(), broll=(), zcap=9.0, fo=0.35):
     """tail: seconds of picture after the voice ends (L-cut, nat audio stops at d); vcuts: extra picture cuts (s) where the source itself cuts;
     broll: (t0, t1) ranges that are b-roll in the source (wider, gentler framing); zcap: max zoom for the whole bite"""
     return {"sb": True, "src": src, "ss": ss, "d": d, "phrases": phrases, "l3": l3, "slate": slate, "visual": visual, "punch": punch, "tail": tail,
-            "vcuts": vcuts, "broll": broll, "zcap": zcap}
+            "vcuts": vcuts, "broll": broll, "zcap": zcap, "fo": fo}
 def CARD(comp, d, sfx="boom", focus=(0.5, 0.5), amp=0.05, music=None, **p): return {"card": True, "comp": comp, "d": d, "p": p, "sfx": sfx, "focus": focus, "amp": amp, "music": music}
 AMP = {"clipping": 0.12, "print": 0.08, "quote": 0.05, "impact": 0.06, "title": 0.05, "chapter": 0.04, "callout": 0.06, "end": 0.03}
 FOCUS = {"clipping": (0.5, 0.46), "print": (0.5, 0.45)}
@@ -157,7 +158,7 @@ SEQ = [
  L("n01", PLT(1, "quote", text="In a short period of time, I realised they were <em>spoiled.</em>", who="José Mourinho on Real Madrid · MOURINHO (Netflix) · August 2026", photo=ph("mou10_bw"), pos="62% 22%", size=96), music="drone"),
  L("n02", F(.42, "nf_doc", cut=2.4), PLT(.58, "web", tag="Gamereactor · 12 August 2026", url="gamereactor.eu/mourinho-talks-about-casillas-in-the-netflix-documentary-i-realised-theyre-spoiled", shot=WEB + "/gr_top.png", bg=ph("mou26_walk"), h=800, focus=(0.42, 0.28), amp=0.07)),
  L("n03", F(1, "wins", SL("Aug – Nov 2026 — Ten wins in a row", a=0.3, b=-0.2), cut=1.4)),
- L("n04", F(.38, "old_a"), F(.22, "nf_doc"), PLT(.40, "print", photo=ph("mou10_party"), caption="Real Madrid, 2010–13.", meta="Mourinho and his players", pos="50% 30%", rot=-1.0)),
+ L("n04", F(.13, "@mou05_shout", cut=12), F(.13, "@mou10_campnou,mou_binoc", cut=12), F(.12, "@mou11_pep", cut=12), F(.22, "nf_doc"), PLT(.40, "print", photo=ph("mou10_party"), caption="Real Madrid, 2010–13.", meta="Mourinho and his players", pos="50% 30%", rot=-1.0)),
  CARD("title", 5.2, sfx="title", kicker="A football story", l1="Mourinho Called Real Madrid", l2="<i>Spoiled.</i> He Was Right.", sub="2010 · Three requests &nbsp;·&nbsp; 2026 · One rule", photo=ph("mou10_desk"), pos="50% 22%"),
  # ---------------------------------------------------------------- 01 · 2010
  CARD("chapter", 4.4, num="01", date="Summer 2010 — Madrid", title="Three<br>Requests", synopsis="The captain's first three conversations with his new coach.", photo=ph("cas10_wc"), pos=chap("cas10_wc")),
@@ -177,13 +178,13 @@ SEQ = [
  CARD("chapter", 4.4, num="03", date="2010 – 2013", title="This Is<br>War", synopsis="The first cure: fight everyone, including his own dressing room.", photo=ph("mou10_ronaldo"), pos=chap("mou10_ronaldo")),
  L("n14", F(.34, "@cas_spain"), PLT(.66, "quote", text="When you go to the national team, you can kiss each other. But not now. <em>This is war.</em>", who="José Mourinho, recalling what he told Casillas · MOURINHO (Netflix)", photo=ph("nf_int"), pos="50% 40%", size=72)),
  L("n15", F(.45, "@r12_title", SL("2011–12 — Real Madrid, champions of Spain", a=0.3), cut=12), PLT(.55, "impact", big="100", label="Points · La Liga 2011–12 · a first in history", photo=ph("mou10_vest"), pos="50% 25%", size=330, sfx="hit", focus=(0.3, 0.35))),
- L("n16", F(1, "old_b")),
+ L("n16", F(.58, "old_b"), F(.42, "@mou_dugout", cut=12)),
  L("n17", F(.28, "nf_cas"), PLT(.72, "clipping", source="Iker Casillas · MOURINHO (Netflix)", date="August 2026", bg=ph("cas_now"), text="Mourinho *stopped speaking to him,* and in the end dropped him to the bench.", note="Paraphrased from the series · not a quote")),
  L("n18", F(.55, "@mou10_presser,mou10_portrait", cut=12), F(.45, "leave")),
  # ---------------------------------------------------------------- 04 · the mission
  CARD("chapter", 4.4, num="04", date="Summer 2026 — Valdebebas", title="The<br>Mission", synopsis="Thirteen years later, the same man comes back with one rule for everybody.", photo=ph("mou26_white"), pos=chap("mou26_white"), music="beat"),
  L("n19", F(.5, "@mou26_green,mou26_smile", cut=12), F(.5, "rt1_v")),
- SB(RT1, 4.2, 7.85, [(0.0, 3.3, "Words are *not enough,*", None), (3.4, 7.8, "because this is *like a mission.*", None)], l3=("José Mourinho", "Real Madrid TV · 10 July 2026"), punch=False),
+ SB(RT1, 4.2, 8.53, [(0.0, 3.3, "Words are *not enough,*", None), (3.4, 8.3, "because this is *like a mission.*", None)], l3=("José Mourinho", "Real Madrid TV · 10 July 2026"), punch=False, fo=0.2),
  L("n20", F(1, "rt1_v")),
  SB(RT2, 135.6, 22.5, [(0.0, 7.2, "People think I come here with a feeling of…", None), (7.3, 15.6, "how do you say it… of *disciplining.* No.", None), (15.7, 22.4, "It's not that. I come with *common sense.*", None)], slate="19 · 08 · 2026 — Real Madrid TV", punch=[15.7], tail=0.75, vcuts=(1.12, 6.56, 21.92), broll=((0, 6.56), (21.92, 99))),   # b-roll + the wide trophy-room shot stay wide
  L("n21", PLT(.62, "web", tag="ESPN · 25 September 2026", url="espn.com/soccer/story/_/id/50026378/jose-mourinho-nonnegotiable-rules-real-madrid-follow-dont-betray-me", shot=WEB + "/espn_comp.png", bg=ph("rt2_still"), h=811, top=120, focus=(0.42, 0.45), amp=0.06), F(.38, "mou_v")),
@@ -199,7 +200,7 @@ SEQ = [
  L("n27", PLT(.56, "clipping", source="Spanish & Catalan press", date="September 2026", bg=ph("der_still"), text="The second Mourinho era looks *as rocky as the first.* What was the point of bringing him back?", note="Summary of press coverage · not a quote"), F(.44, "mou_v")),
  L("n28", F(1, "mou_v")),
  L("n29", PLT(1, "print", photo=ph("mou10_cr7"), caption="Mourinho and Cristiano Ronaldo.", meta="Real Madrid · 2010–13", pos="50% 30%", rot=-0.8, amp=0.07)),
- SB(DER, 529.25, 15.3, [(0.0, 4.4, "But I liked the *pride.* I liked the *determination.*", None), (4.5, 15.2, "It's a good feeling for me *not to be disappointed with my players,* to have nothing to reproach them for.", None)]),
+ SB(DER, 529.25, 16.06, [(0.0, 4.4, "But I liked the *pride.* I liked the *determination.*", None), (4.5, 16.0, "It's a good feeling for me *not to be disappointed with my players,* to have nothing to reproach them for.", None)], fo=0.1),
  L("n30", F(1, "mou_v")),
  L("n31", F(.5, "@barca_hug", cut=12), F(.5, "@psv_vini", cut=12)),
  L("n32", PLT(1, "versus", cols=[["2010", "War with the<br>dressing room"], ["2026", "Hard inside.<br>A shield outside."]], amp=0.03, sfx="whoosh")),
@@ -218,7 +219,7 @@ SEQ = [
  SB(ALA, 495.85, 7.9, [(0.0, 2.6, "I didn't like the referee's work *at all.*", None), (2.7, 7.8, "But I repeat: it's not because of the referee. *We lost because of ourselves.*", None)], l3=("José Mourinho", "After Real Madrid 1–2 Alavés · 28 November 2026")),
  SB(ALA, 760.45, 4.9, [(0.0, 4.8, "And obviously, *the coach is the one responsible.* There's no other story.", None)], punch=False),
  L("n40", F(.35, "nf_doc"), F(.65, "mou_v")),
- L("n41", F(.35, "old_rm"), F(.3, "nf_doc"), F(.35, "rt1_v"), music="finale"),
+ L("n41", F(.18, "@mou11_smile,mou_think", cut=12), F(.17, "old_rm"), F(.3, "nf_doc"), F(.35, "rt1_v"), music="finale"),
  L("n42", F(1, "rt1_v")),
  L("n43", PLT(1, "impact", big="He was<br>right.", label="José Mourinho · Real Madrid · 2010 → 2026", photo=ph("mou_portrait"), pos="50% 50%", size=250, sfx="hit", focus=(0.3, 0.35)), pad=2.2),
  CARD("end", 10.0, sfx=None, title="Mourinho Called<br>Real Madrid <i>Spoiled.</i><br>He Was Right.", next=WEB + "/next_espi.jpg",
@@ -235,7 +236,7 @@ def main():
             if it.get("music"): music.append({"track": it["music"], "start": t})
             add(it["d"], f"k{n:02d}", plate={"comp": it["comp"], "p": it["p"], "focus": it["focus"], "amp": it["amp"]}, sfx=it["sfx"], card=it["comp"]); n += 1; continue
         if it.get("sb"):
-            add(it["d"] + it.get("tail", 0.0), f"c{n:02d}", sb=it, nat={"src": R(it["src"]), "ss": it["ss"], "d": it["d"]}); n += 1; continue
+            add(it["d"] + it.get("tail", 0.0), f"c{n:02d}", sb=it, nat={"src": R(it["src"]), "ss": it["ss"], "d": it["d"], "fo": it.get("fo", 0.35)}); n += 1; continue
         if it.get("montage"):
             music.append({"track": it["music"], "start": t})
             add(sum(x[-1] for x in it["items"]), f"m{n:02d}", montage=it); n += 1; continue
@@ -307,6 +308,12 @@ def main():
         if s.get("card") in ("chapter", "title", "end"): sc["fin"] = 0.45
         if nxt and nxt.get("card") in ("chapter", "end"): sc["fout"] = 0.35
         out.append(sc)
+    for sc in out:
+        for x in sc["shots"]:
+            if x["kind"] != "video": continue
+            t0, t1 = x["ss"], x["ss"] + x["frames"] / FPS / x.get("slow", 1)
+            for src, a, b in BANNED:
+                assert not (x["src"] == R(src) and t0 < b and t1 > a), f"{sc['id']}: banned UEFA/PL archive {src} {a}-{b}"
     total = (scenes[-1]["f0"] + scenes[-1]["nf"]) / FPS
     json.dump({"fps": FPS, "total": total, "scenes": out, "vo": vo, "music": music, "name": "mourinho-called-real-madrid-spoiled-EN"}, open(f"{B3}/timeline.json", "w"), indent=1, ensure_ascii=False)
     json.dump(GFX, open(f"{B3}/gfx.json", "w"), indent=1, ensure_ascii=False); faces.save()

@@ -95,8 +95,8 @@ def build_audio():
     vo *= 0.12 / np.sqrt((vo[np.abs(vo).sum(1) > 0.02] ** 2).mean())
     for s in TL["scenes"]:
         if s.get("nat"):
-            nd = s["nat"].get("d", s["dur"])   # nat audio can stop before the picture does (L-cut)
-            x = load(s["nat"]["src"], f"highpass=f=90,acompressor=threshold=-22dB:ratio=3:makeup=3,afade=t=in:d=0.12,afade=t=out:st={nd - 0.35}:d=0.35", s["nat"]["ss"], nd)
+            nd = s["nat"].get("d", s["dur"]); fo = s["nat"].get("fo", 0.35)   # nat audio can stop before the picture (L-cut); fo = fade-out
+            x = load(s["nat"]["src"], f"highpass=f=90,acompressor=threshold=-22dB:ratio=3:makeup=3,afade=t=in:d=0.12,afade=t=out:st={nd - fo}:d={fo}", s["nat"]["ss"], nd)
             put(vo, x * (0.11 / np.sqrt((x ** 2).mean() + 1e-9)), s["start"])
     runs = []
     for m in TL["music"]:

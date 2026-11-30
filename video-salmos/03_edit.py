@@ -360,6 +360,7 @@ def gerar_chuva(path, dur=150.0, sr=44100):
 
 FINAL_SUAVE = 180
 MUSICA_DB = -22  # trilha sintetizada; -90 desliga (ex.: narração que já tem música)
+CHUVA_DB = -90   # chuva sintetizada: desligada (o usuário ouviu como chiado, nov/2026); o nível antigo era -18
 
 def mixar_audio(limite, total_video, path):
     """voz + trilha com ducking; nos últimos 3 min a trilha sobe e a voz fica baixinha; -14 LUFS."""
@@ -369,13 +370,16 @@ def mixar_audio(limite, total_video, path):
     fc = (f"[0:a]aresample=48000,aformat=channel_layouts=stereo,apad,atrim=0:{limite:.3f},"
           f"volume='1-0.6*{rampa}':eval=frame,asplit=2[voz][sc];"
           f"[1:a]aresample=48000,atrim=0:{limite:.3f}," + (f"volume=-20dB,volume='{rampa}':eval=frame[mus];" if MUSICA_DB <= -80 else f"volume={MUSICA_DB}dB,volume='1+1.5*{rampa}':eval=frame[mus];") +
-          f"[mus][sc]sidechaincompress=threshold=0.015:ratio=5:attack=120:release=1200:makeup=1[duck];"
-          f"[2:a]aresample=48000,atrim=0:{limite:.3f},volume=-18dB,afade=t=in:d=4[chuva];"
-          f"[voz][duck][chuva]amix=inputs=3:normalize=0:duration=first[mix]")
-    chuva = gerar_chuva(f"{WORK}/chuva.wav")
+          f"[mus][sc]sidechaincompress=threshold=0.015:ratio=5:attack=120:release=1200:makeup=1[duck];")
+    entradas = ["-i", "audio/narracao.wav", "-i", musica]
+    if CHUVA_DB > -80:
+        fc += (f"[2:a]aresample=48000,atrim=0:{limite:.3f},volume={CHUVA_DB}dB,afade=t=in:d=4[chuva];"
+               f"[voz][duck][chuva]amix=inputs=3:normalize=0:duration=first[mix]")
+        entradas += ["-stream_loop", "-1", "-i", gerar_chuva(f"{WORK}/chuva.wav")]
+    else:
+        fc += "[voz][duck]amix=inputs=2:normalize=0:duration=first[mix]"
     mix = f"{WORK}/mix_{int(limite)}.wav"
-    run(["ffmpeg", "-y", "-hide_banner", "-loglevel", "error", "-i", "audio/narracao.wav", "-i", musica,
-         "-stream_loop", "-1", "-i", chuva,
+    run(["ffmpeg", "-y", "-hide_banner", "-loglevel", "error", *entradas,
          "-filter_complex", fc, "-map", "[mix]", "-c:a", "pcm_f32le", mix])
     r = subprocess.run(["ffmpeg", "-hide_banner", "-i", mix, "-af",
                         "loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json", "-f", "null", "-"],
@@ -415,8 +419,8 @@ def planejar(limite):
     return plano, jobs, total, len(cenas)
 
 def main():
-    ap = argparse.ArgumentParser(); ap.add_argument("--previa", type=float); ap.add_argument("--jobs", type=int, default=4); ap.add_argument("--saida", default="out/oracao_da_noite_salmos.mp4"); ap.add_argument("--final-suave", type=float, default=180); ap.add_argument("--musica-db", type=float, default=-22)
-    a = ap.parse_args(); global FINAL_SUAVE, MUSICA_DB; FINAL_SUAVE = a.final_suave; MUSICA_DB = a.musica_db
+    ap = argparse.ArgumentParser(); ap.add_argument("--previa", type=float); ap.add_argument("--jobs", type=int, default=4); ap.add_argument("--saida", default="out/oracao_da_noite_salmos.mp4"); ap.add_argument("--final-suave", type=float, default=180); ap.add_argument("--musica-db", type=float, default=-22); ap.add_argument("--chuva-db", type=float, default=-90)
+    a = ap.parse_args(); global FINAL_SUAVE, MUSICA_DB, CHUVA_DB; FINAL_SUAVE = a.final_suave; MUSICA_DB = a.musica_db; CHUVA_DB = a.chuva_db
     tl_total = json.load(open("timeline.json"))["duracao_total"]
     limite = a.previa or tl_total
     plano, jobs, total, ncenas = planejar(limite)

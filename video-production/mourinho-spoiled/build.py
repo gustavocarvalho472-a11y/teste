@@ -5,7 +5,7 @@ Writes build/v3/timeline.json + build/v3/gfx.json; render with node gfx2.js buil
 import json, os
 import cv2
 import camera, faces
-ROOT = os.path.dirname(os.path.abspath(__file__)); FPS = 25; B3 = f"{ROOT}/build/v3"; os.makedirs(B3, exist_ok=True)
+ROOT = os.path.dirname(os.path.abspath(__file__)); FPS = 25; B3 = os.path.join(ROOT, os.environ.get("BUILD", "build/v3")); os.makedirs(B3, exist_ok=True)
 R = lambda n: f"{ROOT}/assets/real/{n}.mp4"; PHD = f"{ROOT}/assets/photos"
 DUR = json.load(open(f"{ROOT}/assets/vo/durations.json"))
 TEXT = {i: t for i, t in (l.strip().split("|", 1) for l in open(f"{ROOT}/lines.txt") if "|" in l)}
@@ -14,6 +14,7 @@ camera.MAXMAG_PHOTO = 1.22
 
 NFT, NFS, RT1, RT2 = "netflix_trailer_a", "nf_c3", "rmtv_0710", "rmtv_1908"
 BET, DER, ALA, MBA, TRN, PRV = "mou_betis", "mou_derby", "mou_alaves", "mbappe_rdp", "training_nov27", "mou_previa_alaves"
+D13, C13 = "mou_diego_lopez_2013", "mou_copa_final_2013"   # 2013 archive (Radio Marca feed of the 7 May presser; audio of the 17 May Copa final presser): audio only, photos on screen
 RMTV = (0.80, 0.80, 0.02, 0.0)   # Realmadrid.tv crest bug sits at x 0.83-0.89, y 0.03-0.17: crop the right side, keep the top (heads)
 NFLX = (0.78, 0.78, 0.03, 0.155)   # Netflix trailers: letterboxed 60px top/bottom, NETFLIX bug at x 0.85-0.95, y 0.10-0.15
 SAFE = {**{k: RMTV for k in (RT1, BET, DER, ALA, MBA, TRN, PRV)}, NFT: NFLX, NFS: NFLX, RT2: (0.86, 0.86, 0.02, 0.0)}   # RT2 bug at x 0.90-0.94
@@ -137,11 +138,11 @@ def CTA(main, small="", icon="bell", a=0.8, b=-0.5): return ("cta", dict(main=ma
 def F(w, pools, *ovs, cut=None, **o): return {"w": w, "pools": pools, "ovs": ovs, "cut": cut, "o": o}
 def PLT(w, comp, states=None, focus=(0.5, 0.5), amp=0.05, sfx="whoosh", **p): return {"w": w, "plate": comp, "p": p, "states": states, "focus": focus, "amp": amp, "sfx": sfx}
 def L(i, *parts, music=None, pad=0.0): return {"line": i, "parts": parts, "music": music, "pad": pad}
-def SB(src, ss, d, phrases, l3=None, slate=None, visual=None, punch=True, tail=0.0, vcuts=(), broll=(), zcap=9.0, fo=0.35):
+def SB(src, ss, d, phrases, l3=None, slate=None, visual=None, punch=True, tail=0.0, vcuts=(), broll=(), zcap=9.0, fo=0.35, safe=None, vcut=3.4):
     """tail: seconds of picture after the voice ends (L-cut, nat audio stops at d); vcuts: extra picture cuts (s) where the source itself cuts;
     broll: (t0, t1) ranges that are b-roll in the source (wider, gentler framing); zcap: max zoom for the whole bite"""
     return {"sb": True, "src": src, "ss": ss, "d": d, "phrases": phrases, "l3": l3, "slate": slate, "visual": visual, "punch": punch, "tail": tail,
-            "vcuts": vcuts, "broll": broll, "zcap": zcap, "fo": fo}
+            "vcuts": vcuts, "broll": broll, "zcap": zcap, "fo": fo, "safe": safe, "vcut": vcut}
 def CARD(comp, d, sfx="boom", focus=(0.5, 0.5), amp=0.05, music=None, **p): return {"card": True, "comp": comp, "d": d, "p": p, "sfx": sfx, "focus": focus, "amp": amp, "music": music}
 AMP = {"clipping": 0.12, "print": 0.08, "quote": 0.05, "impact": 0.06, "title": 0.05, "chapter": 0.04, "callout": 0.06, "end": 0.03}
 FOCUS = {"clipping": (0.5, 0.46), "print": (0.5, 0.45)}
@@ -159,39 +160,45 @@ SEQ = [
  L("n02", F(.42, "nf_doc", cut=2.4), PLT(.58, "web", tag="Gamereactor · 12 August 2026", url="gamereactor.eu/mourinho-talks-about-casillas-in-the-netflix-documentary-i-realised-theyre-spoiled", shot=WEB + "/gr_top.png", bg=ph("mou26_walk"), h=800, focus=(0.42, 0.28), amp=0.07)),
  L("n03", F(1, "wins", SL("Aug – Nov 2026 — Ten wins in a row", a=0.3, b=-0.2), cut=1.4)),
  L("n04", F(.13, "@mou05_shout", cut=12), F(.13, "@mou10_campnou,mou_binoc", cut=12), F(.12, "@mou11_pep", cut=12), F(.22, "nf_doc"), PLT(.40, "print", photo=ph("mou10_party"), caption="Real Madrid, 2010–13.", meta="Mourinho and his players", pos="50% 30%", rot=-1.0)),
- CARD("title", 5.2, sfx="title", kicker="A football story", l1="Mourinho Called Real Madrid", l2="<i>Spoiled.</i> He Was Right.", sub="2010 · Three requests &nbsp;·&nbsp; 2026 · One rule", photo=ph("mou10_desk"), pos="50% 22%"),
+ CARD("title", 4.4, sfx="title", kicker="A football story", l1="Mourinho Called Real Madrid", l2="<i>Spoiled.</i> He Was Right.", sub="2010 · Three requests &nbsp;·&nbsp; 2026 · One rule", photo=ph("mou10_desk"), pos="50% 22%"),
  # ---------------------------------------------------------------- 01 · 2010
- CARD("chapter", 4.4, num="01", date="Summer 2010 — Madrid", title="Three<br>Requests", synopsis="The captain's first three conversations with his new coach.", photo=ph("cas10_wc"), pos=chap("cas10_wc")),
- L("n05", F(1, "@mou10_inter,cas10_goal", CTA("Subscribe", "A new football story every week", a=0.5, b=-0.3), SL("Summer 2010 — From Inter, with the treble", a=0.3, b=3.4), L3("Iker Casillas", "Real Madrid captain · World champion, 2010", a=3.6, b=-0.1), cut=12)),
+ CARD("chapter", 3.2, num="01", date="Summer 2010 — Madrid", title="Three<br>Requests", synopsis="The captain's first three conversations with his new coach.", photo=ph("cas10_wc"), pos=chap("cas10_wc")),
+ L("n05", F(1, "@mou10_inter,cas10_goal", SL("Summer 2010 — From Inter, with the treble", a=0.3, b=3.4), L3("Iker Casillas", "Real Madrid captain · World champion, 2010", a=3.6, b=-0.1), cut=12)),
+ SB(RT2, 65.45, 7.9, [(0.0, 7.8, "The first time, in 2010, I came *thinking about myself.*", None)], l3=("José Mourinho", "Real Madrid TV · 19 August 2026"), punch=False, vcuts=(5.95,), broll=((5.95, 99),)),   # 2nd shot is the wide trophy-room angle: keep it wide
  L("n06", PLT(1, "list3", tag="Iker Casillas · three requests · 2010", photo=ph("nf_close"), rows=REQ, n=1, sfx="tick")),
  L("n07", PLT(1, "list3", tag="Iker Casillas · three requests · 2010", photo=ph("nf_close"), rows=REQ, n=2, sfx="tick")),
  L("n08", PLT(1, "list3", tag="Iker Casillas · three requests · 2010", photo=ph("nf_close"), rows=REQ, n=3, sfx="tick")),
  L("n09", PLT(.56, "web", tag="Gamereactor · 12 August 2026", url="gamereactor.eu/mourinho-talks-about-casillas-in-the-netflix-documentary-i-realised-theyre-spoiled", shot=WEB + "/gr_body.png", bg=ph("mou10_office"), h=328, top=330, focus=(0.5, 0.45), amp=0.06), F(.44, "@rm10_team")),
  L("n10", PLT(1, "quote", text="Mentally, they were in a <em>very bad place.</em>", who="José Mourinho on the Real Madrid of 2010 · MOURINHO (Netflix)", photo=ph("mou10_white"), pos="55% 22%", size=100)),
  # ---------------------------------------------------------------- 02 · 2026
- CARD("chapter", 4.4, num="02", date="Spring 2026 — Madrid", title="Same<br>Symptom", synopsis="Two seasons without a major trophy, two coaches gone, and a fight at Valdebebas.", photo=ph("tch_dark"), pos=chap("tch_dark")),
+ CARD("chapter", 3.2, num="02", date="Spring 2026 — Madrid", title="Same<br>Symptom", synopsis="Two seasons without a major trophy, two coaches gone, and a fight at Valdebebas.", photo=ph("tch_dark"), pos=chap("tch_dark")),
  L("n11", F(.34, "@psv_stadium2", SL("2024 – 2026 — No league, no Champions League", a=0.3), cut=12), F(.24, "train_v"),
       PLT(.42, "clipping", source="Report · Al Jazeera", date="7 May 2026", bg=ph("alaves_head"), text="Valverde is *taken to hospital* after a training-ground clash with Tchouaméni.", note="Paraphrased from the report · not a quote")),
  L("n12", F(1, "@tch_port,tch_kit", cut=12)),
  L("n13", F(.4, "@bale_rm,bale_medal", cut=12), PLT(.6, "quote", text="At a big club like Madrid, you don't really need to coach. You need to <em>manage egos.</em>", who="Gareth Bale · The Athletic · June 2026", photo=ph("bale_clap"), pos="50% 20%", size=76)),
+ SB(RT2, 301.95, 6.05, [(0.0, 1.9, "It's a squad with good players,", None), (2.0, 6.0, "very good players. *Very, very, very good.*", None)], slate="19 · 08 · 2026 — Real Madrid TV", punch=False, safe=(0.78, 0.78, 0.02, 0.0), zcap=1.2),   # tighter crop: RMTV caption bottom-right
  # ---------------------------------------------------------------- 03 · the war
- CARD("chapter", 4.4, num="03", date="2010 – 2013", title="This Is<br>War", synopsis="The first cure: fight everyone, including his own dressing room.", photo=ph("mou10_ronaldo"), pos=chap("mou10_ronaldo")),
+ CARD("chapter", 3.2, num="03", date="2010 – 2013", title="This Is<br>War", synopsis="The first cure: fight everyone, including his own dressing room.", photo=ph("mou10_ronaldo"), pos=chap("mou10_ronaldo")),
  L("n14", F(.34, "@cas_spain"), PLT(.66, "quote", text="When you go to the national team, you can kiss each other. But not now. <em>This is war.</em>", who="José Mourinho, recalling what he told Casillas · MOURINHO (Netflix)", photo=ph("nf_int"), pos="50% 40%", size=72)),
  L("n15", F(.45, "@r12_title", SL("2011–12 — Real Madrid, champions of Spain", a=0.3), cut=12), PLT(.55, "impact", big="100", label="Points · La Liga 2011–12 · a first in history", photo=ph("mou10_vest"), pos="50% 25%", size=330, sfx="hit", focus=(0.3, 0.35))),
  L("n16", F(.58, "old_b"), F(.42, "@mou_dugout", cut=12)),
- L("n17", F(.28, "nf_cas"), PLT(.72, "clipping", source="Iker Casillas · MOURINHO (Netflix)", date="August 2026", bg=ph("cas_now"), text="Mourinho *stopped speaking to him,* and in the end dropped him to the bench.", note="Paraphrased from the series · not a quote")),
- L("n18", F(.55, "@mou10_presser,mou10_portrait", cut=12), F(.45, "leave")),
+ L("n17", F(.2, "nf_cas"), PLT(.8, "clipping", source="Iker Casillas · MOURINHO (Netflix)", date="August 2026", bg=ph("cas_now"), text="The relationship was *very cold.* In the end, *the rope broke.*", note="As reported by Sports Illustrated · translated · not verbatim quote")),
+ SB(D13, 87.7, 8.9, [(0.0, 7.4, "For me, I like Diego López *more as a goalkeeper* than Iker Casillas.", None), (7.5, 8.8, "*It's simple.*", None)], l3=("José Mourinho", "Real Madrid press conference · 7 May 2013"), visual="@mou13_presser,cas12_green", vcut=12),
+ L("n18a", F(1, "@mou10_presser,mou10_portrait", cut=12)),
+ SB(C13, 114.45, 5.25, [(0.0, 5.1, "This is the *worst season* of my career.", None)], l3=("José Mourinho", "After the Copa del Rey final · 17 May 2013"), visual="@mou_thoughtful", vcut=12),
+ L("n18b", F(1, "leave")),
  # ---------------------------------------------------------------- 04 · the mission
- CARD("chapter", 4.4, num="04", date="Summer 2026 — Valdebebas", title="The<br>Mission", synopsis="Thirteen years later, the same man comes back with one rule for everybody.", photo=ph("mou26_white"), pos=chap("mou26_white"), music="beat"),
+ CARD("chapter", 3.2, num="04", date="Summer 2026 — Valdebebas", title="The<br>Mission", synopsis="Thirteen years later, the same man comes back with one rule for everybody.", photo=ph("mou26_white"), pos=chap("mou26_white"), music="beat"),
  L("n19", F(.5, "@mou26_green,mou26_smile", cut=12), F(.5, "rt1_v")),
  SB(RT1, 4.2, 8.53, [(0.0, 3.3, "Words are *not enough,*", None), (3.4, 8.3, "because this is *like a mission.*", None)], l3=("José Mourinho", "Real Madrid TV · 10 July 2026"), punch=False, fo=0.2),
- L("n20", F(1, "rt1_v")),
  SB(RT2, 135.6, 22.5, [(0.0, 7.2, "People think I come here with a feeling of…", None), (7.3, 15.6, "how do you say it… of *disciplining.* No.", None), (15.7, 22.4, "It's not that. I come with *common sense.*", None)], slate="19 · 08 · 2026 — Real Madrid TV", punch=[15.7], tail=0.75, vcuts=(1.12, 6.56, 21.92), broll=((0, 6.56), (21.92, 99))),   # b-roll + the wide trophy-room shot stay wide
+ L("n20", F(1, "rt1_v")),
  L("n21", PLT(.62, "web", tag="ESPN · 25 September 2026", url="espn.com/soccer/story/_/id/50026378/jose-mourinho-nonnegotiable-rules-real-madrid-follow-dont-betray-me", shot=WEB + "/espn_comp.png", bg=ph("rt2_still"), h=811, top=120, focus=(0.42, 0.45), amp=0.06), F(.38, "mou_v")),
  L("n22", F(.5, "train_v"), F(.5, "train_v")),
- L("n23", F(.5, "nf_doc", SL("11 · 08 · 2026 — MOURINHO premieres on Netflix", a=0.3)), F(.5, "nf_doc")),
+ SB(MBA, 502.3, 2.0, [(0.0, 1.9, "He's a guy who *knows how to win,*", None)], l3=("Kylian Mbappé", "Real Madrid press conference"), visual="@mba_cele", vcut=12, fo=0.08, punch=False),
+ SB(MBA, 511.62, 8.92, [(0.0, 8.8, "and who knows how to motivate a whole club, his whole group, *to go in the same direction* and win games.", None)], visual="@mba_group,mba_gk,mba_drib,mba_smile", punch=False),   # UEFA backdrop: audio only, official photos on screen
  # ---------------------------------------------------------------- 05 · like 2013
- CARD("chapter", 4.4, num="05", date="September 2026", title="Like<br>2013", synopsis="A defeat in Seville, a lost derby, and the old fights are back.", photo=ph("mou_touchline"), pos=chap("mou_touchline")),
+ CARD("chapter", 3.2, num="05", date="September 2026", title="Like<br>2013", synopsis="A defeat in Seville, a lost derby, and the old fights are back.", photo=ph("mou_touchline"), pos=chap("mou_touchline")),
  L("n24", F(1, "@betis_run", cut=12)),
  L("n25", F(.55, "@betis_pen", SC("BET", "1 – 0", "RMA", "FT · La Cartuja · 04.09.2026", "Mbappé · penalty saved in stoppage time", a=0.3), cut=12), F(.45, "mou_v")),
  SB(BET, 186.75, 7.5, [(0.0, 3.7, "In that sense, they're *smarter* than Real Madrid's players.", None), (3.8, 7.4, "Real Madrid's are pure. *They're naïve.*", None)], l3=("José Mourinho", "After Betis 1–0 Real Madrid · 4 September 2026")),
@@ -204,10 +211,8 @@ SEQ = [
  L("n30", F(1, "mou_v")),
  L("n31", F(.5, "@barca_hug", cut=12), F(.5, "@psv_vini", cut=12)),
  L("n32", PLT(1, "versus", cols=[["2010", "War with the<br>dressing room"], ["2026", "Hard inside.<br>A shield outside."]], amp=0.03, sfx="whoosh")),
- SB(MBA, 502.3, 18.2, [(0.0, 1.9, "He's a guy who *knows how to win,*", None), (2.0, 9.2, "who knows how to keep a group *around him,*", None), (9.3, 18.1, "and who knows how to motivate a whole club, his whole group, *to go in the same direction* and win games.", None)],
-    l3=("Kylian Mbappé", "Real Madrid press conference · 7 September 2026"), visual="@mba_cele,mba_group,mba_gk,mba_drib,mba_smile"),   # UEFA backdrop: audio only (as in the Espí video), official photos on screen
  # ---------------------------------------------------------------- 06 · the proof
- CARD("chapter", 4.4, num="06", date="October – November 2026", title="The<br>Proof", synopsis="The team that was supposed to collapse stops losing.", photo=ph("barca_bench"), pos=chap("barca_bench")),
+ CARD("chapter", 3.2, num="06", date="October – November 2026", title="The<br>Proof", synopsis="The team that was supposed to collapse stops losing.", photo=ph("barca_bench"), pos=chap("barca_bench")),
  L("n33", F(1, "@psv_stadium", cut=12)),
  L("n34", F(1, "@espi_roma", SC("ROM", "3 – 4", "RMA", "FT · Rome · 14.10.2026", "3–1 down in the 80th minute", a=0.3), cut=12)),
  L("n35", F(1, "@barca_mbappe", SC("BAR", "1 – 2", "RMA", "FT · Camp Nou · 25.10.2026", "Mbappé · two goals", a=0.3), cut=12)),
@@ -221,11 +226,14 @@ SEQ = [
  L("n40", F(.35, "nf_doc"), F(.65, "mou_v")),
  L("n41", F(.18, "@mou11_smile,mou_think", cut=12), F(.17, "old_rm"), F(.3, "nf_doc"), F(.35, "rt1_v"), music="finale"),
  L("n42", F(1, "rt1_v")),
- L("n43", PLT(1, "impact", big="He was<br>right.", label="José Mourinho · Real Madrid · 2010 → 2026", photo=ph("mou_portrait"), pos="50% 50%", size=250, sfx="hit", focus=(0.3, 0.35)), pad=2.2),
- CARD("end", 10.0, sfx=None, title="Mourinho Called<br>Real Madrid <i>Spoiled.</i><br>He Was Right.", next=WEB + "/next_espi.jpg",
+ L("n43", PLT(1, "impact", big="He was<br>right.", label="José Mourinho · Real Madrid · 2010 → 2026", photo=ph("mou_portrait"), pos="50% 50%", size=250, sfx="hit", focus=(0.3, 0.35)), pad=1.6),
+ CARD("end", 8.0, sfx=None, title="Mourinho Called<br>Real Madrid <i>Spoiled.</i><br>He Was Right.", next=WEB + "/next_espi.jpg",
       next_title="Nobody Understood Why Mourinho Signed <i>Espí.</i>",
       credits="Footage and photos: Real Madrid C.F. (realmadrid.com) · MOURINHO (Netflix) official trailer · press photography via Pinterest · articles: Gamereactor, ESPN — full credits in the description<br>Narration: AI voice · Music: AI-generated"),
 ]
+
+ALT = os.environ.get("ALT_END") == "1"   # Real Madrid lose to Real Sociedad (2 Dec): the verdict cannot lean on the streak
+if ALT: SEQ = [dict(x, line="n41b") if x.get("line") == "n41" else x for x in SEQ if x.get("line") != "n42"]
 
 def main():
     scenes = []; vo = []; music = [{"track": "drone", "start": 0}]; t = 0.0; n = 0
@@ -274,7 +282,7 @@ def main():
             ov("slate", 0.15, D - 0.2, text=s["montage"]["slate"])
         elif "sb" in s:
             sb = s["sb"]
-            if sb.get("visual"): shots = allocate(sb["visual"], nf, 3.4)
+            if sb.get("visual"): shots = allocate(sb["visual"], nf, sb.get("vcut", 3.4))
             elif False:
                 shots = [{"kind": "video", "src": R(AR), "ss": sb["ss"], "frames": nf, "slow": 1.0, "pillar": "crop=iw:ih*0.80:0:0", "grade": "color"}]
             else:   # real sync soundbite: medium close-up, then a punch-in on the next phrase
@@ -287,7 +295,7 @@ def main():
                     if a in pc: k += 1
                     br = any(round(r0 * FPS) <= a < round(r1 * FPS) for r0, r1 in sb.get("broll", ()))
                     sh = {"kind": "video", "src": R(sb["src"]), "ss": round(sb["ss"] + a / FPS, 2), "a": sb["ss"], "frames": b - a, "slow": 1.0,
-                          "safe": SAFE.get(sb["src"]), "grade": "color", "shot": "tight" if (k % 2 and not br) else "talk", "move": "in",
+                          "safe": sb.get("safe") or SAFE.get(sb["src"]), "grade": "color", "shot": "tight" if (k % 2 and not br) else "talk", "move": "in",
                           "zcap": min(sb.get("zcap", 9.0), 1.12 if sb["src"] in (NFT, NFS) else (1.22 if br else 9.0))}
                     f = faces.face_box(sh["src"], round(sh["ss"] + (b - a) / FPS / 2, 1), camera.safe_crop(sh)); sh["face0"] = sh["face1"] = f
                     shots.append(camera.plan(sh))
@@ -315,7 +323,7 @@ def main():
             for src, a, b in BANNED:
                 assert not (x["src"] == R(src) and t0 < b and t1 > a), f"{sc['id']}: banned UEFA/PL archive {src} {a}-{b}"
     total = (scenes[-1]["f0"] + scenes[-1]["nf"]) / FPS
-    json.dump({"fps": FPS, "total": total, "scenes": out, "vo": vo, "music": music, "name": "mourinho-called-real-madrid-spoiled-EN"}, open(f"{B3}/timeline.json", "w"), indent=1, ensure_ascii=False)
+    json.dump({"fps": FPS, "total": total, "scenes": out, "vo": vo, "music": music, "name": "mourinho-called-real-madrid-spoiled-EN" + ("_alt-ending" if ALT else "")}, open(f"{B3}/timeline.json", "w"), indent=1, ensure_ascii=False)
     json.dump(GFX, open(f"{B3}/gfx.json", "w"), indent=1, ensure_ascii=False); faces.save()
     sh = [x for s in out for x in s["shots"]]; tot = sum(x["frames"] for x in sh)
     kinds = {}

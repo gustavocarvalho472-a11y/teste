@@ -1,6 +1,6 @@
 n01|In a short period of time, I realised they were spoiled.
 n02|José Mourinho said that about Real Madrid. On Netflix. Eleven days before his first official game as their manager.
-n03|Three months later, the dressing room he called spoiled wins ten games in a row. It beats Barcelona at the Camp Nou. And, losing at half-time to PSV, it scores five goals in forty-five minutes.
+n03|Three months later, the club he called spoiled wins ten games in a row. It beats Barcelona at the Camp Nou. And, losing at half-time to PSV, it scores five goals in forty-five minutes.
 n04|At the time, that line sounded like the old Mourinho. A man settling a thirteen-year-old score. It wasn't revenge. It was a diagnosis. And the first symptom showed up in twenty ten, in three conversations with his captain.
 n05|Summer twenty ten. Mourinho arrives from Inter with the treble. His captain is Iker Casillas, the best goalkeeper in the world.
 n06|And, as Mourinho tells it on Netflix, the first thing Casillas asks him for is more holidays for the national team players.
@@ -10,17 +10,17 @@ n09|More holidays. Later training. No team hotel. Three conversations, and not o
 n10|Mentally, he says, they were in a very bad place.
 n11|Now jump sixteen years. Spring twenty twenty-six. Real Madrid have gone two seasons without a major trophy. Xabi Alonso is gone by January. Álvaro Arbeloa only lasts until the summer. And in May, Tchouaméni and Valverde clash at the training ground. Valverde ends up in hospital.
 n12|Different players. Same symptom.
-n13|Gareth Bale, who played for Real Madrid and for Mourinho, put it like this. At a big club like Madrid, you don't really need to coach. You need to manage egos.
+n13|Gareth Bale, who played under Mourinho at Tottenham, put it like this. At a big club like Madrid, you don't really need to coach. You need to manage egos.
 n14|The first time, Mourinho treated that symptom with war. Before one Clásico, he tells Casillas: when you go to the national team, you can kiss each other. But not now. This is war.
 n15|At the time, it looked like madness. And for a while, the madness works. In twenty eleven, twelve, that same spoiled squad becomes the first team in La Liga history to reach a hundred points.
 n16|But a war inside your own dressing room has a price.
-n17|In the same series, Casillas tells his side. Mourinho stopped speaking to him, and in the end, he dropped him to the bench.
-n18|Mourinho fights the press, his rivals and his own players. His last season ends without a major trophy. In twenty thirteen, he leaves. Fed up.
+n17|In the same series, Casillas tells his side. The relationship was very cold, and in the end, the rope broke. In twenty twelve, thirteen, Mourinho drops him to the bench.
+n18a|Mourinho fights the press, his rivals and his own players. His last season ends without a major trophy.
+n18b|In twenty thirteen, he leaves. Fed up.
 n19|Thirteen years later, Florentino Pérez calls the same man. And Mourinho walks back in knowing exactly what he is going to find.
 n20|Remember the captain who wanted training an hour later because of the traffic? This is the new rule.
-n21|In September, he puts it even more simply. If you report at nine a.m., it's nine a.m. for everybody. If you arrive at nine fifteen, even if you're a superstar, he doesn't accept it.
+n21|In September, he spells it out. If you report at nine a.m., it's nine a.m. for everybody. If you arrive at nine fifteen, even if you're a superstar, he doesn't accept it.
 n22|New rules on diet. Injured players now recover at Valdebebas, not with their own private staff. In his words, you're a footballer twenty-four hours a day.
-n23|Then, eleven days before his first official game, Netflix plays the word spoiled to the entire world.
 n24|At the time, it looked like the worst possible start.
 n25|September the fourth. Betis away. Real hit the woodwork three times, Mbappé misses a penalty in stoppage time, and they lose one-nil.
 n26|September the twentieth. The derby. Huijsen is sent off. Atlético win two–one. And Mourinho arrives at the press conference holding printouts of the tackles he says should have been red.
@@ -39,5 +39,6 @@ n38|And then, last Saturday, the streak ends. Alavés win two–one at the Berna
 n39|The old Real Madrid habit is to blame someone else. Mourinho doesn't like the referee either. But listen to what he says next.
 n40|That's the whole point. A spoiled dressing room always has someone else to blame. The traffic. The hotel. The referee. Mourinho is taking that option away from them. The only person left to blame is him.
 n41|In twenty ten, Mourinho looked at Real Madrid and saw a spoiled team. Sixteen years later, he said it again, on camera, in front of the whole world. And then he stayed to fix it.
+n41b|In twenty ten, Mourinho looked at Real Madrid and saw a spoiled team. Sixteen years later, he said it again, to the whole world. And this time, he stayed to fix it.
 n42|Ten wins in a row later, one thing is clear.
 n43|He was right.

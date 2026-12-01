@@ -162,7 +162,7 @@ Rode os dois comandos longos em segundo plano e acompanhe pelo log. O `.srt` sai
 - Narração corrida, estilo Becir: frases que puxam a próxima, ganchos no fim de cada bloco. Frases curtas e truncadas soam como IA e foram rejeitadas.
 - Checagem de fatos antes de escrever: o usuário traz memes, falas e números; confirme (WebSearch) e diga o que mudou. Ex.: a fala do Raphinha sobre "férias" era sobre o Mundial de Clubes; a "Bola de Ouro" do Vini é na verdade o The Best da FIFA.
 - O narrador não acusa; críticas pesadas ficam na boca de torcedores, ídolos ou comentaristas. Evite termos como "afeminados" (risco de desmonetização e briga nos comentários).
-- CTA (like, inscrever, mandar para um amigo) logo depois da introdução/título, não no final.
+- (Atualizado em dez/2026) Sem CTA: nada de pedido de inscrição nem de despedida; o vídeo acaba no veredito e corta para a tela final. Regras completas em `references/manual-de-roteiro.md`, seção 0.
 - Para validar sem gastar créditos: versão PT com `espeak-ng` (apt) e legenda PT queimada no topo (ver `exemplo/build_brazil.py` e o histórico).
 
 **Imagens e direitos autorais**
@@ -235,3 +235,6 @@ Rode os dois comandos longos em segundo plano e acompanhe pelo log. O `.srt` sai
 - **Rosto detectado errado** (mão no queixo → zoom na mesa): descarte a janela.
 - **Trailer de documentário também traz arquivo de jogos**: o trailer da Netflix mistura cenas filmadas pela equipe com imagens de transmissão de UEFA e Premier League (corrida em Old Trafford 2004, taça do Chelsea, Camp Nou 2010). Classifique cada plano como "filmado pela produção" ou "arquivo de jogo" e trave os trechos proibidos com uma lista `BANNED` + `assert` no `build.py`. O "velho Mourinho" entrou por fotos (Pinterest).
 - **`--reuse` às cegas é perigoso**: incluir ou tirar uma parte renumera todas as cenas e gráficos seguintes, e o `--reuse` só confere se o arquivo existe. Use `reuse_map.py` (projeto `mourinho-spoiled`): `snapshot` antes de editar e `apply` depois do `build.py` + `gfx2.js`. Ele só reaproveita o segmento cujo conteúdo é idêntico, conferido pelo md5 dos gráficos.
+- **Fala de arquivo para capítulos sem fala real**: o WebSearch com `allowed_domains: ["youtube.com"]` acha o vídeo pela frase, o `vidiq_video_upload` importa de graça e o Whisper local confirma o trecho exato. Vídeo antigo em baixa resolução (528×320, 640×360) entra **só como áudio**, com fotos da época na tela (`SB(..., visual="@foto1,foto2", vcut=12)`). Upload estrangeiro com locução por cima (ex.: TV italiana na apresentação de 2010) não serve.
+- **Tempo de 8 a 9 min**: com falas novas, tire tempo dos cartões (capítulo 3,2 s, título 4,4 s, tela final 8 s) e encurte uma fala longa no meio de uma pausa, nunca a narração aprovada.
+

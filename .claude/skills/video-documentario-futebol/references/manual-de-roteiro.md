@@ -2,6 +2,30 @@
 
 Estudo feito em nov/2026: 38 vídeos longos do Becir e 50 do Second Half (títulos, views, breakout score) e a transcrição completa de 4 acertos do Becir ("Mourinho Was Right All Along" 1,9 mi; "Van Dijk Is What Maldini Warned Us About" 1,6 mi; "Amorim Tried to Warn Us" 431 mil; "Kobe Was Right About Neymar" 182 mil). AUGUZTO: só títulos e thumbs (vídeos de 17–60 min).
 
+## 0. Regras de ângulo do dono do canal (dez/2026) — obrigatórias em todo roteiro
+
+**Tese emocional do canal:** um líder disse ou decidiu algo que ninguém queria ouvir ou entender, aguentou a pressão sozinho, e um fato recente provou que ele estava certo.
+
+**Estrutura obrigatória (padrão Becir):**
+1. **Segundo 0:** a frase-chave do sábio, de preferência na voz dele. Nada de narração antes.
+2. **Paradoxo em uma frase:** o que torna a frase absurda ou polêmica.
+3. **Gatilho atual, com data:** o fato recente que reabre a história.
+4. **Virada de leitura:** "Na época, parecia X. Não era. Era Y."
+5. **Corpo argumentativo, não cronológico:** alterna passado e presente, e cada bloco traz uma prova da tese.
+6. **"Na época, parecia…"** de 3 a 4 vezes ao longo do vídeo.
+7. **Fala real a cada 20 a 40 s,** com frases curtas. Nenhum trecho com mais de 60 s só de narração. Sem fala confirmada, quebre o bloco com uma citação na tela.
+8. **Laços abertos** que puxam para o próximo bloco ("o terceiro pedido é o que diz tudo").
+9. **Sem pedido de inscrição e sem despedida.** O vídeo acaba no veredito e corta para a tela final.
+10. **A última frase repete o título.**
+11. **Duração:** de 8 a 9 minutos.
+
+**Regras de escrita:**
+- Narração no presente, com frases curtas, datas e números.
+- Ritmo de três batidas quando couber ("Mesmo técnico. Mesmas brigas. Mesmas desculpas.").
+- Nada de inventar fala, crítica ou fato. Fala entre aspas só quando é a original confirmada; paráfrase vai sem aspas.
+- A ordem do tempo dentro de cada bloco tem de ser coerente; não volte no calendário sem avisar.
+- O resumo da tese não pode prometer mais do que o roteiro mostra.
+
 ## 1. O ângulo (é aqui que o vídeo ganha ou perde)
 
 O Becir quase nunca conta a notícia. Ele pega **uma frase antiga de alguém famoso** e mostra que **um fato de agora deu razão a ela**. O espectador já conhece os dois nomes; a novidade é a ligação entre eles.

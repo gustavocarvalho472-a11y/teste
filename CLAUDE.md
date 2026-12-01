@@ -10,11 +10,11 @@ Este repositório produz vídeos-documentário de futebol para um canal do YouTu
 ## Regras que o dono do canal já definiu
 - Fale com ele sempre em português. O vídeo final é sempre em inglês.
 - Ele acompanha pelo celular e não abre arquivos: roteiro, títulos e textos para colar vão no chat.
-- Roteiro em PT no chat para validação ANTES de gerar narração. Narração corrida (frases que puxam a próxima), nunca frases curtas e truncadas.
+- Roteiro em PT no chat para validação ANTES de gerar narração. Siga as regras de ângulo e escrita de dez/2026 (`references/manual-de-roteiro.md`, seção 0): narração no presente, frases curtas com datas e números, laços abertos que puxam o próximo bloco, fala real a cada 20–40 s.
 - Autoridade do ângulo tem de ser um nome global; ídolo local entra como complemento.
 - Nenhum vídeo da FIFA (Copas, FIFA TV/FIFA+, The Best) nem imagens de transmissão da Premier League/UEFA: os vídeos do Brasil e do Ferguson foram bloqueados por isso.
 - Fotos: o dono liberou qualquer imagem (Pinterest/Google), não precisa ser livre. O Pinterest funciona neste ambiente; o Commons dá 429. Priorize foto em alta resolução, quase parada, em vez de take ruim; nunca repita take.
-- Abertura muito dinâmica; CTA logo depois da introdução.
+- Abertura muito dinâmica, com a frase-chave do sábio no segundo 0. Sem pedido de inscrição e sem despedida: o vídeo acaba no veredito e corta para a tela final.
 - Créditos vidIQ são limitados: avise antes de gastar.
 - Identidade visual: verde-limão (#C6FF00) e preto, no estilo v2/v3 "Cinema + Revista": imagem em tela cheia sem moldura, zoom lento e liso (subpixel + easing) no rosto dos personagens, fotos com elemento editorial (dupla/trio lado a lado, foto impressa, recorte), serifa + mono, pouco letreiro. A moldura e o motion estilo TV da v1 foram recusados; movimento tremido também.
 

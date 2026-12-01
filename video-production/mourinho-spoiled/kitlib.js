@@ -153,11 +153,11 @@ const PL = {
   // end card. With p.next: left column (title, subscribe, credits) + a 16:9 "watch next" slot on the right for the YouTube end-screen video element
   end: p => p.next ? `<div class="abs n30" style="inset:0;background-color:#0d0d0d"></div><div class="grain"></div>${marks()}
     <div class="abs" style="left:150px;top:0;width:760px;height:1080px;display:flex;flex-direction:column;justify-content:center">
-      <div class="mono" style="font-size:20px;color:${T.lime}">${p.kicker || 'Thanks for watching'}</div>
+      ${p.kicker ? `<div class="mono" style="font-size:20px;color:${T.lime}">${p.kicker}</div>` : ''}
       <div style="font:400 58px/1.14 Serif;margin:26px 0 6px">${p.title}</div>
       <div style="width:60px;height:2px;background:${T.lime};margin:30px 0 30px"></div>
-      <div style="display:flex;align-items:center;gap:16px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.15);border-radius:999px;padding:14px 32px 14px 16px;align-self:flex-start">
-        <div style="width:48px;height:48px;border-radius:50%;background:${T.lime};display:flex;align-items:center;justify-content:center">${bell}</div><div style="font:600 30px Inter">Subscribe for the next story</div></div>
+      ${p.cta ? `<div style="display:flex;align-items:center;gap:16px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.15);border-radius:999px;padding:14px 32px 14px 16px;align-self:flex-start">
+        <div style="width:48px;height:48px;border-radius:50%;background:${T.lime};display:flex;align-items:center;justify-content:center">${bell}</div><div style="font:600 30px Inter">Subscribe for the next story</div></div>` : ''}
       <div class="mono" style="font-size:13px;color:#8d8a83;margin-top:64px;line-height:2">${p.credits}</div></div>
     <div class="abs" style="left:1010px;top:262px;width:760px">
       <div class="mono" style="font-size:20px;color:${T.lime};margin-bottom:18px">Watch next &rarr;</div>

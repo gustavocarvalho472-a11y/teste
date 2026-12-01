@@ -28,14 +28,17 @@ def pmeta(n):
         if face == "auto": face = faces.face_box(f)
         _meta[n] = {"w": w, "h": h, "face": face, "kind": "full" if w >= 1440 else ("print" if w / h >= 1.25 else "panel")}
     return _meta[n]
-FIX = {"mba_gk": {"face0": [0.355, 0.13, 0.07]}}   # detector picks the goalkeeper; frame Mbappé
+FIX = {"mba_gk": {"face0": [0.355, 0.13, 0.07]},       # detector picks the goalkeeper; frame Mbappé
+       "mou10_cr7": {"face0": [0.64, 0.16, 0.08]},    # detector picks a knee; Mourinho is top right
+       "mou26_point": {"face0": [0.50, 0.18, 0.13]}}  # detector picks the hand/folder
 def obj_pos(n, pw, ph, ycen=0.36):
     """CSS background-position that puts the face at the centre of a pw x ph panel (eyes on the upper third)."""
     m = pmeta(n); f = m["face"]
     if not f: return "50% 50%"
     s = max(pw / m["w"], ph / m["h"]); sw, sh = m["w"] * s, m["h"] * s
     px = 50 if sw - pw < 1 else max(0, min(100, (f[0] * sw - pw / 2) / (sw - pw) * 100))
-    py = 50 if sh - ph < 1 else max(0, min(100, (f[1] * sh - ph * ycen) / (sh - ph) * 100))
+    yc = min(0.6, max(ycen, 0.8 * f[2] * sh / ph + 0.02))   # a big face sits lower, so the top of the head stays in frame
+    py = 50 if sh - ph < 1 else max(0, min(100, (f[1] * sh - ph * yc) / (sh - ph) * 100))
     return f"{px:.0f}% {py:.0f}%"
 def cover_face(n, want=(0.62, 0.4)):
     """background-position for a full-bleed 16:9 plate + where the face lands (px) — for callouts."""
@@ -148,6 +151,12 @@ AMP = {"clipping": 0.12, "print": 0.08, "quote": 0.05, "impact": 0.06, "title": 
 FOCUS = {"clipping": (0.5, 0.46), "print": (0.5, 0.45)}
 def ph(n): return f"p/{n}"
 def chap(n, w=920): return obj_pos(n, w, 1080)
+def bgfit(n, x=1000, w=920, ycen=0.40):
+    """Photo behind a quote/impact plate: wide photo = full-bleed; anything narrower = a right-hand panel placed on the face.
+    (cover on a 16:9 frame zooms a vertical photo ~2.5x and the head ends up cut — Mourinho's quote card, Dec 2026.)"""
+    m = pmeta(n)
+    if m["w"] / m["h"] >= 1.6: return {"photo": ph(n), "pos": cover_face(n, (0.66, 0.42))[0] if m["face"] else "60% 35%"}
+    return {"photo": ph(n), "pos": obj_pos(n, w, 1080, ycen), "panel": {"x": x, "w": w}}
 
 
 REQ = [["01", "More holidays", "for the national team players"], ["02", "Training one hour later", "because of the traffic in Madrid"], ["03", "No team hotel", "meet on matchday, go straight to the stadium"]]
@@ -156,7 +165,7 @@ NOFACE = (TRN,)
 SEQ = [
  # ---------------------------------------------------------------- cold open: the authority's own voice
  SB(NFT, 74.9, 5.85, [(0.0, 5.8, "There are things that *I don't accept,* and I will never accept.", "José Mourinho")], punch=False),
- L("n01", PLT(1, "quote", text="In a short period of time, I realised they were <em>spoiled.</em>", who="José Mourinho on Real Madrid · MOURINHO (Netflix) · August 2026", photo=ph("mou10_bw"), pos="62% 22%", size=96), music="drone"),
+ L("n01", PLT(1, "quote", text="In a short period of time, I realised they were <em>spoiled.</em>", who="José Mourinho on Real Madrid · MOURINHO (Netflix) · August 2026", **bgfit("mou10_bw"), size=96), music="drone"),
  L("n02", F(.42, "nf_doc", cut=2.4), PLT(.58, "web", tag="Gamereactor · 12 August 2026", url="gamereactor.eu/mourinho-talks-about-casillas-in-the-netflix-documentary-i-realised-theyre-spoiled", shot=WEB + "/gr_top.png", bg=ph("mou26_walk"), h=800, focus=(0.42, 0.28), amp=0.07)),
  L("n03", F(1, "wins", SL("Aug – Nov 2026 — Ten wins in a row", a=0.3, b=-0.2), cut=1.4)),
  L("n04", F(.13, "@mou05_shout", cut=12), F(.13, "@mou10_campnou,mou_binoc", cut=12), F(.12, "@mou11_pep", cut=12), F(.22, "nf_doc"), PLT(.40, "print", photo=ph("mou10_party"), caption="Real Madrid, 2010–13.", meta="Mourinho and his players", pos="50% 30%", rot=-1.0)),
@@ -169,18 +178,18 @@ SEQ = [
  L("n07", PLT(1, "list3", tag="Iker Casillas · three requests · 2010", photo=ph("nf_close"), rows=REQ, n=2, sfx="tick")),
  L("n08", PLT(1, "list3", tag="Iker Casillas · three requests · 2010", photo=ph("nf_close"), rows=REQ, n=3, sfx="tick")),
  L("n09", PLT(.56, "web", tag="Gamereactor · 12 August 2026", url="gamereactor.eu/mourinho-talks-about-casillas-in-the-netflix-documentary-i-realised-theyre-spoiled", shot=WEB + "/gr_body.png", bg=ph("mou10_office"), h=328, top=330, focus=(0.5, 0.45), amp=0.06), F(.44, "@rm10_team")),
- L("n10", PLT(1, "quote", text="Mentally, they were in a <em>very bad place.</em>", who="José Mourinho on the Real Madrid of 2010 · MOURINHO (Netflix)", photo=ph("mou10_white"), pos="55% 22%", size=100)),
+ L("n10", PLT(1, "quote", text="Mentally, they were in a <em>very bad place.</em>", who="José Mourinho on the Real Madrid of 2010 · MOURINHO (Netflix)", **bgfit("mou10_white"), size=100)),
  # ---------------------------------------------------------------- 02 · 2026
  CARD("chapter", 3.2, num="02", date="Spring 2026 — Madrid", title="Same<br>Symptom", synopsis="Two seasons without a major trophy, two coaches gone, and a fight at Valdebebas.", photo=ph("tch_dark"), pos=chap("tch_dark")),
  L("n11", F(.34, "@psv_stadium2", SL("2024 – 2026 — No league, no Champions League", a=0.3), cut=12), F(.24, "train_v"),
       PLT(.42, "clipping", source="Report · Al Jazeera", date="7 May 2026", bg=ph("alaves_head"), text="Valverde is *taken to hospital* after a training-ground clash with Tchouaméni.", note="Paraphrased from the report · not a quote")),
  L("n12", F(1, "@tch_port,tch_kit", cut=12)),
- L("n13", F(.4, "@bale_rm,bale_medal", cut=12), PLT(.6, "quote", text="At a big club like Madrid, you don't really need to coach. You need to <em>manage egos.</em>", who="Gareth Bale · The Athletic · June 2026", photo=ph("bale_clap"), pos="50% 20%", size=76)),
+ L("n13", F(.4, "@bale_rm,bale_medal", cut=12), PLT(.6, "quote", text="At a big club like Madrid, you don't really need to coach. You need to <em>manage egos.</em>", who="Gareth Bale · The Athletic · June 2026", **bgfit("bale_clap"), size=76)),
  SB(RT2, 301.95, 6.05, [(0.0, 1.9, "It's a squad with good players,", None), (2.0, 6.0, "very good players. *Very, very, very good.*", None)], slate="19 · 08 · 2026 — Real Madrid TV", punch=False, safe=(0.78, 0.78, 0.02, 0.0), zcap=1.2),   # tighter crop: RMTV caption bottom-right
  # ---------------------------------------------------------------- 03 · the war
  CARD("chapter", 3.2, num="03", date="2010 – 2013", title="This Is<br>War", synopsis="The first cure: fight everyone, including his own dressing room.", photo=ph("mou10_ronaldo"), pos=chap("mou10_ronaldo")),
  L("n14", F(.34, "@cas_spain"), PLT(.66, "quote", text="When you go to the national team, you can kiss each other. But not now. <em>This is war.</em>", who="José Mourinho, recalling what he told Casillas · MOURINHO (Netflix)", photo=ph("nf_int"), pos="50% 40%", size=72)),
- L("n15", F(.45, "@r12_title", SL("2011–12 — Real Madrid, champions of Spain", a=0.3), cut=12), PLT(.55, "impact", big="100", label="Points · La Liga 2011–12 · a first in history", photo=ph("mou10_vest"), pos="50% 25%", size=330, sfx="hit", focus=(0.3, 0.35))),
+ L("n15", F(.45, "@r12_title", SL("2011–12 — Real Madrid, champions of Spain", a=0.3), cut=12), PLT(.55, "impact", big="100", label="Points · La Liga 2011–12 · a first in history", **bgfit("mou10_vest"), size=330, sfx="hit", focus=(0.3, 0.35))),
  L("n16", F(.58, "old_b"), F(.42, "@mou_dugout", cut=12)),
  L("n17", F(.2, "nf_cas"), PLT(.8, "clipping", source="Iker Casillas · MOURINHO (Netflix)", date="August 2026", bg=ph("cas_now"), text="The relationship was *very cold.* In the end, *the rope broke.*", note="As reported by Sports Illustrated · translated · not verbatim quote")),
  SB(D13, 87.7, 8.9, [(0.0, 7.4, "For me, I like Diego López *more as a goalkeeper* than Iker Casillas.", None), (7.5, 8.8, "*It's simple.*", None)], l3=("José Mourinho", "Real Madrid press conference · 7 May 2013"), visual="@mou13_presser,cas12_green", vcut=12),
@@ -206,7 +215,7 @@ SEQ = [
  SB(DER, 27.2, 12.15, [(0.0, 6.6, "We can save the press conference, because *the story of the match is here.*", None), (6.7, 12.1, "Two *clear red cards.*", None)], punch=False, zcap=1.12),
  L("n27", PLT(.56, "clipping", source="Spanish & Catalan press", date="September 2026", bg=ph("der_still"), text="The second Mourinho era looks *as rocky as the first.* What was the point of bringing him back?", note="Summary of press coverage · not a quote"), F(.44, "mou_v")),
  L("n28", F(1, "mou_v")),
- L("n29", PLT(1, "print", photo=ph("mou10_cr7"), caption="Mourinho and Cristiano Ronaldo.", meta="Real Madrid · 2010–13", pos="50% 30%", rot=-0.8, amp=0.07)),
+ L("n29", PLT(1, "print", photo=ph("mou10_cr7"), caption="Mourinho and Cristiano Ronaldo.", meta="Real Madrid · 2010–13", pos=obj_pos("mou10_cr7", 1112, 690, 0.4), rot=-0.8, amp=0.07)),
  SB(DER, 529.25, 16.06, [(0.0, 4.4, "But I liked the *pride.* I liked the *determination.*", None), (4.5, 16.0, "It's a good feeling for me *not to be disappointed with my players,* to have nothing to reproach them for.", None)], fo=0.1),
  L("n30", F(1, "mou_v")),
  L("n31", F(.5, "@barca_hug", cut=12), F(.5, "@psv_vini", cut=12)),
@@ -216,7 +225,7 @@ SEQ = [
  L("n33", F(1, "@psv_stadium", cut=12)),
  L("n34", F(1, "@espi_roma", SC("ROM", "3 – 4", "RMA", "FT · Rome · 14.10.2026", "3–1 down in the 80th minute", a=0.3), cut=12)),
  L("n35", F(1, "@barca_mbappe", SC("BAR", "1 – 2", "RMA", "FT · Camp Nou · 25.10.2026", "Mbappé · two goals", a=0.3), cut=12)),
- L("n36", F(.4, "mou_v", SL("09 · 11 · 2026 — La Liga Manager of the Month", a=0.3)), PLT(.6, "impact", big="77%", label="Best win rate in La Liga history · Opta", photo=ph("mou26_point"), pos="50% 30%", size=300, sfx="hit", focus=(0.3, 0.35))),
+ L("n36", F(.4, "mou_v", SL("09 · 11 · 2026 — La Liga Manager of the Month", a=0.3)), PLT(.6, "impact", big="77%", label="Best win rate in La Liga history · Opta", **bgfit("mou26_point"), size=300, sfx="hit", focus=(0.3, 0.35))),
  L("n37", F(1, "@psv_cele", SC("RMA", "5 – 1", "PSV", "FT · Bernabéu · 24.11.2026", "0–1 at half-time · ten wins in a row", a=0.3), cut=12)),
  # ---------------------------------------------------------------- the test
  L("n38", F(.5, "@alaves_dark", SC("RMA", "1 – 2", "ALA", "FT · Bernabéu · 28.11.2026", "Bellingham · sent off", a=0.3), cut=12), F(.5, "mou_v")),

@@ -6,7 +6,10 @@ Final alternativo (se o Real perder para a Real Sociedad em 02/12): `…-EN_alt-
 ## Títulos
 | # | EN | PT |
 |---|---|---|
-| **Recomendado** | Mourinho Called Real Madrid Spoiled. He Was Right. | O Mourinho chamou o Real Madrid de mimado. Ele estava certo. |
+| **Recomendado (combina com a thumb TOO / SPOILED do dono)** | Mourinho Was Right About Real Madrid | O Mourinho estava certo sobre o Real Madrid |
+| A2 | Mourinho Was Right All Along | O Mourinho estava certo desde o começo |
+| A3 | Mourinho Was Right About Mbappé's Real Madrid | O Mourinho estava certo sobre o Real Madrid do Mbappé |
+| Anterior | Mourinho Called Real Madrid Spoiled. He Was Right. | O Mourinho chamou o Real Madrid de mimado. Ele estava certo. |
 | B | Mourinho Said Real Madrid Were Spoiled… Then They Won 10 in a Row | O Mourinho disse que o Real Madrid era mimado… e eles venceram 10 seguidas |
 | C | Mourinho Knew Real Madrid Were Spoiled in 2010 | O Mourinho já sabia em 2010 que o Real Madrid era mimado |
 
@@ -41,7 +44,10 @@ In 2010 the captain asked for training an hour later because of Madrid's traffic
 - **Vídeo sugerido**: "Nobody Understood Why Mourinho Signed Carlos Espí", posicionado sobre a moldura "Watch next →" à direita, que já mostra a thumb WHY / HIM?.
 - **Botão de inscrição do YouTube**: opcional, à esquerda, embaixo do título. O vídeo em si não pede inscrição nem se despede (regra de dez/2026).
 
-## Ideia de thumb (padrão do canal: dois rostos, duas palavras)
+## Thumb final (feita pelo dono, 01/12/2026)
+Mourinho em vermelho atrás, sorrindo de lado; Mbappé sério e nítido na frente; palavras TOO / SPOILED. Documento para o parceiro (roteiro e tese em PT): https://claude.ai/artifact/KTeuUPkfJaU4hzivUEVkTh
+
+## Ideia de thumb anterior (padrão do canal: dois rostos, duas palavras)
 - **Composição**:
   - Mourinho 2026 nítido na frente, sério, com a camisa de treino do Real;
   - Casillas de 2010 (camisa verde de goleiro) apagado atrás, em P&B com luz verde-limão.

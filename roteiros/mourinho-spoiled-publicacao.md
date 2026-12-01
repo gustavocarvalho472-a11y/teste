@@ -55,3 +55,22 @@ In 2010 the captain asked for training an hour later because of Madrid's traffic
 2. Enviar o `.srt` em inglês.
 3. Colar título, descrição e tags; fixar o comentário; configurar a tela final.
 4. Responder os primeiros comentários com uma pergunta e dar coração.
+
+## Prompt da thumb (GPT imagem, fórmula Becir: TOO / SOFT)
+- **Fotos de referência** (enviadas no chat): `video-production/mourinho-spoiled/out/thumb_refs/`. Anexar nesta ordem:
+  1. Mourinho: retrato da Realmadrid TV de 10/07/2026, sério;
+  2. Casillas: retrato com a camisa de goleiro do Real, sorrindo.
+- **Ideia**: o técnico duro, nítido na frente, e o capitão sorridente atrás, apagado. "TOO SOFT" completa o "spoiled" do título sem repeti-lo.
+
+Create a YouTube thumbnail in a wide 16:9 landscape format (1280x720).
+Image 1 = the older man with grey hair (the coach). Image 2 = the younger man with dark hair (the goalkeeper). Use ONLY these two people.
+IDENTITY (most important): keep both faces exactly as in the attached photos — same facial features, face shape, eyes, nose, mouth, jaw, proportions, age, skin texture, hairstyle and expression. Do not redraw, beautify, smooth, slim, age or change their faces in any way. Only cut them out, relight and color-grade them. Photorealistic photo composite, not an illustration.
+BACKGROUND: almost pure black (#0A0A0A), clean, no objects or text, with a soft lime-green (#C6FF00) glow behind the younger man that fades to black toward the edges. Very subtle film grain and a dark vignette.
+BEHIND, RIGHT — the younger man from image 2: head and upper chest, his face centered about 68% from the left edge and a little higher than the older man's face, face about 45% of the image height. Black and white, slightly faded (about 70% opacity) and lower contrast, like a memory from the past. Keep his smile and his goalkeeper shirt with the club crest exactly as in the photo. Thin lime-green (#C6FF00) rim light on his hair and on the edge of his face. His body fades into the black background toward the bottom.
+FRONT, CENTER-LEFT — the older man from image 1: head and shoulders in natural color, slightly desaturated, his face centered about 40% from the left edge, face about 55% of the image height, body cropped at the chest and fading into black at the bottom, with his white-and-pink training shirt and club crest visible. Keep his exact stern expression and head angle from the photo (he looks slightly to the left, away from the younger man). He is in front: his shoulder may overlap the younger man's shoulder, never his face. High-end studio portrait look: tack-sharp focus, crisp eyes, detailed skin texture and individual hair strands, hard key light from the front-left, deep shadow on the right side of his face, slightly boosted contrast and clarity. Faint lime-green rim light on the right edge of his hair from the glow behind.
+TEXT — only two words, in the font Bebas Neue, pure white, all caps, very large (letter height about 22% of the image height), both the same size and on the same horizontal line, in the lower-middle part of the image, at the level of the older man's mouth and chin: "TOO" on the left side, starting about 3% from the left edge, over the black background; "SOFT" on the right side, ending about 3% from the right edge, over the younger man's chest. The words must never cover any eyes or faces. Soft dark shadow behind the letters for readability.
+STYLE: cinematic, dramatic, high contrast, minimal — only the two people and the two words. Keep the bottom-right corner empty (YouTube shows the video length there). No logos except the club crests on the shirts, no watermark, no border, no extra people, no extra text.
+
+**Ajustes**
+- **Se mudar algum rosto**: "Keep both faces exactly identical to the attached photos; only change color, lighting and background."
+- **Variação de palavras**: NO / EXCUSES (a tese do final). Troque as palavras e use letras com cerca de 18% da altura.

@@ -1,70 +1,109 @@
-Crie 10 thumbnails para o meu canal de orações no YouTube, todas de uma vez. Elas devem seguir o mesmo padrão visual, para parecerem uma série, e ser feitas para ter o máximo de cliques.
+Vamos refazer o TEXTO das 10 thumbnails do meu canal de orações, com um layout de tipografia mais trabalhado, no estilo editorial de composições tipográficas do Pinterest.
 
-PADRÃO DE TODAS
-- Formato 16:9, 1920x1080. Foto cinematográfica realista, como cena de filme (não desenho).
-- Luz dourada e quente no personagem. Fundo um pouco mais escuro e desfocado (pouca profundidade de campo), para o rosto e o texto saltarem. Alto contraste, cores ricas, leve granulação de filme. Nada lavado nem escuro demais.
-- Um único personagem grande no quadro, com emoção clara no rosto. Mãos naturais e anatômicas.
-- Jesus é o mesmo personagem em todas: homem do Oriente Médio de uns 33 anos, cabelo castanho-escuro ondulado até os ombros, barba curta, pele morena, túnica de linho creme e manto marrom-claro, expressão serena, sem auréola. Crie primeiro essa referência e use como ingrediente em todas.
-- Mulheres: brasileiras, aparência natural, roupa simples e discreta, sem maquiagem pesada.
-- Texto em português, EXATAMENTE como está abaixo, com todos os acentos.
-  - Letras maiúsculas, fonte serifada elegante e grossa (estilo Cinzel ou Playfair Display Bold), branca, com sombra suave.
-  - A palavra entre asteriscos vai em itálico, na cor amarelo-dourado #F2D16B. Não escreva os asteriscos.
-  - A barra / marca a quebra de linha. Não escreva a barra.
-  - No máximo 2 linhas, bem grande (legível na tela do celular), ocupando uns 40% da largura, do lado oposto ao personagem.
-- Deixe livre o canto inferior direito, onde o YouTube mostra a duração. Quando o texto ficar do lado direito, coloque-o no alto ou no meio.
-- Nenhum outro texto, logotipo, marca d'água, moldura ou borda.
-- Revise cada imagem em tamanho pequeno, como no feed do celular. Se o texto sair com erro, sem acento ou difícil de ler, refaça.
+IMAGENS
+- Se as 10 imagens já estiverem neste projeto, mantenha cada uma igual (mesmo personagem, cena, luz e enquadramento). Apague o texto antigo e aplique o novo layout.
+- Se precisar gerar de novo, siga a cena de cada thumb descrita abaixo.
+- Formato 16:9, 1920x1080, foto cinematográfica realista, luz dourada no personagem.
+- Jesus é o mesmo personagem em todas: homem do Oriente Médio de uns 33 anos, cabelo castanho-escuro ondulado até os ombros, barba curta, túnica creme e manto marrom-claro, sem auréola.
 
-AS 10 THUMBS (nome do arquivo, cena, ângulo e texto)
+LAYOUT DO TEXTO (igual em todas, para virar a marca do canal)
+O texto forma um bloco único e centralizado em si mesmo, do lado oposto ao personagem, com 4 níveis de hierarquia, de cima para baixo:
+
+1. SELO: o tipo de oração.
+   - Letras maiúsculas pequenas, fonte sem serifa limpa (estilo Montserrat SemiBold), espaçamento bem largo entre as letras, branco.
+   - Entre dois fios finos dourados, um de cada lado, como uma etiqueta editorial.
+   - Altura das letras em torno de 4% da altura da imagem.
+2. FRASE: em 1 ou 2 linhas.
+   - Letras maiúsculas, serifada elegante e grossa (estilo Cinzel Bold ou Playfair Display Bold), branca.
+   - Altura em torno de 9% da imagem.
+3. PALAVRA DE DESTAQUE: logo abaixo da frase.
+   - Caligrafia elegante e grossa (script), em dourado com degradê do dourado-claro #F7E3A1 ao dourado #D4A93C, com um brilho suave.
+   - Cerca de duas vezes maior que a frase, levemente inclinada para cima, e o traço sobrepõe um pouco a linha de cima (o encaixe clássico de tipografia).
+   - Escreva exatamente como está, com maiúscula só na primeira letra.
+   - Se a caligrafia ficar difícil de ler em tamanho pequeno, use itálico serifado bem grosso no lugar.
+4. REFERÊNCIA: o versículo.
+   - Maiúsculas pequenas, espaçadas, douradas, logo abaixo de um fio fino dourado de uns 120 px.
+   - Altura em torno de 3% da imagem.
+
+Regras do texto:
+- Use exatamente o texto de cada thumb abaixo, com todos os acentos. Não acrescente nenhuma outra palavra.
+- O bloco ocupa uns 40% da largura, com margem generosa das bordas.
+- O bloco fica no meio ou no alto. O canto inferior direito fica sempre livre, porque o YouTube mostra a duração ali.
+- Para dar contraste, use uma sombra suave e um escurecido leve e difuso atrás do bloco (vinheta). Sem caixa, faixa ou retângulo.
+- Nada de logotipo, marca d'água, moldura ou borda.
+- Comece pela thumb 1 para definir o layout. Depois aplique exatamente o mesmo layout nas outras 9: mesmas fontes, tamanhos, cores, fios e espaçamentos.
+- Revise cada uma em tamanho pequeno, como no feed do celular. Se alguma palavra sair errada, sem acento ou ilegível, refaça.
+
+AS 10 THUMBS
 
 1. thumb_r01_ansiedade
-Cena: Jesus orando de olhos fechados, mãos juntas perto do queixo. Ao fundo, Alpes verdes e lago azul-turquesa numa manhã de sol.
-Ângulo: close no rosto, perfil 3/4, personagem à direita.
-Texto: DEUS CUIDA / DE *VOCÊ*
+Cena: Jesus orando de olhos fechados, mãos juntas perto do queixo. Ao fundo, Alpes verdes e lago azul-turquesa numa manhã de sol. Close em perfil 3/4, personagem à direita.
+Selo: ORAÇÃO CONTRA A ANSIEDADE
+Frase: DEUS CUIDA DE
+Destaque: Você
+Referência: 1 PEDRO 5:7
 
 2. thumb_r02_medo_do_futuro
-Cena: mulher de uns 28 anos, com a mão no peito, olhando o nascer do sol dourado sobre um vale com neblina.
-Ângulo: por cima do ombro, de costas em 3/4, rosto de perfil iluminado, personagem à direita.
-Texto: SEU AMANHÃ / É DE *DEUS*
+Cena: mulher brasileira de uns 28 anos, com a mão no peito, olhando o nascer do sol dourado sobre um vale com neblina. Por cima do ombro, rosto de perfil iluminado, personagem à direita.
+Selo: ORAÇÃO CONTRA O MEDO
+Frase: SEU AMANHÃ É DE
+Destaque: Deus
+Referência: MATEUS 6:34
 
 3. thumb_r03_crise_financeira
-Cena: Jesus orando com as mãos abertas para o alto num campo de trigo dourado ao pôr do sol, com o sol estourando atrás do ombro.
-Ângulo: de baixo para cima (contra-plongée), personagem à esquerda.
-Texto: DEUS VAI / *SUPRIR*
+Cena: Jesus orando com as mãos abertas para o alto num campo de trigo dourado ao pôr do sol. De baixo para cima, personagem à esquerda.
+Selo: ORAÇÃO FINANCEIRA
+Frase: DEUS VAI
+Destaque: Suprir
+Referência: FILIPENSES 4:19
 
 4. thumb_r04_dividas
-Cena: Jesus ajoelhado numa pedra, orando diante de uma cachoeira nas Dolomitas. A névoa da água brilha na luz.
-Ângulo: plano médio de perfil, personagem à esquerda.
-Texto: SUA DÍVIDA NÃO / DEFINE *VOCÊ*
+Cena: Jesus ajoelhado numa pedra, orando diante de uma cachoeira nas Dolomitas, com a névoa da água brilhando. Plano médio de perfil, personagem à esquerda.
+Selo: ORAÇÃO PARA SAIR DAS DÍVIDAS
+Frase (2 linhas): SUA DÍVIDA / NÃO DEFINE
+Destaque: Você
+Referência: MATEUS 6:33
 
 5. thumb_r05_solidao
-Cena: mulher de uns 45 anos sentada num rochedo à beira-mar, de olhos fechados, com uma lágrima. Um raio de sol atravessa as nuvens e cai sobre ela.
-Ângulo: plano médio de lado, personagem à direita.
-Texto: DEUS NÃO TE / *ABANDONOU*
+Cena: mulher brasileira de uns 45 anos sentada num rochedo à beira-mar, de olhos fechados, com um raio de sol atravessando as nuvens sobre ela. Plano médio de lado, personagem à direita.
+Selo: ORAÇÃO CONTRA A SOLIDÃO
+Frase: DEUS NÃO TE
+Destaque: Abandonou
+Referência: DEUTERONÔMIO 31:8
 
 6. thumb_r06_solidao_noite
-Cena: noite com céu estrelado e lua cheia grande. Jesus ajoelhado numa rocha, orando, iluminado pela lua, com um brilho dourado suave no rosto (rosto bem visível).
-Ângulo: plano médio de baixo para cima, personagem à direita.
-Texto: NÃO TEMA, / ESTOU *CONTIGO*
+Cena: noite com céu estrelado e lua cheia grande. Jesus ajoelhado numa rocha, orando, com o rosto bem iluminado por um brilho dourado suave. De baixo para cima, personagem à direita.
+Selo: ORAÇÃO DA NOITE
+Frase (2 linhas): NÃO TEMA, / ESTOU
+Destaque: Contigo
+Referência: ISAÍAS 41:10
 
 7. thumb_r07_depressao
-Cena: mulher de uns 35 anos, de cabeça baixa e olhos fechados, com uma lágrima. Raios de luz atravessam a névoa de uma floresta e tocam o rosto dela (esperança).
-Ângulo: close de cima para baixo (plongée suave), personagem à esquerda.
-Texto: ELE ESTÁ / *PERTO*
+Cena: mulher brasileira de uns 35 anos, de cabeça baixa e olhos fechados, com raios de luz atravessando a névoa de uma floresta e tocando o rosto dela. Close de cima para baixo, personagem à esquerda.
+Selo: ORAÇÃO CONTRA A DEPRESSÃO
+Frase: ELE ESTÁ
+Destaque: Perto
+Referência: SALMO 34:18
 
 8. thumb_r08_sair_do_poco
-Cena: dentro de um cânion de pedra vermelha, olhando para cima. Jesus, na borda da rocha, estende a mão para baixo, em direção à câmera, com o nascer do sol atrás dele.
-Ângulo: de baixo para cima, como se quem vê estivesse no fundo do poço; personagem à direita.
-Texto: ELE TE TIRA / DO *POÇO*
+Cena: dentro de um cânion de pedra vermelha, olhando para cima. Jesus, na borda da rocha, estende a mão para baixo, em direção à câmera, com o sol nascendo atrás dele. Personagem à direita.
+Selo: ORAÇÃO CONTRA A TRISTEZA
+Frase: ELE TE TIRA DO
+Destaque: Poço
+Referência: SALMO 40:2
 
 9. thumb_r09_cansaco
-Cena: Jesus sentado à beira de um riacho num campo com névoa da manhã. Ele olha direto para a câmera com um sorriso acolhedor e estende uma mão aberta para quem vê.
-Ângulo: plano médio na altura dos olhos, personagem à direita.
-Texto: VINDE A *MIM*
+Cena: Jesus sentado à beira de um riacho num campo com névoa da manhã. Ele olha direto para a câmera, com um sorriso acolhedor, e estende uma mão aberta para quem vê. Plano médio, personagem à direita.
+Selo: ORAÇÃO CONTRA O CANSAÇO
+Frase: VINDE A
+Destaque: Mim
+Referência: MATEUS 11:28
 
 10. thumb_r10_renovar_forcas
-Cena: Jesus orando no alto de uma montanha, acima de um mar de nuvens ao nascer do sol. Uma águia de asas abertas voa grande e perto dele.
-Ângulo: plano aberto épico, de lado; personagem e águia à esquerda.
-Texto: ASAS COMO / *ÁGUIAS*
+Cena: Jesus orando no alto de uma montanha, acima de um mar de nuvens ao nascer do sol, com uma águia de asas abertas voando perto dele. Plano aberto de lado; personagem e águia à esquerda.
+Selo: ORAÇÃO DE RENOVO
+Frase: ASAS COMO
+Destaque: Águias
+Referência: ISAÍAS 40:31
 
-No fim, se der, faça uma segunda versão de cada thumb com outro ângulo, para eu testar no YouTube (Testar e comparar).
+Na frase em 2 linhas, a barra / só marca a quebra de linha. Não escreva a barra.

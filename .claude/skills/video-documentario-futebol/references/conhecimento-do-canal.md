@@ -1,4 +1,4 @@
-# Conhecimento do canal (atualizado em nov/2026)
+# Conhecimento do canal (atualizado em 01/12/2026)
 
 Resumo de tudo o que foi aprendido na primeira conversa de produção (vídeos do Manchester City e do Brasil). Leia junto com `SKILL.md` e `manual-de-roteiro.md`.
 
@@ -20,6 +20,8 @@ Resumo de tudo o que foi aprendido na primeira conversa de produção (vídeos d
 | Brasil / Vini Jr | "The decline of the Brazilian national team - Vinicius Jr" | thumb GLORY/RUIN, 11:19; primeira versão bloqueada pela FIFA |
 | Ferguson / Pochettino | ver `roteiros/ferguson-ghost-pochettino.md` e `video-production/ferguson/` | feito em outra conversa; versão 1 bloqueada pela Premier League (imagens da transmissão); refeito com áudio de torcedor + fotos animadas |
 | Vinícius / Arteta | "Arteta Was Right About Vinicius Jr… He Didn't Listen" (PT: "O Arteta estava certo sobre o Vini Jr… Ele não ouviu!") | 12:19; thumb Vini sério na frente + Arteta sorrindo apagado com luz verde-limão, palavras SAID / NO; v1 (moldura/motion TV) recusada → v2 → v3 (fotos do Pinterest, câmera lisa, sem take repetido) aprovada; `video-production/vinicius/` (`build3.py`, `assemble3.py`) |
+| Mourinho / Espí | "Nobody Understood Why Mourinho Signed Carlos Espí" | 5:54, nov/2026; thumb WHY / HIM? (Espí nítido na frente, Mourinho P&B atrás); abre com o Mourinho dizendo "Carlos Espí, un jugador de área"; `video-production/espi/`, `roteiros/mourinho-espi-*.md` |
+| Mourinho / Real Madrid mimado | Recomendado: "Mourinho Was Right About Real Madrid" (antes: "Mourinho Called Real Madrid Spoiled. He Was Right.") | 8:59, entregue em 01/12/2026; primeiro roteiro com as regras de ângulo de dez/2026 (`manual-de-roteiro.md`, seção 0); thumb do dono TOO / SPOILED (Mbappé na frente, Mourinho em vermelho atrás); duas versões, e a do final alternativo só vale se o Real perder para a Real Sociedad em 02/12; tela final aponta para o vídeo do Espí; o dono reclamou de cabeça cortada em citação com foto vertical (corrigido, ver `SKILL.md`); `video-production/mourinho-spoiled/`, `roteiros/mourinho-spoiled-*.md` |
 | Outros no canal | "Why the Internet Is Calling Ronaldo the R...", "The Joke That Cost Mbappé Millions in C..." | feitos fora deste repositório |
 
 ## O vídeo do Brasil — ângulo e conceito (modelo de referência)

@@ -1,7 +1,7 @@
 import re, sys, os, subprocess, json
 from concurrent.futures import ThreadPoolExecutor
 src, key, n = sys.argv[1], sys.argv[2], int(sys.argv[3])
-OUT = "/home/user/teste/video-production/vinicius/assets/pin"
+OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "assets/pin"); os.makedirs(OUT, exist_ok=True)
 h = open(src, encoding="utf-8", errors="ignore").read()
 seen = []
 for m in re.finditer(r'https://i\.pinimg\.com/(?:\d+x|originals)/([0-9a-f]{2}/[0-9a-f]{2}/[0-9a-f]{2}/[0-9a-f]{32})\.jpg', h):

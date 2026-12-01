@@ -36,6 +36,16 @@ def cover(shot):
 
 def clamp(v, a, b): return max(a, min(b, v))
 
+def head_safe(shot, z, c, f, fry):
+    """Move the focus up/down just enough that the window shows the top of the head (and the chin when it fits)."""
+    cw, ch, s0 = cover(shot); rh = H / (ch * s0 * z)          # window height as a fraction of the image
+    top, bot, m = f[1] - 0.95 * f[2], f[1] + 0.6 * f[2], 0.03 * rh
+    hi = top - m + fry * rh                                      # largest focus y that still shows the hair
+    lo = bot + m - (1 - fry) * rh                                # smallest focus y that still shows the chin
+    cy = min(c[1], hi)
+    if cy < lo: cy = min(hi, lo)
+    return (c[0], cy)
+
 def plan(shot, i=0):
     """Choose zoom/focus for the shot. i alternates in/out so consecutive shots don't all move the same way."""
     cw, ch, s0 = cover(shot); kind = shot["kind"]; style = shot.get("shot") or ("broll" if kind == "video" else kind)
@@ -67,10 +77,13 @@ def plan(shot, i=0):
             if zc - zfar < 0.05: zfar, zc = 1.0, min(zmax, 1.0 + amp * 0.7)
             if move == "out": z0, z1, c0, c1 = zc, zfar, f0, toward(f1)
             else: z0, z1, c0, c1 = zfar, zc, toward(f0), f1
+        if kind == "photo":   # never open (or end) a photo move on a headless body: keep hair and chin inside the frame
+            c0, c1 = head_safe(shot, z0, c0, f0, fry), head_safe(shot, z1, c1, f1, fry)
         return {**shot, "z0": z0, "z1": z1, "fx0": c0[0], "fy0": c0[1], "fx1": c1[0], "fy1": c1[1], "frx": frx, "fry": fry}
     # no face: drift / push on a point of interest
     fx, fy = shot.get("focus", (0.5, 0.5)); amp = 0.14 if kind == "photo" else 0.08
     amp = min(amp, zmax - 1.0) if zmax > 1.0 else 0.0
+    if kind == "photo" and amp < 0.05: amp = 0.06   # never a frozen photo: gentle push even past the resolution cap
     if move == "pan":
         z = 1.0 + max(amp, 0.0) + 0.04 if zmax >= 1.12 else zmax
         return {**shot, "z0": z, "z1": z, "fx0": 0.3, "fy0": fy, "fx1": 0.7, "fy1": fy, "frx": 0.5, "fry": 0.5}

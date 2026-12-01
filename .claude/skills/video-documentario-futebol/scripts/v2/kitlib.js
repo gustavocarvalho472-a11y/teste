@@ -37,6 +37,9 @@ body.plate{background:#000}body.ov{background:transparent}
 const img = n => n.startsWith('/') ? `file://${n}` : `file://${K.PH}/${n}.jpg`;
 const hl = s => String(s).replace(/\*(.+?)\*/g, '<span class="hl">$1</span>');
 const mk = s => String(s).replace(/\*(.+?)\*/g, '<span class="mk">$1</span>');
+const bgPhoto = (p, def, bright) => p.panel
+  ? `<div class="abs n30" style="inset:0;background-color:#0d0d0d"></div><div class="abs bw" style="left:${p.panel.x}px;top:0;width:${p.panel.w}px;height:1080px;background:url(${img(p.photo)}) ${p.pos || 'center'}/cover;filter:grayscale(1) contrast(1.15) brightness(${p.panel.b || .72})"></div><div class="abs" style="left:${p.panel.x - 1}px;top:0;width:340px;height:1080px;background:linear-gradient(90deg,#0d0d0d,rgba(13,13,13,0))"></div>`
+  : `<div class="bg bw" style="background-image:url(${img(p.photo)});background-position:${p.pos || def}${bright ? `;filter:grayscale(1) contrast(1.2) brightness(${bright})` : ''}"></div>`;
 const marks = (c = 'rgba(255,255,255,.5)') => ['left:60px;top:60px;border-left-width:1px;border-top-width:1px', 'right:60px;top:60px;border-right-width:1px;border-top-width:1px',
   'left:60px;bottom:60px;border-left-width:1px;border-bottom-width:1px', 'right:60px;bottom:60px;border-right-width:1px;border-bottom-width:1px'].map(s => `<div class="crop" style="${s};border-color:${c}"></div>`).join('');
 const clip = `<svg width="120" height="150" viewBox="0 0 120 150" style="position:absolute;left:50%;top:-58px;transform:translateX(-50%)"><path d="M28 70 L40 8 Q60 -4 80 8 L92 70" fill="none" stroke="#9a9a9a" stroke-width="6" stroke-linecap="round"/><rect x="10" y="62" width="100" height="44" rx="6" fill="#151515"/><rect x="10" y="62" width="100" height="10" rx="5" fill="#2a2a2a"/></svg>`;
@@ -89,8 +92,8 @@ const PL = {
       <div style="font:400 ${p.size || 50}px/1.32 Serif">${mk(p.text)}</div>
       <div class="mono" style="font-size:16px;color:#6b6860;margin-top:34px">${p.note || 'Paraphrased from the report · not a quote'}</div>
       <svg class="abs" style="left:0;bottom:-21px" width="800" height="22" viewBox="0 0 800 22"><path d="${torn(800)}" fill="${T.paper}"/></svg></div>`,
-  quote: p => `<div class="bg bw" style="background-image:url(${img(p.photo)});background-position:${p.pos || '58% 30%'};filter:grayscale(1) contrast(1.2) brightness(.42)"></div><div class="vig"></div><div class="grain"></div>${marks()}
-    <div class="abs" style="left:${T.m}px;top:${p.top || 300}px;width:${p.w || 1150}px">
+  quote: p => `${bgPhoto(p, '58% 30%', .42)}<div class="vig"></div><div class="grain"></div>${marks()}
+    <div class="abs" style="left:${T.m}px;top:${p.top || 300}px;width:${p.w || (p.panel ? 840 : 1150)}px">
       <div style="font:400 220px/0.6 Serif;color:${T.lime};height:110px">“</div>
       <div style="font:italic 400 ${p.size || 88}px/1.17 Serif">${p.text}</div>
       <div style="width:60px;height:2px;background:${T.lime};margin:46px 0 20px"></div>
@@ -103,7 +106,7 @@ const PL = {
       ${p.rows.map((r, i) => `<div style="display:grid;grid-template-columns:330px 150px 340px 40px;align-items:center;padding:20px 0;border-bottom:1px solid rgba(255,255,255,.2);font:400 44px Serif;opacity:${i < (p.n ?? 99) ? 1 : 0}">
         <span>${r[0]}</span><span style="font:800 46px Cond;text-align:center;font-variant-numeric:tabular-nums">${r[1]}</span><span>${r[2]}</span><span style="color:${T.lime};font:600 30px Inter">✓</span></div>`).join('')}</div>
       <div class="mono" style="font-size:19px;color:${T.dim};margin-top:26px;opacity:${p.f === false ? 0 : ((p.n ?? 99) >= p.rows.length ? 1 : 0)}">${p.foot}</div></div>`,
-  impact: p => `<div class="bg bw" style="background-image:url(${img(p.photo)});background-position:${p.pos || '62% 30%'}"></div><div class="vig"></div><div class="grain"></div>
+  impact: p => `${bgPhoto(p, '62% 30%', 0)}<div class="vig"></div><div class="grain"></div>
     <div class="abs" style="left:${T.m}px;top:${p.top || 130}px;font:800 ${p.size || 250}px/.82 Cond;color:${T.lime};text-transform:uppercase;letter-spacing:-.01em">${p.big}</div>
     <div class="abs paper" style="left:${T.m + 6}px;bottom:130px;color:${T.ink};padding:12px 22px;font:600 20px Mono;letter-spacing:.18em">${p.label}</div>`,
   timeline: p => `<div class="abs n30" style="inset:0;background-color:#0e0e0e"></div><div class="grain"></div>
@@ -126,9 +129,44 @@ const PL = {
     <svg class="abs" style="left:0;top:0" width="1920" height="1080"><circle cx="${p.cx}" cy="${p.cy}" r="${p.r}" fill="none" stroke="${T.lime}" stroke-width="3"/>
       <path d="M${ax} ${ay} L${kx} ${ly} L${ex} ${ly}" fill="none" stroke="${T.lime}" stroke-width="2"/></svg>
     <div class="abs" style="left:${bx}px;top:${ly - 52}px;width:${bw}px;background:rgba(12,12,12,.82);padding:14px 22px 16px"><div style="font:400 46px Serif">${p.name}</div><div class="mono" style="font-size:17px;color:${T.dim};margin-top:8px">${p.meta}</div></div>`; },
+  // real website screenshot in a browser window (img = path under assets/photos), lime tag with source/date
+  web: p => `<div class="bg" style="background-image:url(${img(p.bg)});filter:blur(16px) brightness(.3) saturate(.5);transform:scale(1.1)"></div><div class="grain"></div>
+    <div class="abs mono" style="left:${T.m}px;top:70px;font-size:19px;color:${T.lime}">${p.tag}</div>
+    <div class="abs" style="left:${(1920 - (p.w || 1320)) / 2}px;top:${p.top || 140}px;width:${p.w || 1320}px;border-radius:14px;overflow:hidden;background:#fff;transform:rotate(${p.rot ?? -0.8}deg);box-shadow:0 40px 80px rgba(0,0,0,.65),0 6px 16px rgba(0,0,0,.4)">
+      <div style="height:54px;background:#202124;display:flex;align-items:center;gap:10px;padding:0 20px">
+        <i style="width:13px;height:13px;border-radius:50%;background:#ff5f57"></i><i style="width:13px;height:13px;border-radius:50%;background:#febc2e"></i><i style="width:13px;height:13px;border-radius:50%;background:#28c840"></i>
+        <div style="margin-left:22px;flex:1;height:32px;border-radius:16px;background:#35363a;color:#c8c8c8;font:400 17px Inter;display:flex;align-items:center;padding:0 18px">🔒&nbsp;&nbsp;${p.url}</div></div>
+      <div style="height:${p.h || 800}px;background:url(${img(p.shot)}) 50% ${p.y || '0%'}/100% auto no-repeat"></div></div>`,
+  // numbered list that builds up (n = rows shown); future rows stay faint so the structure reads
+  list3: p => `<div class="bg bw" style="background-image:url(${img(p.photo)});background-position:${p.pos || '60% 30%'};filter:grayscale(1) contrast(1.15) brightness(.30)"></div><div class="vig"></div><div class="grain"></div>${marks()}
+    <div class="abs" style="left:${T.m}px;top:${p.top || 190}px;width:1200px">
+      <div class="mono" style="font-size:20px;color:${T.lime}">${p.tag}</div>
+      <div style="margin-top:30px">${p.rows.map((r, i) => `<div style="display:flex;align-items:baseline;gap:36px;padding:24px 0;border-top:1px solid rgba(255,255,255,.22);opacity:${i < (p.n ?? 99) ? 1 : 0.13}">
+        <span style="font:italic 400 70px Serif;color:${T.lime};width:80px">${r[0]}</span>
+        <span><span style="font:800 70px/1 Cond;text-transform:uppercase;letter-spacing:.01em">${r[1]}</span><br><span style="font:italic 400 32px Serif;color:#cfcbc2">${r[2]}</span></span></div>`).join('')}</div></div>`,
+  // two eras side by side, typographic only
+  versus: p => `<div class="abs n30" style="inset:0;background-color:#0d0d0d"></div><div class="grain"></div>${marks()}
+    <div class="abs" style="left:${T.m}px;right:${T.m}px;top:300px;display:grid;grid-template-columns:1fr 1px 1fr;gap:80px;align-items:start">
+      ${p.cols.map((c, i) => `${i ? '<div style="background:rgba(255,255,255,.25);height:420px"></div>' : ''}<div>
+        <div style="font:italic 400 120px/1 Serif;color:${i ? T.lime : '#9a978f'}">${c[0]}</div>
+        <div style="width:60px;height:2px;background:${i ? T.lime : '#6b6860'};margin:34px 0 30px"></div>
+        <div style="font:800 78px/1.02 Cond;text-transform:uppercase;color:${i ? '#fff' : '#cfcbc2'}">${c[1]}</div></div>`).join('')}</div>`,
   // two or three photos side by side (vertical photos in a 16:9 film). n = how many are revealed so far.
   duo: p => panels(p, 2), trio: p => panels(p, 3),
-  end: p => `<div class="abs n30" style="inset:0;background-color:#0d0d0d"></div><div class="grain"></div>${marks()}
+  // end card. With p.next: left column (title, subscribe, credits) + a 16:9 "watch next" slot on the right for the YouTube end-screen video element
+  end: p => p.next ? `<div class="abs n30" style="inset:0;background-color:#0d0d0d"></div><div class="grain"></div>${marks()}
+    <div class="abs" style="left:150px;top:0;width:760px;height:1080px;display:flex;flex-direction:column;justify-content:center">
+      ${p.kicker ? `<div class="mono" style="font-size:20px;color:${T.lime}">${p.kicker}</div>` : ''}
+      <div style="font:400 58px/1.14 Serif;margin:26px 0 6px">${p.title}</div>
+      <div style="width:60px;height:2px;background:${T.lime};margin:30px 0 30px"></div>
+      ${p.cta ? `<div style="display:flex;align-items:center;gap:16px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.15);border-radius:999px;padding:14px 32px 14px 16px;align-self:flex-start">
+        <div style="width:48px;height:48px;border-radius:50%;background:${T.lime};display:flex;align-items:center;justify-content:center">${bell}</div><div style="font:600 30px Inter">Subscribe for the next story</div></div>` : ''}
+      <div class="mono" style="font-size:13px;color:#8d8a83;margin-top:64px;line-height:2">${p.credits}</div></div>
+    <div class="abs" style="left:1010px;top:262px;width:760px">
+      <div class="mono" style="font-size:20px;color:${T.lime};margin-bottom:18px">Watch next &rarr;</div>
+      <div style="width:760px;height:428px;border:2px solid ${T.lime};border-radius:8px;background:url(${img(p.next)}) center/cover;box-shadow:0 30px 60px rgba(0,0,0,.7)"></div>
+      <div style="font:italic 400 38px/1.2 Serif;margin-top:24px;color:#e9e5dc">${p.next_title || ''}</div></div>`
+  : `<div class="abs n30" style="inset:0;background-color:#0d0d0d"></div><div class="grain"></div>${marks()}
     <div class="abs" style="inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center">
       <div class="mono" style="font-size:20px;color:${T.lime}">${p.kicker || 'Thanks for watching'}</div>
       <div style="font:400 96px/1.08 Serif;margin:28px 0 8px">${p.title}</div>

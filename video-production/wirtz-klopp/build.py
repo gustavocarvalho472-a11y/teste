@@ -212,7 +212,7 @@ SEQ = [
  L("n21", F(.5, "kv520"), F(.5, "@ger_studio", cut=12)),
  # ---------------------------------------------------------------- 05 · the proof
  CARD("chapter", 2.9, num="05", date="22 – 25 November 2026", title="The<br>Proof", synopsis="Six days after Berlin, Liverpool see it too.", photo=ph("wl_mu_run"), pos=chap("wl_mu_run")),
- L("n22", F(.5, "@anf_crowd,anf_stand", SL("22 · 11 · 2026 — Anfield", a=0.3, b=-0.2), cut=12), F(.5, "@wl_mu_keeper", cut=12)),
+ L("n22", F(.5, "@wl_mu_wide", SL("22 · 11 · 2026 — Anfield", a=0.3, b=-0.2), cut=12), F(.5, "@wl_mu_keeper", cut=12)),
  L("n23", F(.32, "@wl_jump", SC("LIV", "4 – 0", "MUN", "FT · Anfield · 22.11.2026", "Yoro sent off, 8' · Wirtz 13'", a=0.3), cut=12), F(.26, "@wl_cele1,wl_cele13", cut=12),
       PLT(.42, "impact", big="10", label="Chances created · most in a PL game since David Silva, 2015 · Opta", **bgfit("wl_mu_hug"), size=340, sfx="hit", focus=(0.3, 0.35))),
  L("n24", F(1, "@bru_stadium", SL("24 · 11 · 2026 — Bruges", a=0.3, b=-0.2), cut=12)),

@@ -1,6 +1,6 @@
 # Publicação — Liverpool Fans Gave Up on Wirtz. Klopp Never Did.
 
-Vídeo: `video-production/wirtz-klopp/out/liverpool-fans-gave-up-on-wirtz-klopp-never-did-EN.mp4` (8:16) + `.srt`.
+Vídeo: `video-production/wirtz-klopp/out/liverpool-fans-gave-up-on-wirtz-klopp-never-did-EN.mp4` (9:02, v2) + `.srt`.
 
 ## Títulos
 | # | EN | PT |
@@ -24,13 +24,13 @@ This is the story of Florian Wirtz's worst year in football, the pundit who gave
 
 Did Liverpool give up on Wirtz too early? Tell me in the comments.
 
-0:00 Klopp's promise
-1:04 The weight
-2:06 The doubt
-3:36 The stubborn one
-5:05 The turn
-6:01 The proof
-7:11 The honest part
+0:00 "What we're seeing is what he is"
+1:40 The weight
+2:47 The doubt
+4:21 The stubborn one
+5:50 The turn
+6:46 The proof
+7:54 The honest part
 
 Sources: DFB press conference after Germany 5–0 Netherlands (16 Nov 2026, via BILD) · Liverpool FC press conference before Club Brugge (24 Nov 2026) · Sky Sports (Monday Night Football, 24 Aug 2026; The Jamie Carragher Podcast, 20 Sep 2026; 11 Oct 2026) · Sky Germany (Aug 2026) · dpa / German media · Liverpool FC (liverpoolfc.com) · Opta · ESPN · Al Jazeera.
 Footage and photos belong to their respective owners (DFB, Liverpool FC, press photographers), used for commentary and analysis. Narration: AI voice. Music: AI-generated.

@@ -148,34 +148,35 @@ POOLS = {
  "wl_good": P("wl_cele8", "wl_cele7", "wl_cele1", "wl_cele5", "wl_cele6", "wl_cele13", "wl_cele19", "wl_cele20", "wl_run29", "wl_run46"),
  "lev":     P("lev_inv4", "lev_shout", "lev_shield", "lev_run", "lev_cele17", "lev_cele18", "lev_27", "lev_cele10", "lev_23", "lev_inv14"),
  "ger":     P("ger_fist", "ger_cele9", "ger_cele12", "ger_run3", "ger_slide", "ger_point", "ger_purple21", "ger_25", "ger_29", "ger_side7", "ger_walk18", "ger_back17"),
- **{f"kv{t}": [V(PK, t + 2.6 * k, t + 2.6 * k + 2.5) for k in range(4)] for t in (30, 121, 252, 452, 520, 642)},   # consecutive windows of the static presser camera
+ **{f"kv{t}": [V(PK, t + 2.6 * k, t + 2.6 * k + 2.5) for k in range(6)] for t in (30, 121, 252, 452, 520, 642)},   # consecutive windows of the static presser camera
  "car":     P("car_sky", "car_box2", "car_anf", "car_sky2", "car_box"),
 }
 
 SEQ = [
- # ---------------------------------------------------------------- cold open: the authority's own voice at second 0
- SB(PK, 709.45, 9.45, [(0.0, 4.2, "But Flo will take *this confidence* from here back there,", "Jürgen Klopp"),
+ # ---------------------------------------------------------------- cold open: the critic first (owner's call, Dec 2026), then Klopp's defence, his promise, the goals
+ L("q00", PLT(1, "quote", text="I actually think what we're seeing <em>is what he is.</em>", who="Jamie Carragher on Florian Wirtz · Sky Sports · 20 September 2026", **bgfit("car_box2"), size=96), music="drone"),
+ L("i01", F(.42, "@car_sky", L3("Jamie Carragher", "Sky Sports · Liverpool, 1996 – 2013", a=0.4, b=-0.2), cut=12), F(.3, "@wl_stairs", cut=12),
+      PLT(.28, "impact", big="£116M", label="British record fee · Liverpool, June 2025", **bgfit("lev_cele18"), size=300, sfx="hit", focus=(0.3, 0.35))),
+ L("i02", F(.45, "@kl_jacket,kl_arms", cut=12), F(.55, "kv30", L3("Jürgen Klopp", "Germany head coach · since July 2026", a=0.4, b=-0.2))),
+ L("i03", F(.45, "@kl_dfb_712", SL("16 · 11 · 2026 — Berlin", a=0.3, b=-0.2), cut=12),
+      F(.55, "@ger_fist", SC("GER", "5 – 0", "NED", "FT · Berlin · 16.11.2026", "Wirtz · two goals", a=0.3), cut=12)),
+ SB(PK, 709.45, 9.45, [(0.0, 4.2, "But Flo will take *this confidence* from here back there,", "Jürgen Klopp · 16 November 2026"),
                        (4.25, 9.4, "and step by step he'll become *the player Liverpool signed.*", None)], safe=PKS, zcap=1.6),
- L("n01", F(.36, "@kl_dfb_712", SL("16 · 11 · 2026 — Berlin", a=0.3, b=-0.2), cut=12), F(.30, "@ger_fist", cut=12),
-      PLT(.34, "impact", big="5 – 0", label="Germany v Netherlands · Wirtz · two goals", **bgfit("ger_29"), size=300, sfx="hit", focus=(0.3, 0.35)), music="drone"),
- L("n02", F(1, "@car_sky", cut=12)),
- L("q01", PLT(1, "quote", text="I actually think what we're seeing <em>is what he is.</em>", who="Jamie Carragher on Florian Wirtz · Sky Sports · 20 September 2026", **bgfit("car_box2"), size=92)),
- L("n03", F(.3, "kv30"), F(.36, "@wl_mu_fans", SL("22 · 11 · 2026 — Anfield", a=0.3, b=-0.2), cut=12), F(.34, "@wl_cele5,wl_cele6", cut=12)),
- L("n04", F(.5, "@kl_jacket,kl_arms", cut=12), F(.5, "@anf_sign", cut=12)),
- CARD("title", 4.4, sfx="title", kicker="A football story", l1="Liverpool Fans Gave Up on Wirtz.", l2="<i>Klopp Never Did.</i>",
+ L("i04", F(.3, "@wl_mu_fans", SL("22 · 11 · 2026 — Anfield", a=0.3, b=-0.2), cut=12), F(.3, "@wl_cele5,wl_cele6", SL("25 · 11 · 2026 — Bruges", a=0.3, b=-0.2), cut=12),
+      F(.4, "@anf_sign", cut=12)),
+ CARD("title", 3.8, sfx="title", kicker="A football story", l1="Liverpool Fans Gave Up on Wirtz.", l2="<i>Klopp Never Did.</i>",
       sub="2025 · £116 million &nbsp;·&nbsp; 2026 · One hope", photo=ph("kl_bw"), pos="50% 30%"),
  # ---------------------------------------------------------------- 01 · the weight
- CARD("chapter", 3.2, num="01", date="Summer 2025 — Liverpool", title="The<br>Weight", synopsis="A British record fee, and a dressing room in mourning.", photo=ph("lev_head"), pos=chap("lev_head")),
- L("n05", F(.45, "@lev_inv4,lev_shout,lev_shield", SL("June 2025 — From Leverkusen to Liverpool", a=0.3, b=-0.2), cut=12),
-      PLT(.55, "impact", big="£116M", label="British record fee · June 2025", **bgfit("lev_cele18"), size=300, sfx="hit", focus=(0.3, 0.35))),
+ CARD("chapter", 2.9, num="01", date="Summer 2025 — Liverpool", title="The<br>Weight", synopsis="A British record fee, and a dressing room in mourning.", photo=ph("lev_head"), pos=chap("lev_head")),
+ L("n05", F(.55, "@lev_inv4,lev_shout,lev_shield", SL("June 2025 — From Leverkusen to Liverpool", a=0.3, b=-0.2), cut=12), F(.45, "@lev_run,lev_cele17", cut=12)),
  L("n06", PLT(.55, "print", photo=ph("jota_up"), caption="Diogo Jota, 1996 – 2025.", meta="Liverpool FC", pos=obj_pos("jota_up", 1112, 690, 0.4), bw=True, rot=-0.8, amp=0.05, sfx=None),
       F(.45, "@jota_20,jota_heart", cut=12)),
- L("n07", F(.55, "@wl_back7,wl_red1", SL("October 2025 — Three defeats in a row", a=0.3, b=-0.2), cut=12), F(.45, "@wl_stairs", cut=12)),
+ L("n07", F(1, "@wl_back7,wl_red1", SL("October 2025 — Three defeats in a row", a=0.3, b=-0.2), cut=12)),
  L("q02", PLT(1, "quote", text="A <em>once-in-a-century</em> talent. At some point he'll show that in every game again, just as he did at Leverkusen.",
                who="Jürgen Klopp on Florian Wirtz · German media · October 2025 · translated", **bgfit("kl_portrait"), size=70)),
  L("n08", F(1, "@kl_red,kl_cap,kl_train", cut=12)),
  # ---------------------------------------------------------------- 02 · the doubt
- CARD("chapter", 3.2, num="02", date="August – September 2026", title="The<br>Doubt", synopsis="A Liverpool legend says what many fans are thinking.", photo=ph("ger_sad_face"), pos=chap("ger_sad_face")),
+ CARD("chapter", 2.9, num="02", date="August – September 2026", title="The<br>Doubt", synopsis="A Liverpool legend says what many fans are thinking.", photo=ph("ger_sad_face"), pos=chap("ger_sad_face")),
  L("n09", F(.32, "@iraola_crest", L3("Andoni Iraola", "Liverpool head coach · since June 2026", a=0.3, b=-0.1), cut=12), F(.26, "@ger_7", cut=12),
       F(.42, "@kl_dfb_300", SL("24 · 07 · 2026 — Germany head coach, until 2030", a=0.3, b=-0.2), cut=12)),
  L("n10", F(.55, "@wl_walk_down,wl_face", SC("NEW", "2 – 2", "LIV", "FT · St James' Park · 23.08.2026", "Wirtz · off after 63 minutes", a=0.3), cut=12),
@@ -190,7 +191,7 @@ SEQ = [
  L("n13", PLT(.62, "impact", big="One<br>hope", label="Carragher · Klopp is now the Germany manager", **bgfit("kl_hood2"), size=250, sfx="hit", focus=(0.3, 0.35)),
       F(.38, "@ger_sit,ger_pink17", cut=12)),
  # ---------------------------------------------------------------- 03 · the stubborn one
- CARD("chapter", 3.2, num="03", date="September – October 2026", title="The<br>Stubborn One", size=150, synopsis="Klopp defends his player, and loses.", photo=ph("kl_presser"), pos=chap("kl_presser"), music="beat"),
+ CARD("chapter", 2.9, num="03", date="September – October 2026", title="The<br>Stubborn One", size=150, synopsis="Klopp defends his player, and loses.", photo=ph("kl_presser"), pos=chap("kl_presser"), music="beat"),
  L("n14", F(.55, "@ger_purple12,ger_25", SC("NED", "1 – 1", "GER", "FT · Amsterdam · September 2026", "Gakpo · stoppage time", a=0.3), cut=12), F(.45, "kv252")),
  L("q06", PLT(1, "quote", text="He came at the worst of all moments. To come in and <em>pull the chestnuts out of the fire</em> is impossible.",
                who="Jürgen Klopp on Florian Wirtz · before Germany v Greece · September 2026 · translated", **bgfit("kl_dark"), size=74)),
@@ -201,7 +202,7 @@ SEQ = [
  L("q07", PLT(1, "quote", text="Liverpool have given him enough chances, and <em>he has to come out of the team.</em>", who="Jamie Carragher · Sky Sports · 11 October 2026", **bgfit("car_play2"), size=90)),
  L("n18", PLT(1, "impact", big="66'", label="Liverpool 0–3 Man City · Wirtz substituted", **bgfit("wl_train_oct"), size=330, sfx="hit", focus=(0.3, 0.35))),
  # ---------------------------------------------------------------- 04 · the turn
- CARD("chapter", 3.2, num="04", date="November 2026", title="The<br>Turn", synopsis="Four games, two countries, one player who starts to smile.", photo=ph("ger_cele12"), pos=chap("ger_cele12")),
+ CARD("chapter", 2.9, num="04", date="November 2026", title="The<br>Turn", synopsis="Four games, two countries, one player who starts to smile.", photo=ph("ger_cele12"), pos=chap("ger_cele12")),
  L("n19", F(.5, "@wl_pal_clap", SC("CRY", "1 – 3", "LIV", "FT · Selhurst Park · 08.11.2026", "Wirtz · goal and assist", a=0.3), cut=12),
       F(.5, "@ger_run3,ger_warm", SC("SRB", "1 – 3", "GER", "FT · Belgrade · 13.11.2026", "Wirtz · goal", a=0.3), cut=12)),
  L("n20", F(.55, "@ger_cele26", SC("GER", "5 – 0", "NED", "FT · Berlin · 16.11.2026", "Wirtz 60' 71' · Germany top the group", a=0.3), cut=12), F(.45, "kv452")),
@@ -210,7 +211,7 @@ SEQ = [
  SB(PK, 673.35, 4.15, [(0.0, 1.9, "We've found *the position* for Flo.", None), (1.95, 4.1, "He's an *incredibly hard runner.*", None)], safe=PKS, zcap=1.6, punch=False),
  L("n21", F(.5, "kv520"), F(.5, "@ger_studio", cut=12)),
  # ---------------------------------------------------------------- 05 · the proof
- CARD("chapter", 3.2, num="05", date="22 – 25 November 2026", title="The<br>Proof", synopsis="Six days after Berlin, Liverpool see it too.", photo=ph("wl_mu_run"), pos=chap("wl_mu_run")),
+ CARD("chapter", 2.9, num="05", date="22 – 25 November 2026", title="The<br>Proof", synopsis="Six days after Berlin, Liverpool see it too.", photo=ph("wl_mu_run"), pos=chap("wl_mu_run")),
  L("n22", F(.5, "@anf_crowd,anf_stand", SL("22 · 11 · 2026 — Anfield", a=0.3, b=-0.2), cut=12), F(.5, "@wl_mu_keeper", cut=12)),
  L("n23", F(.32, "@wl_jump", SC("LIV", "4 – 0", "MUN", "FT · Anfield · 22.11.2026", "Yoro sent off, 8' · Wirtz 13'", a=0.3), cut=12), F(.26, "@wl_cele1,wl_cele13", cut=12),
       PLT(.42, "impact", big="10", label="Chances created · most in a PL game since David Silva, 2015 · Opta", **bgfit("wl_mu_hug"), size=340, sfx="hit", focus=(0.3, 0.35))),
@@ -222,7 +223,7 @@ SEQ = [
  L("n26", F(.36, "@wl_bru_shot", SC("BRU", "0 – 3", "LIV", "FT · Jan Breydel · 25.11.2026", "Wirtz 79' · goal of the day shortlist", a=0.3), cut=12),
       F(.24, "@wl_cele20,wl_run46", cut=12), PLT(.40, "impact", big="6", label="Goals in 18 days · five games · club and country", **bgfit("wl_cele7"), size=360, sfx="hit", focus=(0.3, 0.35))),
  # ---------------------------------------------------------------- 06 · the honest part
- CARD("chapter", 3.2, num="06", date="December 2026", title="The Honest<br>Part", size=150, synopsis="Klopp is not the only reason. And a month is not a season.", photo=ph("kl_hood"), pos=chap("kl_hood")),
+ CARD("chapter", 2.9, num="06", date="December 2026", title="The Honest<br>Part", size=150, synopsis="Klopp is not the only reason. And a month is not a season.", photo=ph("kl_hood"), pos=chap("kl_hood")),
  L("n27", F(.45, "@kl_dfb_640", cut=12), F(.55, "@iraola_pc", cut=12)),
  SB(WPC, 670.3, 12.75, [(0.0, 5.0, "Yeah, he's bringing me back", "Florian Wirtz on Andoni Iraola"), (5.05, 12.7, "in a place where *I was maybe two years ago.*", None)], visual="@wl_pc_iraola", vcut=12),
  L("n28", F(.55, "@wl_pal_team", cut=12), F(.45, "@wl_run29,iraola_lfc", cut=12)),
@@ -251,7 +252,7 @@ def main():
             music.append({"track": it["music"], "start": t})
             add(sum(x[-1] for x in it["items"]), f"m{n:02d}", montage=it); n += 1; continue
         if it.get("music"): music.append({"track": it["music"], "start": t})
-        d = DUR[it["line"]] + 0.3 + it.get("pad", 0.0); Wt = sum(p["w"] for p in it["parts"])
+        d = DUR[it["line"]] + 0.2 + it.get("pad", 0.0); Wt = sum(p["w"] for p in it["parts"])
         vo.append({"file": it["line"] + ".mp3", "start": t + 0.12, "dur": DUR[it["line"]]})
         for k, p in enumerate(it["parts"]):
             add(d * p["w"] / Wt, f"n{n:02d}", part=p, **({"text": TEXT[it["line"]], "vo0": t + 0.12, "vod": DUR[it["line"]]} if k == 0 else {})); n += 1

@@ -1,7 +1,49 @@
-# Liverpool Fans Gave Up on Wirtz. Klopp Never Did. — roteiro v1 (EN + PT)
+# Liverpool Fans Gave Up on Wirtz. Klopp Never Did. — roteiro (v2 em uso; v1 abaixo como histórico)
 
 Base: briefing "Briefing 01 — Liverpool Fans Gave Up on Wirtz. Klopp Never Did." (Claude Docs). Regras de dez/2026 (`manual-de-roteiro.md`, seção 0).
 Projeto: `video-production/wirtz-klopp/`.
+
+## v2 (02/12/2026) — narração final
+Pedido do dono: abrir pelo crítico (Carragher), explicar a crítica, a defesa do Klopp, a promessa (voz dele) e só então os gols; texto corrido no estilo Becir, sem frases picotadas; narração no passado. Texto exato da narração (Kokoro am_michael, velocidade 1,06) em `video-production/wirtz-klopp/lines.txt`; a v1 está em `lines_v1.txt`.
+
+```
+q00|I actually think what we're seeing is what he is.
+i01|In September twenty twenty-six, Jamie Carragher looked at the most expensive signing in British football history and said on live television what half of Anfield was already thinking and nobody had dared to say out loud: that Florian Wirtz wasn't out of form, that the quiet, hundred-and-sixteen-million-pound player in front of them was simply who he is, and that the gap between what Liverpool paid and what they got might never close.
+i02|Almost all of England agreed, except one man who doesn't even work at Anfield anymore, but who knows that dressing room better than anyone. Jürgen Klopp, who left Liverpool in twenty twenty-four and had just taken over Germany, spent more than a year saying that Wirtz arrived at the worst possible moment, and that the player Liverpool bought was still in there somewhere.
+i03|To most people in England, that sounded like a German coach protecting a German player, until one night in November, in Berlin, with Wirtz fresh from scoring twice in a five-nil win over the Netherlands, Klopp turned that defence into a promise.
+i04|Six days later, Wirtz scored against Manchester United, and three days after that he scored again, in Bruges, which leaves one question: who was right, the man who watches every Liverpool game, or the man who had already left? To answer it, we have to go back to the summer Wirtz arrived, when almost everything around him went wrong.
+n05|In June twenty twenty-five, Liverpool paid up to a hundred and sixteen million pounds for a twenty-two-year-old playmaker, the heart of the Leverkusen team that won the league unbeaten, and the fee alone made him a British record before he had kicked a ball.
+n06|Thirteen days after he signed, Diogo Jota and his brother André were killed in a car crash in Spain, and Wirtz walked into a dressing room in mourning, carrying a price tag that nobody there had the heart to think about.
+n07|The first season never really took off, and by October twenty twenty-five, with Liverpool losing three games in a row and Wirtz still waiting for his first goal for the club, the questions reached Klopp in Germany, where his answer sounded almost too generous.
+q02|A once-in-a-century talent, he said. At some point, he'll show that in every game again, just as he did at Leverkusen.
+n08|At the time, it sounded like a former manager being polite, and Liverpool fans, who had heard plenty of kind words that year, wanted goals far more than praise.
+n09|The summer of twenty twenty-six changed almost everything around him. Liverpool handed the team to Andoni Iraola, Germany went out of the World Cup to Paraguay on penalties, and on the twenty-fourth of July, the German F.A. gave the national team to Jürgen Klopp, on a contract until twenty thirty, which meant that for the first time he could do more than talk about Wirtz.
+n10|England, though, had its say first. On the twenty-third of August, Liverpool drew two-all at Newcastle, Wirtz was taken off after sixty-three minutes, and the following night, on Monday Night Football, Carragher didn't bother softening it.
+q03|I don't see where he fits in at all. You can't keep going with it.
+n11|A few days later, on the opening night of the Bundesliga, Sky Germany put the question to Klopp, and his answer crossed the Channel within hours.
+q04|He is beyond any doubt. But Jamie Carragher, Gary Neville and so on are, of course, always the first ones to get nervous in England.
+n12|Carragher didn't back down, and on the twentieth of September, after a one-nil win at Bournemouth in which Wirtz was the story for all the wrong reasons, he went further than he had ever gone.
+q05|That was one of the poorest I've ever seen him in a Liverpool shirt. Wirtz would not be in my Liverpool team.
+n13|And then, almost in passing, he named the one hope he thought Liverpool fans had left, which was that Jürgen Klopp was now the Germany manager. Six days later, Klopp got his chance, and it went badly wrong.
+n14|Klopp's first game ended one-all in Amsterdam, after a stoppage-time equaliser from Cody Gakpo, one of his own former Liverpool players, and before the next one, against Greece, he left Wirtz on the bench and explained why, in a way nobody in England had bothered to.
+q06|He came at the worst of all moments, Klopp said. To come in and pull the chestnuts out of the fire is impossible.
+n15|Greece won one-nil in Germany, Wirtz came on for twenty-five minutes without creating anything, and the German papers began comparing Klopp's start with the worst in the job's history, so at the time it looked like stubbornness, a manager who had defended his player one game too early.
+n16|On the first of October, in Munich, Klopp moved Wirtz back into the middle, with two holding midfielders behind him, and on sixty-one minutes Wirtz scored in a two-nil win over Serbia, Klopp's first as Germany manager.
+n17|Ten days later, though, Liverpool lost three-nil at home to Manchester City, their first league defeat of the season, Wirtz was off after sixty-six minutes, and Carragher decided he had seen enough.
+q07|Liverpool have given him enough chances, and he has to come out of the team.
+n18|At the time, it looked like the end of the line, a hundred and sixteen million pounds, more than a season, and the loudest voice at Anfield asking for the bench, and yet what happened next took only four weeks.
+n19|On the eighth of November, at Selhurst Park, Wirtz scored and set one up for Alexander Isak in a three-one win, and five days later, in Belgrade, he scored again as Germany beat Serbia three-one.
+n20|Then, on the sixteenth of November in Berlin, Germany beat the Netherlands five-nil, Wirtz scored on sixty and seventy-one minutes to send them top of their group, and afterwards Klopp explained what he had seen.
+n21|A reporter then told him that colleagues in Liverpool had been messaging the press box, asking what he had done with Wirtz, and that was the moment Klopp made the promise you heard at the start, which meant that Liverpool now had to see it for themselves.
+n22|They didn't have to wait long. On the twenty-second of November, Manchester United came to Anfield and went down to ten men after eight minutes, when Leny Yoro was sent off, which matters, and has to be said.
+n23|On thirteen minutes, Wirtz made it two-nil, he also set up a goal and created ten chances, the most by any player in a Premier League game since David Silva in March twenty fifteen, and Liverpool won four-nil.
+n24|Two days later, in Bruges, he was asked whether this was his best spell in a Liverpool shirt.
+n25|And then whether all the criticism had ever got to him.
+n26|The next night, on seventy-nine minutes, he finished a counter-attack in a three-nil win over Club Brugge, a goal shortlisted for the Champions League goal of the day, and that made it six goals in eighteen days, for club and country.
+n27|Klopp, for his part, has refused the credit, and when he was asked whether he was the reason, he pointed to the player's quality instead, which is fair, because Wirtz plays for Andoni Iraola every week, and says so himself.
+n28|It's only fair to Carragher, too, that he was the one who said Klopp might be the way back, and one good month is not a season, so the test goes on with every game from here.
+n29|In September, Carragher said that what we were seeing was what Wirtz is, while Klopp kept insisting it was the moment and not the player, and eight weeks later the player has started to give his own answer. When Liverpool fans gave up on Wirtz, Klopp, who wasn't even there anymore, never did.
+```
 
 ## Mudanças em relação ao briefing (checagem de 01/12/2026)
 1. **Segundo 0 é o Klopp, não o Carragher.** Regra do canal: frase do sábio no segundo 0. Entra a voz dele na coletiva de 16/11 ("o Flo vai levar essa confiança daqui…"). O Carragher vem logo depois, como citação na tela.

@@ -12,7 +12,7 @@ for line in open(f"{ROOT}/lines.txt"):
     i, t = line.strip().split("|", 1)
     if only and i not in only: continue
     for a, b in SAY.items(): t = t.replace(a, b)
-    s, sr = k.create(t, voice="am_michael", speed=1.0, lang="en-us")
+    s, sr = k.create(t, voice="am_michael", speed=1.06, lang="en-us")
     wav = f"{OUT}/{i}.wav"; sf.write(wav, s, sr)
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", wav, "-af", "silenceremove=start_periods=1:start_threshold=-50dB,areverse,silenceremove=start_periods=1:start_threshold=-50dB,areverse", "-ar", "48000", "-b:a", "192k", f"{OUT}/{i}.mp3"], check=True)
     os.remove(wav)

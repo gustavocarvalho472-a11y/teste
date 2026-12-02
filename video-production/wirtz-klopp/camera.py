@@ -49,7 +49,7 @@ def head_safe(shot, z, c, f, fry):
 def plan(shot, i=0):
     """Choose zoom/focus for the shot. i alternates in/out so consecutive shots don't all move the same way."""
     cw, ch, s0 = cover(shot); kind = shot["kind"]; style = shot.get("shot") or ("broll" if kind == "video" else kind)
-    zmax = 1.0 if kind == "plate" else max(1.0, (MAXMAG_PHOTO if kind == "photo" else MAXMAG) / s0)
+    zmax = 1.0 if kind == "plate" else max(1.0, (MAXMAG_PHOTO if kind == "photo" else shot.get("maxmag", MAXMAG)) / s0)
     if kind == "plate":
         zmax = 1.08
     zmax = min(zmax, max(1.0, shot.get("zcap", 9.0)))   # moving subjects: keep a looser frame so they stay in shot

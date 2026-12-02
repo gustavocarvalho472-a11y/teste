@@ -4,10 +4,7 @@ import os, sys, subprocess, json, re
 import soundfile as sf
 from kokoro_onnx import Kokoro
 ROOT = os.path.dirname(os.path.abspath(__file__)); OUT = f"{ROOT}/assets/vo"; os.makedirs(OUT, exist_ok=True)
-SAY = {"Mourinho": "Mourinyo", "Mbappé": "Embapay", "Pérez": "Perez", "Bernabéu": "Bernabayoo", "Casillas": "Kaseeyas", "Tchouaméni": "Chwahmeni",
-       "Huijsen": "Howsen", "Vinícius": "Vineesius", "Valdebebas": "Valdebaybas", "Alavés": "Alabess", "Atlético": "Atletico", "Clásico": "Clasico",
-       "Arbeloa": "Arbeloah", "Álvaro": "Alvaro", "Xabi": "Shabi", "Betis": "Baytis", "Camp Nou": "Camp Noo", "La Liga": "La Leega", "Opta": "Opta",
-       "Huijsen is": "Howsen is", "PSV": "P S V", "one-nil": "one nil", "Guardiola": "Gwardiola", "Florentino": "Florenteeno", "Inter": "Inter"}
+SAY = {"Jürgen": "Yurgen", "Klopp": "Klop", "Wirtz": "Veerts", "Iraola": "Eeraola", "Carragher": "Carragher", "Jota": "Zhota", "André": "Andray", "Gakpo": "Gakpo", "Leverkusen": "Layverkoozen", "Bundesliga": "Bundesleega", "Selhurst": "Selhurst", "Yoro": "Yoro", "Bruges": "Broozh", "Brugge": "Broogeh", "Szoboszlai": "Soboslai", "Isak": "Eesak", "one-nil": "one nil", "two-nil": "two nil", "three-nil": "three nil", "four-nil": "four nil", "five-nil": "five nil", "one-all": "one all", "three-one": "three one", "F.A.": "F A"}
 k = Kokoro("/opt/kokoro/kokoro-v1.0.onnx", "/opt/kokoro/voices-v1.0.bin")
 only = sys.argv[1:]; durs = json.load(open(f"{OUT}/durations.json")) if os.path.exists(f"{OUT}/durations.json") else {}
 for line in open(f"{ROOT}/lines.txt"):

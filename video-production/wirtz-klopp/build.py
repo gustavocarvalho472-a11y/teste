@@ -20,7 +20,7 @@ def pmeta(n):
         if face == "auto": face = faces.face_box(f)
         _meta[n] = {"w": w, "h": h, "face": face, "kind": "full" if w >= 1440 else ("print" if w / h >= 1.25 else "panel")}
     return _meta[n]
-FIX = {"wl_cele8": {"face0": [0.51, 0.36, 0.07]}}   # detector picks the stand roof
+FIX = {"wl_cele8": {"face0": [0.51, 0.36, 0.07]}, "ger_point": {"face0": [0.53, 0.21, 0.2]}, "wl_train_oct": {"face0": [0.33, 0.32, 0.3]}}   # detector picks the stand roof
 def obj_pos(n, pw, ph, ycen=0.36):
     """CSS background-position that puts the face at the centre of a pw x ph panel (eyes on the upper third)."""
     m = pmeta(n); f = m["face"]
@@ -214,7 +214,7 @@ SEQ = [
  L("n22", F(.5, "@anf_crowd,anf_stand", SL("22 · 11 · 2026 — Anfield", a=0.3, b=-0.2), cut=12), F(.5, "@wl_mu_keeper", cut=12)),
  L("n23", F(.32, "@wl_jump", SC("LIV", "4 – 0", "MUN", "FT · Anfield · 22.11.2026", "Yoro sent off, 8' · Wirtz 13'", a=0.3), cut=12), F(.26, "@wl_cele1,wl_cele13", cut=12),
       PLT(.42, "impact", big="10", label="Chances created · most in a PL game since David Silva, 2015 · Opta", **bgfit("wl_mu_hug"), size=340, sfx="hit", focus=(0.3, 0.35))),
- L("n24", F(1, "@wl_bru_train", SL("24 · 11 · 2026 — Bruges", a=0.3, b=-0.2), cut=12)),
+ L("n24", F(1, "@bru_stadium", SL("24 · 11 · 2026 — Bruges", a=0.3, b=-0.2), cut=12)),
  SB(WPC, 15.55, 9.0, [(0.0, 3.4, "And yeah, I think you could say", "Florian Wirtz"), (3.45, 8.9, "that I'm in *the best form* since I arrived here.", None)],
     l3=("Florian Wirtz", "Liverpool press conference · 24 November 2026"), visual="@wl_pc_smile", vcut=12),   # UEFA backdrop: audio only, photo on screen
  L("n25", F(1, "@wl_hood,wl_cele19", cut=12)),

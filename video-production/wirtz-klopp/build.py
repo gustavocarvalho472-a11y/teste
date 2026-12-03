@@ -113,11 +113,11 @@ def CTA(main, small="", icon="bell", a=0.8, b=-0.5): return ("cta", dict(main=ma
 def F(w, pools, *ovs, cut=None, **o): return {"w": w, "pools": pools, "ovs": ovs, "cut": cut, "o": o}
 def PLT(w, comp, states=None, focus=(0.5, 0.5), amp=0.05, sfx="whoosh", **p): return {"w": w, "plate": comp, "p": p, "states": states, "focus": focus, "amp": amp, "sfx": sfx}
 def L(i, *parts, music=None, pad=0.0): return {"line": i, "parts": parts, "music": music, "pad": pad}
-def SB(src, ss, d, phrases, l3=None, slate=None, visual=None, punch=True, tail=0.0, vcuts=(), broll=(), zcap=9.0, fo=0.35, safe=None, vcut=3.4):
+def SB(src, ss, d, phrases, l3=None, slate=None, visual=None, punch=True, tail=0.0, vcuts=(), broll=(), zcap=9.0, fo=0.35, safe=None, vcut=3.4, after=None, vmax=3.0):
     """tail: seconds of picture after the voice ends (L-cut, nat audio stops at d); vcuts: extra picture cuts (s) where the source itself cuts;
     broll: (t0, t1) ranges that are b-roll in the source (wider, gentler framing); zcap: max zoom for the whole bite"""
     return {"sb": True, "src": src, "ss": ss, "d": d, "phrases": phrases, "l3": l3, "slate": slate, "visual": visual, "punch": punch, "tail": tail,
-            "vcuts": vcuts, "broll": broll, "zcap": zcap, "fo": fo, "safe": safe, "vcut": vcut}
+            "vcuts": vcuts, "broll": broll, "zcap": zcap, "fo": fo, "safe": safe, "vcut": vcut, "after": after, "vmax": vmax}
 def CARD(comp, d, sfx="boom", focus=(0.5, 0.5), amp=0.05, music=None, **p): return {"card": True, "comp": comp, "d": d, "p": p, "sfx": sfx, "focus": focus, "amp": amp, "music": music}
 AMP = {"clipping": 0.12, "print": 0.08, "quote": 0.05, "impact": 0.06, "title": 0.05, "chapter": 0.04, "callout": 0.06, "end": 0.03}
 FOCUS = {"clipping": (0.5, 0.46), "print": (0.5, 0.45)}
@@ -150,10 +150,10 @@ POOLS = {
  "wl_good": P("wl_cele8", "wl_cele7", "wl_cele1", "wl_cele5", "wl_cele6", "wl_cele13", "wl_cele19", "wl_cele20", "wl_run29", "wl_run46"),
  "lev":     P("lev_inv4", "lev_shout", "lev_shield", "lev_run", "lev_cele17", "lev_cele18", "lev_27", "lev_cele10", "lev_23", "lev_inv14"),
  "ger":     P("ger_fist", "ger_cele9", "ger_cele12", "ger_run3", "ger_slide", "ger_point", "ger_purple21", "ger_25", "ger_29", "ger_side7", "ger_walk18", "ger_back17"),
- **{f"kv{t}": [V(PK, t + 2.6 * k, t + 2.6 * k + 2.5) for k in range(6)] for t in (30, 121, 252, 452, 520, 642)},   # consecutive windows of the static presser camera
+ **{f"kv{t}": [V(PK, float(t), t + 2.5)] for t in (30, 121, 252, 452, 520, 642, 182, 402, 762, 851)},   # one 2.5 s window each (rights: max ~3 s per take)
  "cc_a":    [V(CC, 5.0, 7.5), V(CC, 9.5, 12.0)],     # Carragher in the Anfield commentary box before kick-off (1080p)
  "cc_b":    [V(CC, 232.0, 234.5), V(CC, 236.0, 238.5)],
- "cc_pre":  [V(CC, 44.0, 46.5), V(CC, 47.0, 49.5), V(CC, 50.0, 52.5), V(CC, 53.0, 55.5)],
+ "cc_pre":  [V(CC, 53.0, 56.2)],   # Carragher in the box seconds before the Wirtz goal; runs straight into the bite at 56.3
  "pod_b":   [V(POD, 240.0, 242.5), V(POD, 300.0, 302.5)],
  "car":     P("car_sky", "car_box2", "car_anf", "car_sky2", "car_box"),
 }
@@ -162,17 +162,17 @@ SEQ = [
  # ---------------------------------------------------------------- cold open (owner, 03/12): Carragher's real interview first, then fast cuts
  SB(POD, 221.95, 8.7, [(0.0, 6.4, "The reason I worry is, I don't think Florian Wirtz is in poor form since he came to Liverpool.", "Jamie Carragher"),
                        (6.5, 8.65, "I actually think *what we're seeing is what he is.*", None)],
-    l3=("Jamie Carragher", "The Jamie Carragher Podcast · Sky Sports · 20 September 2026"), safe=PODS, zcap=1.0, fo=0.15),
- L("i01", F(.15, "cc_a"), F(.15, "@wl_stairs", cut=12), F(.15, "pod_b"), F(.15, "@wl_train_oct", cut=12), F(.12, "cc_a"),
+    l3=("Jamie Carragher", "The Jamie Carragher Podcast · Sky Sports · 20 September 2026"), safe=PODS, zcap=1.0, fo=0.15, after="@car_sky", vcut=12, punch=False),
+ L("i01", F(.12, "cc_a"), F(.17, "@wl_stairs", cut=12), F(.12, "pod_b"), F(.17, "@wl_train_oct", cut=12), F(.12, "pod_b"),
       PLT(.28, "impact", big="£116M", label="British record fee · Liverpool, June 2025", **bgfit("lev_cele18"), size=300, sfx="hit", focus=(0.3, 0.35)), music="drone"),
- L("i02", F(.25, "@kl_red,kl_cap", cut=12), F(.25, "kv30", L3("Jürgen Klopp", "Germany head coach · since July 2026", a=0.3, b=-0.1)),
-      F(.25, "@kl_jacket,kl_arms", cut=12), F(.25, "kv121")),
+ L("i02", F(.38, "@kl_red,kl_cap", cut=12), F(.12, "kv30", L3("Jürgen Klopp", "Germany head coach · since July 2026", a=0.3, b=-0.1)),
+      F(.38, "@kl_jacket,kl_arms", cut=12), F(.12, "kv121")),
  L("i03", F(.32, "@kl_dfb_712", SL("16 · 11 · 2026 — Berlin", a=0.3, b=-0.2), cut=12),
       F(.36, "@ger_cele26", SC("GER", "5 – 0", "NED", "FT · Berlin · 16.11.2026", "Wirtz · two goals", a=0.3), cut=12), F(.32, "@ger_fist", cut=12)),
  SB(PK, 709.45, 9.45, [(0.0, 4.2, "But Flo will take *this confidence* from here back there,", "Jürgen Klopp · 16 November 2026"),
-                       (4.25, 9.4, "and step by step he'll become *the player Liverpool signed.*", None)], safe=PKS, zcap=1.6),
- L("i04a", F(1, "cc_pre", SL("22 · 11 · 2026 — Anfield · Sky Sports commentary box", a=0.3, b=-0.2))),
- SB(CC, 56.3, 4.2, [(0.0, 4.1, "And it's *Florian Wirtz!*", "Sky Sports commentary · Liverpool 4–0 Man Utd")], safe=CCS, punch=False, zcap=1.25, tail=0.6),
+                       (4.25, 9.4, "and step by step he'll become *the player Liverpool signed.*", None)], safe=PKS, zcap=1.6, after="@kl_int52,kl_hand", vcut=12, punch=False),
+ L("i04a", F(1, "@wl_mu_fans", SL("22 · 11 · 2026 — Anfield", a=0.3, b=-0.2), cut=12)),
+ SB(CC, 56.3, 3.0, [(0.0, 2.95, "And it's *Florian Wirtz!*", "Sky Sports commentary · Liverpool 4–0 Man Utd")], safe=CCS, punch=False, zcap=1.25, tail=0.0),
  L("i04b", F(.5, "@wl_cele5,wl_cele6", SL("25 · 11 · 2026 — Bruges", a=0.3, b=-0.2), cut=12), F(.5, "@anf_sign", cut=12)),
  CARD("title", 3.2, sfx="title", kicker="A football story", l1="Liverpool Fans Gave Up on Wirtz.", l2="<i>Klopp Never Did.</i>",
       sub="2025 · £116 million &nbsp;·&nbsp; 2026 · One hope", photo=ph("kl_bw"), pos="50% 30%"),
@@ -201,7 +201,7 @@ SEQ = [
       F(.38, "@ger_sit,ger_pink17", cut=12)),
  # ---------------------------------------------------------------- 03 · the stubborn one
  CARD("chapter", 2.9, num="03", date="September – October 2026", title="The<br>Stubborn One", size=150, synopsis="Klopp defends his player, and loses.", photo=ph("kl_presser"), pos=chap("kl_presser"), music="beat"),
- L("n14", F(.55, "@ger_purple12,ger_25", SC("NED", "1 – 1", "GER", "FT · Amsterdam · September 2026", "Gakpo · stoppage time", a=0.3), cut=12), F(.45, "kv252")),
+ L("n14", F(.85, "@ger_purple12,ger_25", SC("NED", "1 – 1", "GER", "FT · Amsterdam · September 2026", "Gakpo · stoppage time", a=0.3), cut=12), F(.15, "kv252")),
  L("q06", PLT(1, "quote", text="He came at the worst of all moments. To come in and <em>pull the chestnuts out of the fire</em> is impossible.",
                who="Jürgen Klopp on Florian Wirtz · before Germany v Greece · September 2026 · translated", **bgfit("kl_dark"), size=74)),
  L("n15", F(1, "@ger_sad_ground", SC("GER", "0 – 1", "GRE", "FT · Nations League · September 2026", "Wirtz · 25 minutes off the bench", a=0.3), cut=12)),
@@ -214,10 +214,10 @@ SEQ = [
  CARD("chapter", 2.9, num="04", date="November 2026", title="The<br>Turn", synopsis="Four games, two countries, one player who starts to smile.", photo=ph("ger_cele12"), pos=chap("ger_cele12")),
  L("n19", F(.5, "@wl_pal_clap", SC("CRY", "1 – 3", "LIV", "FT · Selhurst Park · 08.11.2026", "Wirtz · goal and assist", a=0.3), cut=12),
       F(.5, "@ger_run3,ger_warm", SC("SRB", "1 – 3", "GER", "FT · Belgrade · 13.11.2026", "Wirtz · goal", a=0.3), cut=12)),
- L("n20", F(.55, "@ger_back17,ger_walk18", SC("GER", "5 – 0", "NED", "FT · Berlin · 16.11.2026", "Wirtz 60' 71' · Germany top the group", a=0.3), cut=12), F(.45, "kv452")),
+ L("n20", F(.2, "kv452"), F(.8, "@ger_back17,ger_walk18", SC("GER", "5 – 0", "NED", "FT · Berlin · 16.11.2026", "Wirtz 60' 71' · Germany top the group", a=0.3), cut=12)),
  SB(PK, 611.15, 7.45, [(0.0, 2.6, "I only knew him from TV.", "Jürgen Klopp"), (2.65, 7.4, "The first time I saw him on the pitch, *I was shocked at how good he is.*", None)],
-    l3=("Jürgen Klopp", "Germany head coach · 16 November 2026"), safe=PKS, zcap=1.6),
- L("n21", F(.5, "kv520"), F(.5, "@ger_studio", cut=12)),
+    l3=("Jürgen Klopp", "Germany head coach · 16 November 2026"), safe=PKS, zcap=1.6, after="@ger_03,ger_21", vcut=12, punch=False),
+ L("n21", F(.18, "kv520"), F(.82, "@ger_studio", cut=12)),
  # ---------------------------------------------------------------- 05 · the proof
  CARD("chapter", 2.9, num="05", date="22 – 25 November 2026", title="The<br>Proof", synopsis="Six days after Berlin, Liverpool see it too.", photo=ph("wl_mu_run"), pos=chap("wl_mu_run")),
  L("n22", F(.5, "@wl_mu_wide", SL("22 · 11 · 2026 — Anfield", a=0.3, b=-0.2), cut=12), F(.5, "@wl_mu_keeper", cut=12)),
@@ -300,7 +300,8 @@ def main():
                 pc = ([round(t * FPS) for t in sb["punch"]] if isinstance(sb["punch"], (list, tuple)) else
                       [round(p[0] * FPS) - 1 for p in sb["phrases"][1:]] if sb["punch"] else [])   # punch: True (on each phrase), False, or explicit times
                 vc = [round(v * FPS) for v in sb.get("vcuts", ())]
-                cuts = sorted(set([0] + pc + vc + [nf])); k = 0
+                nfv = min(nf, round(sb["vmax"] * FPS)) if sb.get("after") else nf   # video for the first vmax s only, then photos (rights: no take over ~3 s)
+                cuts = sorted(set([0] + [c for c in pc + vc if c < nfv] + [nfv])); k = 0
                 for j in range(len(cuts) - 1):
                     a, b = cuts[j], cuts[j + 1]
                     if a in pc: k += 1
@@ -311,6 +312,7 @@ def main():
                     if PK in sh["src"]: sh["maxmag"] = 2.5
                     f = faces.face_box(sh["src"], round(sh["ss"] + (b - a) / FPS / 2, 1), camera.safe_crop(sh)); sh["face0"] = sh["face1"] = f
                     shots.append(camera.plan(sh))
+                if nfv < nf: shots += allocate(sb["after"], nf - nfv, sb.get("vcut", 12))
             ov("shade", 0, None)
             for (a, b, txt, who) in sb["phrases"]: ov("sub", a, b, text=txt, **({"who": who} if who else {}))
             if sb.get("slate"): ov("slate", 0.2, 3.4, text=sb["slate"])

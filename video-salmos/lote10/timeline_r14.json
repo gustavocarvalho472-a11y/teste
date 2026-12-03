@@ -1,0 +1,5525 @@
+{
+ "duracao_total": 485.9,
+ "motor": "externo",
+ "voz": "work/r14/x.wav",
+ "frases": [
+  {
+   "bloco": "filhos",
+   "titulo_bloco": "O coração fora do peito",
+   "frase": "Quem tem filho sabe: o coração passa a andar fora do peito; ele sai de casa com eles, vai para a escola com eles, e não dorme enquanto eles não chegam.",
+   "tag_visual": "picos_neve",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 0,
+   "wav": "work/r14/x.wav",
+   "inicio": 1.0,
+   "fim": 15.0,
+   "duracao": 14.0,
+   "palavras": [
+    {
+     "w": "Quem",
+     "ini": 1.0,
+     "fim": 2.167
+    },
+    {
+     "w": "tem",
+     "ini": 2.167,
+     "fim": 3.14
+    },
+    {
+     "w": "filho",
+     "ini": 3.14,
+     "fim": 3.42
+    },
+    {
+     "w": "sabe:",
+     "ini": 3.42,
+     "fim": 3.84
+    },
+    {
+     "w": "o",
+     "ini": 4.56,
+     "fim": 5.02
+    },
+    {
+     "w": "coração",
+     "ini": 5.02,
+     "fim": 5.42
+    },
+    {
+     "w": "passa",
+     "ini": 5.42,
+     "fim": 5.98
+    },
+    {
+     "w": "a",
+     "ini": 5.98,
+     "fim": 6.03
+    },
+    {
+     "w": "andar",
+     "ini": 5.98,
+     "fim": 6.3
+    },
+    {
+     "w": "fora",
+     "ini": 6.3,
+     "fim": 6.64
+    },
+    {
+     "w": "do",
+     "ini": 6.64,
+     "fim": 6.84
+    },
+    {
+     "w": "peito;",
+     "ini": 6.84,
+     "fim": 7.34
+    },
+    {
+     "w": "ele",
+     "ini": 8.38,
+     "fim": 8.66
+    },
+    {
+     "w": "sai",
+     "ini": 8.66,
+     "fim": 8.94
+    },
+    {
+     "w": "de",
+     "ini": 8.94,
+     "fim": 9.1
+    },
+    {
+     "w": "casa",
+     "ini": 9.1,
+     "fim": 9.38
+    },
+    {
+     "w": "com",
+     "ini": 9.38,
+     "fim": 9.66
+    },
+    {
+     "w": "eles,",
+     "ini": 9.66,
+     "fim": 9.98
+    },
+    {
+     "w": "vai",
+     "ini": 10.9,
+     "fim": 11.12
+    },
+    {
+     "w": "para",
+     "ini": 11.12,
+     "fim": 11.32
+    },
+    {
+     "w": "a",
+     "ini": 11.32,
+     "fim": 11.4
+    },
+    {
+     "w": "escola",
+     "ini": 11.4,
+     "fim": 11.78
+    },
+    {
+     "w": "com",
+     "ini": 11.78,
+     "fim": 12.08
+    },
+    {
+     "w": "eles,",
+     "ini": 12.08,
+     "fim": 12.44
+    },
+    {
+     "w": "e",
+     "ini": 12.44,
+     "fim": 13.08
+    },
+    {
+     "w": "não",
+     "ini": 13.08,
+     "fim": 13.22
+    },
+    {
+     "w": "dorme",
+     "ini": 13.22,
+     "fim": 13.74
+    },
+    {
+     "w": "enquanto",
+     "ini": 13.74,
+     "fim": 13.98
+    },
+    {
+     "w": "eles",
+     "ini": 13.98,
+     "fim": 14.32
+    },
+    {
+     "w": "não",
+     "ini": 14.32,
+     "fim": 14.48
+    },
+    {
+     "w": "chegam.",
+     "ini": 14.48,
+     "fim": 15.0
+    }
+   ]
+  },
+  {
+   "bloco": "filhos",
+   "titulo_bloco": "O coração fora do peito",
+   "frase": "Talvez hoje você esteja preocupado com um filho que está doente, com um filho que se afastou de Deus, com um filho que está em más companhias, ou com um filho que está sofrendo calado.",
+   "tag_visual": "nascer_sol",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 1,
+   "wav": "work/r14/x.wav",
+   "inicio": 16.64,
+   "fim": 29.64,
+   "duracao": 13.0,
+   "palavras": [
+    {
+     "w": "Talvez",
+     "ini": 16.64,
+     "fim": 17.24
+    },
+    {
+     "w": "hoje",
+     "ini": 17.24,
+     "fim": 17.52
+    },
+    {
+     "w": "você",
+     "ini": 17.52,
+     "fim": 17.86
+    },
+    {
+     "w": "esteja",
+     "ini": 17.86,
+     "fim": 18.32
+    },
+    {
+     "w": "preocupado",
+     "ini": 18.32,
+     "fim": 19.08
+    },
+    {
+     "w": "com",
+     "ini": 19.08,
+     "fim": 19.3
+    },
+    {
+     "w": "um",
+     "ini": 19.3,
+     "fim": 19.44
+    },
+    {
+     "w": "filho",
+     "ini": 19.44,
+     "fim": 19.72
+    },
+    {
+     "w": "que",
+     "ini": 19.72,
+     "fim": 19.92
+    },
+    {
+     "w": "está",
+     "ini": 19.92,
+     "fim": 20.14
+    },
+    {
+     "w": "doente,",
+     "ini": 20.14,
+     "fim": 20.68
+    },
+    {
+     "w": "com",
+     "ini": 21.52,
+     "fim": 21.86
+    },
+    {
+     "w": "um",
+     "ini": 21.86,
+     "fim": 22.0
+    },
+    {
+     "w": "filho",
+     "ini": 22.0,
+     "fim": 22.18
+    },
+    {
+     "w": "que",
+     "ini": 22.18,
+     "fim": 22.38
+    },
+    {
+     "w": "se",
+     "ini": 22.38,
+     "fim": 22.54
+    },
+    {
+     "w": "afastou",
+     "ini": 22.54,
+     "fim": 23.04
+    },
+    {
+     "w": "de",
+     "ini": 23.04,
+     "fim": 23.2
+    },
+    {
+     "w": "Deus,",
+     "ini": 23.2,
+     "fim": 23.5
+    },
+    {
+     "w": "com",
+     "ini": 24.06,
+     "fim": 24.6
+    },
+    {
+     "w": "um",
+     "ini": 24.6,
+     "fim": 24.8
+    },
+    {
+     "w": "filho",
+     "ini": 24.8,
+     "fim": 24.94
+    },
+    {
+     "w": "que",
+     "ini": 24.94,
+     "fim": 25.14
+    },
+    {
+     "w": "está",
+     "ini": 25.14,
+     "fim": 25.36
+    },
+    {
+     "w": "em",
+     "ini": 25.36,
+     "fim": 25.54
+    },
+    {
+     "w": "más",
+     "ini": 25.54,
+     "fim": 25.74
+    },
+    {
+     "w": "companhias,",
+     "ini": 25.74,
+     "fim": 26.6
+    },
+    {
+     "w": "ou",
+     "ini": 26.82,
+     "fim": 27.46
+    },
+    {
+     "w": "com",
+     "ini": 27.46,
+     "fim": 27.64
+    },
+    {
+     "w": "um",
+     "ini": 27.64,
+     "fim": 27.84
+    },
+    {
+     "w": "filho",
+     "ini": 27.84,
+     "fim": 28.06
+    },
+    {
+     "w": "que",
+     "ini": 28.06,
+     "fim": 28.24
+    },
+    {
+     "w": "está",
+     "ini": 28.24,
+     "fim": 28.46
+    },
+    {
+     "w": "sofrendo",
+     "ini": 28.46,
+     "fim": 28.98
+    },
+    {
+     "w": "calado.",
+     "ini": 28.98,
+     "fim": 29.64
+    }
+   ]
+  },
+  {
+   "bloco": "filhos",
+   "titulo_bloco": "O coração fora do peito",
+   "frase": "Ou talvez você só queira entregar a vida deles a Deus, porque sabe que existe um mundo lá fora que você não consegue controlar.",
+   "tag_visual": "floresta",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 2,
+   "wav": "work/r14/x.wav",
+   "inicio": 31.52,
+   "fim": 39.68,
+   "duracao": 8.16,
+   "palavras": [
+    {
+     "w": "Ou",
+     "ini": 31.52,
+     "fim": 31.96
+    },
+    {
+     "w": "talvez",
+     "ini": 31.96,
+     "fim": 32.3
+    },
+    {
+     "w": "você",
+     "ini": 32.3,
+     "fim": 32.58
+    },
+    {
+     "w": "só",
+     "ini": 32.58,
+     "fim": 32.82
+    },
+    {
+     "w": "queira",
+     "ini": 32.82,
+     "fim": 33.24
+    },
+    {
+     "w": "entregar",
+     "ini": 33.24,
+     "fim": 33.68
+    },
+    {
+     "w": "a",
+     "ini": 33.68,
+     "fim": 33.84
+    },
+    {
+     "w": "vida",
+     "ini": 33.84,
+     "fim": 34.0
+    },
+    {
+     "w": "deles",
+     "ini": 34.0,
+     "fim": 34.38
+    },
+    {
+     "w": "a",
+     "ini": 34.38,
+     "fim": 34.58
+    },
+    {
+     "w": "Deus,",
+     "ini": 34.58,
+     "fim": 34.82
+    },
+    {
+     "w": "porque",
+     "ini": 35.56,
+     "fim": 36.12
+    },
+    {
+     "w": "sabe",
+     "ini": 36.12,
+     "fim": 36.46
+    },
+    {
+     "w": "que",
+     "ini": 36.46,
+     "fim": 36.66
+    },
+    {
+     "w": "existe",
+     "ini": 36.66,
+     "fim": 36.94
+    },
+    {
+     "w": "um",
+     "ini": 36.94,
+     "fim": 37.18
+    },
+    {
+     "w": "mundo",
+     "ini": 37.18,
+     "fim": 37.44
+    },
+    {
+     "w": "lá",
+     "ini": 37.44,
+     "fim": 37.62
+    },
+    {
+     "w": "fora",
+     "ini": 37.62,
+     "fim": 38.0
+    },
+    {
+     "w": "que",
+     "ini": 38.0,
+     "fim": 38.22
+    },
+    {
+     "w": "você",
+     "ini": 38.22,
+     "fim": 38.5
+    },
+    {
+     "w": "não",
+     "ini": 38.5,
+     "fim": 38.64
+    },
+    {
+     "w": "consegue",
+     "ini": 38.64,
+     "fim": 39.12
+    },
+    {
+     "w": "controlar.",
+     "ini": 39.12,
+     "fim": 39.68
+    }
+   ]
+  },
+  {
+   "bloco": "filhos",
+   "titulo_bloco": "O coração fora do peito",
+   "frase": "E quanto mais eles crescem, mais você percebe que não dá para controlar tudo; dá para amar, dá para ensinar e dá para orar.",
+   "tag_visual": "rio",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 3,
+   "wav": "work/r14/x.wav",
+   "inicio": 41.5,
+   "fim": 50.72,
+   "duracao": 9.22,
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 41.5,
+     "fim": 41.72
+    },
+    {
+     "w": "quanto",
+     "ini": 41.72,
+     "fim": 41.94
+    },
+    {
+     "w": "mais",
+     "ini": 41.94,
+     "fim": 42.24
+    },
+    {
+     "w": "eles",
+     "ini": 42.24,
+     "fim": 42.46
+    },
+    {
+     "w": "crescem,",
+     "ini": 42.46,
+     "fim": 43.14
+    },
+    {
+     "w": "mais",
+     "ini": 43.82,
+     "fim": 44.08
+    },
+    {
+     "w": "você",
+     "ini": 44.08,
+     "fim": 44.38
+    },
+    {
+     "w": "percebe",
+     "ini": 44.38,
+     "fim": 44.98
+    },
+    {
+     "w": "que",
+     "ini": 44.98,
+     "fim": 45.14
+    },
+    {
+     "w": "não",
+     "ini": 45.14,
+     "fim": 45.3
+    },
+    {
+     "w": "dá",
+     "ini": 45.3,
+     "fim": 45.5
+    },
+    {
+     "w": "para",
+     "ini": 45.5,
+     "fim": 45.66
+    },
+    {
+     "w": "controlar",
+     "ini": 45.66,
+     "fim": 46.08
+    },
+    {
+     "w": "tudo;",
+     "ini": 46.08,
+     "fim": 46.56
+    },
+    {
+     "w": "dá",
+     "ini": 47.26,
+     "fim": 47.54
+    },
+    {
+     "w": "para",
+     "ini": 47.54,
+     "fim": 47.74
+    },
+    {
+     "w": "amar,",
+     "ini": 47.74,
+     "fim": 48.02
+    },
+    {
+     "w": "dá",
+     "ini": 48.9,
+     "fim": 49.14
+    },
+    {
+     "w": "para",
+     "ini": 49.14,
+     "fim": 49.3
+    },
+    {
+     "w": "ensinar",
+     "ini": 49.3,
+     "fim": 49.82
+    },
+    {
+     "w": "e",
+     "ini": 49.82,
+     "fim": 50.1
+    },
+    {
+     "w": "dá",
+     "ini": 50.1,
+     "fim": 50.28
+    },
+    {
+     "w": "para",
+     "ini": 50.28,
+     "fim": 50.44
+    },
+    {
+     "w": "orar.",
+     "ini": 50.44,
+     "fim": 50.72
+    }
+   ]
+  },
+  {
+   "bloco": "filhos",
+   "titulo_bloco": "O coração fora do peito",
+   "frase": "Se é assim que você chegou aqui hoje, eu quero orar com você pelos seus filhos, pelos seus netos e por cada criança que Deus colocou na sua vida.",
+   "tag_visual": "cachoeira",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 4,
+   "wav": "work/r14/x.wav",
+   "inicio": 52.54,
+   "fim": 63.42,
+   "duracao": 10.88,
+   "palavras": [
+    {
+     "w": "Se",
+     "ini": 52.54,
+     "fim": 53.22
+    },
+    {
+     "w": "é",
+     "ini": 53.22,
+     "fim": 53.34
+    },
+    {
+     "w": "assim",
+     "ini": 53.34,
+     "fim": 53.62
+    },
+    {
+     "w": "que",
+     "ini": 53.62,
+     "fim": 53.78
+    },
+    {
+     "w": "você",
+     "ini": 53.78,
+     "fim": 54.04
+    },
+    {
+     "w": "chegou",
+     "ini": 54.04,
+     "fim": 54.4
+    },
+    {
+     "w": "aqui",
+     "ini": 54.4,
+     "fim": 54.64
+    },
+    {
+     "w": "hoje,",
+     "ini": 54.64,
+     "fim": 55.02
+    },
+    {
+     "w": "eu",
+     "ini": 55.88,
+     "fim": 56.0
+    },
+    {
+     "w": "quero",
+     "ini": 56.0,
+     "fim": 56.14
+    },
+    {
+     "w": "orar",
+     "ini": 56.14,
+     "fim": 56.46
+    },
+    {
+     "w": "com",
+     "ini": 56.46,
+     "fim": 56.64
+    },
+    {
+     "w": "você",
+     "ini": 56.64,
+     "fim": 57.0
+    },
+    {
+     "w": "pelos",
+     "ini": 57.0,
+     "fim": 57.26
+    },
+    {
+     "w": "seus",
+     "ini": 57.26,
+     "fim": 57.48
+    },
+    {
+     "w": "filhos,",
+     "ini": 57.48,
+     "fim": 58.08
+    },
+    {
+     "w": "pelos",
+     "ini": 58.56,
+     "fim": 58.86
+    },
+    {
+     "w": "seus",
+     "ini": 58.86,
+     "fim": 59.1
+    },
+    {
+     "w": "netos",
+     "ini": 59.1,
+     "fim": 59.7
+    },
+    {
+     "w": "e",
+     "ini": 59.7,
+     "fim": 60.64
+    },
+    {
+     "w": "por",
+     "ini": 60.64,
+     "fim": 60.84
+    },
+    {
+     "w": "cada",
+     "ini": 60.84,
+     "fim": 61.06
+    },
+    {
+     "w": "criança",
+     "ini": 61.06,
+     "fim": 61.5
+    },
+    {
+     "w": "que",
+     "ini": 61.5,
+     "fim": 61.82
+    },
+    {
+     "w": "Deus",
+     "ini": 61.82,
+     "fim": 62.08
+    },
+    {
+     "w": "colocou",
+     "ini": 62.08,
+     "fim": 62.72
+    },
+    {
+     "w": "na",
+     "ini": 62.72,
+     "fim": 62.86
+    },
+    {
+     "w": "sua",
+     "ini": 62.86,
+     "fim": 63.04
+    },
+    {
+     "w": "vida.",
+     "ini": 63.04,
+     "fim": 63.42
+    }
+   ]
+  },
+  {
+   "bloco": "palavra",
+   "titulo_bloco": "Ensinados pelo Senhor",
+   "frase": "Ouça a Palavra do Senhor no livro de Isaías, capítulo cinquenta e quatro, versículo treze.",
+   "tag_visual": "picos_neve",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 5,
+   "wav": "work/r14/x.wav",
+   "inicio": 65.82,
+   "fim": 73.66,
+   "duracao": 7.84,
+   "palavras": [
+    {
+     "w": "Ouça",
+     "ini": 65.82,
+     "fim": 66.5
+    },
+    {
+     "w": "a",
+     "ini": 66.5,
+     "fim": 66.72
+    },
+    {
+     "w": "Palavra",
+     "ini": 66.72,
+     "fim": 66.92
+    },
+    {
+     "w": "do",
+     "ini": 66.92,
+     "fim": 67.18
+    },
+    {
+     "w": "Senhor",
+     "ini": 67.18,
+     "fim": 67.52
+    },
+    {
+     "w": "no",
+     "ini": 67.52,
+     "fim": 67.84
+    },
+    {
+     "w": "livro",
+     "ini": 67.84,
+     "fim": 68.12
+    },
+    {
+     "w": "de",
+     "ini": 68.12,
+     "fim": 68.34
+    },
+    {
+     "w": "Isaías,",
+     "ini": 68.34,
+     "fim": 68.88
+    },
+    {
+     "w": "capítulo",
+     "ini": 69.66,
+     "fim": 70.08
+    },
+    {
+     "w": "cinquenta",
+     "ini": 70.08,
+     "fim": 70.654
+    },
+    {
+     "w": "e",
+     "ini": 70.654,
+     "fim": 70.81
+    },
+    {
+     "w": "quatro,",
+     "ini": 70.81,
+     "fim": 71.28
+    },
+    {
+     "w": "versículo",
+     "ini": 71.28,
+     "fim": 71.74
+    },
+    {
+     "w": "treze.",
+     "ini": 71.74,
+     "fim": 73.66
+    }
+   ]
+  },
+  {
+   "bloco": "palavra",
+   "titulo_bloco": "Ensinados pelo Senhor",
+   "frase": "Todos os seus filhos serão ensinados pelo Senhor, e a paz deles será grande.",
+   "tag_visual": "rio",
+   "mostrar_texto": true,
+   "referencia": "Isaías 54:13",
+   "destaque": "Ensinados pelo *Senhor*.",
+   "rodape": "A PAZ DELES SERÁ GRANDE",
+   "idx": 6,
+   "wav": "work/r14/x.wav",
+   "inicio": 73.66,
+   "fim": 79.28,
+   "duracao": 5.62,
+   "palavras": [
+    {
+     "w": "Todos",
+     "ini": 73.66,
+     "fim": 74.06
+    },
+    {
+     "w": "os",
+     "ini": 74.06,
+     "fim": 74.28
+    },
+    {
+     "w": "seus",
+     "ini": 74.28,
+     "fim": 74.4
+    },
+    {
+     "w": "filhos",
+     "ini": 74.4,
+     "fim": 74.86
+    },
+    {
+     "w": "serão",
+     "ini": 74.86,
+     "fim": 75.24
+    },
+    {
+     "w": "ensinados",
+     "ini": 75.24,
+     "fim": 75.8
+    },
+    {
+     "w": "pelo",
+     "ini": 75.8,
+     "fim": 76.08
+    },
+    {
+     "w": "Senhor,",
+     "ini": 76.08,
+     "fim": 76.46
+    },
+    {
+     "w": "e",
+     "ini": 76.46,
+     "fim": 77.82
+    },
+    {
+     "w": "a",
+     "ini": 77.82,
+     "fim": 77.92
+    },
+    {
+     "w": "paz",
+     "ini": 77.92,
+     "fim": 78.18
+    },
+    {
+     "w": "deles",
+     "ini": 78.18,
+     "fim": 78.56
+    },
+    {
+     "w": "será",
+     "ini": 78.56,
+     "fim": 78.84
+    },
+    {
+     "w": "grande.",
+     "ini": 78.84,
+     "fim": 79.28
+    }
+   ]
+  },
+  {
+   "bloco": "palavra",
+   "titulo_bloco": "Ensinados pelo Senhor",
+   "frase": "E o salmista diz: os filhos são um presente do Senhor, uma herança que vem Dele.",
+   "tag_visual": "lago_nevoa",
+   "mostrar_texto": true,
+   "referencia": "Salmo 127:3",
+   "destaque": "Os filhos são *presente*.",
+   "rodape": "HERANÇA DO SENHOR",
+   "idx": 7,
+   "wav": "work/r14/x.wav",
+   "inicio": 80.72,
+   "fim": 86.78,
+   "duracao": 6.06,
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 80.72,
+     "fim": 80.88
+    },
+    {
+     "w": "o",
+     "ini": 80.88,
+     "fim": 80.98
+    },
+    {
+     "w": "salmista",
+     "ini": 80.98,
+     "fim": 81.44
+    },
+    {
+     "w": "diz:",
+     "ini": 81.44,
+     "fim": 81.88
+    },
+    {
+     "w": "os",
+     "ini": 82.72,
+     "fim": 82.92
+    },
+    {
+     "w": "filhos",
+     "ini": 82.92,
+     "fim": 83.28
+    },
+    {
+     "w": "são",
+     "ini": 83.28,
+     "fim": 83.54
+    },
+    {
+     "w": "um",
+     "ini": 83.54,
+     "fim": 83.59
+    },
+    {
+     "w": "presente",
+     "ini": 83.54,
+     "fim": 83.98
+    },
+    {
+     "w": "do",
+     "ini": 83.98,
+     "fim": 84.3
+    },
+    {
+     "w": "Senhor,",
+     "ini": 84.3,
+     "fim": 84.6
+    },
+    {
+     "w": "uma",
+     "ini": 85.38,
+     "fim": 85.6
+    },
+    {
+     "w": "herança",
+     "ini": 85.6,
+     "fim": 85.96
+    },
+    {
+     "w": "que",
+     "ini": 85.96,
+     "fim": 86.16
+    },
+    {
+     "w": "vem",
+     "ini": 86.16,
+     "fim": 86.34
+    },
+    {
+     "w": "Dele.",
+     "ini": 86.34,
+     "fim": 86.78
+    }
+   ]
+  },
+  {
+   "bloco": "palavra",
+   "titulo_bloco": "Ensinados pelo Senhor",
+   "frase": "E o sábio aconselha: ensine a criança no caminho em que ela deve andar, e mesmo quando for mais velha, ela não vai se desviar dele.",
+   "tag_visual": "picos_neve",
+   "mostrar_texto": true,
+   "referencia": "Provérbios 22:6",
+   "idx": 8,
+   "wav": "work/r14/x.wav",
+   "inicio": 88.32,
+   "fim": 99.34,
+   "duracao": 11.02,
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 88.32,
+     "fim": 88.92
+    },
+    {
+     "w": "o",
+     "ini": 88.92,
+     "fim": 89.04
+    },
+    {
+     "w": "sábio",
+     "ini": 89.04,
+     "fim": 89.38
+    },
+    {
+     "w": "aconselha:",
+     "ini": 89.38,
+     "fim": 90.06
+    },
+    {
+     "w": "ensine",
+     "ini": 90.06,
+     "fim": 91.38
+    },
+    {
+     "w": "a",
+     "ini": 91.38,
+     "fim": 91.48
+    },
+    {
+     "w": "criança",
+     "ini": 91.48,
+     "fim": 91.86
+    },
+    {
+     "w": "no",
+     "ini": 91.86,
+     "fim": 92.14
+    },
+    {
+     "w": "caminho",
+     "ini": 92.14,
+     "fim": 92.4
+    },
+    {
+     "w": "em",
+     "ini": 92.4,
+     "fim": 92.7
+    },
+    {
+     "w": "que",
+     "ini": 92.7,
+     "fim": 92.8
+    },
+    {
+     "w": "ela",
+     "ini": 92.8,
+     "fim": 92.96
+    },
+    {
+     "w": "deve",
+     "ini": 92.96,
+     "fim": 93.2
+    },
+    {
+     "w": "andar,",
+     "ini": 93.2,
+     "fim": 93.52
+    },
+    {
+     "w": "e",
+     "ini": 95.08,
+     "fim": 95.26
+    },
+    {
+     "w": "mesmo",
+     "ini": 95.26,
+     "fim": 95.54
+    },
+    {
+     "w": "quando",
+     "ini": 95.54,
+     "fim": 95.84
+    },
+    {
+     "w": "for",
+     "ini": 95.84,
+     "fim": 96.14
+    },
+    {
+     "w": "mais",
+     "ini": 96.14,
+     "fim": 96.4
+    },
+    {
+     "w": "velha,",
+     "ini": 96.4,
+     "fim": 96.84
+    },
+    {
+     "w": "ela",
+     "ini": 97.6,
+     "fim": 97.9
+    },
+    {
+     "w": "não",
+     "ini": 97.9,
+     "fim": 98.08
+    },
+    {
+     "w": "vai",
+     "ini": 98.08,
+     "fim": 98.34
+    },
+    {
+     "w": "se",
+     "ini": 98.34,
+     "fim": 98.54
+    },
+    {
+     "w": "desviar",
+     "ini": 98.54,
+     "fim": 99.0
+    },
+    {
+     "w": "dele.",
+     "ini": 99.0,
+     "fim": 99.34
+    }
+   ]
+  },
+  {
+   "bloco": "ensinados",
+   "titulo_bloco": "Deus ensina onde você não alcança",
+   "frase": "Repara na promessa: não diz que os filhos vão ser ensinados só pelos pais; diz que vão ser ensinados pelo Senhor.",
+   "tag_visual": "floresta",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 9,
+   "wav": "work/r14/x.wav",
+   "inicio": 101.54,
+   "fim": 110.08,
+   "duracao": 8.54,
+   "palavras": [
+    {
+     "w": "Repara",
+     "ini": 101.54,
+     "fim": 102.14
+    },
+    {
+     "w": "na",
+     "ini": 102.14,
+     "fim": 102.3
+    },
+    {
+     "w": "promessa:",
+     "ini": 102.3,
+     "fim": 102.84
+    },
+    {
+     "w": "não",
+     "ini": 103.86,
+     "fim": 104.02
+    },
+    {
+     "w": "diz",
+     "ini": 104.02,
+     "fim": 104.28
+    },
+    {
+     "w": "que",
+     "ini": 104.28,
+     "fim": 104.44
+    },
+    {
+     "w": "os",
+     "ini": 104.44,
+     "fim": 104.6
+    },
+    {
+     "w": "filhos",
+     "ini": 104.6,
+     "fim": 104.92
+    },
+    {
+     "w": "vão",
+     "ini": 104.92,
+     "fim": 105.08
+    },
+    {
+     "w": "ser",
+     "ini": 105.08,
+     "fim": 105.3
+    },
+    {
+     "w": "ensinados",
+     "ini": 105.3,
+     "fim": 105.9
+    },
+    {
+     "w": "só",
+     "ini": 105.9,
+     "fim": 106.22
+    },
+    {
+     "w": "pelos",
+     "ini": 106.22,
+     "fim": 106.46
+    },
+    {
+     "w": "pais;",
+     "ini": 106.46,
+     "fim": 106.82
+    },
+    {
+     "w": "diz",
+     "ini": 107.72,
+     "fim": 108.3
+    },
+    {
+     "w": "que",
+     "ini": 108.3,
+     "fim": 108.46
+    },
+    {
+     "w": "vão",
+     "ini": 108.46,
+     "fim": 108.64
+    },
+    {
+     "w": "ser",
+     "ini": 108.64,
+     "fim": 108.9
+    },
+    {
+     "w": "ensinados",
+     "ini": 108.9,
+     "fim": 109.48
+    },
+    {
+     "w": "pelo",
+     "ini": 109.48,
+     "fim": 109.74
+    },
+    {
+     "w": "Senhor.",
+     "ini": 109.74,
+     "fim": 110.08
+    }
+   ]
+  },
+  {
+   "bloco": "ensinados",
+   "titulo_bloco": "Deus ensina onde você não alcança",
+   "frase": "Isso quer dizer que, quando o seu conselho não chega, quando eles não querem mais te ouvir, Deus continua falando com o coração deles.",
+   "tag_visual": "cachoeira",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 10,
+   "wav": "work/r14/x.wav",
+   "inicio": 112.48,
+   "fim": 121.64,
+   "duracao": 9.16,
+   "palavras": [
+    {
+     "w": "Isso",
+     "ini": 112.48,
+     "fim": 112.92
+    },
+    {
+     "w": "quer",
+     "ini": 112.92,
+     "fim": 113.1
+    },
+    {
+     "w": "dizer",
+     "ini": 113.1,
+     "fim": 113.38
+    },
+    {
+     "w": "que,",
+     "ini": 113.38,
+     "fim": 113.64
+    },
+    {
+     "w": "quando",
+     "ini": 113.64,
+     "fim": 114.44
+    },
+    {
+     "w": "o",
+     "ini": 114.44,
+     "fim": 114.49
+    },
+    {
+     "w": "seu",
+     "ini": 114.44,
+     "fim": 114.68
+    },
+    {
+     "w": "conselho",
+     "ini": 114.68,
+     "fim": 115.18
+    },
+    {
+     "w": "não",
+     "ini": 115.18,
+     "fim": 115.32
+    },
+    {
+     "w": "chega,",
+     "ini": 115.32,
+     "fim": 115.78
+    },
+    {
+     "w": "quando",
+     "ini": 116.76,
+     "fim": 116.96
+    },
+    {
+     "w": "eles",
+     "ini": 116.96,
+     "fim": 117.14
+    },
+    {
+     "w": "não",
+     "ini": 117.14,
+     "fim": 117.3
+    },
+    {
+     "w": "querem",
+     "ini": 117.3,
+     "fim": 117.64
+    },
+    {
+     "w": "mais",
+     "ini": 117.64,
+     "fim": 117.92
+    },
+    {
+     "w": "te",
+     "ini": 117.92,
+     "fim": 118.1
+    },
+    {
+     "w": "ouvir,",
+     "ini": 118.1,
+     "fim": 118.48
+    },
+    {
+     "w": "Deus",
+     "ini": 119.32,
+     "fim": 119.52
+    },
+    {
+     "w": "continua",
+     "ini": 119.52,
+     "fim": 120.0
+    },
+    {
+     "w": "falando",
+     "ini": 120.0,
+     "fim": 120.64
+    },
+    {
+     "w": "com",
+     "ini": 120.64,
+     "fim": 120.82
+    },
+    {
+     "w": "o",
+     "ini": 120.82,
+     "fim": 120.94
+    },
+    {
+     "w": "coração",
+     "ini": 120.94,
+     "fim": 121.22
+    },
+    {
+     "w": "deles.",
+     "ini": 121.22,
+     "fim": 121.64
+    }
+   ]
+  },
+  {
+   "bloco": "ensinados",
+   "titulo_bloco": "Deus ensina onde você não alcança",
+   "frase": "Você planta, você rega, você ora; mas quem faz crescer é Deus.",
+   "tag_visual": "nascer_sol",
+   "mostrar_texto": false,
+   "referencia": null,
+   "destaque": "Quem faz crescer é *Deus*.",
+   "rodape": "VOCÊ PLANTA E REGA",
+   "idx": 11,
+   "wav": "work/r14/x.wav",
+   "inicio": 123.18,
+   "fim": 129.7,
+   "duracao": 6.52,
+   "palavras": [
+    {
+     "w": "Você",
+     "ini": 123.18,
+     "fim": 123.54
+    },
+    {
+     "w": "planta,",
+     "ini": 123.54,
+     "fim": 124.1
+    },
+    {
+     "w": "você",
+     "ini": 124.92,
+     "fim": 125.16
+    },
+    {
+     "w": "rega,",
+     "ini": 125.16,
+     "fim": 125.66
+    },
+    {
+     "w": "você",
+     "ini": 126.28,
+     "fim": 126.5
+    },
+    {
+     "w": "ora;",
+     "ini": 126.5,
+     "fim": 126.8
+    },
+    {
+     "w": "mas",
+     "ini": 128.06,
+     "fim": 128.3
+    },
+    {
+     "w": "quem",
+     "ini": 128.3,
+     "fim": 128.46
+    },
+    {
+     "w": "faz",
+     "ini": 128.46,
+     "fim": 128.72
+    },
+    {
+     "w": "crescer",
+     "ini": 128.72,
+     "fim": 129.24
+    },
+    {
+     "w": "é",
+     "ini": 129.24,
+     "fim": 129.48
+    },
+    {
+     "w": "Deus.",
+     "ini": 129.48,
+     "fim": 129.7
+    }
+   ]
+  },
+  {
+   "bloco": "ensinados",
+   "titulo_bloco": "Deus ensina onde você não alcança",
+   "frase": "E se o seu filho hoje está longe, lembre que a semente que você plantou não morreu; ela está debaixo da terra, esperando o tempo de Deus.",
+   "tag_visual": "rio",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 12,
+   "wav": "work/r14/x.wav",
+   "inicio": 131.26,
+   "fim": 142.34,
+   "duracao": 11.08,
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 131.26,
+     "fim": 131.82
+    },
+    {
+     "w": "se",
+     "ini": 131.82,
+     "fim": 131.9
+    },
+    {
+     "w": "o",
+     "ini": 131.9,
+     "fim": 132.0
+    },
+    {
+     "w": "seu",
+     "ini": 132.0,
+     "fim": 132.12
+    },
+    {
+     "w": "filho",
+     "ini": 132.12,
+     "fim": 132.48
+    },
+    {
+     "w": "hoje",
+     "ini": 132.48,
+     "fim": 132.76
+    },
+    {
+     "w": "está",
+     "ini": 132.76,
+     "fim": 133.02
+    },
+    {
+     "w": "longe,",
+     "ini": 133.02,
+     "fim": 133.42
+    },
+    {
+     "w": "lembre",
+     "ini": 134.24,
+     "fim": 134.66
+    },
+    {
+     "w": "que",
+     "ini": 134.66,
+     "fim": 134.82
+    },
+    {
+     "w": "a",
+     "ini": 134.82,
+     "fim": 134.94
+    },
+    {
+     "w": "semente",
+     "ini": 134.94,
+     "fim": 135.38
+    },
+    {
+     "w": "que",
+     "ini": 135.38,
+     "fim": 135.58
+    },
+    {
+     "w": "você",
+     "ini": 135.58,
+     "fim": 135.84
+    },
+    {
+     "w": "plantou",
+     "ini": 135.84,
+     "fim": 136.38
+    },
+    {
+     "w": "não",
+     "ini": 136.38,
+     "fim": 136.766
+    },
+    {
+     "w": "morreu;",
+     "ini": 136.766,
+     "fim": 137.46
+    },
+    {
+     "w": "ela",
+     "ini": 137.46,
+     "fim": 138.8
+    },
+    {
+     "w": "está",
+     "ini": 138.8,
+     "fim": 139.04
+    },
+    {
+     "w": "debaixo",
+     "ini": 139.04,
+     "fim": 139.48
+    },
+    {
+     "w": "da",
+     "ini": 139.48,
+     "fim": 139.64
+    },
+    {
+     "w": "terra,",
+     "ini": 139.64,
+     "fim": 139.98
+    },
+    {
+     "w": "esperando",
+     "ini": 140.5,
+     "fim": 141.44
+    },
+    {
+     "w": "o",
+     "ini": 141.44,
+     "fim": 141.62
+    },
+    {
+     "w": "tempo",
+     "ini": 141.62,
+     "fim": 141.86
+    },
+    {
+     "w": "de",
+     "ini": 141.86,
+     "fim": 142.04
+    },
+    {
+     "w": "Deus.",
+     "ini": 142.04,
+     "fim": 142.34
+    }
+   ]
+  },
+  {
+   "bloco": "heranca",
+   "titulo_bloco": "Eles são de Deus primeiro",
+   "frase": "E se os filhos são herança do Senhor, então eles pertencem a Deus antes de pertencerem a você; Ele ama os seus filhos ainda mais do que você ama.",
+   "tag_visual": "rio",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 13,
+   "wav": "work/r14/x.wav",
+   "inicio": 144.18,
+   "fim": 155.18,
+   "duracao": 11.0,
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 144.18,
+     "fim": 144.74
+    },
+    {
+     "w": "se",
+     "ini": 144.74,
+     "fim": 144.82
+    },
+    {
+     "w": "os",
+     "ini": 144.82,
+     "fim": 144.96
+    },
+    {
+     "w": "filhos",
+     "ini": 144.96,
+     "fim": 145.28
+    },
+    {
+     "w": "são",
+     "ini": 145.28,
+     "fim": 145.48
+    },
+    {
+     "w": "herança",
+     "ini": 145.48,
+     "fim": 145.84
+    },
+    {
+     "w": "do",
+     "ini": 145.84,
+     "fim": 146.04
+    },
+    {
+     "w": "Senhor,",
+     "ini": 146.04,
+     "fim": 146.34
+    },
+    {
+     "w": "então",
+     "ini": 147.5,
+     "fim": 147.76
+    },
+    {
+     "w": "eles",
+     "ini": 147.76,
+     "fim": 148.0
+    },
+    {
+     "w": "pertencem",
+     "ini": 148.0,
+     "fim": 148.76
+    },
+    {
+     "w": "a",
+     "ini": 148.76,
+     "fim": 148.86
+    },
+    {
+     "w": "Deus",
+     "ini": 148.86,
+     "fim": 149.08
+    },
+    {
+     "w": "antes",
+     "ini": 149.08,
+     "fim": 149.48
+    },
+    {
+     "w": "de",
+     "ini": 149.48,
+     "fim": 149.7
+    },
+    {
+     "w": "pertencerem",
+     "ini": 149.7,
+     "fim": 150.38
+    },
+    {
+     "w": "a",
+     "ini": 150.38,
+     "fim": 150.54
+    },
+    {
+     "w": "você;",
+     "ini": 150.54,
+     "fim": 150.8
+    },
+    {
+     "w": "Ele",
+     "ini": 152.04,
+     "fim": 152.32
+    },
+    {
+     "w": "ama",
+     "ini": 152.32,
+     "fim": 152.58
+    },
+    {
+     "w": "os",
+     "ini": 152.58,
+     "fim": 152.76
+    },
+    {
+     "w": "seus",
+     "ini": 152.76,
+     "fim": 152.84
+    },
+    {
+     "w": "filhos",
+     "ini": 152.84,
+     "fim": 153.5
+    },
+    {
+     "w": "ainda",
+     "ini": 153.5,
+     "fim": 153.8
+    },
+    {
+     "w": "mais",
+     "ini": 153.8,
+     "fim": 154.32
+    },
+    {
+     "w": "do",
+     "ini": 154.32,
+     "fim": 154.44
+    },
+    {
+     "w": "que",
+     "ini": 154.44,
+     "fim": 154.56
+    },
+    {
+     "w": "você",
+     "ini": 154.56,
+     "fim": 154.88
+    },
+    {
+     "w": "ama.",
+     "ini": 154.88,
+     "fim": 155.18
+    }
+   ]
+  },
+  {
+   "bloco": "heranca",
+   "titulo_bloco": "Eles são de Deus primeiro",
+   "frase": "Ana entendeu isso quando levou o pequeno Samuel ao templo e disse: eu pedi este menino, e o Senhor me atendeu; agora eu o entrego ao Senhor por toda a vida.",
+   "tag_visual": "lago_nevoa",
+   "mostrar_texto": true,
+   "referencia": "1 Samuel 1:27-28",
+   "idx": 14,
+   "wav": "work/r14/x.wav",
+   "inicio": 155.18,
+   "fim": 169.58,
+   "duracao": 14.4,
+   "palavras": [
+    {
+     "w": "Ana",
+     "ini": 155.18,
+     "fim": 157.24
+    },
+    {
+     "w": "entendeu",
+     "ini": 157.24,
+     "fim": 157.56
+    },
+    {
+     "w": "isso",
+     "ini": 157.56,
+     "fim": 157.98
+    },
+    {
+     "w": "quando",
+     "ini": 158.66,
+     "fim": 158.96
+    },
+    {
+     "w": "levou",
+     "ini": 158.96,
+     "fim": 159.34
+    },
+    {
+     "w": "o",
+     "ini": 159.34,
+     "fim": 159.48
+    },
+    {
+     "w": "pequeno",
+     "ini": 159.48,
+     "fim": 159.76
+    },
+    {
+     "w": "Samuel",
+     "ini": 159.76,
+     "fim": 160.22
+    },
+    {
+     "w": "ao",
+     "ini": 160.22,
+     "fim": 160.58
+    },
+    {
+     "w": "templo",
+     "ini": 160.58,
+     "fim": 160.94
+    },
+    {
+     "w": "e",
+     "ini": 160.94,
+     "fim": 161.08
+    },
+    {
+     "w": "disse:",
+     "ini": 161.08,
+     "fim": 161.32
+    },
+    {
+     "w": "eu",
+     "ini": 162.28,
+     "fim": 162.52
+    },
+    {
+     "w": "pedi",
+     "ini": 162.52,
+     "fim": 162.84
+    },
+    {
+     "w": "este",
+     "ini": 162.98,
+     "fim": 163.1
+    },
+    {
+     "w": "menino,",
+     "ini": 163.1,
+     "fim": 163.58
+    },
+    {
+     "w": "e",
+     "ini": 163.58,
+     "fim": 164.58
+    },
+    {
+     "w": "o",
+     "ini": 164.58,
+     "fim": 164.7
+    },
+    {
+     "w": "Senhor",
+     "ini": 164.7,
+     "fim": 164.86
+    },
+    {
+     "w": "me",
+     "ini": 164.86,
+     "fim": 165.1
+    },
+    {
+     "w": "atendeu;",
+     "ini": 165.1,
+     "fim": 165.46
+    },
+    {
+     "w": "agora",
+     "ini": 166.72,
+     "fim": 167.3
+    },
+    {
+     "w": "eu",
+     "ini": 167.3,
+     "fim": 167.6
+    },
+    {
+     "w": "o",
+     "ini": 167.6,
+     "fim": 167.74
+    },
+    {
+     "w": "entrego",
+     "ini": 167.74,
+     "fim": 168.16
+    },
+    {
+     "w": "ao",
+     "ini": 168.16,
+     "fim": 168.32
+    },
+    {
+     "w": "Senhor",
+     "ini": 168.32,
+     "fim": 168.54
+    },
+    {
+     "w": "por",
+     "ini": 168.54,
+     "fim": 168.92
+    },
+    {
+     "w": "toda",
+     "ini": 168.92,
+     "fim": 169.14
+    },
+    {
+     "w": "a",
+     "ini": 169.14,
+     "fim": 169.34
+    },
+    {
+     "w": "vida.",
+     "ini": 169.34,
+     "fim": 169.58
+    }
+   ]
+  },
+  {
+   "bloco": "heranca",
+   "titulo_bloco": "Eles são de Deus primeiro",
+   "frase": "E Jó levantava cedo para orar por cada um dos seus filhos, um por um, pelo nome; ele não esperava o problema aparecer para orar por eles.",
+   "tag_visual": "cachoeira",
+   "mostrar_texto": true,
+   "referencia": "Jó 1:5",
+   "idx": 15,
+   "wav": "work/r14/x.wav",
+   "inicio": 171.24,
+   "fim": 181.34,
+   "duracao": 10.1,
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 171.24,
+     "fim": 171.32
+    },
+    {
+     "w": "Jó",
+     "ini": 171.32,
+     "fim": 171.56
+    },
+    {
+     "w": "levantava",
+     "ini": 171.56,
+     "fim": 172.14
+    },
+    {
+     "w": "cedo",
+     "ini": 172.14,
+     "fim": 172.62
+    },
+    {
+     "w": "para",
+     "ini": 172.62,
+     "fim": 172.86
+    },
+    {
+     "w": "orar",
+     "ini": 172.86,
+     "fim": 173.18
+    },
+    {
+     "w": "por",
+     "ini": 173.18,
+     "fim": 173.44
+    },
+    {
+     "w": "cada",
+     "ini": 173.44,
+     "fim": 173.68
+    },
+    {
+     "w": "um",
+     "ini": 173.68,
+     "fim": 173.92
+    },
+    {
+     "w": "dos",
+     "ini": 173.92,
+     "fim": 174.04
+    },
+    {
+     "w": "seus",
+     "ini": 174.04,
+     "fim": 174.2
+    },
+    {
+     "w": "filhos,",
+     "ini": 174.2,
+     "fim": 174.8
+    },
+    {
+     "w": "um",
+     "ini": 175.72,
+     "fim": 175.9
+    },
+    {
+     "w": "por",
+     "ini": 175.9,
+     "fim": 176.12
+    },
+    {
+     "w": "um,",
+     "ini": 176.12,
+     "fim": 176.32
+    },
+    {
+     "w": "pelo",
+     "ini": 176.32,
+     "fim": 176.78
+    },
+    {
+     "w": "nome;",
+     "ini": 176.78,
+     "fim": 177.16
+    },
+    {
+     "w": "ele",
+     "ini": 178.42,
+     "fim": 178.62
+    },
+    {
+     "w": "não",
+     "ini": 178.62,
+     "fim": 178.76
+    },
+    {
+     "w": "esperava",
+     "ini": 178.76,
+     "fim": 179.3
+    },
+    {
+     "w": "o",
+     "ini": 179.3,
+     "fim": 179.44
+    },
+    {
+     "w": "problema",
+     "ini": 179.44,
+     "fim": 179.74
+    },
+    {
+     "w": "aparecer",
+     "ini": 179.74,
+     "fim": 180.3
+    },
+    {
+     "w": "para",
+     "ini": 180.3,
+     "fim": 180.6
+    },
+    {
+     "w": "orar",
+     "ini": 180.6,
+     "fim": 180.84
+    },
+    {
+     "w": "por",
+     "ini": 180.84,
+     "fim": 181.08
+    },
+    {
+     "w": "eles.",
+     "ini": 181.08,
+     "fim": 181.34
+    }
+   ]
+  },
+  {
+   "bloco": "heranca",
+   "titulo_bloco": "Eles são de Deus primeiro",
+   "frase": "Entregar não é desistir; é colocar os filhos nas mãos mais seguras que existem.",
+   "tag_visual": "picos_neve",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 16,
+   "wav": "work/r14/x.wav",
+   "inicio": 182.5,
+   "fim": 188.1,
+   "duracao": 5.6,
+   "palavras": [
+    {
+     "w": "Entregar",
+     "ini": 182.5,
+     "fim": 183.22
+    },
+    {
+     "w": "não",
+     "ini": 183.22,
+     "fim": 183.34
+    },
+    {
+     "w": "é",
+     "ini": 183.34,
+     "fim": 183.46
+    },
+    {
+     "w": "desistir;",
+     "ini": 183.46,
+     "fim": 184.06
+    },
+    {
+     "w": "é",
+     "ini": 184.48,
+     "fim": 185.26
+    },
+    {
+     "w": "colocar",
+     "ini": 185.26,
+     "fim": 185.62
+    },
+    {
+     "w": "os",
+     "ini": 185.62,
+     "fim": 185.92
+    },
+    {
+     "w": "filhos",
+     "ini": 185.92,
+     "fim": 186.24
+    },
+    {
+     "w": "nas",
+     "ini": 186.24,
+     "fim": 186.42
+    },
+    {
+     "w": "mãos",
+     "ini": 186.42,
+     "fim": 186.78
+    },
+    {
+     "w": "mais",
+     "ini": 186.78,
+     "fim": 187.0
+    },
+    {
+     "w": "seguras",
+     "ini": 187.0,
+     "fim": 187.46
+    },
+    {
+     "w": "que",
+     "ini": 187.46,
+     "fim": 187.68
+    },
+    {
+     "w": "existem.",
+     "ini": 187.68,
+     "fim": 188.1
+    }
+   ]
+  },
+  {
+   "bloco": "heranca",
+   "titulo_bloco": "Eles são de Deus primeiro",
+   "frase": "Vamos orar; e escreve nos comentários o nome dos seus filhos, que eu e milhares de pessoas vamos orar por eles também.",
+   "tag_visual": "floresta",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 17,
+   "wav": "work/r14/x.wav",
+   "inicio": 189.22,
+   "fim": 197.58,
+   "duracao": 8.36,
+   "palavras": [
+    {
+     "w": "Vamos",
+     "ini": 189.22,
+     "fim": 189.7
+    },
+    {
+     "w": "orar;",
+     "ini": 189.7,
+     "fim": 190.06
+    },
+    {
+     "w": "e",
+     "ini": 190.06,
+     "fim": 191.06
+    },
+    {
+     "w": "escreve",
+     "ini": 191.06,
+     "fim": 191.78
+    },
+    {
+     "w": "nos",
+     "ini": 191.78,
+     "fim": 191.94
+    },
+    {
+     "w": "comentários",
+     "ini": 191.94,
+     "fim": 192.54
+    },
+    {
+     "w": "o",
+     "ini": 192.54,
+     "fim": 192.84
+    },
+    {
+     "w": "nome",
+     "ini": 192.84,
+     "fim": 193.02
+    },
+    {
+     "w": "dos",
+     "ini": 193.02,
+     "fim": 193.22
+    },
+    {
+     "w": "seus",
+     "ini": 193.22,
+     "fim": 193.38
+    },
+    {
+     "w": "filhos,",
+     "ini": 193.38,
+     "fim": 193.9
+    },
+    {
+     "w": "que",
+     "ini": 194.6,
+     "fim": 194.8
+    },
+    {
+     "w": "eu",
+     "ini": 194.8,
+     "fim": 194.94
+    },
+    {
+     "w": "e",
+     "ini": 194.94,
+     "fim": 195.04
+    },
+    {
+     "w": "milhares",
+     "ini": 195.04,
+     "fim": 195.46
+    },
+    {
+     "w": "de",
+     "ini": 195.46,
+     "fim": 195.6
+    },
+    {
+     "w": "pessoas",
+     "ini": 195.6,
+     "fim": 196.02
+    },
+    {
+     "w": "vamos",
+     "ini": 196.02,
+     "fim": 196.46
+    },
+    {
+     "w": "orar",
+     "ini": 196.46,
+     "fim": 196.82
+    },
+    {
+     "w": "por",
+     "ini": 196.82,
+     "fim": 197.08
+    },
+    {
+     "w": "eles",
+     "ini": 197.08,
+     "fim": 197.28
+    },
+    {
+     "w": "também.",
+     "ini": 197.28,
+     "fim": 197.58
+    }
+   ]
+  },
+  {
+   "bloco": "oracao",
+   "titulo_bloco": "Eu entrego os meus filhos",
+   "frase": "Senhor, hoje eu entrego os meus filhos nas Tuas mãos; eu reconheço que eles são presente Teu, e que eu não consigo protegê-los de tudo.",
+   "tag_visual": "cachoeira",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 18,
+   "wav": "work/r14/x.wav",
+   "inicio": 199.86,
+   "fim": 211.4,
+   "duracao": 11.54,
+   "palavras": [
+    {
+     "w": "Senhor,",
+     "ini": 199.86,
+     "fim": 200.58
+    },
+    {
+     "w": "hoje",
+     "ini": 201.96,
+     "fim": 202.24
+    },
+    {
+     "w": "eu",
+     "ini": 202.24,
+     "fim": 202.34
+    },
+    {
+     "w": "entrego",
+     "ini": 202.34,
+     "fim": 202.76
+    },
+    {
+     "w": "os",
+     "ini": 202.76,
+     "fim": 202.88
+    },
+    {
+     "w": "meus",
+     "ini": 202.88,
+     "fim": 202.98
+    },
+    {
+     "w": "filhos",
+     "ini": 202.98,
+     "fim": 203.4
+    },
+    {
+     "w": "nas",
+     "ini": 203.4,
+     "fim": 203.58
+    },
+    {
+     "w": "Tuas",
+     "ini": 203.58,
+     "fim": 203.9
+    },
+    {
+     "w": "mãos;",
+     "ini": 203.9,
+     "fim": 204.32
+    },
+    {
+     "w": "eu",
+     "ini": 205.52,
+     "fim": 206.04
+    },
+    {
+     "w": "reconheço",
+     "ini": 206.04,
+     "fim": 206.56
+    },
+    {
+     "w": "que",
+     "ini": 206.56,
+     "fim": 206.74
+    },
+    {
+     "w": "eles",
+     "ini": 206.74,
+     "fim": 206.9
+    },
+    {
+     "w": "são",
+     "ini": 206.9,
+     "fim": 207.06
+    },
+    {
+     "w": "presente",
+     "ini": 207.06,
+     "fim": 207.56
+    },
+    {
+     "w": "Teu,",
+     "ini": 207.56,
+     "fim": 207.96
+    },
+    {
+     "w": "e",
+     "ini": 207.96,
+     "fim": 209.34
+    },
+    {
+     "w": "que",
+     "ini": 209.34,
+     "fim": 209.44
+    },
+    {
+     "w": "eu",
+     "ini": 209.44,
+     "fim": 209.56
+    },
+    {
+     "w": "não",
+     "ini": 209.56,
+     "fim": 209.66
+    },
+    {
+     "w": "consigo",
+     "ini": 209.66,
+     "fim": 210.14
+    },
+    {
+     "w": "protegê-los",
+     "ini": 210.14,
+     "fim": 210.94
+    },
+    {
+     "w": "de",
+     "ini": 210.94,
+     "fim": 211.18
+    },
+    {
+     "w": "tudo.",
+     "ini": 211.18,
+     "fim": 211.4
+    }
+   ]
+  },
+  {
+   "bloco": "oracao",
+   "titulo_bloco": "Eu entrego os meus filhos",
+   "frase": "Ensina os meus filhos, Pai, onde eu não consigo ensinar; fala com eles onde a minha voz não chega; e guarda o coração deles onde eu não posso estar.",
+   "tag_visual": "nascer_sol",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 19,
+   "wav": "work/r14/x.wav",
+   "inicio": 211.4,
+   "fim": 225.14,
+   "duracao": 13.74,
+   "palavras": [
+    {
+     "w": "Ensina",
+     "ini": 211.4,
+     "fim": 213.66
+    },
+    {
+     "w": "os",
+     "ini": 213.66,
+     "fim": 213.82
+    },
+    {
+     "w": "meus",
+     "ini": 213.82,
+     "fim": 213.9
+    },
+    {
+     "w": "filhos,",
+     "ini": 213.9,
+     "fim": 214.3
+    },
+    {
+     "w": "Pai,",
+     "ini": 214.48,
+     "fim": 214.62
+    },
+    {
+     "w": "onde",
+     "ini": 215.66,
+     "fim": 215.84
+    },
+    {
+     "w": "eu",
+     "ini": 215.84,
+     "fim": 215.96
+    },
+    {
+     "w": "não",
+     "ini": 215.96,
+     "fim": 216.06
+    },
+    {
+     "w": "consigo",
+     "ini": 216.06,
+     "fim": 216.48
+    },
+    {
+     "w": "ensinar;",
+     "ini": 216.48,
+     "fim": 216.94
+    },
+    {
+     "w": "fala",
+     "ini": 218.14,
+     "fim": 218.62
+    },
+    {
+     "w": "com",
+     "ini": 218.62,
+     "fim": 218.84
+    },
+    {
+     "w": "eles",
+     "ini": 218.84,
+     "fim": 219.1
+    },
+    {
+     "w": "onde",
+     "ini": 219.78,
+     "fim": 220.06
+    },
+    {
+     "w": "a",
+     "ini": 220.06,
+     "fim": 220.18
+    },
+    {
+     "w": "minha",
+     "ini": 220.18,
+     "fim": 220.3
+    },
+    {
+     "w": "voz",
+     "ini": 220.3,
+     "fim": 220.66
+    },
+    {
+     "w": "não",
+     "ini": 220.66,
+     "fim": 220.84
+    },
+    {
+     "w": "chega;",
+     "ini": 220.84,
+     "fim": 221.2
+    },
+    {
+     "w": "e",
+     "ini": 221.2,
+     "fim": 222.24
+    },
+    {
+     "w": "guarda",
+     "ini": 222.24,
+     "fim": 222.56
+    },
+    {
+     "w": "o",
+     "ini": 222.56,
+     "fim": 222.68
+    },
+    {
+     "w": "coração",
+     "ini": 222.68,
+     "fim": 222.92
+    },
+    {
+     "w": "deles",
+     "ini": 222.92,
+     "fim": 223.36
+    },
+    {
+     "w": "onde",
+     "ini": 224.1,
+     "fim": 224.36
+    },
+    {
+     "w": "eu",
+     "ini": 224.36,
+     "fim": 224.46
+    },
+    {
+     "w": "não",
+     "ini": 224.46,
+     "fim": 224.54
+    },
+    {
+     "w": "posso",
+     "ini": 224.54,
+     "fim": 224.78
+    },
+    {
+     "w": "estar.",
+     "ini": 224.78,
+     "fim": 225.14
+    }
+   ]
+  },
+  {
+   "bloco": "oracao",
+   "titulo_bloco": "Eu entrego os meus filhos",
+   "frase": "Protege os meus filhos na escola, no trabalho, na rua, nas amizades e nas telas; livra eles de todo mal, de todo vício e de toda má companhia.",
+   "tag_visual": "rio",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 20,
+   "wav": "work/r14/x.wav",
+   "inicio": 227.5,
+   "fim": 240.28,
+   "duracao": 12.78,
+   "palavras": [
+    {
+     "w": "Protege",
+     "ini": 227.5,
+     "fim": 228.14
+    },
+    {
+     "w": "os",
+     "ini": 228.14,
+     "fim": 228.26
+    },
+    {
+     "w": "meus",
+     "ini": 228.26,
+     "fim": 228.36
+    },
+    {
+     "w": "filhos",
+     "ini": 228.36,
+     "fim": 228.76
+    },
+    {
+     "w": "na",
+     "ini": 228.76,
+     "fim": 228.9
+    },
+    {
+     "w": "escola,",
+     "ini": 228.9,
+     "fim": 229.34
+    },
+    {
+     "w": "no",
+     "ini": 229.84,
+     "fim": 230.2
+    },
+    {
+     "w": "trabalho,",
+     "ini": 230.2,
+     "fim": 230.56
+    },
+    {
+     "w": "na",
+     "ini": 231.16,
+     "fim": 231.34
+    },
+    {
+     "w": "rua,",
+     "ini": 231.34,
+     "fim": 231.66
+    },
+    {
+     "w": "nas",
+     "ini": 232.16,
+     "fim": 232.28
+    },
+    {
+     "w": "amizades",
+     "ini": 232.28,
+     "fim": 232.86
+    },
+    {
+     "w": "e",
+     "ini": 232.86,
+     "fim": 233.06
+    },
+    {
+     "w": "nas",
+     "ini": 233.06,
+     "fim": 233.18
+    },
+    {
+     "w": "telas;",
+     "ini": 233.18,
+     "fim": 234.78
+    },
+    {
+     "w": "livra",
+     "ini": 234.78,
+     "fim": 235.14
+    },
+    {
+     "w": "eles",
+     "ini": 235.14,
+     "fim": 235.36
+    },
+    {
+     "w": "de",
+     "ini": 235.36,
+     "fim": 235.56
+    },
+    {
+     "w": "todo",
+     "ini": 235.56,
+     "fim": 235.72
+    },
+    {
+     "w": "mal,",
+     "ini": 235.86,
+     "fim": 236.06
+    },
+    {
+     "w": "de",
+     "ini": 237.12,
+     "fim": 237.44
+    },
+    {
+     "w": "todo",
+     "ini": 237.44,
+     "fim": 237.66
+    },
+    {
+     "w": "vício",
+     "ini": 237.82,
+     "fim": 238.26
+    },
+    {
+     "w": "e",
+     "ini": 238.26,
+     "fim": 238.96
+    },
+    {
+     "w": "de",
+     "ini": 238.96,
+     "fim": 239.06
+    },
+    {
+     "w": "toda",
+     "ini": 239.06,
+     "fim": 239.28
+    },
+    {
+     "w": "má",
+     "ini": 239.52,
+     "fim": 239.58
+    },
+    {
+     "w": "companhia.",
+     "ini": 239.58,
+     "fim": 240.28
+    }
+   ]
+  },
+  {
+   "bloco": "oracao",
+   "titulo_bloco": "Eu entrego os meus filhos",
+   "frase": "Dá a eles sabedoria para escolher o caminho certo, coragem para dizer não ao que destrói, e um coração sensível à Tua voz.",
+   "tag_visual": "lago_nevoa",
+   "mostrar_texto": false,
+   "referencia": null,
+   "destaque": "*Guarda* os meus filhos.",
+   "rodape": "ONDE EU NÃO ALCANÇO",
+   "idx": 21,
+   "wav": "work/r14/x.wav",
+   "inicio": 241.92,
+   "fim": 251.52,
+   "duracao": 9.6,
+   "palavras": [
+    {
+     "w": "Dá",
+     "ini": 241.92,
+     "fim": 242.04
+    },
+    {
+     "w": "a",
+     "ini": 242.04,
+     "fim": 242.09
+    },
+    {
+     "w": "eles",
+     "ini": 242.04,
+     "fim": 242.4
+    },
+    {
+     "w": "sabedoria",
+     "ini": 242.4,
+     "fim": 243.04
+    },
+    {
+     "w": "para",
+     "ini": 243.04,
+     "fim": 243.32
+    },
+    {
+     "w": "escolher",
+     "ini": 243.32,
+     "fim": 243.72
+    },
+    {
+     "w": "o",
+     "ini": 243.72,
+     "fim": 243.86
+    },
+    {
+     "w": "caminho",
+     "ini": 243.86,
+     "fim": 244.08
+    },
+    {
+     "w": "certo,",
+     "ini": 244.08,
+     "fim": 244.6
+    },
+    {
+     "w": "coragem",
+     "ini": 245.62,
+     "fim": 246.36
+    },
+    {
+     "w": "para",
+     "ini": 246.36,
+     "fim": 246.58
+    },
+    {
+     "w": "dizer",
+     "ini": 246.58,
+     "fim": 246.82
+    },
+    {
+     "w": "não",
+     "ini": 246.82,
+     "fim": 247.16
+    },
+    {
+     "w": "ao",
+     "ini": 247.16,
+     "fim": 247.38
+    },
+    {
+     "w": "que",
+     "ini": 247.38,
+     "fim": 247.44
+    },
+    {
+     "w": "destrói,",
+     "ini": 247.44,
+     "fim": 248.04
+    },
+    {
+     "w": "e",
+     "ini": 248.98,
+     "fim": 249.74
+    },
+    {
+     "w": "um",
+     "ini": 249.74,
+     "fim": 249.82
+    },
+    {
+     "w": "coração",
+     "ini": 249.82,
+     "fim": 250.14
+    },
+    {
+     "w": "sensível",
+     "ini": 250.14,
+     "fim": 250.9
+    },
+    {
+     "w": "à",
+     "ini": 250.9,
+     "fim": 251.12
+    },
+    {
+     "w": "Tua",
+     "ini": 251.12,
+     "fim": 251.3
+    },
+    {
+     "w": "voz.",
+     "ini": 251.3,
+     "fim": 251.52
+    }
+   ]
+  },
+  {
+   "bloco": "oracao",
+   "titulo_bloco": "Eu entrego os meus filhos",
+   "frase": "Coloca pessoas boas no caminho dos meus filhos: bons amigos, bons professores, bons chefes e, no tempo certo, um bom casamento.",
+   "tag_visual": "floresta",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 22,
+   "wav": "work/r14/x.wav",
+   "inicio": 252.92,
+   "fim": 265.46,
+   "duracao": 12.54,
+   "palavras": [
+    {
+     "w": "Coloca",
+     "ini": 252.92,
+     "fim": 253.56
+    },
+    {
+     "w": "pessoas",
+     "ini": 253.56,
+     "fim": 253.92
+    },
+    {
+     "w": "boas",
+     "ini": 253.92,
+     "fim": 254.44
+    },
+    {
+     "w": "no",
+     "ini": 254.44,
+     "fim": 254.58
+    },
+    {
+     "w": "caminho",
+     "ini": 254.58,
+     "fim": 254.78
+    },
+    {
+     "w": "dos",
+     "ini": 254.78,
+     "fim": 255.1
+    },
+    {
+     "w": "meus",
+     "ini": 255.1,
+     "fim": 255.22
+    },
+    {
+     "w": "filhos:",
+     "ini": 255.22,
+     "fim": 255.76
+    },
+    {
+     "w": "bons",
+     "ini": 256.54,
+     "fim": 257.16
+    },
+    {
+     "w": "amigos,",
+     "ini": 257.16,
+     "fim": 257.54
+    },
+    {
+     "w": "bons",
+     "ini": 258.76,
+     "fim": 258.96
+    },
+    {
+     "w": "professores,",
+     "ini": 258.96,
+     "fim": 259.64
+    },
+    {
+     "w": "bons",
+     "ini": 260.48,
+     "fim": 260.62
+    },
+    {
+     "w": "chefes",
+     "ini": 260.62,
+     "fim": 261.36
+    },
+    {
+     "w": "e,",
+     "ini": 261.36,
+     "fim": 262.18
+    },
+    {
+     "w": "no",
+     "ini": 262.18,
+     "fim": 262.3
+    },
+    {
+     "w": "tempo",
+     "ini": 262.3,
+     "fim": 262.6
+    },
+    {
+     "w": "certo,",
+     "ini": 262.6,
+     "fim": 263.04
+    },
+    {
+     "w": "um",
+     "ini": 263.04,
+     "fim": 264.7
+    },
+    {
+     "w": "bom",
+     "ini": 264.7,
+     "fim": 264.84
+    },
+    {
+     "w": "casamento.",
+     "ini": 264.84,
+     "fim": 265.46
+    }
+   ]
+  },
+  {
+   "bloco": "oracao",
+   "titulo_bloco": "Eu entrego os meus filhos",
+   "frase": "E que os meus filhos conheçam a Ti não só pela minha boca, mas pela experiência deles contigo.",
+   "tag_visual": "rio",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 23,
+   "wav": "work/r14/x.wav",
+   "inicio": 266.58,
+   "fim": 276.98,
+   "duracao": 10.4,
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 266.58,
+     "fim": 267.34
+    },
+    {
+     "w": "que",
+     "ini": 267.34,
+     "fim": 267.46
+    },
+    {
+     "w": "os",
+     "ini": 267.46,
+     "fim": 267.56
+    },
+    {
+     "w": "meus",
+     "ini": 267.56,
+     "fim": 267.7
+    },
+    {
+     "w": "filhos",
+     "ini": 267.7,
+     "fim": 268.12
+    },
+    {
+     "w": "conheçam",
+     "ini": 268.12,
+     "fim": 268.66
+    },
+    {
+     "w": "a",
+     "ini": 268.66,
+     "fim": 268.92
+    },
+    {
+     "w": "Ti",
+     "ini": 268.92,
+     "fim": 269.04
+    },
+    {
+     "w": "não",
+     "ini": 269.74,
+     "fim": 270.14
+    },
+    {
+     "w": "só",
+     "ini": 270.14,
+     "fim": 270.48
+    },
+    {
+     "w": "pela",
+     "ini": 270.48,
+     "fim": 270.7
+    },
+    {
+     "w": "minha",
+     "ini": 270.7,
+     "fim": 270.9
+    },
+    {
+     "w": "boca,",
+     "ini": 270.9,
+     "fim": 271.26
+    },
+    {
+     "w": "mas",
+     "ini": 272.3,
+     "fim": 273.42
+    },
+    {
+     "w": "pela",
+     "ini": 273.42,
+     "fim": 273.64
+    },
+    {
+     "w": "experiência",
+     "ini": 273.64,
+     "fim": 274.18
+    },
+    {
+     "w": "deles",
+     "ini": 274.18,
+     "fim": 274.72
+    },
+    {
+     "w": "contigo.",
+     "ini": 274.72,
+     "fim": 276.98
+    }
+   ]
+  },
+  {
+   "bloco": "volta",
+   "titulo_bloco": "Traz de volta",
+   "frase": "E se algum dos meus filhos se afastou de Ti, Senhor, vai atrás dele como o pastor vai atrás da ovelha perdida, e traz de volta para casa.",
+   "tag_visual": "floresta",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 24,
+   "wav": "work/r14/x.wav",
+   "inicio": 276.98,
+   "fim": 287.1,
+   "duracao": 10.12,
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 276.98,
+     "fim": 277.5
+    },
+    {
+     "w": "se",
+     "ini": 277.5,
+     "fim": 277.6
+    },
+    {
+     "w": "algum",
+     "ini": 277.6,
+     "fim": 277.86
+    },
+    {
+     "w": "dos",
+     "ini": 277.86,
+     "fim": 278.0
+    },
+    {
+     "w": "meus",
+     "ini": 278.0,
+     "fim": 278.12
+    },
+    {
+     "w": "filhos",
+     "ini": 278.12,
+     "fim": 278.54
+    },
+    {
+     "w": "se",
+     "ini": 278.54,
+     "fim": 278.7
+    },
+    {
+     "w": "afastou",
+     "ini": 278.7,
+     "fim": 279.14
+    },
+    {
+     "w": "de",
+     "ini": 279.14,
+     "fim": 279.28
+    },
+    {
+     "w": "Ti,",
+     "ini": 279.28,
+     "fim": 279.44
+    },
+    {
+     "w": "Senhor,",
+     "ini": 279.44,
+     "fim": 281.08
+    },
+    {
+     "w": "vai",
+     "ini": 281.08,
+     "fim": 281.36
+    },
+    {
+     "w": "atrás",
+     "ini": 281.36,
+     "fim": 281.6
+    },
+    {
+     "w": "dele",
+     "ini": 281.6,
+     "fim": 281.94
+    },
+    {
+     "w": "como",
+     "ini": 281.94,
+     "fim": 282.16
+    },
+    {
+     "w": "o",
+     "ini": 282.16,
+     "fim": 282.21
+    },
+    {
+     "w": "pastor",
+     "ini": 282.16,
+     "fim": 282.6
+    },
+    {
+     "w": "vai",
+     "ini": 282.88,
+     "fim": 282.93
+    },
+    {
+     "w": "atrás",
+     "ini": 282.9,
+     "fim": 283.24
+    },
+    {
+     "w": "da",
+     "ini": 283.24,
+     "fim": 283.4
+    },
+    {
+     "w": "ovelha",
+     "ini": 283.4,
+     "fim": 283.78
+    },
+    {
+     "w": "perdida,",
+     "ini": 283.78,
+     "fim": 284.28
+    },
+    {
+     "w": "e",
+     "ini": 285.22,
+     "fim": 285.74
+    },
+    {
+     "w": "traz",
+     "ini": 285.74,
+     "fim": 285.94
+    },
+    {
+     "w": "de",
+     "ini": 285.94,
+     "fim": 286.14
+    },
+    {
+     "w": "volta",
+     "ini": 286.14,
+     "fim": 286.36
+    },
+    {
+     "w": "para",
+     "ini": 286.36,
+     "fim": 286.68
+    },
+    {
+     "w": "casa.",
+     "ini": 286.68,
+     "fim": 287.1
+    }
+   ]
+  },
+  {
+   "bloco": "volta",
+   "titulo_bloco": "Traz de volta",
+   "frase": "Cura as feridas que eu causei sem querer, as palavras duras, as ausências e os erros; e me dá a chance de recomeçar com eles.",
+   "tag_visual": "picos_neve",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 25,
+   "wav": "work/r14/x.wav",
+   "inicio": 287.1,
+   "fim": 297.42,
+   "duracao": 10.32,
+   "palavras": [
+    {
+     "w": "Cura",
+     "ini": 287.1,
+     "fim": 288.216
+    },
+    {
+     "w": "as",
+     "ini": 288.216,
+     "fim": 288.96
+    },
+    {
+     "w": "feridas",
+     "ini": 288.96,
+     "fim": 289.42
+    },
+    {
+     "w": "que",
+     "ini": 289.42,
+     "fim": 289.64
+    },
+    {
+     "w": "eu",
+     "ini": 289.64,
+     "fim": 289.76
+    },
+    {
+     "w": "causei",
+     "ini": 289.76,
+     "fim": 290.2
+    },
+    {
+     "w": "sem",
+     "ini": 290.2,
+     "fim": 290.3
+    },
+    {
+     "w": "querer,",
+     "ini": 290.3,
+     "fim": 290.6
+    },
+    {
+     "w": "as",
+     "ini": 291.48,
+     "fim": 291.7
+    },
+    {
+     "w": "palavras",
+     "ini": 291.7,
+     "fim": 292.0
+    },
+    {
+     "w": "duras,",
+     "ini": 292.0,
+     "fim": 292.66
+    },
+    {
+     "w": "as",
+     "ini": 293.08,
+     "fim": 293.16
+    },
+    {
+     "w": "ausências",
+     "ini": 293.16,
+     "fim": 293.68
+    },
+    {
+     "w": "e",
+     "ini": 293.68,
+     "fim": 293.92
+    },
+    {
+     "w": "os",
+     "ini": 293.92,
+     "fim": 294.08
+    },
+    {
+     "w": "erros;",
+     "ini": 294.08,
+     "fim": 294.42
+    },
+    {
+     "w": "e",
+     "ini": 295.28,
+     "fim": 295.62
+    },
+    {
+     "w": "me",
+     "ini": 295.62,
+     "fim": 295.74
+    },
+    {
+     "w": "dá",
+     "ini": 295.74,
+     "fim": 295.86
+    },
+    {
+     "w": "a",
+     "ini": 295.86,
+     "fim": 295.94
+    },
+    {
+     "w": "chance",
+     "ini": 295.94,
+     "fim": 296.26
+    },
+    {
+     "w": "de",
+     "ini": 296.26,
+     "fim": 296.52
+    },
+    {
+     "w": "recomeçar",
+     "ini": 296.52,
+     "fim": 296.98
+    },
+    {
+     "w": "com",
+     "ini": 296.98,
+     "fim": 297.24
+    },
+    {
+     "w": "eles.",
+     "ini": 297.24,
+     "fim": 297.42
+    }
+   ]
+  },
+  {
+   "bloco": "volta",
+   "titulo_bloco": "Traz de volta",
+   "frase": "Me ensina a ser um pai, uma mãe, um avô e uma avó que ensina com o exemplo, e que ora mais do que reclama.",
+   "tag_visual": "cachoeira",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 26,
+   "wav": "work/r14/x.wav",
+   "inicio": 298.88,
+   "fim": 306.68,
+   "duracao": 7.8,
+   "palavras": [
+    {
+     "w": "Me",
+     "ini": 298.88,
+     "fim": 299.3
+    },
+    {
+     "w": "ensina",
+     "ini": 299.3,
+     "fim": 299.64
+    },
+    {
+     "w": "a",
+     "ini": 299.64,
+     "fim": 299.84
+    },
+    {
+     "w": "ser",
+     "ini": 299.84,
+     "fim": 299.89
+    },
+    {
+     "w": "um",
+     "ini": 299.86,
+     "fim": 300.04
+    },
+    {
+     "w": "pai,",
+     "ini": 300.04,
+     "fim": 300.28
+    },
+    {
+     "w": "uma",
+     "ini": 300.68,
+     "fim": 300.88
+    },
+    {
+     "w": "mãe,",
+     "ini": 300.88,
+     "fim": 301.26
+    },
+    {
+     "w": "um",
+     "ini": 301.26,
+     "fim": 302.0
+    },
+    {
+     "w": "avô",
+     "ini": 302.0,
+     "fim": 302.34
+    },
+    {
+     "w": "e",
+     "ini": 302.34,
+     "fim": 302.52
+    },
+    {
+     "w": "uma",
+     "ini": 302.52,
+     "fim": 302.68
+    },
+    {
+     "w": "avó",
+     "ini": 302.68,
+     "fim": 302.96
+    },
+    {
+     "w": "que",
+     "ini": 302.96,
+     "fim": 303.14
+    },
+    {
+     "w": "ensina",
+     "ini": 303.14,
+     "fim": 303.54
+    },
+    {
+     "w": "com",
+     "ini": 303.54,
+     "fim": 303.7
+    },
+    {
+     "w": "o",
+     "ini": 303.7,
+     "fim": 303.82
+    },
+    {
+     "w": "exemplo,",
+     "ini": 303.82,
+     "fim": 304.06
+    },
+    {
+     "w": "e",
+     "ini": 305.12,
+     "fim": 305.38
+    },
+    {
+     "w": "que",
+     "ini": 305.38,
+     "fim": 305.48
+    },
+    {
+     "w": "ora",
+     "ini": 305.48,
+     "fim": 305.64
+    },
+    {
+     "w": "mais",
+     "ini": 305.64,
+     "fim": 306.0
+    },
+    {
+     "w": "do",
+     "ini": 306.0,
+     "fim": 306.05
+    },
+    {
+     "w": "que",
+     "ini": 306.0,
+     "fim": 306.2
+    },
+    {
+     "w": "reclama.",
+     "ini": 306.2,
+     "fim": 306.68
+    }
+   ]
+  },
+  {
+   "bloco": "volta",
+   "titulo_bloco": "Traz de volta",
+   "frase": "E me dá paciência, Senhor, para esperar o tempo de cada um, sem desistir e sem desesperar.",
+   "tag_visual": "lago_nevoa",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 27,
+   "wav": "work/r14/x.wav",
+   "inicio": 307.9,
+   "fim": 315.82,
+   "duracao": 7.92,
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 307.9,
+     "fim": 308.26
+    },
+    {
+     "w": "me",
+     "ini": 308.26,
+     "fim": 308.34
+    },
+    {
+     "w": "dá",
+     "ini": 308.34,
+     "fim": 308.46
+    },
+    {
+     "w": "paciência,",
+     "ini": 308.46,
+     "fim": 309.14
+    },
+    {
+     "w": "Senhor,",
+     "ini": 309.14,
+     "fim": 310.36
+    },
+    {
+     "w": "para",
+     "ini": 310.36,
+     "fim": 310.64
+    },
+    {
+     "w": "esperar",
+     "ini": 310.64,
+     "fim": 310.98
+    },
+    {
+     "w": "o",
+     "ini": 310.98,
+     "fim": 311.26
+    },
+    {
+     "w": "tempo",
+     "ini": 311.26,
+     "fim": 311.48
+    },
+    {
+     "w": "de",
+     "ini": 311.48,
+     "fim": 311.62
+    },
+    {
+     "w": "cada",
+     "ini": 311.62,
+     "fim": 311.82
+    },
+    {
+     "w": "um,",
+     "ini": 311.82,
+     "fim": 312.4
+    },
+    {
+     "w": "sem",
+     "ini": 312.7,
+     "fim": 312.96
+    },
+    {
+     "w": "desistir",
+     "ini": 312.96,
+     "fim": 313.48
+    },
+    {
+     "w": "e",
+     "ini": 313.48,
+     "fim": 313.74
+    },
+    {
+     "w": "sem",
+     "ini": 313.74,
+     "fim": 314.318
+    },
+    {
+     "w": "desesperar.",
+     "ini": 314.318,
+     "fim": 315.82
+    }
+   ]
+  },
+  {
+   "bloco": "volta",
+   "titulo_bloco": "Traz de volta",
+   "frase": "E que a paz dos meus filhos seja grande, como diz a Tua Palavra.",
+   "tag_visual": "nascer_sol",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 28,
+   "wav": "work/r14/x.wav",
+   "inicio": 315.82,
+   "fim": 320.26,
+   "duracao": 4.44,
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 315.82,
+     "fim": 316.2
+    },
+    {
+     "w": "que",
+     "ini": 316.2,
+     "fim": 316.28
+    },
+    {
+     "w": "a",
+     "ini": 316.28,
+     "fim": 316.34
+    },
+    {
+     "w": "paz",
+     "ini": 316.34,
+     "fim": 316.6
+    },
+    {
+     "w": "dos",
+     "ini": 316.6,
+     "fim": 316.76
+    },
+    {
+     "w": "meus",
+     "ini": 316.76,
+     "fim": 316.94
+    },
+    {
+     "w": "filhos",
+     "ini": 316.94,
+     "fim": 317.3
+    },
+    {
+     "w": "seja",
+     "ini": 317.3,
+     "fim": 317.48
+    },
+    {
+     "w": "grande,",
+     "ini": 317.48,
+     "fim": 317.98
+    },
+    {
+     "w": "como",
+     "ini": 318.96,
+     "fim": 319.24
+    },
+    {
+     "w": "diz",
+     "ini": 319.24,
+     "fim": 319.56
+    },
+    {
+     "w": "a",
+     "ini": 319.56,
+     "fim": 319.76
+    },
+    {
+     "w": "Tua",
+     "ini": 319.76,
+     "fim": 320.02
+    },
+    {
+     "w": "Palavra.",
+     "ini": 320.02,
+     "fim": 320.26
+    }
+   ]
+  },
+  {
+   "bloco": "porvoce",
+   "titulo_bloco": "Pelos filhos de cada um",
+   "frase": "Agora, Senhor, eu levanto em oração os filhos de cada pessoa que está ouvindo.",
+   "tag_visual": "rio",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 29,
+   "wav": "work/r14/x.wav",
+   "inicio": 322.8,
+   "fim": 327.72,
+   "duracao": 4.92,
+   "palavras": [
+    {
+     "w": "Agora,",
+     "ini": 322.8,
+     "fim": 323.32
+    },
+    {
+     "w": "Senhor,",
+     "ini": 323.32,
+     "fim": 324.62
+    },
+    {
+     "w": "eu",
+     "ini": 324.62,
+     "fim": 324.86
+    },
+    {
+     "w": "levanto",
+     "ini": 324.86,
+     "fim": 325.26
+    },
+    {
+     "w": "em",
+     "ini": 325.26,
+     "fim": 325.36
+    },
+    {
+     "w": "oração",
+     "ini": 325.36,
+     "fim": 325.7
+    },
+    {
+     "w": "os",
+     "ini": 325.7,
+     "fim": 326.04
+    },
+    {
+     "w": "filhos",
+     "ini": 326.04,
+     "fim": 326.26
+    },
+    {
+     "w": "de",
+     "ini": 326.26,
+     "fim": 326.42
+    },
+    {
+     "w": "cada",
+     "ini": 326.42,
+     "fim": 326.6
+    },
+    {
+     "w": "pessoa",
+     "ini": 326.6,
+     "fim": 327.02
+    },
+    {
+     "w": "que",
+     "ini": 327.02,
+     "fim": 327.18
+    },
+    {
+     "w": "está",
+     "ini": 327.18,
+     "fim": 327.34
+    },
+    {
+     "w": "ouvindo.",
+     "ini": 327.34,
+     "fim": 327.72
+    }
+   ]
+  },
+  {
+   "bloco": "porvoce",
+   "titulo_bloco": "Pelos filhos de cada um",
+   "frase": "Tu conheces o filho que está no hospital, o filho que está preso, o filho que está desempregado, o filho que está com depressão e o filho que se afastou da família.",
+   "tag_visual": "lago_nevoa",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 30,
+   "wav": "work/r14/x.wav",
+   "inicio": 329.0,
+   "fim": 341.32,
+   "duracao": 12.32,
+   "palavras": [
+    {
+     "w": "Tu",
+     "ini": 329.0,
+     "fim": 329.18
+    },
+    {
+     "w": "conheces",
+     "ini": 329.18,
+     "fim": 329.63
+    },
+    {
+     "w": "o",
+     "ini": 329.63,
+     "fim": 329.765
+    },
+    {
+     "w": "filho",
+     "ini": 329.765,
+     "fim": 330.08
+    },
+    {
+     "w": "que",
+     "ini": 330.08,
+     "fim": 330.32
+    },
+    {
+     "w": "está",
+     "ini": 330.32,
+     "fim": 330.37
+    },
+    {
+     "w": "no",
+     "ini": 330.36,
+     "fim": 330.52
+    },
+    {
+     "w": "hospital,",
+     "ini": 330.52,
+     "fim": 330.82
+    },
+    {
+     "w": "o",
+     "ini": 331.78,
+     "fim": 332.06
+    },
+    {
+     "w": "filho",
+     "ini": 332.06,
+     "fim": 332.32
+    },
+    {
+     "w": "que",
+     "ini": 332.32,
+     "fim": 332.48
+    },
+    {
+     "w": "está",
+     "ini": 332.48,
+     "fim": 332.64
+    },
+    {
+     "w": "preso,",
+     "ini": 332.64,
+     "fim": 333.22
+    },
+    {
+     "w": "o",
+     "ini": 333.22,
+     "fim": 334.2
+    },
+    {
+     "w": "filho",
+     "ini": 334.2,
+     "fim": 334.5
+    },
+    {
+     "w": "que",
+     "ini": 334.5,
+     "fim": 334.66
+    },
+    {
+     "w": "está",
+     "ini": 334.66,
+     "fim": 334.9
+    },
+    {
+     "w": "desempregado,",
+     "ini": 334.9,
+     "fim": 335.72
+    },
+    {
+     "w": "o",
+     "ini": 336.0,
+     "fim": 336.9
+    },
+    {
+     "w": "filho",
+     "ini": 336.9,
+     "fim": 337.14
+    },
+    {
+     "w": "que",
+     "ini": 337.14,
+     "fim": 337.3
+    },
+    {
+     "w": "está",
+     "ini": 337.3,
+     "fim": 337.54
+    },
+    {
+     "w": "com",
+     "ini": 337.54,
+     "fim": 337.7
+    },
+    {
+     "w": "depressão",
+     "ini": 337.7,
+     "fim": 338.34
+    },
+    {
+     "w": "e",
+     "ini": 338.34,
+     "fim": 338.84
+    },
+    {
+     "w": "o",
+     "ini": 338.84,
+     "fim": 338.94
+    },
+    {
+     "w": "filho",
+     "ini": 338.94,
+     "fim": 339.22
+    },
+    {
+     "w": "que",
+     "ini": 339.22,
+     "fim": 339.4
+    },
+    {
+     "w": "se",
+     "ini": 339.4,
+     "fim": 339.52
+    },
+    {
+     "w": "afastou",
+     "ini": 339.52,
+     "fim": 339.96
+    },
+    {
+     "w": "da",
+     "ini": 339.96,
+     "fim": 340.349
+    },
+    {
+     "w": "família.",
+     "ini": 340.349,
+     "fim": 341.32
+    }
+   ]
+  },
+  {
+   "bloco": "porvoce",
+   "titulo_bloco": "Pelos filhos de cada um",
+   "frase": "Pai, alcança cada um deles onde eles estiverem; toca no coração, cura o corpo, liberta a mente e traz paz.",
+   "tag_visual": "floresta",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 31,
+   "wav": "work/r14/x.wav",
+   "inicio": 341.32,
+   "fim": 351.04,
+   "duracao": 9.72,
+   "palavras": [
+    {
+     "w": "Pai,",
+     "ini": 341.32,
+     "fim": 342.0
+    },
+    {
+     "w": "alcança",
+     "ini": 342.82,
+     "fim": 343.4
+    },
+    {
+     "w": "cada",
+     "ini": 343.4,
+     "fim": 343.6
+    },
+    {
+     "w": "um",
+     "ini": 343.6,
+     "fim": 343.86
+    },
+    {
+     "w": "deles",
+     "ini": 343.86,
+     "fim": 344.16
+    },
+    {
+     "w": "onde",
+     "ini": 344.16,
+     "fim": 344.44
+    },
+    {
+     "w": "eles",
+     "ini": 344.44,
+     "fim": 344.72
+    },
+    {
+     "w": "estiverem;",
+     "ini": 344.72,
+     "fim": 345.9
+    },
+    {
+     "w": "toca",
+     "ini": 345.9,
+     "fim": 346.44
+    },
+    {
+     "w": "no",
+     "ini": 346.44,
+     "fim": 346.62
+    },
+    {
+     "w": "coração,",
+     "ini": 346.62,
+     "fim": 347.0
+    },
+    {
+     "w": "cura",
+     "ini": 347.6,
+     "fim": 347.86
+    },
+    {
+     "w": "o",
+     "ini": 347.86,
+     "fim": 348.02
+    },
+    {
+     "w": "corpo,",
+     "ini": 348.02,
+     "fim": 348.24
+    },
+    {
+     "w": "liberta",
+     "ini": 348.24,
+     "fim": 349.036
+    },
+    {
+     "w": "a",
+     "ini": 349.036,
+     "fim": 349.301
+    },
+    {
+     "w": "mente",
+     "ini": 349.301,
+     "fim": 349.92
+    },
+    {
+     "w": "e",
+     "ini": 349.92,
+     "fim": 350.5
+    },
+    {
+     "w": "traz",
+     "ini": 350.5,
+     "fim": 350.64
+    },
+    {
+     "w": "paz.",
+     "ini": 350.64,
+     "fim": 351.04
+    }
+   ]
+  },
+  {
+   "bloco": "porvoce",
+   "titulo_bloco": "Pelos filhos de cada um",
+   "frase": "Eu oro também pelas mães que estão esperando um filho, pelas que perderam um filho, e pelos pais que criam os filhos sozinhos; sustenta cada um deles com o Teu amor.",
+   "tag_visual": "picos_neve",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 32,
+   "wav": "work/r14/x.wav",
+   "inicio": 351.04,
+   "fim": 369.84,
+   "duracao": 18.8,
+   "palavras": [
+    {
+     "w": "Eu",
+     "ini": 351.04,
+     "fim": 357.02
+    },
+    {
+     "w": "oro",
+     "ini": 357.02,
+     "fim": 357.16
+    },
+    {
+     "w": "também",
+     "ini": 357.16,
+     "fim": 357.5
+    },
+    {
+     "w": "pelas",
+     "ini": 357.5,
+     "fim": 357.98
+    },
+    {
+     "w": "mães",
+     "ini": 357.98,
+     "fim": 358.48
+    },
+    {
+     "w": "que",
+     "ini": 358.48,
+     "fim": 358.6
+    },
+    {
+     "w": "estão",
+     "ini": 358.6,
+     "fim": 358.84
+    },
+    {
+     "w": "esperando",
+     "ini": 358.84,
+     "fim": 359.26
+    },
+    {
+     "w": "um",
+     "ini": 359.26,
+     "fim": 359.6
+    },
+    {
+     "w": "filho,",
+     "ini": 359.6,
+     "fim": 359.94
+    },
+    {
+     "w": "pelas",
+     "ini": 360.86,
+     "fim": 361.54
+    },
+    {
+     "w": "que",
+     "ini": 361.54,
+     "fim": 361.68
+    },
+    {
+     "w": "perderam",
+     "ini": 361.68,
+     "fim": 362.2
+    },
+    {
+     "w": "um",
+     "ini": 362.2,
+     "fim": 362.4
+    },
+    {
+     "w": "filho,",
+     "ini": 362.4,
+     "fim": 362.7
+    },
+    {
+     "w": "e",
+     "ini": 363.22,
+     "fim": 363.82
+    },
+    {
+     "w": "pelos",
+     "ini": 363.82,
+     "fim": 364.08
+    },
+    {
+     "w": "pais",
+     "ini": 364.08,
+     "fim": 364.42
+    },
+    {
+     "w": "que",
+     "ini": 364.42,
+     "fim": 364.68
+    },
+    {
+     "w": "criam",
+     "ini": 364.68,
+     "fim": 365.2
+    },
+    {
+     "w": "os",
+     "ini": 365.2,
+     "fim": 365.42
+    },
+    {
+     "w": "filhos",
+     "ini": 365.42,
+     "fim": 365.68
+    },
+    {
+     "w": "sozinhos;",
+     "ini": 365.68,
+     "fim": 366.32
+    },
+    {
+     "w": "sustenta",
+     "ini": 367.38,
+     "fim": 368.02
+    },
+    {
+     "w": "cada",
+     "ini": 368.02,
+     "fim": 368.28
+    },
+    {
+     "w": "um",
+     "ini": 368.28,
+     "fim": 368.54
+    },
+    {
+     "w": "deles",
+     "ini": 368.54,
+     "fim": 368.94
+    },
+    {
+     "w": "com",
+     "ini": 368.94,
+     "fim": 369.2
+    },
+    {
+     "w": "o",
+     "ini": 369.2,
+     "fim": 369.25
+    },
+    {
+     "w": "Teu",
+     "ini": 369.2,
+     "fim": 369.5
+    },
+    {
+     "w": "amor.",
+     "ini": 369.5,
+     "fim": 369.84
+    }
+   ]
+  },
+  {
+   "bloco": "porvoce",
+   "titulo_bloco": "Pelos filhos de cada um",
+   "frase": "E pelos filhos que cuidam dos pais idosos, e pelos pais que estão longe dos filhos por causa do trabalho: Senhor, cuida dessas famílias.",
+   "tag_visual": "rio",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 33,
+   "wav": "work/r14/x.wav",
+   "inicio": 370.94,
+   "fim": 381.0,
+   "duracao": 10.06,
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 370.94,
+     "fim": 371.18
+    },
+    {
+     "w": "pelos",
+     "ini": 371.18,
+     "fim": 371.42
+    },
+    {
+     "w": "filhos",
+     "ini": 371.42,
+     "fim": 371.84
+    },
+    {
+     "w": "que",
+     "ini": 371.84,
+     "fim": 372.04
+    },
+    {
+     "w": "cuidam",
+     "ini": 372.04,
+     "fim": 372.44
+    },
+    {
+     "w": "dos",
+     "ini": 372.44,
+     "fim": 372.64
+    },
+    {
+     "w": "pais",
+     "ini": 372.64,
+     "fim": 372.88
+    },
+    {
+     "w": "idosos,",
+     "ini": 372.88,
+     "fim": 373.44
+    },
+    {
+     "w": "e",
+     "ini": 374.2,
+     "fim": 374.42
+    },
+    {
+     "w": "pelos",
+     "ini": 374.42,
+     "fim": 374.66
+    },
+    {
+     "w": "pais",
+     "ini": 374.66,
+     "fim": 374.96
+    },
+    {
+     "w": "que",
+     "ini": 374.96,
+     "fim": 375.16
+    },
+    {
+     "w": "estão",
+     "ini": 375.16,
+     "fim": 375.38
+    },
+    {
+     "w": "longe",
+     "ini": 375.38,
+     "fim": 375.76
+    },
+    {
+     "w": "dos",
+     "ini": 375.76,
+     "fim": 375.96
+    },
+    {
+     "w": "filhos",
+     "ini": 375.96,
+     "fim": 376.46
+    },
+    {
+     "w": "por",
+     "ini": 376.46,
+     "fim": 376.7
+    },
+    {
+     "w": "causa",
+     "ini": 376.7,
+     "fim": 376.92
+    },
+    {
+     "w": "do",
+     "ini": 376.92,
+     "fim": 377.16
+    },
+    {
+     "w": "trabalho:",
+     "ini": 377.16,
+     "fim": 377.62
+    },
+    {
+     "w": "Senhor,",
+     "ini": 378.56,
+     "fim": 378.86
+    },
+    {
+     "w": "cuida",
+     "ini": 379.68,
+     "fim": 380.0
+    },
+    {
+     "w": "dessas",
+     "ini": 380.0,
+     "fim": 380.24
+    },
+    {
+     "w": "famílias.",
+     "ini": 380.24,
+     "fim": 381.0
+    }
+   ]
+  },
+  {
+   "bloco": "porvoce",
+   "titulo_bloco": "Pelos filhos de cada um",
+   "frase": "E pelos pequenos que ainda nem sabem orar: guarda o sono, a saúde e a inocência deles.",
+   "tag_visual": "cachoeira",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 34,
+   "wav": "work/r14/x.wav",
+   "inicio": 382.46,
+   "fim": 389.74,
+   "duracao": 7.28,
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 382.46,
+     "fim": 382.76
+    },
+    {
+     "w": "pelos",
+     "ini": 382.76,
+     "fim": 382.98
+    },
+    {
+     "w": "pequenos",
+     "ini": 382.98,
+     "fim": 383.5
+    },
+    {
+     "w": "que",
+     "ini": 383.5,
+     "fim": 383.7
+    },
+    {
+     "w": "ainda",
+     "ini": 383.7,
+     "fim": 383.96
+    },
+    {
+     "w": "nem",
+     "ini": 383.96,
+     "fim": 384.2
+    },
+    {
+     "w": "sabem",
+     "ini": 384.2,
+     "fim": 384.6
+    },
+    {
+     "w": "orar:",
+     "ini": 384.6,
+     "fim": 385.02
+    },
+    {
+     "w": "guarda",
+     "ini": 385.94,
+     "fim": 386.28
+    },
+    {
+     "w": "o",
+     "ini": 386.28,
+     "fim": 386.34
+    },
+    {
+     "w": "sono,",
+     "ini": 386.34,
+     "fim": 386.8
+    },
+    {
+     "w": "a",
+     "ini": 387.5,
+     "fim": 387.56
+    },
+    {
+     "w": "saúde",
+     "ini": 387.56,
+     "fim": 388.06
+    },
+    {
+     "w": "e",
+     "ini": 388.06,
+     "fim": 388.74
+    },
+    {
+     "w": "a",
+     "ini": 388.74,
+     "fim": 388.82
+    },
+    {
+     "w": "inocência",
+     "ini": 388.82,
+     "fim": 389.34
+    },
+    {
+     "w": "deles.",
+     "ini": 389.34,
+     "fim": 389.74
+    }
+   ]
+  },
+  {
+   "bloco": "porvoce",
+   "titulo_bloco": "Pelos filhos de cada um",
+   "frase": "Em nome de Jesus, amém.",
+   "tag_visual": "nascer_sol",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 35,
+   "wav": "work/r14/x.wav",
+   "inicio": 390.68,
+   "fim": 393.4,
+   "duracao": 2.72,
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 390.68,
+     "fim": 391.24
+    },
+    {
+     "w": "nome",
+     "ini": 391.24,
+     "fim": 391.44
+    },
+    {
+     "w": "de",
+     "ini": 391.44,
+     "fim": 391.66
+    },
+    {
+     "w": "Jesus,",
+     "ini": 391.66,
+     "fim": 391.98
+    },
+    {
+     "w": "amém.",
+     "ini": 392.96,
+     "fim": 393.4
+    }
+   ]
+  },
+  {
+   "bloco": "passo",
+   "titulo_bloco": "Uma palavra para você",
+   "frase": "Quero te deixar uma palavra para hoje: você pode não estar perto dos seus filhos o tempo todo, mas a sua oração chega onde você não chega.",
+   "tag_visual": "rio",
+   "mostrar_texto": false,
+   "referencia": null,
+   "destaque": "A oração *chega* lá.",
+   "rodape": "ONDE VOCÊ NÃO CHEGA",
+   "idx": 36,
+   "wav": "work/r14/x.wav",
+   "inicio": 395.44,
+   "fim": 406.76,
+   "duracao": 11.32,
+   "palavras": [
+    {
+     "w": "Quero",
+     "ini": 395.44,
+     "fim": 396.0
+    },
+    {
+     "w": "te",
+     "ini": 396.0,
+     "fim": 396.14
+    },
+    {
+     "w": "deixar",
+     "ini": 396.14,
+     "fim": 396.54
+    },
+    {
+     "w": "uma",
+     "ini": 396.54,
+     "fim": 396.78
+    },
+    {
+     "w": "palavra",
+     "ini": 396.78,
+     "fim": 397.24
+    },
+    {
+     "w": "para",
+     "ini": 397.24,
+     "fim": 397.54
+    },
+    {
+     "w": "hoje:",
+     "ini": 397.54,
+     "fim": 397.9
+    },
+    {
+     "w": "você",
+     "ini": 399.32,
+     "fim": 399.56
+    },
+    {
+     "w": "pode",
+     "ini": 399.56,
+     "fim": 399.82
+    },
+    {
+     "w": "não",
+     "ini": 399.82,
+     "fim": 400.02
+    },
+    {
+     "w": "estar",
+     "ini": 400.02,
+     "fim": 400.24
+    },
+    {
+     "w": "perto",
+     "ini": 400.24,
+     "fim": 400.62
+    },
+    {
+     "w": "dos",
+     "ini": 400.62,
+     "fim": 400.86
+    },
+    {
+     "w": "seus",
+     "ini": 400.86,
+     "fim": 401.0
+    },
+    {
+     "w": "filhos",
+     "ini": 401.0,
+     "fim": 401.52
+    },
+    {
+     "w": "o",
+     "ini": 401.52,
+     "fim": 401.7
+    },
+    {
+     "w": "tempo",
+     "ini": 401.7,
+     "fim": 401.94
+    },
+    {
+     "w": "todo,",
+     "ini": 401.94,
+     "fim": 402.34
+    },
+    {
+     "w": "mas",
+     "ini": 403.92,
+     "fim": 404.24
+    },
+    {
+     "w": "a",
+     "ini": 404.24,
+     "fim": 404.38
+    },
+    {
+     "w": "sua",
+     "ini": 404.38,
+     "fim": 404.64
+    },
+    {
+     "w": "oração",
+     "ini": 404.64,
+     "fim": 404.9
+    },
+    {
+     "w": "chega",
+     "ini": 404.9,
+     "fim": 405.38
+    },
+    {
+     "w": "onde",
+     "ini": 405.38,
+     "fim": 405.74
+    },
+    {
+     "w": "você",
+     "ini": 405.74,
+     "fim": 406.12
+    },
+    {
+     "w": "não",
+     "ini": 406.12,
+     "fim": 406.32
+    },
+    {
+     "w": "chega.",
+     "ini": 406.32,
+     "fim": 406.76
+    }
+   ]
+  },
+  {
+   "bloco": "passo",
+   "titulo_bloco": "Uma palavra para você",
+   "frase": "Hoje, antes de dormir, coloque a mão no peito e diga o nome de cada filho, entregando um por um nas mãos de Deus.",
+   "tag_visual": "picos_neve",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 37,
+   "wav": "work/r14/x.wav",
+   "inicio": 407.96,
+   "fim": 417.14,
+   "duracao": 9.18,
+   "palavras": [
+    {
+     "w": "Hoje,",
+     "ini": 407.96,
+     "fim": 408.52
+    },
+    {
+     "w": "antes",
+     "ini": 409.48,
+     "fim": 409.76
+    },
+    {
+     "w": "de",
+     "ini": 409.76,
+     "fim": 409.94
+    },
+    {
+     "w": "dormir,",
+     "ini": 409.94,
+     "fim": 410.28
+    },
+    {
+     "w": "coloque",
+     "ini": 411.2,
+     "fim": 411.62
+    },
+    {
+     "w": "a",
+     "ini": 411.62,
+     "fim": 411.72
+    },
+    {
+     "w": "mão",
+     "ini": 411.72,
+     "fim": 411.86
+    },
+    {
+     "w": "no",
+     "ini": 411.86,
+     "fim": 412.02
+    },
+    {
+     "w": "peito",
+     "ini": 412.02,
+     "fim": 412.48
+    },
+    {
+     "w": "e",
+     "ini": 412.48,
+     "fim": 412.66
+    },
+    {
+     "w": "diga",
+     "ini": 412.66,
+     "fim": 412.92
+    },
+    {
+     "w": "o",
+     "ini": 412.92,
+     "fim": 413.0
+    },
+    {
+     "w": "nome",
+     "ini": 413.0,
+     "fim": 413.22
+    },
+    {
+     "w": "de",
+     "ini": 413.22,
+     "fim": 413.42
+    },
+    {
+     "w": "cada",
+     "ini": 413.42,
+     "fim": 413.64
+    },
+    {
+     "w": "filho,",
+     "ini": 413.64,
+     "fim": 414.14
+    },
+    {
+     "w": "entregando",
+     "ini": 415.08,
+     "fim": 415.64
+    },
+    {
+     "w": "um",
+     "ini": 415.64,
+     "fim": 415.82
+    },
+    {
+     "w": "por",
+     "ini": 415.82,
+     "fim": 416.08
+    },
+    {
+     "w": "um",
+     "ini": 416.08,
+     "fim": 416.28
+    },
+    {
+     "w": "nas",
+     "ini": 416.28,
+     "fim": 416.46
+    },
+    {
+     "w": "mãos",
+     "ini": 416.46,
+     "fim": 416.8
+    },
+    {
+     "w": "de",
+     "ini": 416.8,
+     "fim": 416.94
+    },
+    {
+     "w": "Deus.",
+     "ini": 416.94,
+     "fim": 417.14
+    }
+   ]
+  },
+  {
+   "bloco": "passo",
+   "titulo_bloco": "Uma palavra para você",
+   "frase": "Ore pelo nome de cada um deles todos os dias, e confie: Deus está trabalhando, mesmo quando você ainda não vê.",
+   "tag_visual": "lago_nevoa",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 38,
+   "wav": "work/r14/x.wav",
+   "inicio": 418.64,
+   "fim": 428.22,
+   "duracao": 9.58,
+   "palavras": [
+    {
+     "w": "Ore",
+     "ini": 418.64,
+     "fim": 419.36
+    },
+    {
+     "w": "pelo",
+     "ini": 419.36,
+     "fim": 419.52
+    },
+    {
+     "w": "nome",
+     "ini": 419.52,
+     "fim": 419.8
+    },
+    {
+     "w": "de",
+     "ini": 419.8,
+     "fim": 419.98
+    },
+    {
+     "w": "cada",
+     "ini": 419.98,
+     "fim": 420.16
+    },
+    {
+     "w": "um",
+     "ini": 420.16,
+     "fim": 420.38
+    },
+    {
+     "w": "deles",
+     "ini": 420.38,
+     "fim": 420.66
+    },
+    {
+     "w": "todos",
+     "ini": 420.66,
+     "fim": 421.04
+    },
+    {
+     "w": "os",
+     "ini": 421.04,
+     "fim": 421.42
+    },
+    {
+     "w": "dias,",
+     "ini": 421.42,
+     "fim": 421.66
+    },
+    {
+     "w": "e",
+     "ini": 422.06,
+     "fim": 422.66
+    },
+    {
+     "w": "confie:",
+     "ini": 422.66,
+     "fim": 423.16
+    },
+    {
+     "w": "Deus",
+     "ini": 423.84,
+     "fim": 424.44
+    },
+    {
+     "w": "está",
+     "ini": 424.44,
+     "fim": 424.74
+    },
+    {
+     "w": "trabalhando,",
+     "ini": 424.74,
+     "fim": 425.4
+    },
+    {
+     "w": "mesmo",
+     "ini": 426.56,
+     "fim": 426.92
+    },
+    {
+     "w": "quando",
+     "ini": 426.92,
+     "fim": 427.18
+    },
+    {
+     "w": "você",
+     "ini": 427.18,
+     "fim": 427.58
+    },
+    {
+     "w": "ainda",
+     "ini": 427.58,
+     "fim": 427.78
+    },
+    {
+     "w": "não",
+     "ini": 427.78,
+     "fim": 427.96
+    },
+    {
+     "w": "vê.",
+     "ini": 427.96,
+     "fim": 428.22
+    }
+   ]
+  },
+  {
+   "bloco": "final",
+   "titulo_bloco": "Fica com Deus",
+   "frase": "Se esta oração tocou o seu coração, se inscreva no canal e ative o sininho, e deixa o seu like, para que esta mensagem chegue a mais pais e mães que estão orando pelos filhos.",
+   "tag_visual": "floresta",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 39,
+   "wav": "work/r14/x.wav",
+   "inicio": 430.04,
+   "fim": 443.84,
+   "duracao": 13.8,
+   "palavras": [
+    {
+     "w": "Se",
+     "ini": 430.04,
+     "fim": 430.62
+    },
+    {
+     "w": "esta",
+     "ini": 430.62,
+     "fim": 430.86
+    },
+    {
+     "w": "oração",
+     "ini": 430.86,
+     "fim": 431.3
+    },
+    {
+     "w": "tocou",
+     "ini": 431.3,
+     "fim": 431.84
+    },
+    {
+     "w": "o",
+     "ini": 431.84,
+     "fim": 432.0
+    },
+    {
+     "w": "seu",
+     "ini": 432.0,
+     "fim": 432.1
+    },
+    {
+     "w": "coração,",
+     "ini": 432.1,
+     "fim": 432.62
+    },
+    {
+     "w": "se",
+     "ini": 433.46,
+     "fim": 433.86
+    },
+    {
+     "w": "inscreva",
+     "ini": 433.86,
+     "fim": 434.32
+    },
+    {
+     "w": "no",
+     "ini": 434.32,
+     "fim": 434.46
+    },
+    {
+     "w": "canal",
+     "ini": 434.46,
+     "fim": 434.86
+    },
+    {
+     "w": "e",
+     "ini": 434.86,
+     "fim": 435.08
+    },
+    {
+     "w": "ative",
+     "ini": 435.08,
+     "fim": 435.46
+    },
+    {
+     "w": "o",
+     "ini": 435.46,
+     "fim": 435.62
+    },
+    {
+     "w": "sininho,",
+     "ini": 435.62,
+     "fim": 436.1
+    },
+    {
+     "w": "e",
+     "ini": 437.22,
+     "fim": 437.48
+    },
+    {
+     "w": "deixa",
+     "ini": 437.48,
+     "fim": 437.76
+    },
+    {
+     "w": "o",
+     "ini": 437.76,
+     "fim": 437.86
+    },
+    {
+     "w": "seu",
+     "ini": 437.86,
+     "fim": 437.98
+    },
+    {
+     "w": "like,",
+     "ini": 437.98,
+     "fim": 438.38
+    },
+    {
+     "w": "para",
+     "ini": 439.14,
+     "fim": 439.78
+    },
+    {
+     "w": "que",
+     "ini": 439.78,
+     "fim": 439.96
+    },
+    {
+     "w": "esta",
+     "ini": 439.96,
+     "fim": 440.12
+    },
+    {
+     "w": "mensagem",
+     "ini": 440.12,
+     "fim": 440.76
+    },
+    {
+     "w": "chegue",
+     "ini": 440.76,
+     "fim": 441.06
+    },
+    {
+     "w": "a",
+     "ini": 441.06,
+     "fim": 441.18
+    },
+    {
+     "w": "mais",
+     "ini": 441.18,
+     "fim": 441.38
+    },
+    {
+     "w": "pais",
+     "ini": 441.38,
+     "fim": 441.68
+    },
+    {
+     "w": "e",
+     "ini": 441.68,
+     "fim": 441.88
+    },
+    {
+     "w": "mães",
+     "ini": 441.88,
+     "fim": 442.28
+    },
+    {
+     "w": "que",
+     "ini": 442.28,
+     "fim": 442.42
+    },
+    {
+     "w": "estão",
+     "ini": 442.42,
+     "fim": 442.66
+    },
+    {
+     "w": "orando",
+     "ini": 442.66,
+     "fim": 443.06
+    },
+    {
+     "w": "pelos",
+     "ini": 443.06,
+     "fim": 443.28
+    },
+    {
+     "w": "filhos.",
+     "ini": 443.28,
+     "fim": 443.84
+    }
+   ]
+  },
+  {
+   "bloco": "final",
+   "titulo_bloco": "Fica com Deus",
+   "frase": "E nos comentários, deixa o nome dos seus filhos e o seu pedido de oração; e compartilha este vídeo com uma mãe ou um pai que precisa ouvir isso hoje.",
+   "tag_visual": "picos_neve",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 40,
+   "wav": "work/r14/x.wav",
+   "inicio": 444.94,
+   "fim": 457.96,
+   "duracao": 13.02,
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 444.94,
+     "fim": 445.42
+    },
+    {
+     "w": "nos",
+     "ini": 445.42,
+     "fim": 445.52
+    },
+    {
+     "w": "comentários,",
+     "ini": 445.52,
+     "fim": 446.1
+    },
+    {
+     "w": "deixa",
+     "ini": 446.1,
+     "fim": 447.76
+    },
+    {
+     "w": "o",
+     "ini": 447.76,
+     "fim": 447.84
+    },
+    {
+     "w": "nome",
+     "ini": 447.84,
+     "fim": 448.06
+    },
+    {
+     "w": "dos",
+     "ini": 448.06,
+     "fim": 448.24
+    },
+    {
+     "w": "seus",
+     "ini": 448.24,
+     "fim": 448.4
+    },
+    {
+     "w": "filhos",
+     "ini": 448.4,
+     "fim": 449.06
+    },
+    {
+     "w": "e",
+     "ini": 449.06,
+     "fim": 449.88
+    },
+    {
+     "w": "o",
+     "ini": 449.88,
+     "fim": 449.98
+    },
+    {
+     "w": "seu",
+     "ini": 449.98,
+     "fim": 450.06
+    },
+    {
+     "w": "pedido",
+     "ini": 450.06,
+     "fim": 450.46
+    },
+    {
+     "w": "de",
+     "ini": 450.46,
+     "fim": 450.6
+    },
+    {
+     "w": "oração;",
+     "ini": 450.6,
+     "fim": 451.04
+    },
+    {
+     "w": "e",
+     "ini": 451.94,
+     "fim": 452.66
+    },
+    {
+     "w": "compartilha",
+     "ini": 452.66,
+     "fim": 453.24
+    },
+    {
+     "w": "este",
+     "ini": 453.24,
+     "fim": 453.46
+    },
+    {
+     "w": "vídeo",
+     "ini": 453.46,
+     "fim": 453.82
+    },
+    {
+     "w": "com",
+     "ini": 453.82,
+     "fim": 454.1
+    },
+    {
+     "w": "uma",
+     "ini": 454.1,
+     "fim": 454.24
+    },
+    {
+     "w": "mãe",
+     "ini": 454.24,
+     "fim": 454.56
+    },
+    {
+     "w": "ou",
+     "ini": 455.06,
+     "fim": 455.42
+    },
+    {
+     "w": "um",
+     "ini": 455.42,
+     "fim": 455.54
+    },
+    {
+     "w": "pai",
+     "ini": 455.54,
+     "fim": 455.8
+    },
+    {
+     "w": "que",
+     "ini": 455.8,
+     "fim": 456.58
+    },
+    {
+     "w": "precisa",
+     "ini": 456.58,
+     "fim": 456.96
+    },
+    {
+     "w": "ouvir",
+     "ini": 456.96,
+     "fim": 457.34
+    },
+    {
+     "w": "isso",
+     "ini": 457.34,
+     "fim": 457.58
+    },
+    {
+     "w": "hoje.",
+     "ini": 457.58,
+     "fim": 457.96
+    }
+   ]
+  },
+  {
+   "bloco": "final",
+   "titulo_bloco": "Fica com Deus",
+   "frase": "Os seus filhos serão ensinados pelo Senhor. Até a próxima oração. Fica com Deus.",
+   "tag_visual": "cachoeira",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 41,
+   "wav": "work/r14/x.wav",
+   "inicio": 459.5,
+   "fim": 467.42,
+   "duracao": 7.92,
+   "palavras": [
+    {
+     "w": "Os",
+     "ini": 459.5,
+     "fim": 459.62
+    },
+    {
+     "w": "seus",
+     "ini": 459.62,
+     "fim": 459.72
+    },
+    {
+     "w": "filhos",
+     "ini": 459.72,
+     "fim": 460.18
+    },
+    {
+     "w": "serão",
+     "ini": 460.18,
+     "fim": 460.58
+    },
+    {
+     "w": "ensinados",
+     "ini": 460.58,
+     "fim": 461.16
+    },
+    {
+     "w": "pelo",
+     "ini": 461.16,
+     "fim": 461.44
+    },
+    {
+     "w": "Senhor.",
+     "ini": 461.44,
+     "fim": 461.8
+    },
+    {
+     "w": "Até",
+     "ini": 463.52,
+     "fim": 463.84
+    },
+    {
+     "w": "a",
+     "ini": 463.84,
+     "fim": 464.04
+    },
+    {
+     "w": "próxima",
+     "ini": 464.04,
+     "fim": 464.36
+    },
+    {
+     "w": "oração.",
+     "ini": 464.36,
+     "fim": 464.9
+    },
+    {
+     "w": "Fica",
+     "ini": 466.54,
+     "fim": 466.98
+    },
+    {
+     "w": "com",
+     "ini": 466.98,
+     "fim": 467.2
+    },
+    {
+     "w": "Deus.",
+     "ini": 467.2,
+     "fim": 467.42
+    }
+   ]
+  },
+  {
+   "bloco": "final",
+   "titulo_bloco": "Fica com Deus",
+   "frase": "Escreva amém nos comentários",
+   "tag_visual": "picos_neve",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 42,
+   "destaque": "Escreva *amém* nos comentários.",
+   "rodape": "DEIXE O SEU PEDIDO DE ORAÇÃO",
+   "so_destaque": true,
+   "wav": null,
+   "inicio": 477.4,
+   "fim": 484.9,
+   "duracao": 7.5,
+   "palavras": [
+    {
+     "w": "Escreva",
+     "ini": 477.4,
+     "fim": 478.0
+    },
+    {
+     "w": "amém",
+     "ini": 478.0,
+     "fim": 478.6
+    },
+    {
+     "w": "nos",
+     "ini": 478.6,
+     "fim": 479.2
+    },
+    {
+     "w": "comentários",
+     "ini": 479.2,
+     "fim": 479.8
+    }
+   ]
+  }
+ ]
+}

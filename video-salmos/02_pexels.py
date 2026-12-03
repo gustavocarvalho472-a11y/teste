@@ -55,6 +55,12 @@ BANIDAS_MAOS = r"\b(face|portrait|smiling|selfie|crowd|city|street|text|logo|chi
 JANELA_SEM_REPETIR = 600  # s
 # clipes usados em vídeos anteriores (clips/usados.json) não entram em vídeo novo, a não ser que o pool acabe
 USADOS_ANTES = set(json.load(open("clips/usados.json"))) if os.path.exists("clips/usados.json") else set()
+# clipes já escolhidos para outros vídeos do lote que ainda não foram entregues também ficam de fora
+import glob as _glob
+_saida = os.path.abspath(os.environ.get("CENAS_OUT", "cenas.json"))
+for _f in _glob.glob("lote10/cenas_r*.json"):
+    if os.path.abspath(_f) != _saida:
+        USADOS_ANTES |= {c["clip"]["id"] for c in json.load(open(_f))}
 CENA_MAX = float(os.environ.get("CENA_MAX", 7.5))  # s; frases longas ganham um clipe a cada ~7,5 s
 POOL_MAX, DUR_MIN = 25, 8
 # tags de natureza aparecem muito no roteiro: pool maior para variar mais
@@ -138,7 +144,7 @@ def montar_pools():
     return pools
 
 def montar_cenas(pools):
-    tl = json.load(open("timeline.json")); frases = tl["frases"]; total = tl["duracao_total"]
+    tl = json.load(open(os.environ.get("TIMELINE", "timeline.json"))); frases = tl["frases"]; total = tl["duracao_total"]
     # cenas: uma por frase (slot = frase + pausa), mínimo 4 s (frases curtas se juntam à seguinte),
     # frase > 12 s ganha 2 clipes
     cenas, i = [], 0
@@ -169,7 +175,7 @@ def montar_cenas(pools):
         usados_em[escolha["id"]] = c["fim"]
         c["clip"] = {k: escolha[k] for k in ("id", "tag", "duracao", "autor", "autor_url", "url", "arquivo", "w", "h")}
         c["clip"]["arquivo_local"] = f"clips/{escolha['id']}.mp4"
-    json.dump(cenas, open("cenas.json", "w"), indent=1)
+    json.dump(cenas, open(os.environ.get("CENAS_OUT", "cenas.json"), "w"), indent=1)
     print(f"{len(cenas)} cenas, {len(usados_em)} clipes distintos, {violacoes} repetições dentro de 10 min")
     return cenas
 

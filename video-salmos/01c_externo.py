@@ -19,6 +19,8 @@ ap.add_argument("--inicio", type=float, default=1.0)
 ap.add_argument("--outro", type=float, default=12.0, help="segundos depois da voz (música sobe)")
 ap.add_argument("--texto-final", default="")
 ap.add_argument("--tag-final", default="nascer_sol")
+ap.add_argument("--saida-audio", default="audio/narracao.wav", help="onde gravar a narração (padrão: a ativa na raiz)")
+ap.add_argument("--saida-timeline", default="timeline.json")
 ap.add_argument("--tempo", type=float, default=1.0, help="o áudio foi esticado com este fator (ex.: 0.92); escala os tempos do Suno")
 ap.add_argument("--suno-align", nargs="+", default=None,
                 help="alinhamentos do Suno (audio-lyrics-alignment) da cadeia, em ordem: arq.json[:corte_s] ... "
@@ -45,7 +47,7 @@ voz_dur = len(x) / SR
 pad0 = np.zeros((int(a.inicio * SR), x.shape[1]), np.float32)
 pad1 = np.zeros((int(a.outro * SR), x.shape[1]), np.float32)
 audio = np.concatenate([pad0, x, pad1])
-sf.write("audio/narracao.wav", audio, SR)
+sf.write(a.saida_audio, audio, SR)
 total = len(audio) / SR
 
 class W:
@@ -133,7 +135,7 @@ if a.texto_final:
                    "palavras": [{"w": w, "ini": round(ini + k * passo, 3), "fim": round(ini + (k + 1) * passo, 3)} for k, w in enumerate(ws)]})
 
 json.dump({"duracao_total": round(total, 3), "motor": "externo", "voz": a.audio, "frases": frases},
-          open("timeline.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+          open(a.saida_timeline, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 print(f"{len(roteiro)} frases, voz {voz_dur/60:.2f} min, total {int(total//60)}:{int(total%60):02d}")
 print(f"{casadas}/{len(palavras)} palavras casadas ({100*casadas/len(palavras):.1f}%)")
 for b in dict.fromkeys(f["bloco"] for f in frases):

@@ -1,0 +1,308 @@
+[
+ {
+  "bloco": "esquecer",
+  "titulo_bloco": "Quando a gente esquece o que Deus fez",
+  "frase": "Tem fases da vida tão pesadas que a gente já não consegue enxergar nada de bom; só enxerga o problema que está na nossa frente.",
+  "tag_visual": "alpes_verde",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "esquecer",
+  "titulo_bloco": "Quando a gente esquece o que Deus fez",
+  "frase": "Talvez você tenha passado o dia inteiro pensando no que falta, no que deu errado e no que ainda não chegou, e foi deitar com o coração cansado e sem nenhuma gratidão.",
+  "tag_visual": "campo_flores",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "esquecer",
+  "titulo_bloco": "Quando a gente esquece o que Deus fez",
+  "frase": "E sem perceber você esqueceu de tantas coisas que Deus já fez por você: os livramentos, as portas abertas, as orações respondidas e os dias em que Ele te sustentou quando você achou que não ia aguentar.",
+  "tag_visual": "nascer_sol",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "esquecer",
+  "titulo_bloco": "Quando a gente esquece o que Deus fez",
+  "frase": "A reclamação vai ocupando espaço devagar, até que a alma fica pequena, amarga e sem esperança.",
+  "tag_visual": "lago_alpino",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "esquecer",
+  "titulo_bloco": "Quando a gente esquece o que Deus fez",
+  "frase": "Se é assim que você chegou aqui hoje, eu quero orar com você para lembrar, agradecer e contar, porque quem lembra do que Deus fez ontem encontra forças para confiar Nele amanhã.",
+  "tag_visual": "cachoeira",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "palavra",
+  "titulo_bloco": "Lembrem-se das maravilhas",
+  "frase": "Ouça a Palavra do Senhor no primeiro livro de Crônicas, capítulo dezesseis.",
+  "tag_visual": "alpes_verde",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "palavra",
+  "titulo_bloco": "Lembrem-se das maravilhas",
+  "frase": "Quando Davi levou a arca de volta para Jerusalém, ele escreveu um cântico que dizia: lembrem-se das maravilhas que o Senhor fez, dos sinais que Ele mostrou e das decisões que Ele tomou.",
+  "tag_visual": "campo_flores",
+  "mostrar_texto": true,
+  "referencia": "1 Crônicas 16:12",
+  "destaque": "Lembre-se das *maravilhas*.",
+  "rodape": "O QUE O SENHOR FEZ"
+ },
+ {
+  "bloco": "palavra",
+  "titulo_bloco": "Lembrem-se das maravilhas",
+  "frase": "E no mesmo cântico Davi diz: falem da glória do Senhor entre as nações; contem a todos os povos as coisas maravilhosas que Ele tem feito.",
+  "tag_visual": "nascer_sol",
+  "mostrar_texto": true,
+  "referencia": "1 Crônicas 16:24",
+  "destaque": "Conte o que Ele *fez*.",
+  "rodape": "A TODOS OS POVOS"
+ },
+ {
+  "bloco": "palavra",
+  "titulo_bloco": "Lembrem-se das maravilhas",
+  "frase": "E Paulo ensina: em tudo deem graças, porque esta é a vontade de Deus para vocês em Cristo Jesus.",
+  "tag_visual": "lago_alpino",
+  "mostrar_texto": true,
+  "referencia": "1 Tessalonicenses 5:18"
+ },
+ {
+  "bloco": "lembrar",
+  "titulo_bloco": "A memória da fé",
+  "frase": "Repara que lembrar foi uma ordem, porque o coração humano esquece fácil; e quando a gente esquece o que Deus fez, qualquer problema parece maior do que Ele.",
+  "tag_visual": "riacho",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "lembrar",
+  "titulo_bloco": "A memória da fé",
+  "frase": "O povo de Israel atravessou o mar a pé enxuto e, poucos dias depois, já estava reclamando no deserto; não porque Deus tinha mudado, mas porque eles tinham esquecido.",
+  "tag_visual": "cachoeira",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "lembrar",
+  "titulo_bloco": "A memória da fé",
+  "frase": "Talvez hoje você precise conversar com a sua própria alma e dizer: calma, lembra de tudo o que Deus já fez; Ele não mudou.",
+  "tag_visual": "alpes_verde",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "luta",
+  "titulo_bloco": "Gratidão no meio da luta",
+  "frase": "O profeta Jeremias escreveu num dos momentos mais tristes da sua vida: quero trazer à memória o que me dá esperança; as misericórdias do Senhor não acabam, elas se renovam a cada manhã.",
+  "tag_visual": "campo_flores",
+  "mostrar_texto": true,
+  "referencia": "Lamentações 3:21-23",
+  "destaque": "Elas se renovam a cada *manhã*.",
+  "rodape": "AS MISERICÓRDIAS DO SENHOR"
+ },
+ {
+  "bloco": "luta",
+  "titulo_bloco": "Gratidão no meio da luta",
+  "frase": "Ele estava cercado de ruínas, e mesmo assim escolheu lembrar; a gratidão não mudou a cidade naquela hora, mas mudou o coração dele.",
+  "tag_visual": "nascer_sol",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "luta",
+  "titulo_bloco": "Gratidão no meio da luta",
+  "frase": "E Paulo não diz para agradecer por tudo de ruim que acontece; ele diz para agradecer em tudo, porque em qualquer situação Deus continua presente e continua bom.",
+  "tag_visual": "lago_alpino",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "luta",
+  "titulo_bloco": "Gratidão no meio da luta",
+  "frase": "Agradecer no meio da luta não é fingir que está tudo bem; é declarar que Deus continua bom mesmo quando a vida não está.",
+  "tag_visual": "riacho",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "luta",
+  "titulo_bloco": "Gratidão no meio da luta",
+  "frase": "Vamos orar; e antes, escreve nos comentários uma coisa que Deus já fez por você, pode ser bem simples, para que outras pessoas também lembrem.",
+  "tag_visual": "cachoeira",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "oracao",
+  "titulo_bloco": "Eu quero lembrar",
+  "frase": "Senhor, me perdoa por ter esquecido tantas vezes das Tuas maravilhas, e por ter deixado o problema de hoje apagar tudo o que o Senhor já fez por mim.",
+  "tag_visual": "alpes_verde",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "oracao",
+  "titulo_bloco": "Eu quero lembrar",
+  "frase": "Traz à minha memória cada livramento, cada provisão e cada abraço Teu que eu recebi nos momentos difíceis.",
+  "tag_visual": "campo_flores",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "oracao",
+  "titulo_bloco": "Eu quero lembrar",
+  "frase": "Eu Te agradeço pelo fôlego de vida, pela minha casa, pelas pessoas que eu amo, pelo pão de cada dia, e até pelas coisas pequenas que eu nem costumo perceber.",
+  "tag_visual": "nascer_sol",
+  "mostrar_texto": false,
+  "referencia": null,
+  "destaque": "*Obrigado*, Senhor.",
+  "rodape": "PELO QUE EU NEM PERCEBO"
+ },
+ {
+  "bloco": "oracao",
+  "titulo_bloco": "Eu quero lembrar",
+  "frase": "Obrigado pelas orações que o Senhor respondeu, e também pelas que o Senhor não respondeu do jeito que eu queria, porque Tu sabias o que era melhor.",
+  "tag_visual": "lago_alpino",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "oracao",
+  "titulo_bloco": "Eu quero lembrar",
+  "frase": "Mesmo no meio desta luta, eu escolho dizer que o Senhor é bom, e que as Tuas misericórdias vão estar novas para mim amanhã cedo.",
+  "tag_visual": "riacho",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "oracao",
+  "titulo_bloco": "Eu quero lembrar",
+  "frase": "Tira de mim a reclamação e a amargura, e enche o meu coração de uma gratidão sincera, que me faça descansar em paz.",
+  "tag_visual": "cachoeira",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "contar",
+  "titulo_bloco": "Usa a minha história",
+  "frase": "Senhor, me dá coragem para contar o que o Senhor fez na minha vida, sem vergonha e sem medo do que vão pensar.",
+  "tag_visual": "alpes_verde",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "contar",
+  "titulo_bloco": "Usa a minha história",
+  "frase": "Coloca no meu caminho as pessoas que precisam ouvir que Tu és real, e usa a minha história, até as partes difíceis, para levar esperança a alguém.",
+  "tag_visual": "campo_flores",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "contar",
+  "titulo_bloco": "Usa a minha história",
+  "frase": "Que a minha boca fale mais das Tuas maravilhas do que dos meus problemas.",
+  "tag_visual": "nascer_sol",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "contar",
+  "titulo_bloco": "Usa a minha história",
+  "frase": "E que a minha vida inteira seja um testemunho de que o Senhor é fiel.",
+  "tag_visual": "lago_alpino",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "porvoce",
+  "titulo_bloco": "Por quem esqueceu de agradecer",
+  "frase": "Agora, Senhor, eu levanto em oração cada pessoa que está ouvindo e que está com o coração pesado, sem conseguir enxergar as Tuas bênçãos.",
+  "tag_visual": "riacho",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "porvoce",
+  "titulo_bloco": "Por quem esqueceu de agradecer",
+  "frase": "Tu conheces quem está cansado de lutar, quem perdeu alguém, quem está sem trabalho, e quem acha que nada de bom acontece na sua vida.",
+  "tag_visual": "cachoeira",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "porvoce",
+  "titulo_bloco": "Por quem esqueceu de agradecer",
+  "frase": "Pai, abre os olhos de cada um deles para enxergar as Tuas marcas na história deles, e renova a esperança de quem já tinha desistido de agradecer.",
+  "tag_visual": "alpes_verde",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "porvoce",
+  "titulo_bloco": "Por quem esqueceu de agradecer",
+  "frase": "E que novas histórias de livramento e de cuidado sejam escritas em cada casa, para que todos tenham muitas coisas boas para contar.",
+  "tag_visual": "campo_flores",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "porvoce",
+  "titulo_bloco": "Por quem esqueceu de agradecer",
+  "frase": "Em nome de Jesus, amém.",
+  "tag_visual": "nascer_sol",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "passo",
+  "titulo_bloco": "Uma palavra para você",
+  "frase": "Quero te deixar um desafio para hoje: antes de dormir, lembre de três coisas pelas quais você é grato, e agradeça a Deus por cada uma delas em voz alta.",
+  "tag_visual": "lago_alpino",
+  "mostrar_texto": false,
+  "referencia": null,
+  "destaque": "Lembre, *agradeça* e conte.",
+  "rodape": "TRÊS COISAS HOJE"
+ },
+ {
+  "bloco": "passo",
+  "titulo_bloco": "Uma palavra para você",
+  "frase": "E amanhã, conte para alguém uma coisa que Deus fez por você; o seu testemunho pode ser exatamente o que essa pessoa precisa ouvir para não desistir.",
+  "tag_visual": "riacho",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "final",
+  "titulo_bloco": "Fica com Deus",
+  "frase": "Se esta oração tocou o seu coração, se inscreva no canal e ative o sininho, e deixa o seu like, para que esta mensagem chegue a mais pessoas que precisam lembrar do que Deus já fez.",
+  "tag_visual": "cachoeira",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "final",
+  "titulo_bloco": "Fica com Deus",
+  "frase": "E nos comentários, conta uma maravilha que Deus fez na sua vida; e compartilha este vídeo com alguém que precisa voltar a agradecer.",
+  "tag_visual": "alpes_verde",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "final",
+  "titulo_bloco": "Fica com Deus",
+  "frase": "As misericórdias do Senhor se renovam a cada manhã. Até a próxima oração. Fica com Deus.",
+  "tag_visual": "campo_flores",
+  "mostrar_texto": false,
+  "referencia": null
+ }
+]

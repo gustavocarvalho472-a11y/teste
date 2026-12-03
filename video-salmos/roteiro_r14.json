@@ -1,0 +1,348 @@
+[
+ {
+  "bloco": "filhos",
+  "titulo_bloco": "O coração fora do peito",
+  "frase": "Quem tem filho sabe: o coração passa a andar fora do peito; ele sai de casa com eles, vai para a escola com eles, e não dorme enquanto eles não chegam.",
+  "tag_visual": "picos_neve",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "filhos",
+  "titulo_bloco": "O coração fora do peito",
+  "frase": "Talvez hoje você esteja preocupado com um filho que está doente, com um filho que se afastou de Deus, com um filho que está em más companhias, ou com um filho que está sofrendo calado.",
+  "tag_visual": "nascer_sol",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "filhos",
+  "titulo_bloco": "O coração fora do peito",
+  "frase": "Ou talvez você só queira entregar a vida deles a Deus, porque sabe que existe um mundo lá fora que você não consegue controlar.",
+  "tag_visual": "floresta",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "filhos",
+  "titulo_bloco": "O coração fora do peito",
+  "frase": "E quanto mais eles crescem, mais você percebe que não dá para controlar tudo; dá para amar, dá para ensinar e dá para orar.",
+  "tag_visual": "rio",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "filhos",
+  "titulo_bloco": "O coração fora do peito",
+  "frase": "Se é assim que você chegou aqui hoje, eu quero orar com você pelos seus filhos, pelos seus netos e por cada criança que Deus colocou na sua vida.",
+  "tag_visual": "cachoeira",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "palavra",
+  "titulo_bloco": "Ensinados pelo Senhor",
+  "frase": "Ouça a Palavra do Senhor no livro de Isaías, capítulo cinquenta e quatro, versículo treze.",
+  "tag_visual": "picos_neve",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "palavra",
+  "titulo_bloco": "Ensinados pelo Senhor",
+  "frase": "Todos os seus filhos serão ensinados pelo Senhor, e a paz deles será grande.",
+  "tag_visual": "rio",
+  "mostrar_texto": true,
+  "referencia": "Isaías 54:13",
+  "destaque": "Ensinados pelo *Senhor*.",
+  "rodape": "A PAZ DELES SERÁ GRANDE"
+ },
+ {
+  "bloco": "palavra",
+  "titulo_bloco": "Ensinados pelo Senhor",
+  "frase": "E o salmista diz: os filhos são um presente do Senhor, uma herança que vem Dele.",
+  "tag_visual": "lago_nevoa",
+  "mostrar_texto": true,
+  "referencia": "Salmo 127:3",
+  "destaque": "Os filhos são *presente*.",
+  "rodape": "HERANÇA DO SENHOR"
+ },
+ {
+  "bloco": "palavra",
+  "titulo_bloco": "Ensinados pelo Senhor",
+  "frase": "E o sábio aconselha: ensine a criança no caminho em que ela deve andar, e mesmo quando for mais velha, ela não vai se desviar dele.",
+  "tag_visual": "picos_neve",
+  "mostrar_texto": true,
+  "referencia": "Provérbios 22:6"
+ },
+ {
+  "bloco": "ensinados",
+  "titulo_bloco": "Deus ensina onde você não alcança",
+  "frase": "Repara na promessa: não diz que os filhos vão ser ensinados só pelos pais; diz que vão ser ensinados pelo Senhor.",
+  "tag_visual": "floresta",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "ensinados",
+  "titulo_bloco": "Deus ensina onde você não alcança",
+  "frase": "Isso quer dizer que, quando o seu conselho não chega, quando eles não querem mais te ouvir, Deus continua falando com o coração deles.",
+  "tag_visual": "cachoeira",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "ensinados",
+  "titulo_bloco": "Deus ensina onde você não alcança",
+  "frase": "Você planta, você rega, você ora; mas quem faz crescer é Deus.",
+  "tag_visual": "nascer_sol",
+  "mostrar_texto": false,
+  "referencia": null,
+  "destaque": "Quem faz crescer é *Deus*.",
+  "rodape": "VOCÊ PLANTA E REGA"
+ },
+ {
+  "bloco": "ensinados",
+  "titulo_bloco": "Deus ensina onde você não alcança",
+  "frase": "E se o seu filho hoje está longe, lembre que a semente que você plantou não morreu; ela está debaixo da terra, esperando o tempo de Deus.",
+  "tag_visual": "rio",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "heranca",
+  "titulo_bloco": "Eles são de Deus primeiro",
+  "frase": "E se os filhos são herança do Senhor, então eles pertencem a Deus antes de pertencerem a você; Ele ama os seus filhos ainda mais do que você ama.",
+  "tag_visual": "rio",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "heranca",
+  "titulo_bloco": "Eles são de Deus primeiro",
+  "frase": "Ana entendeu isso quando levou o pequeno Samuel ao templo e disse: eu pedi este menino, e o Senhor me atendeu; agora eu o entrego ao Senhor por toda a vida.",
+  "tag_visual": "lago_nevoa",
+  "mostrar_texto": true,
+  "referencia": "1 Samuel 1:27-28"
+ },
+ {
+  "bloco": "heranca",
+  "titulo_bloco": "Eles são de Deus primeiro",
+  "frase": "E Jó levantava cedo para orar por cada um dos seus filhos, um por um, pelo nome; ele não esperava o problema aparecer para orar por eles.",
+  "tag_visual": "cachoeira",
+  "mostrar_texto": true,
+  "referencia": "Jó 1:5"
+ },
+ {
+  "bloco": "heranca",
+  "titulo_bloco": "Eles são de Deus primeiro",
+  "frase": "Entregar não é desistir; é colocar os filhos nas mãos mais seguras que existem.",
+  "tag_visual": "picos_neve",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "heranca",
+  "titulo_bloco": "Eles são de Deus primeiro",
+  "frase": "Vamos orar; e escreve nos comentários o nome dos seus filhos, que eu e milhares de pessoas vamos orar por eles também.",
+  "tag_visual": "floresta",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "oracao",
+  "titulo_bloco": "Eu entrego os meus filhos",
+  "frase": "Senhor, hoje eu entrego os meus filhos nas Tuas mãos; eu reconheço que eles são presente Teu, e que eu não consigo protegê-los de tudo.",
+  "tag_visual": "cachoeira",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "oracao",
+  "titulo_bloco": "Eu entrego os meus filhos",
+  "frase": "Ensina os meus filhos, Pai, onde eu não consigo ensinar; fala com eles onde a minha voz não chega; e guarda o coração deles onde eu não posso estar.",
+  "tag_visual": "nascer_sol",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "oracao",
+  "titulo_bloco": "Eu entrego os meus filhos",
+  "frase": "Protege os meus filhos na escola, no trabalho, na rua, nas amizades e nas telas; livra eles de todo mal, de todo vício e de toda má companhia.",
+  "tag_visual": "rio",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "oracao",
+  "titulo_bloco": "Eu entrego os meus filhos",
+  "frase": "Dá a eles sabedoria para escolher o caminho certo, coragem para dizer não ao que destrói, e um coração sensível à Tua voz.",
+  "tag_visual": "lago_nevoa",
+  "mostrar_texto": false,
+  "referencia": null,
+  "destaque": "*Guarda* os meus filhos.",
+  "rodape": "ONDE EU NÃO ALCANÇO"
+ },
+ {
+  "bloco": "oracao",
+  "titulo_bloco": "Eu entrego os meus filhos",
+  "frase": "Coloca pessoas boas no caminho dos meus filhos: bons amigos, bons professores, bons chefes e, no tempo certo, um bom casamento.",
+  "tag_visual": "floresta",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "oracao",
+  "titulo_bloco": "Eu entrego os meus filhos",
+  "frase": "E que os meus filhos conheçam a Ti não só pela minha boca, mas pela experiência deles contigo.",
+  "tag_visual": "rio",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "volta",
+  "titulo_bloco": "Traz de volta",
+  "frase": "E se algum dos meus filhos se afastou de Ti, Senhor, vai atrás dele como o pastor vai atrás da ovelha perdida, e traz de volta para casa.",
+  "tag_visual": "floresta",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "volta",
+  "titulo_bloco": "Traz de volta",
+  "frase": "Cura as feridas que eu causei sem querer, as palavras duras, as ausências e os erros; e me dá a chance de recomeçar com eles.",
+  "tag_visual": "picos_neve",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "volta",
+  "titulo_bloco": "Traz de volta",
+  "frase": "Me ensina a ser um pai, uma mãe, um avô e uma avó que ensina com o exemplo, e que ora mais do que reclama.",
+  "tag_visual": "cachoeira",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "volta",
+  "titulo_bloco": "Traz de volta",
+  "frase": "E me dá paciência, Senhor, para esperar o tempo de cada um, sem desistir e sem desesperar.",
+  "tag_visual": "lago_nevoa",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "volta",
+  "titulo_bloco": "Traz de volta",
+  "frase": "E que a paz dos meus filhos seja grande, como diz a Tua Palavra.",
+  "tag_visual": "nascer_sol",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "porvoce",
+  "titulo_bloco": "Pelos filhos de cada um",
+  "frase": "Agora, Senhor, eu levanto em oração os filhos de cada pessoa que está ouvindo.",
+  "tag_visual": "rio",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "porvoce",
+  "titulo_bloco": "Pelos filhos de cada um",
+  "frase": "Tu conheces o filho que está no hospital, o filho que está preso, o filho que está desempregado, o filho que está com depressão e o filho que se afastou da família.",
+  "tag_visual": "lago_nevoa",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "porvoce",
+  "titulo_bloco": "Pelos filhos de cada um",
+  "frase": "Pai, alcança cada um deles onde eles estiverem; toca no coração, cura o corpo, liberta a mente e traz paz.",
+  "tag_visual": "floresta",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "porvoce",
+  "titulo_bloco": "Pelos filhos de cada um",
+  "frase": "Eu oro também pelas mães que estão esperando um filho, pelas que perderam um filho, e pelos pais que criam os filhos sozinhos; sustenta cada um deles com o Teu amor.",
+  "tag_visual": "picos_neve",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "porvoce",
+  "titulo_bloco": "Pelos filhos de cada um",
+  "frase": "E pelos filhos que cuidam dos pais idosos, e pelos pais que estão longe dos filhos por causa do trabalho: Senhor, cuida dessas famílias.",
+  "tag_visual": "rio",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "porvoce",
+  "titulo_bloco": "Pelos filhos de cada um",
+  "frase": "E pelos pequenos que ainda nem sabem orar: guarda o sono, a saúde e a inocência deles.",
+  "tag_visual": "cachoeira",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "porvoce",
+  "titulo_bloco": "Pelos filhos de cada um",
+  "frase": "Em nome de Jesus, amém.",
+  "tag_visual": "nascer_sol",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "passo",
+  "titulo_bloco": "Uma palavra para você",
+  "frase": "Quero te deixar uma palavra para hoje: você pode não estar perto dos seus filhos o tempo todo, mas a sua oração chega onde você não chega.",
+  "tag_visual": "rio",
+  "mostrar_texto": false,
+  "referencia": null,
+  "destaque": "A oração *chega* lá.",
+  "rodape": "ONDE VOCÊ NÃO CHEGA"
+ },
+ {
+  "bloco": "passo",
+  "titulo_bloco": "Uma palavra para você",
+  "frase": "Hoje, antes de dormir, coloque a mão no peito e diga o nome de cada filho, entregando um por um nas mãos de Deus.",
+  "tag_visual": "picos_neve",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "passo",
+  "titulo_bloco": "Uma palavra para você",
+  "frase": "Ore pelo nome de cada um deles todos os dias, e confie: Deus está trabalhando, mesmo quando você ainda não vê.",
+  "tag_visual": "lago_nevoa",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "final",
+  "titulo_bloco": "Fica com Deus",
+  "frase": "Se esta oração tocou o seu coração, se inscreva no canal e ative o sininho, e deixa o seu like, para que esta mensagem chegue a mais pais e mães que estão orando pelos filhos.",
+  "tag_visual": "floresta",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "final",
+  "titulo_bloco": "Fica com Deus",
+  "frase": "E nos comentários, deixa o nome dos seus filhos e o seu pedido de oração; e compartilha este vídeo com uma mãe ou um pai que precisa ouvir isso hoje.",
+  "tag_visual": "picos_neve",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "final",
+  "titulo_bloco": "Fica com Deus",
+  "frase": "Os seus filhos serão ensinados pelo Senhor. Até a próxima oração. Fica com Deus.",
+  "tag_visual": "cachoeira",
+  "mostrar_texto": false,
+  "referencia": null
+ }
+]

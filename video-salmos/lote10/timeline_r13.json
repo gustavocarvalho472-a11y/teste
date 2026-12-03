@@ -1,0 +1,5730 @@
+{
+ "duracao_total": 477.5,
+ "motor": "externo",
+ "voz": "work/r13/x.wav",
+ "frases": [
+  {
+   "bloco": "casa",
+   "titulo_bloco": "Quando a casa está pesada",
+   "frase": "Tem casas onde o silêncio pesa mais do que as palavras: cada um no seu canto, cada um com o seu celular, e uma distância que foi crescendo sem ninguém perceber.",
+   "tag_visual": "alpes",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 0,
+   "wav": "work/r13/x.wav",
+   "inicio": 1.92,
+   "fim": 14.64,
+   "duracao": 12.72,
+   "palavras": [
+    {
+     "w": "Tem",
+     "ini": 1.92,
+     "fim": 2.68
+    },
+    {
+     "w": "casas",
+     "ini": 2.68,
+     "fim": 3.16
+    },
+    {
+     "w": "onde",
+     "ini": 3.16,
+     "fim": 3.4
+    },
+    {
+     "w": "o",
+     "ini": 3.4,
+     "fim": 3.5
+    },
+    {
+     "w": "silêncio",
+     "ini": 3.5,
+     "fim": 4.0
+    },
+    {
+     "w": "pesa",
+     "ini": 4.0,
+     "fim": 4.44
+    },
+    {
+     "w": "mais",
+     "ini": 4.44,
+     "fim": 4.76
+    },
+    {
+     "w": "do",
+     "ini": 4.76,
+     "fim": 4.9
+    },
+    {
+     "w": "que",
+     "ini": 4.9,
+     "fim": 5.02
+    },
+    {
+     "w": "as",
+     "ini": 5.02,
+     "fim": 5.16
+    },
+    {
+     "w": "palavras:",
+     "ini": 5.16,
+     "fim": 5.66
+    },
+    {
+     "w": "cada",
+     "ini": 6.78,
+     "fim": 7.22
+    },
+    {
+     "w": "um",
+     "ini": 7.22,
+     "fim": 7.46
+    },
+    {
+     "w": "no",
+     "ini": 7.46,
+     "fim": 7.6
+    },
+    {
+     "w": "seu",
+     "ini": 7.6,
+     "fim": 7.74
+    },
+    {
+     "w": "canto,",
+     "ini": 7.74,
+     "fim": 8.3
+    },
+    {
+     "w": "cada",
+     "ini": 8.86,
+     "fim": 9.52
+    },
+    {
+     "w": "um",
+     "ini": 9.52,
+     "fim": 9.78
+    },
+    {
+     "w": "com",
+     "ini": 9.78,
+     "fim": 9.96
+    },
+    {
+     "w": "o",
+     "ini": 9.96,
+     "fim": 10.01
+    },
+    {
+     "w": "seu",
+     "ini": 9.96,
+     "fim": 10.16
+    },
+    {
+     "w": "celular,",
+     "ini": 10.16,
+     "fim": 10.68
+    },
+    {
+     "w": "e",
+     "ini": 11.34,
+     "fim": 11.78
+    },
+    {
+     "w": "uma",
+     "ini": 11.78,
+     "fim": 11.92
+    },
+    {
+     "w": "distância",
+     "ini": 11.92,
+     "fim": 12.52
+    },
+    {
+     "w": "que",
+     "ini": 12.52,
+     "fim": 12.74
+    },
+    {
+     "w": "foi",
+     "ini": 12.74,
+     "fim": 12.92
+    },
+    {
+     "w": "crescendo",
+     "ini": 12.92,
+     "fim": 13.54
+    },
+    {
+     "w": "sem",
+     "ini": 13.54,
+     "fim": 13.84
+    },
+    {
+     "w": "ninguém",
+     "ini": 13.84,
+     "fim": 14.12
+    },
+    {
+     "w": "perceber.",
+     "ini": 14.12,
+     "fim": 14.64
+    }
+   ]
+  },
+  {
+   "bloco": "casa",
+   "titulo_bloco": "Quando a casa está pesada",
+   "frase": "Talvez na sua casa tenha briga por dinheiro, mágoa entre irmãos, um casamento cansado, ou um filho que se afastou e não conversa mais.",
+   "tag_visual": "por_do_sol",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 1,
+   "wav": "work/r13/x.wav",
+   "inicio": 16.42,
+   "fim": 26.42,
+   "duracao": 10.0,
+   "palavras": [
+    {
+     "w": "Talvez",
+     "ini": 16.42,
+     "fim": 17.0
+    },
+    {
+     "w": "na",
+     "ini": 17.0,
+     "fim": 17.12
+    },
+    {
+     "w": "sua",
+     "ini": 17.12,
+     "fim": 17.26
+    },
+    {
+     "w": "casa",
+     "ini": 17.26,
+     "fim": 17.68
+    },
+    {
+     "w": "tenha",
+     "ini": 17.68,
+     "fim": 17.98
+    },
+    {
+     "w": "briga",
+     "ini": 17.98,
+     "fim": 18.38
+    },
+    {
+     "w": "por",
+     "ini": 18.38,
+     "fim": 18.62
+    },
+    {
+     "w": "dinheiro,",
+     "ini": 18.62,
+     "fim": 19.08
+    },
+    {
+     "w": "mágoa",
+     "ini": 19.08,
+     "fim": 20.32
+    },
+    {
+     "w": "entre",
+     "ini": 20.32,
+     "fim": 20.54
+    },
+    {
+     "w": "irmãos,",
+     "ini": 20.54,
+     "fim": 21.02
+    },
+    {
+     "w": "um",
+     "ini": 21.76,
+     "fim": 21.9
+    },
+    {
+     "w": "casamento",
+     "ini": 21.9,
+     "fim": 22.36
+    },
+    {
+     "w": "cansado,",
+     "ini": 22.36,
+     "fim": 23.16
+    },
+    {
+     "w": "ou",
+     "ini": 23.52,
+     "fim": 23.96
+    },
+    {
+     "w": "um",
+     "ini": 23.96,
+     "fim": 24.04
+    },
+    {
+     "w": "filho",
+     "ini": 24.04,
+     "fim": 24.36
+    },
+    {
+     "w": "que",
+     "ini": 24.36,
+     "fim": 24.54
+    },
+    {
+     "w": "se",
+     "ini": 24.54,
+     "fim": 24.7
+    },
+    {
+     "w": "afastou",
+     "ini": 24.7,
+     "fim": 25.3
+    },
+    {
+     "w": "e",
+     "ini": 25.3,
+     "fim": 25.44
+    },
+    {
+     "w": "não",
+     "ini": 25.44,
+     "fim": 25.58
+    },
+    {
+     "w": "conversa",
+     "ini": 25.58,
+     "fim": 26.16
+    },
+    {
+     "w": "mais.",
+     "ini": 26.16,
+     "fim": 26.42
+    }
+   ]
+  },
+  {
+   "bloco": "casa",
+   "titulo_bloco": "Quando a casa está pesada",
+   "frase": "E você olha para a sua família e pensa: onde foi que a gente se perdeu?",
+   "tag_visual": "lago_montanha",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 2,
+   "wav": "work/r13/x.wav",
+   "inicio": 27.72,
+   "fim": 32.82,
+   "duracao": 5.1,
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 27.72,
+     "fim": 28.32
+    },
+    {
+     "w": "você",
+     "ini": 28.32,
+     "fim": 28.56
+    },
+    {
+     "w": "olha",
+     "ini": 28.56,
+     "fim": 28.82
+    },
+    {
+     "w": "para",
+     "ini": 28.82,
+     "fim": 29.06
+    },
+    {
+     "w": "a",
+     "ini": 29.06,
+     "fim": 29.11
+    },
+    {
+     "w": "sua",
+     "ini": 29.06,
+     "fim": 29.28
+    },
+    {
+     "w": "família",
+     "ini": 29.28,
+     "fim": 29.72
+    },
+    {
+     "w": "e",
+     "ini": 29.72,
+     "fim": 29.98
+    },
+    {
+     "w": "pensa:",
+     "ini": 29.98,
+     "fim": 30.32
+    },
+    {
+     "w": "onde",
+     "ini": 30.32,
+     "fim": 31.36
+    },
+    {
+     "w": "foi",
+     "ini": 31.36,
+     "fim": 31.66
+    },
+    {
+     "w": "que",
+     "ini": 31.66,
+     "fim": 31.82
+    },
+    {
+     "w": "a",
+     "ini": 31.82,
+     "fim": 31.9
+    },
+    {
+     "w": "gente",
+     "ini": 31.9,
+     "fim": 32.06
+    },
+    {
+     "w": "se",
+     "ini": 32.06,
+     "fim": 32.32
+    },
+    {
+     "w": "perdeu?",
+     "ini": 32.32,
+     "fim": 32.82
+    }
+   ]
+  },
+  {
+   "bloco": "casa",
+   "titulo_bloco": "Quando a casa está pesada",
+   "frase": "Talvez você já tenha tentado de tudo: conversar, brigar, ficar em silêncio; e nada mudou. Família é presente de Deus, mas também é o lugar onde a gente mais se machuca, porque é onde a gente mais ama.",
+   "tag_visual": "nascer_sol",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 3,
+   "wav": "work/r13/x.wav",
+   "inicio": 34.1,
+   "fim": 50.14,
+   "duracao": 16.04,
+   "palavras": [
+    {
+     "w": "Talvez",
+     "ini": 34.1,
+     "fim": 34.7
+    },
+    {
+     "w": "você",
+     "ini": 34.7,
+     "fim": 34.92
+    },
+    {
+     "w": "já",
+     "ini": 34.92,
+     "fim": 35.14
+    },
+    {
+     "w": "tenha",
+     "ini": 35.14,
+     "fim": 35.36
+    },
+    {
+     "w": "tentado",
+     "ini": 35.36,
+     "fim": 35.82
+    },
+    {
+     "w": "de",
+     "ini": 35.82,
+     "fim": 36.0
+    },
+    {
+     "w": "tudo:",
+     "ini": 36.0,
+     "fim": 36.38
+    },
+    {
+     "w": "conversar,",
+     "ini": 37.08,
+     "fim": 37.8
+    },
+    {
+     "w": "brigar,",
+     "ini": 38.16,
+     "fim": 38.52
+    },
+    {
+     "w": "ficar",
+     "ini": 38.76,
+     "fim": 38.96
+    },
+    {
+     "w": "em",
+     "ini": 38.96,
+     "fim": 39.14
+    },
+    {
+     "w": "silêncio;",
+     "ini": 39.14,
+     "fim": 39.72
+    },
+    {
+     "w": "e",
+     "ini": 40.74,
+     "fim": 41.02
+    },
+    {
+     "w": "nada",
+     "ini": 41.02,
+     "fim": 41.2
+    },
+    {
+     "w": "mudou.",
+     "ini": 41.2,
+     "fim": 41.62
+    },
+    {
+     "w": "Família",
+     "ini": 42.68,
+     "fim": 43.24
+    },
+    {
+     "w": "é",
+     "ini": 43.24,
+     "fim": 43.29
+    },
+    {
+     "w": "presente",
+     "ini": 43.24,
+     "fim": 43.66
+    },
+    {
+     "w": "de",
+     "ini": 43.66,
+     "fim": 43.96
+    },
+    {
+     "w": "Deus,",
+     "ini": 43.96,
+     "fim": 44.3
+    },
+    {
+     "w": "mas",
+     "ini": 45.02,
+     "fim": 45.52
+    },
+    {
+     "w": "também",
+     "ini": 45.52,
+     "fim": 45.8
+    },
+    {
+     "w": "é",
+     "ini": 45.8,
+     "fim": 45.96
+    },
+    {
+     "w": "o",
+     "ini": 45.96,
+     "fim": 46.01
+    },
+    {
+     "w": "lugar",
+     "ini": 45.98,
+     "fim": 46.3
+    },
+    {
+     "w": "onde",
+     "ini": 46.3,
+     "fim": 46.52
+    },
+    {
+     "w": "a",
+     "ini": 46.52,
+     "fim": 46.6
+    },
+    {
+     "w": "gente",
+     "ini": 46.6,
+     "fim": 46.82
+    },
+    {
+     "w": "mais",
+     "ini": 46.82,
+     "fim": 47.12
+    },
+    {
+     "w": "se",
+     "ini": 47.12,
+     "fim": 47.3
+    },
+    {
+     "w": "machuca,",
+     "ini": 47.3,
+     "fim": 47.82
+    },
+    {
+     "w": "porque",
+     "ini": 48.2,
+     "fim": 48.86
+    },
+    {
+     "w": "é",
+     "ini": 48.86,
+     "fim": 49.0
+    },
+    {
+     "w": "onde",
+     "ini": 49.0,
+     "fim": 49.14
+    },
+    {
+     "w": "a",
+     "ini": 49.14,
+     "fim": 49.26
+    },
+    {
+     "w": "gente",
+     "ini": 49.26,
+     "fim": 49.5
+    },
+    {
+     "w": "mais",
+     "ini": 49.5,
+     "fim": 49.78
+    },
+    {
+     "w": "ama.",
+     "ini": 49.78,
+     "fim": 50.14
+    }
+   ]
+  },
+  {
+   "bloco": "casa",
+   "titulo_bloco": "Quando a casa está pesada",
+   "frase": "Se é assim que você chegou aqui hoje, eu quero orar por você e por cada pessoa da sua casa, porque Deus ainda não desistiu da sua família.",
+   "tag_visual": "campo_flores",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 4,
+   "wav": "work/r13/x.wav",
+   "inicio": 51.8,
+   "fim": 61.36,
+   "duracao": 9.56,
+   "palavras": [
+    {
+     "w": "Se",
+     "ini": 51.8,
+     "fim": 52.36
+    },
+    {
+     "w": "é",
+     "ini": 52.36,
+     "fim": 52.46
+    },
+    {
+     "w": "assim",
+     "ini": 52.46,
+     "fim": 52.7
+    },
+    {
+     "w": "que",
+     "ini": 52.7,
+     "fim": 52.86
+    },
+    {
+     "w": "você",
+     "ini": 52.86,
+     "fim": 53.1
+    },
+    {
+     "w": "chegou",
+     "ini": 53.1,
+     "fim": 53.46
+    },
+    {
+     "w": "aqui",
+     "ini": 53.46,
+     "fim": 53.72
+    },
+    {
+     "w": "hoje,",
+     "ini": 53.72,
+     "fim": 54.1
+    },
+    {
+     "w": "eu",
+     "ini": 54.64,
+     "fim": 54.82
+    },
+    {
+     "w": "quero",
+     "ini": 54.82,
+     "fim": 54.98
+    },
+    {
+     "w": "orar",
+     "ini": 54.98,
+     "fim": 55.3
+    },
+    {
+     "w": "por",
+     "ini": 55.3,
+     "fim": 55.48
+    },
+    {
+     "w": "você",
+     "ini": 55.48,
+     "fim": 55.98
+    },
+    {
+     "w": "e",
+     "ini": 55.98,
+     "fim": 56.16
+    },
+    {
+     "w": "por",
+     "ini": 56.16,
+     "fim": 56.32
+    },
+    {
+     "w": "cada",
+     "ini": 56.32,
+     "fim": 56.56
+    },
+    {
+     "w": "pessoa",
+     "ini": 56.56,
+     "fim": 57.04
+    },
+    {
+     "w": "da",
+     "ini": 57.04,
+     "fim": 57.24
+    },
+    {
+     "w": "sua",
+     "ini": 57.24,
+     "fim": 57.42
+    },
+    {
+     "w": "casa,",
+     "ini": 57.42,
+     "fim": 57.88
+    },
+    {
+     "w": "porque",
+     "ini": 58.38,
+     "fim": 58.98
+    },
+    {
+     "w": "Deus",
+     "ini": 58.98,
+     "fim": 59.32
+    },
+    {
+     "w": "ainda",
+     "ini": 59.32,
+     "fim": 59.64
+    },
+    {
+     "w": "não",
+     "ini": 59.64,
+     "fim": 59.92
+    },
+    {
+     "w": "desistiu",
+     "ini": 59.92,
+     "fim": 60.54
+    },
+    {
+     "w": "da",
+     "ini": 60.54,
+     "fim": 60.68
+    },
+    {
+     "w": "sua",
+     "ini": 60.68,
+     "fim": 60.88
+    },
+    {
+     "w": "família.",
+     "ini": 60.88,
+     "fim": 61.36
+    }
+   ]
+  },
+  {
+   "bloco": "palavra",
+   "titulo_bloco": "Eu e a minha casa",
+   "frase": "Ouça a Palavra do Senhor no livro de Josué, capítulo vinte e quatro, versículo quinze.",
+   "tag_visual": "alpes",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 5,
+   "wav": "work/r13/x.wav",
+   "inicio": 63.6,
+   "fim": 70.12,
+   "duracao": 6.52,
+   "palavras": [
+    {
+     "w": "Ouça",
+     "ini": 63.6,
+     "fim": 64.16
+    },
+    {
+     "w": "a",
+     "ini": 64.16,
+     "fim": 64.32
+    },
+    {
+     "w": "Palavra",
+     "ini": 64.32,
+     "fim": 64.52
+    },
+    {
+     "w": "do",
+     "ini": 64.52,
+     "fim": 64.78
+    },
+    {
+     "w": "Senhor",
+     "ini": 64.78,
+     "fim": 65.06
+    },
+    {
+     "w": "no",
+     "ini": 65.06,
+     "fim": 65.32
+    },
+    {
+     "w": "livro",
+     "ini": 65.32,
+     "fim": 65.64
+    },
+    {
+     "w": "de",
+     "ini": 65.64,
+     "fim": 65.8
+    },
+    {
+     "w": "Josué,",
+     "ini": 65.8,
+     "fim": 66.34
+    },
+    {
+     "w": "capítulo",
+     "ini": 66.9,
+     "fim": 67.36
+    },
+    {
+     "w": "vinte",
+     "ini": 67.36,
+     "fim": 67.684
+    },
+    {
+     "w": "e",
+     "ini": 67.684,
+     "fim": 67.823
+    },
+    {
+     "w": "quatro,",
+     "ini": 67.823,
+     "fim": 68.24
+    },
+    {
+     "w": "versículo",
+     "ini": 68.24,
+     "fim": 68.72
+    },
+    {
+     "w": "quinze.",
+     "ini": 68.72,
+     "fim": 70.12
+    }
+   ]
+  },
+  {
+   "bloco": "palavra",
+   "titulo_bloco": "Eu e a minha casa",
+   "frase": "Escolham hoje a quem vocês vão servir; quanto a mim e à minha casa, nós vamos servir ao Senhor.",
+   "tag_visual": "nascer_sol",
+   "mostrar_texto": true,
+   "referencia": "Josué 24:15",
+   "destaque": "Eu e a minha *casa*.",
+   "rodape": "SERVIREMOS AO SENHOR",
+   "idx": 6,
+   "wav": "work/r13/x.wav",
+   "inicio": 70.12,
+   "fim": 76.6,
+   "duracao": 6.48,
+   "palavras": [
+    {
+     "w": "Escolham",
+     "ini": 70.12,
+     "fim": 70.6
+    },
+    {
+     "w": "hoje",
+     "ini": 70.6,
+     "fim": 70.96
+    },
+    {
+     "w": "a",
+     "ini": 70.96,
+     "fim": 71.14
+    },
+    {
+     "w": "quem",
+     "ini": 71.14,
+     "fim": 71.24
+    },
+    {
+     "w": "vocês",
+     "ini": 71.24,
+     "fim": 71.54
+    },
+    {
+     "w": "vão",
+     "ini": 71.54,
+     "fim": 71.76
+    },
+    {
+     "w": "servir;",
+     "ini": 71.76,
+     "fim": 72.22
+    },
+    {
+     "w": "quanto",
+     "ini": 72.92,
+     "fim": 73.24
+    },
+    {
+     "w": "a",
+     "ini": 73.24,
+     "fim": 73.4
+    },
+    {
+     "w": "mim",
+     "ini": 73.4,
+     "fim": 73.64
+    },
+    {
+     "w": "e",
+     "ini": 73.64,
+     "fim": 73.82
+    },
+    {
+     "w": "à",
+     "ini": 73.82,
+     "fim": 73.9
+    },
+    {
+     "w": "minha",
+     "ini": 73.9,
+     "fim": 74.02
+    },
+    {
+     "w": "casa,",
+     "ini": 74.02,
+     "fim": 74.5
+    },
+    {
+     "w": "nós",
+     "ini": 74.5,
+     "fim": 75.033
+    },
+    {
+     "w": "vamos",
+     "ini": 75.033,
+     "fim": 75.78
+    },
+    {
+     "w": "servir",
+     "ini": 75.78,
+     "fim": 76.16
+    },
+    {
+     "w": "ao",
+     "ini": 76.16,
+     "fim": 76.34
+    },
+    {
+     "w": "Senhor.",
+     "ini": 76.34,
+     "fim": 76.6
+    }
+   ]
+  },
+  {
+   "bloco": "palavra",
+   "titulo_bloco": "Eu e a minha casa",
+   "frase": "E o salmista completa: se o Senhor não construir a casa, é inútil o trabalho de quem a constrói; se o Senhor não guardar a cidade, é inútil a vigia do guarda.",
+   "tag_visual": "vale_nevoa",
+   "mostrar_texto": true,
+   "referencia": "Salmo 127:1",
+   "destaque": "Se o *Senhor* não construir.",
+   "rodape": "A CASA SOBRE A ROCHA",
+   "idx": 7,
+   "wav": "work/r13/x.wav",
+   "inicio": 77.72,
+   "fim": 89.56,
+   "duracao": 11.84,
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 77.72,
+     "fim": 78.26
+    },
+    {
+     "w": "o",
+     "ini": 78.26,
+     "fim": 78.36
+    },
+    {
+     "w": "salmista",
+     "ini": 78.36,
+     "fim": 78.78
+    },
+    {
+     "w": "completa:",
+     "ini": 78.78,
+     "fim": 79.24
+    },
+    {
+     "w": "se",
+     "ini": 80.36,
+     "fim": 80.46
+    },
+    {
+     "w": "o",
+     "ini": 80.46,
+     "fim": 80.58
+    },
+    {
+     "w": "Senhor",
+     "ini": 80.58,
+     "fim": 80.74
+    },
+    {
+     "w": "não",
+     "ini": 80.74,
+     "fim": 80.96
+    },
+    {
+     "w": "construir",
+     "ini": 80.96,
+     "fim": 81.52
+    },
+    {
+     "w": "a",
+     "ini": 81.52,
+     "fim": 81.66
+    },
+    {
+     "w": "casa,",
+     "ini": 81.66,
+     "fim": 82.06
+    },
+    {
+     "w": "é",
+     "ini": 82.54,
+     "fim": 82.76
+    },
+    {
+     "w": "inútil",
+     "ini": 82.76,
+     "fim": 83.16
+    },
+    {
+     "w": "o",
+     "ini": 83.16,
+     "fim": 83.42
+    },
+    {
+     "w": "trabalho",
+     "ini": 83.42,
+     "fim": 83.58
+    },
+    {
+     "w": "de",
+     "ini": 83.58,
+     "fim": 83.8
+    },
+    {
+     "w": "quem",
+     "ini": 83.8,
+     "fim": 83.98
+    },
+    {
+     "w": "a",
+     "ini": 83.98,
+     "fim": 84.1
+    },
+    {
+     "w": "constrói;",
+     "ini": 84.1,
+     "fim": 84.7
+    },
+    {
+     "w": "se",
+     "ini": 85.56,
+     "fim": 85.74
+    },
+    {
+     "w": "o",
+     "ini": 85.74,
+     "fim": 85.84
+    },
+    {
+     "w": "Senhor",
+     "ini": 85.84,
+     "fim": 86.02
+    },
+    {
+     "w": "não",
+     "ini": 86.02,
+     "fim": 86.28
+    },
+    {
+     "w": "guardar",
+     "ini": 86.28,
+     "fim": 86.68
+    },
+    {
+     "w": "a",
+     "ini": 86.68,
+     "fim": 86.8
+    },
+    {
+     "w": "cidade,",
+     "ini": 86.8,
+     "fim": 87.24
+    },
+    {
+     "w": "é",
+     "ini": 87.84,
+     "fim": 87.98
+    },
+    {
+     "w": "inútil",
+     "ini": 87.98,
+     "fim": 88.42
+    },
+    {
+     "w": "a",
+     "ini": 88.42,
+     "fim": 88.6
+    },
+    {
+     "w": "vigia",
+     "ini": 88.6,
+     "fim": 88.92
+    },
+    {
+     "w": "do",
+     "ini": 88.92,
+     "fim": 89.06
+    },
+    {
+     "w": "guarda.",
+     "ini": 89.06,
+     "fim": 89.56
+    }
+   ]
+  },
+  {
+   "bloco": "palavra",
+   "titulo_bloco": "Eu e a minha casa",
+   "frase": "E Paulo ensina o caminho: sejam bondosos e compassivos uns com os outros, perdoando uns aos outros, assim como Deus perdoou vocês em Cristo.",
+   "tag_visual": "lago_montanha",
+   "mostrar_texto": true,
+   "referencia": "Efésios 4:32",
+   "idx": 8,
+   "wav": "work/r13/x.wav",
+   "inicio": 90.5,
+   "fim": 101.1,
+   "duracao": 10.6,
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 90.5,
+     "fim": 90.62
+    },
+    {
+     "w": "Paulo",
+     "ini": 90.62,
+     "fim": 90.962
+    },
+    {
+     "w": "ensina",
+     "ini": 90.962,
+     "fim": 91.353
+    },
+    {
+     "w": "o",
+     "ini": 91.353,
+     "fim": 91.5
+    },
+    {
+     "w": "caminho:",
+     "ini": 91.5,
+     "fim": 91.86
+    },
+    {
+     "w": "sejam",
+     "ini": 92.84,
+     "fim": 93.12
+    },
+    {
+     "w": "bondosos",
+     "ini": 93.12,
+     "fim": 93.78
+    },
+    {
+     "w": "e",
+     "ini": 93.78,
+     "fim": 94.02
+    },
+    {
+     "w": "compassivos",
+     "ini": 94.02,
+     "fim": 94.78
+    },
+    {
+     "w": "uns",
+     "ini": 94.78,
+     "fim": 95.02
+    },
+    {
+     "w": "com",
+     "ini": 95.02,
+     "fim": 95.28
+    },
+    {
+     "w": "os",
+     "ini": 95.28,
+     "fim": 95.48
+    },
+    {
+     "w": "outros,",
+     "ini": 95.48,
+     "fim": 95.68
+    },
+    {
+     "w": "perdoando",
+     "ini": 96.58,
+     "fim": 97.12
+    },
+    {
+     "w": "uns",
+     "ini": 97.12,
+     "fim": 97.38
+    },
+    {
+     "w": "aos",
+     "ini": 97.38,
+     "fim": 97.54
+    },
+    {
+     "w": "outros,",
+     "ini": 97.54,
+     "fim": 97.96
+    },
+    {
+     "w": "assim",
+     "ini": 98.74,
+     "fim": 99.08
+    },
+    {
+     "w": "como",
+     "ini": 99.08,
+     "fim": 99.28
+    },
+    {
+     "w": "Deus",
+     "ini": 99.28,
+     "fim": 99.52
+    },
+    {
+     "w": "perdoou",
+     "ini": 99.52,
+     "fim": 100.1
+    },
+    {
+     "w": "vocês",
+     "ini": 100.1,
+     "fim": 100.4
+    },
+    {
+     "w": "em",
+     "ini": 100.4,
+     "fim": 100.76
+    },
+    {
+     "w": "Cristo.",
+     "ini": 100.76,
+     "fim": 101.1
+    }
+   ]
+  },
+  {
+   "bloco": "escolha",
+   "titulo_bloco": "Uma escolha de cada dia",
+   "frase": "Repara que Josué não espera a família inteira concordar para tomar a decisão; ele diz: quanto a mim e à minha casa.",
+   "tag_visual": "lago_montanha",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 9,
+   "wav": "work/r13/x.wav",
+   "inicio": 103.02,
+   "fim": 110.5,
+   "duracao": 7.48,
+   "palavras": [
+    {
+     "w": "Repara",
+     "ini": 103.02,
+     "fim": 103.5
+    },
+    {
+     "w": "que",
+     "ini": 103.5,
+     "fim": 103.68
+    },
+    {
+     "w": "Josué",
+     "ini": 103.68,
+     "fim": 104.1
+    },
+    {
+     "w": "não",
+     "ini": 104.1,
+     "fim": 104.26
+    },
+    {
+     "w": "espera",
+     "ini": 104.26,
+     "fim": 104.56
+    },
+    {
+     "w": "a",
+     "ini": 104.56,
+     "fim": 104.8
+    },
+    {
+     "w": "família",
+     "ini": 104.8,
+     "fim": 104.98
+    },
+    {
+     "w": "inteira",
+     "ini": 104.98,
+     "fim": 105.44
+    },
+    {
+     "w": "concordar",
+     "ini": 105.44,
+     "fim": 106.0
+    },
+    {
+     "w": "para",
+     "ini": 106.0,
+     "fim": 106.16
+    },
+    {
+     "w": "tomar",
+     "ini": 106.16,
+     "fim": 106.48
+    },
+    {
+     "w": "a",
+     "ini": 106.48,
+     "fim": 106.62
+    },
+    {
+     "w": "decisão;",
+     "ini": 106.62,
+     "fim": 107.14
+    },
+    {
+     "w": "ele",
+     "ini": 107.92,
+     "fim": 108.2
+    },
+    {
+     "w": "diz:",
+     "ini": 108.2,
+     "fim": 108.54
+    },
+    {
+     "w": "quanto",
+     "ini": 108.54,
+     "fim": 109.36
+    },
+    {
+     "w": "a",
+     "ini": 109.36,
+     "fim": 109.5
+    },
+    {
+     "w": "mim",
+     "ini": 109.5,
+     "fim": 109.72
+    },
+    {
+     "w": "e",
+     "ini": 109.72,
+     "fim": 109.88
+    },
+    {
+     "w": "à",
+     "ini": 109.88,
+     "fim": 109.94
+    },
+    {
+     "w": "minha",
+     "ini": 109.94,
+     "fim": 110.08
+    },
+    {
+     "w": "casa.",
+     "ini": 110.08,
+     "fim": 110.5
+    }
+   ]
+  },
+  {
+   "bloco": "escolha",
+   "titulo_bloco": "Uma escolha de cada dia",
+   "frase": "Josué disse isso no fim da vida, depois de ver muita coisa: guerras, perdas e vitórias; e a conclusão dele foi que nada é mais importante do que uma casa que serve a Deus.",
+   "tag_visual": "alpes",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 10,
+   "wav": "work/r13/x.wav",
+   "inicio": 112.0,
+   "fim": 123.02,
+   "duracao": 11.02,
+   "palavras": [
+    {
+     "w": "Josué",
+     "ini": 112.0,
+     "fim": 112.48
+    },
+    {
+     "w": "disse",
+     "ini": 112.48,
+     "fim": 112.72
+    },
+    {
+     "w": "isso",
+     "ini": 112.72,
+     "fim": 113.1
+    },
+    {
+     "w": "no",
+     "ini": 113.1,
+     "fim": 113.24
+    },
+    {
+     "w": "fim",
+     "ini": 113.24,
+     "fim": 113.42
+    },
+    {
+     "w": "da",
+     "ini": 113.42,
+     "fim": 113.56
+    },
+    {
+     "w": "vida,",
+     "ini": 113.56,
+     "fim": 113.86
+    },
+    {
+     "w": "depois",
+     "ini": 114.58,
+     "fim": 114.96
+    },
+    {
+     "w": "de",
+     "ini": 114.96,
+     "fim": 115.1
+    },
+    {
+     "w": "ver",
+     "ini": 115.1,
+     "fim": 115.26
+    },
+    {
+     "w": "muita",
+     "ini": 115.26,
+     "fim": 115.46
+    },
+    {
+     "w": "coisa:",
+     "ini": 115.46,
+     "fim": 115.92
+    },
+    {
+     "w": "guerras,",
+     "ini": 116.32,
+     "fim": 116.78
+    },
+    {
+     "w": "perdas",
+     "ini": 117.12,
+     "fim": 117.46
+    },
+    {
+     "w": "e",
+     "ini": 117.46,
+     "fim": 117.62
+    },
+    {
+     "w": "vitórias;",
+     "ini": 117.62,
+     "fim": 118.14
+    },
+    {
+     "w": "e",
+     "ini": 118.88,
+     "fim": 119.1
+    },
+    {
+     "w": "a",
+     "ini": 119.1,
+     "fim": 119.16
+    },
+    {
+     "w": "conclusão",
+     "ini": 119.16,
+     "fim": 119.6
+    },
+    {
+     "w": "dele",
+     "ini": 119.6,
+     "fim": 119.82
+    },
+    {
+     "w": "foi",
+     "ini": 119.82,
+     "fim": 120.08
+    },
+    {
+     "w": "que",
+     "ini": 120.08,
+     "fim": 120.22
+    },
+    {
+     "w": "nada",
+     "ini": 120.22,
+     "fim": 120.44
+    },
+    {
+     "w": "é",
+     "ini": 120.44,
+     "fim": 120.62
+    },
+    {
+     "w": "mais",
+     "ini": 120.62,
+     "fim": 120.82
+    },
+    {
+     "w": "importante",
+     "ini": 120.82,
+     "fim": 121.36
+    },
+    {
+     "w": "do",
+     "ini": 121.36,
+     "fim": 121.58
+    },
+    {
+     "w": "que",
+     "ini": 121.58,
+     "fim": 121.72
+    },
+    {
+     "w": "uma",
+     "ini": 121.72,
+     "fim": 121.86
+    },
+    {
+     "w": "casa",
+     "ini": 121.86,
+     "fim": 122.2
+    },
+    {
+     "w": "que",
+     "ini": 122.2,
+     "fim": 122.36
+    },
+    {
+     "w": "serve",
+     "ini": 122.36,
+     "fim": 122.66
+    },
+    {
+     "w": "a",
+     "ini": 122.66,
+     "fim": 122.86
+    },
+    {
+     "w": "Deus.",
+     "ini": 122.86,
+     "fim": 123.02
+    }
+   ]
+  },
+  {
+   "bloco": "escolha",
+   "titulo_bloco": "Uma escolha de cada dia",
+   "frase": "Às vezes a mudança de uma família começa com uma pessoa só que decide: aqui, nesta casa, Deus vai ter lugar.",
+   "tag_visual": "por_do_sol",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 11,
+   "wav": "work/r13/x.wav",
+   "inicio": 124.54,
+   "fim": 132.16,
+   "duracao": 7.62,
+   "palavras": [
+    {
+     "w": "Às",
+     "ini": 124.54,
+     "fim": 124.84
+    },
+    {
+     "w": "vezes",
+     "ini": 124.84,
+     "fim": 125.0
+    },
+    {
+     "w": "a",
+     "ini": 125.0,
+     "fim": 125.18
+    },
+    {
+     "w": "mudança",
+     "ini": 125.18,
+     "fim": 125.6
+    },
+    {
+     "w": "de",
+     "ini": 125.6,
+     "fim": 125.74
+    },
+    {
+     "w": "uma",
+     "ini": 125.74,
+     "fim": 125.86
+    },
+    {
+     "w": "família",
+     "ini": 125.86,
+     "fim": 126.28
+    },
+    {
+     "w": "começa",
+     "ini": 126.28,
+     "fim": 126.72
+    },
+    {
+     "w": "com",
+     "ini": 126.72,
+     "fim": 126.96
+    },
+    {
+     "w": "uma",
+     "ini": 126.96,
+     "fim": 127.06
+    },
+    {
+     "w": "pessoa",
+     "ini": 127.06,
+     "fim": 127.5
+    },
+    {
+     "w": "só",
+     "ini": 127.5,
+     "fim": 127.58
+    },
+    {
+     "w": "que",
+     "ini": 127.58,
+     "fim": 128.38
+    },
+    {
+     "w": "decide:",
+     "ini": 128.38,
+     "fim": 128.84
+    },
+    {
+     "w": "aqui,",
+     "ini": 129.26,
+     "fim": 130.02
+    },
+    {
+     "w": "nesta",
+     "ini": 130.02,
+     "fim": 130.32
+    },
+    {
+     "w": "casa,",
+     "ini": 130.32,
+     "fim": 130.7
+    },
+    {
+     "w": "Deus",
+     "ini": 131.24,
+     "fim": 131.5
+    },
+    {
+     "w": "vai",
+     "ini": 131.5,
+     "fim": 131.7
+    },
+    {
+     "w": "ter",
+     "ini": 131.7,
+     "fim": 131.84
+    },
+    {
+     "w": "lugar.",
+     "ini": 131.84,
+     "fim": 132.16
+    }
+   ]
+  },
+  {
+   "bloco": "escolha",
+   "titulo_bloco": "Uma escolha de cada dia",
+   "frase": "E servir ao Senhor em casa não é fazer culto todo dia; é perdoar mais rápido, falar com mais carinho, orar juntos antes de dormir, e colocar Deus no meio das decisões.",
+   "tag_visual": "campo_flores",
+   "mostrar_texto": false,
+   "referencia": null,
+   "destaque": "Comece por *você*.",
+   "rodape": "UMA PESSOA MUDA UMA CASA",
+   "idx": 12,
+   "wav": "work/r13/x.wav",
+   "inicio": 133.72,
+   "fim": 146.22,
+   "duracao": 12.5,
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 133.72,
+     "fim": 133.86
+    },
+    {
+     "w": "servir",
+     "ini": 133.86,
+     "fim": 134.12
+    },
+    {
+     "w": "ao",
+     "ini": 134.12,
+     "fim": 134.32
+    },
+    {
+     "w": "Senhor",
+     "ini": 134.32,
+     "fim": 134.54
+    },
+    {
+     "w": "em",
+     "ini": 134.54,
+     "fim": 134.78
+    },
+    {
+     "w": "casa",
+     "ini": 134.78,
+     "fim": 135.08
+    },
+    {
+     "w": "não",
+     "ini": 135.08,
+     "fim": 135.28
+    },
+    {
+     "w": "é",
+     "ini": 135.28,
+     "fim": 135.42
+    },
+    {
+     "w": "fazer",
+     "ini": 135.42,
+     "fim": 135.66
+    },
+    {
+     "w": "culto",
+     "ini": 135.66,
+     "fim": 136.2
+    },
+    {
+     "w": "todo",
+     "ini": 136.2,
+     "fim": 136.42
+    },
+    {
+     "w": "dia;",
+     "ini": 136.42,
+     "fim": 136.8
+    },
+    {
+     "w": "é",
+     "ini": 137.78,
+     "fim": 137.94
+    },
+    {
+     "w": "perdoar",
+     "ini": 137.94,
+     "fim": 138.32
+    },
+    {
+     "w": "mais",
+     "ini": 138.32,
+     "fim": 138.54
+    },
+    {
+     "w": "rápido,",
+     "ini": 138.54,
+     "fim": 138.96
+    },
+    {
+     "w": "falar",
+     "ini": 139.6,
+     "fim": 139.92
+    },
+    {
+     "w": "com",
+     "ini": 139.92,
+     "fim": 140.14
+    },
+    {
+     "w": "mais",
+     "ini": 140.14,
+     "fim": 140.36
+    },
+    {
+     "w": "carinho,",
+     "ini": 140.36,
+     "fim": 140.84
+    },
+    {
+     "w": "orar",
+     "ini": 141.58,
+     "fim": 141.86
+    },
+    {
+     "w": "juntos",
+     "ini": 141.86,
+     "fim": 142.24
+    },
+    {
+     "w": "antes",
+     "ini": 142.24,
+     "fim": 142.72
+    },
+    {
+     "w": "de",
+     "ini": 142.72,
+     "fim": 142.9
+    },
+    {
+     "w": "dormir,",
+     "ini": 142.9,
+     "fim": 143.22
+    },
+    {
+     "w": "e",
+     "ini": 143.22,
+     "fim": 144.34
+    },
+    {
+     "w": "colocar",
+     "ini": 144.34,
+     "fim": 144.62
+    },
+    {
+     "w": "Deus",
+     "ini": 144.62,
+     "fim": 145.1
+    },
+    {
+     "w": "no",
+     "ini": 145.1,
+     "fim": 145.3
+    },
+    {
+     "w": "meio",
+     "ini": 145.3,
+     "fim": 145.48
+    },
+    {
+     "w": "das",
+     "ini": 145.48,
+     "fim": 145.68
+    },
+    {
+     "w": "decisões.",
+     "ini": 145.68,
+     "fim": 146.22
+    }
+   ]
+  },
+  {
+   "bloco": "construir",
+   "titulo_bloco": "Quem constrói a casa",
+   "frase": "E o salmo lembra que dá para trabalhar muito, pagar todas as contas e ainda assim ver a casa desmoronar por dentro, se Deus não for o construtor.",
+   "tag_visual": "alpes",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 13,
+   "wav": "work/r13/x.wav",
+   "inicio": 147.74,
+   "fim": 157.7,
+   "duracao": 9.96,
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 147.74,
+     "fim": 148.02
+    },
+    {
+     "w": "o",
+     "ini": 148.02,
+     "fim": 148.14
+    },
+    {
+     "w": "salmo",
+     "ini": 148.14,
+     "fim": 148.48
+    },
+    {
+     "w": "lembra",
+     "ini": 148.48,
+     "fim": 148.84
+    },
+    {
+     "w": "que",
+     "ini": 148.84,
+     "fim": 148.98
+    },
+    {
+     "w": "dá",
+     "ini": 148.98,
+     "fim": 149.14
+    },
+    {
+     "w": "para",
+     "ini": 149.14,
+     "fim": 149.3
+    },
+    {
+     "w": "trabalhar",
+     "ini": 149.3,
+     "fim": 149.66
+    },
+    {
+     "w": "muito,",
+     "ini": 149.66,
+     "fim": 150.12
+    },
+    {
+     "w": "pagar",
+     "ini": 150.84,
+     "fim": 151.04
+    },
+    {
+     "w": "todas",
+     "ini": 151.04,
+     "fim": 151.44
+    },
+    {
+     "w": "as",
+     "ini": 151.44,
+     "fim": 151.78
+    },
+    {
+     "w": "contas",
+     "ini": 151.78,
+     "fim": 152.82
+    },
+    {
+     "w": "e",
+     "ini": 152.82,
+     "fim": 153.12
+    },
+    {
+     "w": "ainda",
+     "ini": 153.12,
+     "fim": 153.3
+    },
+    {
+     "w": "assim",
+     "ini": 153.3,
+     "fim": 153.58
+    },
+    {
+     "w": "ver",
+     "ini": 153.58,
+     "fim": 153.76
+    },
+    {
+     "w": "a",
+     "ini": 153.76,
+     "fim": 153.88
+    },
+    {
+     "w": "casa",
+     "ini": 153.88,
+     "fim": 154.2
+    },
+    {
+     "w": "desmoronar",
+     "ini": 154.2,
+     "fim": 154.78
+    },
+    {
+     "w": "por",
+     "ini": 154.78,
+     "fim": 155.0
+    },
+    {
+     "w": "dentro,",
+     "ini": 155.0,
+     "fim": 155.34
+    },
+    {
+     "w": "se",
+     "ini": 155.34,
+     "fim": 156.42
+    },
+    {
+     "w": "Deus",
+     "ini": 156.42,
+     "fim": 156.62
+    },
+    {
+     "w": "não",
+     "ini": 156.62,
+     "fim": 156.82
+    },
+    {
+     "w": "for",
+     "ini": 156.82,
+     "fim": 157.06
+    },
+    {
+     "w": "o",
+     "ini": 157.06,
+     "fim": 157.18
+    },
+    {
+     "w": "construtor.",
+     "ini": 157.18,
+     "fim": 157.7
+    }
+   ]
+  },
+  {
+   "bloco": "construir",
+   "titulo_bloco": "Quem constrói a casa",
+   "frase": "Paredes a gente levanta com tijolo; mas família a gente levanta com perdão, com presença e com oração.",
+   "tag_visual": "nascer_sol",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 14,
+   "wav": "work/r13/x.wav",
+   "inicio": 159.08,
+   "fim": 167.42,
+   "duracao": 8.34,
+   "palavras": [
+    {
+     "w": "Paredes",
+     "ini": 159.08,
+     "fim": 159.64
+    },
+    {
+     "w": "a",
+     "ini": 159.64,
+     "fim": 159.76
+    },
+    {
+     "w": "gente",
+     "ini": 159.76,
+     "fim": 159.94
+    },
+    {
+     "w": "levanta",
+     "ini": 159.94,
+     "fim": 160.54
+    },
+    {
+     "w": "com",
+     "ini": 160.54,
+     "fim": 160.68
+    },
+    {
+     "w": "tijolo;",
+     "ini": 160.68,
+     "fim": 161.16
+    },
+    {
+     "w": "mas",
+     "ini": 161.92,
+     "fim": 162.2
+    },
+    {
+     "w": "família",
+     "ini": 162.2,
+     "fim": 162.6
+    },
+    {
+     "w": "a",
+     "ini": 162.6,
+     "fim": 162.74
+    },
+    {
+     "w": "gente",
+     "ini": 162.74,
+     "fim": 162.86
+    },
+    {
+     "w": "levanta",
+     "ini": 162.86,
+     "fim": 163.36
+    },
+    {
+     "w": "com",
+     "ini": 163.36,
+     "fim": 163.48
+    },
+    {
+     "w": "perdão,",
+     "ini": 163.48,
+     "fim": 163.98
+    },
+    {
+     "w": "com",
+     "ini": 164.66,
+     "fim": 164.71
+    },
+    {
+     "w": "presença",
+     "ini": 164.7,
+     "fim": 165.28
+    },
+    {
+     "w": "e",
+     "ini": 165.28,
+     "fim": 165.44
+    },
+    {
+     "w": "com",
+     "ini": 165.44,
+     "fim": 165.58
+    },
+    {
+     "w": "oração.",
+     "ini": 165.58,
+     "fim": 167.42
+    }
+   ]
+  },
+  {
+   "bloco": "construir",
+   "titulo_bloco": "Quem constrói a casa",
+   "frase": "Uma família não precisa ser perfeita para ser abençoada; ela precisa ser entregue nas mãos de Deus.",
+   "tag_visual": "campo_flores",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 15,
+   "wav": "work/r13/x.wav",
+   "inicio": 167.42,
+   "fim": 173.56,
+   "duracao": 6.14,
+   "palavras": [
+    {
+     "w": "Uma",
+     "ini": 167.42,
+     "fim": 167.58
+    },
+    {
+     "w": "família",
+     "ini": 167.58,
+     "fim": 167.94
+    },
+    {
+     "w": "não",
+     "ini": 167.94,
+     "fim": 168.1
+    },
+    {
+     "w": "precisa",
+     "ini": 168.1,
+     "fim": 168.5
+    },
+    {
+     "w": "ser",
+     "ini": 168.5,
+     "fim": 168.76
+    },
+    {
+     "w": "perfeita",
+     "ini": 168.76,
+     "fim": 169.36
+    },
+    {
+     "w": "para",
+     "ini": 169.36,
+     "fim": 169.56
+    },
+    {
+     "w": "ser",
+     "ini": 169.56,
+     "fim": 169.78
+    },
+    {
+     "w": "abençoada;",
+     "ini": 169.78,
+     "fim": 170.4
+    },
+    {
+     "w": "ela",
+     "ini": 171.32,
+     "fim": 171.54
+    },
+    {
+     "w": "precisa",
+     "ini": 171.54,
+     "fim": 171.9
+    },
+    {
+     "w": "ser",
+     "ini": 171.9,
+     "fim": 172.22
+    },
+    {
+     "w": "entregue",
+     "ini": 172.22,
+     "fim": 172.76
+    },
+    {
+     "w": "nas",
+     "ini": 172.76,
+     "fim": 172.9
+    },
+    {
+     "w": "mãos",
+     "ini": 172.9,
+     "fim": 173.22
+    },
+    {
+     "w": "de",
+     "ini": 173.22,
+     "fim": 173.34
+    },
+    {
+     "w": "Deus.",
+     "ini": 173.34,
+     "fim": 173.56
+    }
+   ]
+  },
+  {
+   "bloco": "construir",
+   "titulo_bloco": "Quem constrói a casa",
+   "frase": "E a promessa que Paulo deu ao carcereiro foi esta: creia no Senhor Jesus, e você será salvo, você e a sua casa.",
+   "tag_visual": "vale_nevoa",
+   "mostrar_texto": true,
+   "referencia": "Atos 16:31",
+   "idx": 16,
+   "wav": "work/r13/x.wav",
+   "inicio": 175.04,
+   "fim": 184.5,
+   "duracao": 9.46,
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 175.04,
+     "fim": 175.26
+    },
+    {
+     "w": "a",
+     "ini": 175.26,
+     "fim": 175.32
+    },
+    {
+     "w": "promessa",
+     "ini": 175.32,
+     "fim": 175.72
+    },
+    {
+     "w": "que",
+     "ini": 175.72,
+     "fim": 175.96
+    },
+    {
+     "w": "Paulo",
+     "ini": 175.96,
+     "fim": 176.32
+    },
+    {
+     "w": "deu",
+     "ini": 176.32,
+     "fim": 176.54
+    },
+    {
+     "w": "ao",
+     "ini": 176.54,
+     "fim": 176.72
+    },
+    {
+     "w": "carcereiro",
+     "ini": 176.72,
+     "fim": 177.28
+    },
+    {
+     "w": "foi",
+     "ini": 177.28,
+     "fim": 177.56
+    },
+    {
+     "w": "esta:",
+     "ini": 177.56,
+     "fim": 177.86
+    },
+    {
+     "w": "creia",
+     "ini": 178.86,
+     "fim": 179.18
+    },
+    {
+     "w": "no",
+     "ini": 179.18,
+     "fim": 179.36
+    },
+    {
+     "w": "Senhor",
+     "ini": 179.36,
+     "fim": 179.62
+    },
+    {
+     "w": "Jesus,",
+     "ini": 179.62,
+     "fim": 180.0
+    },
+    {
+     "w": "e",
+     "ini": 180.0,
+     "fim": 180.82
+    },
+    {
+     "w": "você",
+     "ini": 180.82,
+     "fim": 181.04
+    },
+    {
+     "w": "será",
+     "ini": 181.04,
+     "fim": 181.32
+    },
+    {
+     "w": "salvo,",
+     "ini": 181.32,
+     "fim": 181.94
+    },
+    {
+     "w": "você",
+     "ini": 182.7,
+     "fim": 183.26
+    },
+    {
+     "w": "e",
+     "ini": 183.26,
+     "fim": 183.82
+    },
+    {
+     "w": "a",
+     "ini": 183.82,
+     "fim": 183.94
+    },
+    {
+     "w": "sua",
+     "ini": 183.94,
+     "fim": 184.1
+    },
+    {
+     "w": "casa.",
+     "ini": 184.1,
+     "fim": 184.5
+    }
+   ]
+  },
+  {
+   "bloco": "construir",
+   "titulo_bloco": "Quem constrói a casa",
+   "frase": "Vamos orar; e se você quer entregar a sua família a Deus, escreve nos comentários: eu e a minha casa serviremos ao Senhor; e deixa o nome de cada pessoa da sua família.",
+   "tag_visual": "lago_montanha",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 17,
+   "wav": "work/r13/x.wav",
+   "inicio": 186.06,
+   "fim": 202.1,
+   "duracao": 16.04,
+   "palavras": [
+    {
+     "w": "Vamos",
+     "ini": 186.06,
+     "fim": 186.62
+    },
+    {
+     "w": "orar;",
+     "ini": 186.62,
+     "fim": 187.08
+    },
+    {
+     "w": "e",
+     "ini": 187.94,
+     "fim": 188.34
+    },
+    {
+     "w": "se",
+     "ini": 188.34,
+     "fim": 188.42
+    },
+    {
+     "w": "você",
+     "ini": 188.42,
+     "fim": 188.64
+    },
+    {
+     "w": "quer",
+     "ini": 188.64,
+     "fim": 188.86
+    },
+    {
+     "w": "entregar",
+     "ini": 188.86,
+     "fim": 189.28
+    },
+    {
+     "w": "a",
+     "ini": 189.28,
+     "fim": 189.42
+    },
+    {
+     "w": "sua",
+     "ini": 189.42,
+     "fim": 189.58
+    },
+    {
+     "w": "família",
+     "ini": 189.58,
+     "fim": 190.0
+    },
+    {
+     "w": "a",
+     "ini": 190.0,
+     "fim": 190.18
+    },
+    {
+     "w": "Deus,",
+     "ini": 190.18,
+     "fim": 190.38
+    },
+    {
+     "w": "escreve",
+     "ini": 191.42,
+     "fim": 191.9
+    },
+    {
+     "w": "nos",
+     "ini": 191.9,
+     "fim": 192.08
+    },
+    {
+     "w": "comentários:",
+     "ini": 192.08,
+     "fim": 192.68
+    },
+    {
+     "w": "eu",
+     "ini": 194.34,
+     "fim": 194.6
+    },
+    {
+     "w": "e",
+     "ini": 194.6,
+     "fim": 195.24
+    },
+    {
+     "w": "a",
+     "ini": 195.24,
+     "fim": 195.32
+    },
+    {
+     "w": "minha",
+     "ini": 195.32,
+     "fim": 195.44
+    },
+    {
+     "w": "casa",
+     "ini": 195.44,
+     "fim": 195.82
+    },
+    {
+     "w": "serviremos",
+     "ini": 195.82,
+     "fim": 196.56
+    },
+    {
+     "w": "ao",
+     "ini": 196.56,
+     "fim": 196.76
+    },
+    {
+     "w": "Senhor;",
+     "ini": 196.76,
+     "fim": 197.04
+    },
+    {
+     "w": "e",
+     "ini": 198.06,
+     "fim": 198.62
+    },
+    {
+     "w": "deixa",
+     "ini": 198.62,
+     "fim": 198.9
+    },
+    {
+     "w": "o",
+     "ini": 198.9,
+     "fim": 198.96
+    },
+    {
+     "w": "nome",
+     "ini": 198.96,
+     "fim": 199.22
+    },
+    {
+     "w": "de",
+     "ini": 199.22,
+     "fim": 200.5
+    },
+    {
+     "w": "cada",
+     "ini": 200.5,
+     "fim": 200.76
+    },
+    {
+     "w": "pessoa",
+     "ini": 200.76,
+     "fim": 201.26
+    },
+    {
+     "w": "da",
+     "ini": 201.26,
+     "fim": 201.46
+    },
+    {
+     "w": "sua",
+     "ini": 201.46,
+     "fim": 201.64
+    },
+    {
+     "w": "família.",
+     "ini": 201.64,
+     "fim": 202.1
+    }
+   ]
+  },
+  {
+   "bloco": "oracao",
+   "titulo_bloco": "Entra na minha casa",
+   "frase": "Senhor, hoje eu Te entrego a minha família; eu Te convido a entrar na minha casa, a sentar à nossa mesa e a ser o centro de tudo o que nós vivemos.",
+   "tag_visual": "alpes",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 18,
+   "wav": "work/r13/x.wav",
+   "inicio": 204.18,
+   "fim": 215.18,
+   "duracao": 11.0,
+   "palavras": [
+    {
+     "w": "Senhor,",
+     "ini": 204.18,
+     "fim": 204.74
+    },
+    {
+     "w": "hoje",
+     "ini": 205.78,
+     "fim": 205.96
+    },
+    {
+     "w": "eu",
+     "ini": 205.96,
+     "fim": 206.06
+    },
+    {
+     "w": "Te",
+     "ini": 206.06,
+     "fim": 206.16
+    },
+    {
+     "w": "entrego",
+     "ini": 206.16,
+     "fim": 206.56
+    },
+    {
+     "w": "a",
+     "ini": 206.56,
+     "fim": 206.64
+    },
+    {
+     "w": "minha",
+     "ini": 206.64,
+     "fim": 206.76
+    },
+    {
+     "w": "família;",
+     "ini": 206.76,
+     "fim": 207.24
+    },
+    {
+     "w": "eu",
+     "ini": 208.46,
+     "fim": 208.6
+    },
+    {
+     "w": "Te",
+     "ini": 208.6,
+     "fim": 208.72
+    },
+    {
+     "w": "convido",
+     "ini": 208.72,
+     "fim": 209.12
+    },
+    {
+     "w": "a",
+     "ini": 209.12,
+     "fim": 209.26
+    },
+    {
+     "w": "entrar",
+     "ini": 209.26,
+     "fim": 209.46
+    },
+    {
+     "w": "na",
+     "ini": 209.46,
+     "fim": 209.64
+    },
+    {
+     "w": "minha",
+     "ini": 209.64,
+     "fim": 209.8
+    },
+    {
+     "w": "casa,",
+     "ini": 209.8,
+     "fim": 210.26
+    },
+    {
+     "w": "a",
+     "ini": 210.26,
+     "fim": 211.28
+    },
+    {
+     "w": "sentar",
+     "ini": 211.28,
+     "fim": 211.68
+    },
+    {
+     "w": "à",
+     "ini": 211.68,
+     "fim": 211.82
+    },
+    {
+     "w": "nossa",
+     "ini": 211.82,
+     "fim": 211.96
+    },
+    {
+     "w": "mesa",
+     "ini": 211.96,
+     "fim": 212.48
+    },
+    {
+     "w": "e",
+     "ini": 212.48,
+     "fim": 213.02
+    },
+    {
+     "w": "a",
+     "ini": 213.02,
+     "fim": 213.08
+    },
+    {
+     "w": "ser",
+     "ini": 213.08,
+     "fim": 213.28
+    },
+    {
+     "w": "o",
+     "ini": 213.28,
+     "fim": 213.42
+    },
+    {
+     "w": "centro",
+     "ini": 213.42,
+     "fim": 213.7
+    },
+    {
+     "w": "de",
+     "ini": 213.7,
+     "fim": 213.92
+    },
+    {
+     "w": "tudo",
+     "ini": 213.92,
+     "fim": 214.24
+    },
+    {
+     "w": "o",
+     "ini": 214.24,
+     "fim": 214.29
+    },
+    {
+     "w": "que",
+     "ini": 214.24,
+     "fim": 214.44
+    },
+    {
+     "w": "nós",
+     "ini": 214.44,
+     "fim": 214.64
+    },
+    {
+     "w": "vivemos.",
+     "ini": 214.64,
+     "fim": 215.18
+    }
+   ]
+  },
+  {
+   "bloco": "oracao",
+   "titulo_bloco": "Entra na minha casa",
+   "frase": "Eu reconheço que eu não consigo consertar a minha família sozinho; eu já tentei com palavras, com cobranças e com silêncio, e não deu certo; então eu entrego nas Tuas mãos.",
+   "tag_visual": "por_do_sol",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 19,
+   "wav": "work/r13/x.wav",
+   "inicio": 216.16,
+   "fim": 227.88,
+   "duracao": 11.72,
+   "palavras": [
+    {
+     "w": "Eu",
+     "ini": 216.16,
+     "fim": 216.7
+    },
+    {
+     "w": "reconheço",
+     "ini": 216.7,
+     "fim": 217.24
+    },
+    {
+     "w": "que",
+     "ini": 217.24,
+     "fim": 217.4
+    },
+    {
+     "w": "eu",
+     "ini": 217.4,
+     "fim": 217.46
+    },
+    {
+     "w": "não",
+     "ini": 217.46,
+     "fim": 217.54
+    },
+    {
+     "w": "consigo",
+     "ini": 217.54,
+     "fim": 218.0
+    },
+    {
+     "w": "consertar",
+     "ini": 218.0,
+     "fim": 218.58
+    },
+    {
+     "w": "a",
+     "ini": 218.58,
+     "fim": 218.7
+    },
+    {
+     "w": "minha",
+     "ini": 218.7,
+     "fim": 218.82
+    },
+    {
+     "w": "família",
+     "ini": 218.82,
+     "fim": 219.18
+    },
+    {
+     "w": "sozinho;",
+     "ini": 219.18,
+     "fim": 219.74
+    },
+    {
+     "w": "eu",
+     "ini": 220.5,
+     "fim": 220.68
+    },
+    {
+     "w": "já",
+     "ini": 220.68,
+     "fim": 220.82
+    },
+    {
+     "w": "tentei",
+     "ini": 220.82,
+     "fim": 221.2
+    },
+    {
+     "w": "com",
+     "ini": 221.2,
+     "fim": 221.32
+    },
+    {
+     "w": "palavras,",
+     "ini": 221.32,
+     "fim": 221.72
+    },
+    {
+     "w": "com",
+     "ini": 222.1,
+     "fim": 222.16
+    },
+    {
+     "w": "cobranças",
+     "ini": 222.16,
+     "fim": 222.74
+    },
+    {
+     "w": "e",
+     "ini": 222.74,
+     "fim": 222.92
+    },
+    {
+     "w": "com",
+     "ini": 222.92,
+     "fim": 223.0
+    },
+    {
+     "w": "silêncio,",
+     "ini": 223.0,
+     "fim": 223.6
+    },
+    {
+     "w": "e",
+     "ini": 223.6,
+     "fim": 223.74
+    },
+    {
+     "w": "não",
+     "ini": 223.74,
+     "fim": 223.84
+    },
+    {
+     "w": "deu",
+     "ini": 223.84,
+     "fim": 223.98
+    },
+    {
+     "w": "certo;",
+     "ini": 223.98,
+     "fim": 224.36
+    },
+    {
+     "w": "então",
+     "ini": 225.14,
+     "fim": 225.72
+    },
+    {
+     "w": "eu",
+     "ini": 226.26,
+     "fim": 226.62
+    },
+    {
+     "w": "entrego",
+     "ini": 226.62,
+     "fim": 227.06
+    },
+    {
+     "w": "nas",
+     "ini": 227.06,
+     "fim": 227.24
+    },
+    {
+     "w": "Tuas",
+     "ini": 227.24,
+     "fim": 227.5
+    },
+    {
+     "w": "mãos.",
+     "ini": 227.5,
+     "fim": 227.88
+    }
+   ]
+  },
+  {
+   "bloco": "oracao",
+   "titulo_bloco": "Entra na minha casa",
+   "frase": "Pai, onde existe briga, coloca paz; onde existe mágoa, coloca perdão; e onde existe distância, constrói uma ponte de amor.",
+   "tag_visual": "campo_flores",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 20,
+   "wav": "work/r13/x.wav",
+   "inicio": 229.24,
+   "fim": 239.08,
+   "duracao": 9.84,
+   "palavras": [
+    {
+     "w": "Pai,",
+     "ini": 229.24,
+     "fim": 229.74
+    },
+    {
+     "w": "onde",
+     "ini": 230.34,
+     "fim": 230.54
+    },
+    {
+     "w": "existe",
+     "ini": 230.54,
+     "fim": 230.86
+    },
+    {
+     "w": "briga,",
+     "ini": 230.86,
+     "fim": 231.3
+    },
+    {
+     "w": "coloca",
+     "ini": 231.86,
+     "fim": 232.04
+    },
+    {
+     "w": "paz;",
+     "ini": 232.04,
+     "fim": 232.52
+    },
+    {
+     "w": "onde",
+     "ini": 233.36,
+     "fim": 233.54
+    },
+    {
+     "w": "existe",
+     "ini": 233.54,
+     "fim": 233.82
+    },
+    {
+     "w": "mágoa,",
+     "ini": 233.82,
+     "fim": 234.28
+    },
+    {
+     "w": "coloca",
+     "ini": 234.28,
+     "fim": 234.52
+    },
+    {
+     "w": "perdão;",
+     "ini": 234.52,
+     "fim": 235.06
+    },
+    {
+     "w": "e",
+     "ini": 235.84,
+     "fim": 235.89
+    },
+    {
+     "w": "onde",
+     "ini": 235.88,
+     "fim": 236.0
+    },
+    {
+     "w": "existe",
+     "ini": 236.0,
+     "fim": 236.34
+    },
+    {
+     "w": "distância,",
+     "ini": 236.34,
+     "fim": 237.04
+    },
+    {
+     "w": "constrói",
+     "ini": 237.72,
+     "fim": 238.12
+    },
+    {
+     "w": "uma",
+     "ini": 238.12,
+     "fim": 238.26
+    },
+    {
+     "w": "ponte",
+     "ini": 238.26,
+     "fim": 238.68
+    },
+    {
+     "w": "de",
+     "ini": 238.68,
+     "fim": 238.86
+    },
+    {
+     "w": "amor.",
+     "ini": 238.86,
+     "fim": 239.08
+    }
+   ]
+  },
+  {
+   "bloco": "oracao",
+   "titulo_bloco": "Entra na minha casa",
+   "frase": "Tira do meio de nós a comparação, a crítica e o orgulho, e ensina cada um a pedir desculpa sem medo e a perdoar sem guardar conta.",
+   "tag_visual": "lago_montanha",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 21,
+   "wav": "work/r13/x.wav",
+   "inicio": 239.98,
+   "fim": 249.6,
+   "duracao": 9.62,
+   "palavras": [
+    {
+     "w": "Tira",
+     "ini": 239.98,
+     "fim": 240.54
+    },
+    {
+     "w": "do",
+     "ini": 240.54,
+     "fim": 240.68
+    },
+    {
+     "w": "meio",
+     "ini": 240.68,
+     "fim": 240.86
+    },
+    {
+     "w": "de",
+     "ini": 240.86,
+     "fim": 241.04
+    },
+    {
+     "w": "nós",
+     "ini": 241.04,
+     "fim": 241.22
+    },
+    {
+     "w": "a",
+     "ini": 241.22,
+     "fim": 241.44
+    },
+    {
+     "w": "comparação,",
+     "ini": 241.44,
+     "fim": 242.14
+    },
+    {
+     "w": "a",
+     "ini": 242.68,
+     "fim": 242.74
+    },
+    {
+     "w": "crítica",
+     "ini": 242.74,
+     "fim": 243.26
+    },
+    {
+     "w": "e",
+     "ini": 243.26,
+     "fim": 243.42
+    },
+    {
+     "w": "o",
+     "ini": 243.42,
+     "fim": 243.54
+    },
+    {
+     "w": "orgulho,",
+     "ini": 243.54,
+     "fim": 244.509
+    },
+    {
+     "w": "e",
+     "ini": 244.509,
+     "fim": 244.8
+    },
+    {
+     "w": "ensina",
+     "ini": 244.8,
+     "fim": 245.36
+    },
+    {
+     "w": "cada",
+     "ini": 245.36,
+     "fim": 245.6
+    },
+    {
+     "w": "um",
+     "ini": 245.6,
+     "fim": 245.86
+    },
+    {
+     "w": "a",
+     "ini": 245.86,
+     "fim": 245.96
+    },
+    {
+     "w": "pedir",
+     "ini": 245.96,
+     "fim": 246.14
+    },
+    {
+     "w": "desculpa",
+     "ini": 246.14,
+     "fim": 246.7
+    },
+    {
+     "w": "sem",
+     "ini": 246.7,
+     "fim": 246.92
+    },
+    {
+     "w": "medo",
+     "ini": 246.92,
+     "fim": 247.26
+    },
+    {
+     "w": "e",
+     "ini": 248.28,
+     "fim": 248.33
+    },
+    {
+     "w": "a",
+     "ini": 248.32,
+     "fim": 248.37
+    },
+    {
+     "w": "perdoar",
+     "ini": 248.36,
+     "fim": 248.74
+    },
+    {
+     "w": "sem",
+     "ini": 248.74,
+     "fim": 248.92
+    },
+    {
+     "w": "guardar",
+     "ini": 248.92,
+     "fim": 249.22
+    },
+    {
+     "w": "conta.",
+     "ini": 249.22,
+     "fim": 249.6
+    }
+   ]
+  },
+  {
+   "bloco": "oracao",
+   "titulo_bloco": "Entra na minha casa",
+   "frase": "Cura as feridas antigas que ninguém fala, e as palavras duras que ficaram guardadas no coração de cada um.",
+   "tag_visual": "nascer_sol",
+   "mostrar_texto": false,
+   "referencia": null,
+   "destaque": "*Cura* a minha família.",
+   "rodape": "PAZ DENTRO DE CASA",
+   "idx": 22,
+   "wav": "work/r13/x.wav",
+   "inicio": 250.8,
+   "fim": 257.16,
+   "duracao": 6.36,
+   "palavras": [
+    {
+     "w": "Cura",
+     "ini": 250.8,
+     "fim": 251.1
+    },
+    {
+     "w": "as",
+     "ini": 251.1,
+     "fim": 251.28
+    },
+    {
+     "w": "feridas",
+     "ini": 251.28,
+     "fim": 251.6
+    },
+    {
+     "w": "antigas",
+     "ini": 251.6,
+     "fim": 252.24
+    },
+    {
+     "w": "que",
+     "ini": 252.24,
+     "fim": 252.4
+    },
+    {
+     "w": "ninguém",
+     "ini": 252.4,
+     "fim": 252.56
+    },
+    {
+     "w": "fala,",
+     "ini": 252.56,
+     "fim": 253.02
+    },
+    {
+     "w": "e",
+     "ini": 253.02,
+     "fim": 253.86
+    },
+    {
+     "w": "as",
+     "ini": 253.86,
+     "fim": 253.98
+    },
+    {
+     "w": "palavras",
+     "ini": 253.98,
+     "fim": 254.26
+    },
+    {
+     "w": "duras",
+     "ini": 254.26,
+     "fim": 254.86
+    },
+    {
+     "w": "que",
+     "ini": 254.86,
+     "fim": 254.98
+    },
+    {
+     "w": "ficaram",
+     "ini": 254.98,
+     "fim": 255.46
+    },
+    {
+     "w": "guardadas",
+     "ini": 255.46,
+     "fim": 255.94
+    },
+    {
+     "w": "no",
+     "ini": 255.94,
+     "fim": 256.1
+    },
+    {
+     "w": "coração",
+     "ini": 256.1,
+     "fim": 256.48
+    },
+    {
+     "w": "de",
+     "ini": 256.48,
+     "fim": 256.74
+    },
+    {
+     "w": "cada",
+     "ini": 256.74,
+     "fim": 256.92
+    },
+    {
+     "w": "um.",
+     "ini": 256.92,
+     "fim": 257.16
+    }
+   ]
+  },
+  {
+   "bloco": "restaura",
+   "titulo_bloco": "Restaura o que se perdeu",
+   "frase": "Restaura o meu casamento, Senhor: devolve o carinho, a paciência e a vontade de estar junto.",
+   "tag_visual": "lago_montanha",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 23,
+   "wav": "work/r13/x.wav",
+   "inicio": 257.16,
+   "fim": 265.18,
+   "duracao": 8.02,
+   "palavras": [
+    {
+     "w": "Restaura",
+     "ini": 257.16,
+     "fim": 259.36
+    },
+    {
+     "w": "o",
+     "ini": 259.36,
+     "fim": 259.5
+    },
+    {
+     "w": "meu",
+     "ini": 259.5,
+     "fim": 259.58
+    },
+    {
+     "w": "casamento,",
+     "ini": 259.58,
+     "fim": 260.04
+    },
+    {
+     "w": "Senhor:",
+     "ini": 260.34,
+     "fim": 260.46
+    },
+    {
+     "w": "devolve",
+     "ini": 261.6,
+     "fim": 261.94
+    },
+    {
+     "w": "o",
+     "ini": 261.94,
+     "fim": 262.08
+    },
+    {
+     "w": "carinho,",
+     "ini": 262.08,
+     "fim": 262.42
+    },
+    {
+     "w": "a",
+     "ini": 263.16,
+     "fim": 263.24
+    },
+    {
+     "w": "paciência",
+     "ini": 263.24,
+     "fim": 263.7
+    },
+    {
+     "w": "e",
+     "ini": 263.7,
+     "fim": 264.04
+    },
+    {
+     "w": "a",
+     "ini": 264.04,
+     "fim": 264.14
+    },
+    {
+     "w": "vontade",
+     "ini": 264.14,
+     "fim": 264.42
+    },
+    {
+     "w": "de",
+     "ini": 264.42,
+     "fim": 264.68
+    },
+    {
+     "w": "estar",
+     "ini": 264.68,
+     "fim": 264.9
+    },
+    {
+     "w": "junto.",
+     "ini": 264.9,
+     "fim": 265.18
+    }
+   ]
+  },
+  {
+   "bloco": "restaura",
+   "titulo_bloco": "Restaura o que se perdeu",
+   "frase": "Abençoa os meus filhos, protege os meus pais, e traz de volta quem se afastou da família e de Ti.",
+   "tag_visual": "vale_nevoa",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 24,
+   "wav": "work/r13/x.wav",
+   "inicio": 265.18,
+   "fim": 273.26,
+   "duracao": 8.08,
+   "palavras": [
+    {
+     "w": "Abençoa",
+     "ini": 265.18,
+     "fim": 267.38
+    },
+    {
+     "w": "os",
+     "ini": 267.38,
+     "fim": 267.64
+    },
+    {
+     "w": "meus",
+     "ini": 267.64,
+     "fim": 267.69
+    },
+    {
+     "w": "filhos,",
+     "ini": 267.64,
+     "fim": 268.04
+    },
+    {
+     "w": "protege",
+     "ini": 268.84,
+     "fim": 269.26
+    },
+    {
+     "w": "os",
+     "ini": 269.26,
+     "fim": 269.38
+    },
+    {
+     "w": "meus",
+     "ini": 269.38,
+     "fim": 269.48
+    },
+    {
+     "w": "pais,",
+     "ini": 269.48,
+     "fim": 269.86
+    },
+    {
+     "w": "e",
+     "ini": 269.86,
+     "fim": 270.78
+    },
+    {
+     "w": "traz",
+     "ini": 270.78,
+     "fim": 271.02
+    },
+    {
+     "w": "de",
+     "ini": 271.02,
+     "fim": 271.16
+    },
+    {
+     "w": "volta",
+     "ini": 271.16,
+     "fim": 271.36
+    },
+    {
+     "w": "quem",
+     "ini": 271.36,
+     "fim": 271.68
+    },
+    {
+     "w": "se",
+     "ini": 271.68,
+     "fim": 271.86
+    },
+    {
+     "w": "afastou",
+     "ini": 271.86,
+     "fim": 272.317
+    },
+    {
+     "w": "da",
+     "ini": 272.317,
+     "fim": 272.52
+    },
+    {
+     "w": "família",
+     "ini": 272.52,
+     "fim": 272.8
+    },
+    {
+     "w": "e",
+     "ini": 272.8,
+     "fim": 272.85
+    },
+    {
+     "w": "de",
+     "ini": 272.8,
+     "fim": 273.04
+    },
+    {
+     "w": "Ti.",
+     "ini": 273.04,
+     "fim": 273.26
+    }
+   ]
+  },
+  {
+   "bloco": "restaura",
+   "titulo_bloco": "Restaura o que se perdeu",
+   "frase": "Ensina a gente a conversar sem gritar, a ouvir sem julgar e a discordar sem ferir.",
+   "tag_visual": "campo_flores",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 25,
+   "wav": "work/r13/x.wav",
+   "inicio": 274.6,
+   "fim": 279.54,
+   "duracao": 4.94,
+   "palavras": [
+    {
+     "w": "Ensina",
+     "ini": 274.6,
+     "fim": 275.02
+    },
+    {
+     "w": "a",
+     "ini": 275.02,
+     "fim": 275.2
+    },
+    {
+     "w": "gente",
+     "ini": 275.2,
+     "fim": 275.3
+    },
+    {
+     "w": "a",
+     "ini": 275.3,
+     "fim": 275.48
+    },
+    {
+     "w": "conversar",
+     "ini": 275.48,
+     "fim": 275.96
+    },
+    {
+     "w": "sem",
+     "ini": 275.96,
+     "fim": 276.18
+    },
+    {
+     "w": "gritar,",
+     "ini": 276.18,
+     "fim": 276.54
+    },
+    {
+     "w": "a",
+     "ini": 277.36,
+     "fim": 277.41
+    },
+    {
+     "w": "ouvir",
+     "ini": 277.38,
+     "fim": 277.62
+    },
+    {
+     "w": "sem",
+     "ini": 277.62,
+     "fim": 277.82
+    },
+    {
+     "w": "julgar",
+     "ini": 277.82,
+     "fim": 278.2
+    },
+    {
+     "w": "e",
+     "ini": 278.2,
+     "fim": 278.44
+    },
+    {
+     "w": "a",
+     "ini": 278.44,
+     "fim": 278.52
+    },
+    {
+     "w": "discordar",
+     "ini": 278.52,
+     "fim": 279.0
+    },
+    {
+     "w": "sem",
+     "ini": 279.0,
+     "fim": 279.22
+    },
+    {
+     "w": "ferir.",
+     "ini": 279.22,
+     "fim": 279.54
+    }
+   ]
+  },
+  {
+   "bloco": "restaura",
+   "titulo_bloco": "Restaura o que se perdeu",
+   "frase": "E começa por mim, Pai: me ensina a ser a pessoa que leva paz para dentro de casa, e não a que leva mais guerra.",
+   "tag_visual": "alpes",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 26,
+   "wav": "work/r13/x.wav",
+   "inicio": 280.52,
+   "fim": 287.72,
+   "duracao": 7.2,
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 280.52,
+     "fim": 280.82
+    },
+    {
+     "w": "começa",
+     "ini": 280.82,
+     "fim": 281.14
+    },
+    {
+     "w": "por",
+     "ini": 281.14,
+     "fim": 281.4
+    },
+    {
+     "w": "mim,",
+     "ini": 281.4,
+     "fim": 281.54
+    },
+    {
+     "w": "Pai:",
+     "ini": 281.68,
+     "fim": 281.78
+    },
+    {
+     "w": "me",
+     "ini": 282.96,
+     "fim": 283.06
+    },
+    {
+     "w": "ensina",
+     "ini": 283.06,
+     "fim": 283.38
+    },
+    {
+     "w": "a",
+     "ini": 283.38,
+     "fim": 283.54
+    },
+    {
+     "w": "ser",
+     "ini": 283.54,
+     "fim": 283.6
+    },
+    {
+     "w": "a",
+     "ini": 283.6,
+     "fim": 283.72
+    },
+    {
+     "w": "pessoa",
+     "ini": 283.72,
+     "fim": 284.12
+    },
+    {
+     "w": "que",
+     "ini": 284.12,
+     "fim": 284.28
+    },
+    {
+     "w": "leva",
+     "ini": 284.28,
+     "fim": 284.46
+    },
+    {
+     "w": "paz",
+     "ini": 284.46,
+     "fim": 284.88
+    },
+    {
+     "w": "para",
+     "ini": 284.88,
+     "fim": 285.12
+    },
+    {
+     "w": "dentro",
+     "ini": 285.12,
+     "fim": 285.36
+    },
+    {
+     "w": "de",
+     "ini": 285.36,
+     "fim": 285.52
+    },
+    {
+     "w": "casa,",
+     "ini": 285.52,
+     "fim": 285.88
+    },
+    {
+     "w": "e",
+     "ini": 285.88,
+     "fim": 286.64
+    },
+    {
+     "w": "não",
+     "ini": 286.64,
+     "fim": 286.76
+    },
+    {
+     "w": "a",
+     "ini": 286.76,
+     "fim": 286.92
+    },
+    {
+     "w": "que",
+     "ini": 286.92,
+     "fim": 286.98
+    },
+    {
+     "w": "leva",
+     "ini": 286.98,
+     "fim": 287.22
+    },
+    {
+     "w": "mais",
+     "ini": 287.22,
+     "fim": 287.5
+    },
+    {
+     "w": "guerra.",
+     "ini": 287.5,
+     "fim": 287.72
+    }
+   ]
+  },
+  {
+   "bloco": "restaura",
+   "titulo_bloco": "Restaura o que se perdeu",
+   "frase": "Abençoa a nossa mesa, o nosso trabalho e o nosso sustento, e que nunca falte pão, nem paz, nem amor dentro da nossa casa.",
+   "tag_visual": "nascer_sol",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 27,
+   "wav": "work/r13/x.wav",
+   "inicio": 287.72,
+   "fim": 298.46,
+   "duracao": 10.74,
+   "palavras": [
+    {
+     "w": "Abençoa",
+     "ini": 287.72,
+     "fim": 289.42
+    },
+    {
+     "w": "a",
+     "ini": 289.42,
+     "fim": 289.52
+    },
+    {
+     "w": "nossa",
+     "ini": 289.52,
+     "fim": 289.7
+    },
+    {
+     "w": "mesa,",
+     "ini": 289.7,
+     "fim": 290.12
+    },
+    {
+     "w": "o",
+     "ini": 290.84,
+     "fim": 290.94
+    },
+    {
+     "w": "nosso",
+     "ini": 290.94,
+     "fim": 291.12
+    },
+    {
+     "w": "trabalho",
+     "ini": 291.12,
+     "fim": 291.6
+    },
+    {
+     "w": "e",
+     "ini": 291.6,
+     "fim": 292.06
+    },
+    {
+     "w": "o",
+     "ini": 292.06,
+     "fim": 292.12
+    },
+    {
+     "w": "nosso",
+     "ini": 292.12,
+     "fim": 292.34
+    },
+    {
+     "w": "sustento,",
+     "ini": 292.34,
+     "fim": 292.84
+    },
+    {
+     "w": "e",
+     "ini": 293.56,
+     "fim": 293.92
+    },
+    {
+     "w": "que",
+     "ini": 293.92,
+     "fim": 294.04
+    },
+    {
+     "w": "nunca",
+     "ini": 294.04,
+     "fim": 294.18
+    },
+    {
+     "w": "falte",
+     "ini": 294.18,
+     "fim": 294.58
+    },
+    {
+     "w": "pão,",
+     "ini": 294.58,
+     "fim": 294.94
+    },
+    {
+     "w": "nem",
+     "ini": 295.28,
+     "fim": 295.56
+    },
+    {
+     "w": "paz,",
+     "ini": 295.56,
+     "fim": 295.94
+    },
+    {
+     "w": "nem",
+     "ini": 296.74,
+     "fim": 296.92
+    },
+    {
+     "w": "amor",
+     "ini": 296.92,
+     "fim": 297.28
+    },
+    {
+     "w": "dentro",
+     "ini": 297.28,
+     "fim": 297.7
+    },
+    {
+     "w": "da",
+     "ini": 297.7,
+     "fim": 297.9
+    },
+    {
+     "w": "nossa",
+     "ini": 297.9,
+     "fim": 298.06
+    },
+    {
+     "w": "casa.",
+     "ini": 298.06,
+     "fim": 298.46
+    }
+   ]
+  },
+  {
+   "bloco": "restaura",
+   "titulo_bloco": "Restaura o que se perdeu",
+   "frase": "Que a nossa casa seja um lugar de abrigo, de risada e de oração, e que os nossos vizinhos percebam que ali mora uma família que serve ao Senhor.",
+   "tag_visual": "por_do_sol",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 28,
+   "wav": "work/r13/x.wav",
+   "inicio": 299.18,
+   "fim": 311.74,
+   "duracao": 12.56,
+   "palavras": [
+    {
+     "w": "Que",
+     "ini": 299.18,
+     "fim": 299.88
+    },
+    {
+     "w": "a",
+     "ini": 299.88,
+     "fim": 299.94
+    },
+    {
+     "w": "nossa",
+     "ini": 299.94,
+     "fim": 300.08
+    },
+    {
+     "w": "casa",
+     "ini": 300.08,
+     "fim": 300.46
+    },
+    {
+     "w": "seja",
+     "ini": 300.46,
+     "fim": 300.72
+    },
+    {
+     "w": "um",
+     "ini": 300.72,
+     "fim": 300.88
+    },
+    {
+     "w": "lugar",
+     "ini": 300.88,
+     "fim": 301.1
+    },
+    {
+     "w": "de",
+     "ini": 301.1,
+     "fim": 301.28
+    },
+    {
+     "w": "abrigo,",
+     "ini": 301.28,
+     "fim": 301.82
+    },
+    {
+     "w": "de",
+     "ini": 302.28,
+     "fim": 302.68
+    },
+    {
+     "w": "risada",
+     "ini": 302.68,
+     "fim": 303.12
+    },
+    {
+     "w": "e",
+     "ini": 303.12,
+     "fim": 303.64
+    },
+    {
+     "w": "de",
+     "ini": 303.64,
+     "fim": 303.7
+    },
+    {
+     "w": "oração,",
+     "ini": 303.7,
+     "fim": 304.08
+    },
+    {
+     "w": "e",
+     "ini": 305.06,
+     "fim": 305.7
+    },
+    {
+     "w": "que",
+     "ini": 305.7,
+     "fim": 305.76
+    },
+    {
+     "w": "os",
+     "ini": 305.76,
+     "fim": 305.88
+    },
+    {
+     "w": "nossos",
+     "ini": 305.88,
+     "fim": 306.02
+    },
+    {
+     "w": "vizinhos",
+     "ini": 306.02,
+     "fim": 306.52
+    },
+    {
+     "w": "percebam",
+     "ini": 306.52,
+     "fim": 307.2
+    },
+    {
+     "w": "que",
+     "ini": 307.2,
+     "fim": 308.04
+    },
+    {
+     "w": "ali",
+     "ini": 308.04,
+     "fim": 308.459
+    },
+    {
+     "w": "mora",
+     "ini": 308.459,
+     "fim": 308.961
+    },
+    {
+     "w": "uma",
+     "ini": 308.961,
+     "fim": 309.38
+    },
+    {
+     "w": "família",
+     "ini": 309.38,
+     "fim": 309.72
+    },
+    {
+     "w": "que",
+     "ini": 310.64,
+     "fim": 311.02
+    },
+    {
+     "w": "serve",
+     "ini": 311.02,
+     "fim": 311.44
+    },
+    {
+     "w": "ao",
+     "ini": 311.44,
+     "fim": 311.56
+    },
+    {
+     "w": "Senhor.",
+     "ini": 311.56,
+     "fim": 311.74
+    }
+   ]
+  },
+  {
+   "bloco": "porvoce",
+   "titulo_bloco": "Cada família aqui",
+   "frase": "Agora, Senhor, eu levanto em oração cada família que está ouvindo.",
+   "tag_visual": "campo_flores",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 29,
+   "wav": "work/r13/x.wav",
+   "inicio": 313.66,
+   "fim": 318.1,
+   "duracao": 4.44,
+   "palavras": [
+    {
+     "w": "Agora,",
+     "ini": 313.66,
+     "fim": 314.32
+    },
+    {
+     "w": "Senhor,",
+     "ini": 314.48,
+     "fim": 314.66
+    },
+    {
+     "w": "eu",
+     "ini": 315.82,
+     "fim": 315.92
+    },
+    {
+     "w": "levanto",
+     "ini": 315.92,
+     "fim": 316.26
+    },
+    {
+     "w": "em",
+     "ini": 316.26,
+     "fim": 316.36
+    },
+    {
+     "w": "oração",
+     "ini": 316.36,
+     "fim": 316.7
+    },
+    {
+     "w": "cada",
+     "ini": 316.7,
+     "fim": 316.98
+    },
+    {
+     "w": "família",
+     "ini": 316.98,
+     "fim": 317.4
+    },
+    {
+     "w": "que",
+     "ini": 317.4,
+     "fim": 317.6
+    },
+    {
+     "w": "está",
+     "ini": 317.6,
+     "fim": 317.8
+    },
+    {
+     "w": "ouvindo.",
+     "ini": 317.8,
+     "fim": 318.1
+    }
+   ]
+  },
+  {
+   "bloco": "porvoce",
+   "titulo_bloco": "Cada família aqui",
+   "frase": "Tu conheces a mãe que chora escondida no banheiro, o pai que está desempregado e com vergonha, o casal que dorme na mesma cama mas vive como dois estranhos, e os filhos que crescem no meio da briga.",
+   "tag_visual": "nascer_sol",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 30,
+   "wav": "work/r13/x.wav",
+   "inicio": 318.98,
+   "fim": 332.12,
+   "duracao": 13.14,
+   "palavras": [
+    {
+     "w": "Tu",
+     "ini": 318.98,
+     "fim": 319.5
+    },
+    {
+     "w": "conheces",
+     "ini": 319.5,
+     "fim": 319.98
+    },
+    {
+     "w": "a",
+     "ini": 319.98,
+     "fim": 320.1
+    },
+    {
+     "w": "mãe",
+     "ini": 320.1,
+     "fim": 320.26
+    },
+    {
+     "w": "que",
+     "ini": 320.26,
+     "fim": 320.464
+    },
+    {
+     "w": "chora",
+     "ini": 320.464,
+     "fim": 320.75
+    },
+    {
+     "w": "escondida",
+     "ini": 320.75,
+     "fim": 321.2
+    },
+    {
+     "w": "no",
+     "ini": 321.2,
+     "fim": 321.38
+    },
+    {
+     "w": "banheiro,",
+     "ini": 321.38,
+     "fim": 321.72
+    },
+    {
+     "w": "o",
+     "ini": 322.62,
+     "fim": 322.8
+    },
+    {
+     "w": "pai",
+     "ini": 322.8,
+     "fim": 323.02
+    },
+    {
+     "w": "que",
+     "ini": 323.02,
+     "fim": 323.16
+    },
+    {
+     "w": "está",
+     "ini": 323.16,
+     "fim": 323.32
+    },
+    {
+     "w": "desempregado",
+     "ini": 323.32,
+     "fim": 323.98
+    },
+    {
+     "w": "e",
+     "ini": 323.98,
+     "fim": 324.03
+    },
+    {
+     "w": "com",
+     "ini": 323.98,
+     "fim": 324.2
+    },
+    {
+     "w": "vergonha,",
+     "ini": 324.2,
+     "fim": 324.68
+    },
+    {
+     "w": "o",
+     "ini": 325.5,
+     "fim": 325.74
+    },
+    {
+     "w": "casal",
+     "ini": 325.74,
+     "fim": 326.04
+    },
+    {
+     "w": "que",
+     "ini": 326.04,
+     "fim": 326.2
+    },
+    {
+     "w": "dorme",
+     "ini": 326.2,
+     "fim": 326.46
+    },
+    {
+     "w": "na",
+     "ini": 326.46,
+     "fim": 326.58
+    },
+    {
+     "w": "mesma",
+     "ini": 326.58,
+     "fim": 326.78
+    },
+    {
+     "w": "cama",
+     "ini": 326.78,
+     "fim": 327.18
+    },
+    {
+     "w": "mas",
+     "ini": 327.8,
+     "fim": 328.06
+    },
+    {
+     "w": "vive",
+     "ini": 328.06,
+     "fim": 328.3
+    },
+    {
+     "w": "como",
+     "ini": 328.3,
+     "fim": 328.62
+    },
+    {
+     "w": "dois",
+     "ini": 328.62,
+     "fim": 328.84
+    },
+    {
+     "w": "estranhos,",
+     "ini": 328.84,
+     "fim": 329.738
+    },
+    {
+     "w": "e",
+     "ini": 329.738,
+     "fim": 329.962
+    },
+    {
+     "w": "os",
+     "ini": 329.962,
+     "fim": 330.261
+    },
+    {
+     "w": "filhos",
+     "ini": 330.261,
+     "fim": 330.86
+    },
+    {
+     "w": "que",
+     "ini": 330.86,
+     "fim": 331.02
+    },
+    {
+     "w": "crescem",
+     "ini": 331.02,
+     "fim": 331.42
+    },
+    {
+     "w": "no",
+     "ini": 331.42,
+     "fim": 331.58
+    },
+    {
+     "w": "meio",
+     "ini": 331.58,
+     "fim": 331.72
+    },
+    {
+     "w": "da",
+     "ini": 331.72,
+     "fim": 331.9
+    },
+    {
+     "w": "briga.",
+     "ini": 331.9,
+     "fim": 332.12
+    }
+   ]
+  },
+  {
+   "bloco": "porvoce",
+   "titulo_bloco": "Cada família aqui",
+   "frase": "Pai, entra em cada uma dessas casas; derruba os muros que foram levantados, e reconstrói o que o tempo e as mágoas destruíram.",
+   "tag_visual": "lago_montanha",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 31,
+   "wav": "work/r13/x.wav",
+   "inicio": 333.14,
+   "fim": 343.58,
+   "duracao": 10.44,
+   "palavras": [
+    {
+     "w": "Pai,",
+     "ini": 333.14,
+     "fim": 333.66
+    },
+    {
+     "w": "entra",
+     "ini": 333.66,
+     "fim": 334.5
+    },
+    {
+     "w": "em",
+     "ini": 334.5,
+     "fim": 334.62
+    },
+    {
+     "w": "cada",
+     "ini": 334.62,
+     "fim": 334.76
+    },
+    {
+     "w": "uma",
+     "ini": 334.76,
+     "fim": 334.96
+    },
+    {
+     "w": "dessas",
+     "ini": 334.96,
+     "fim": 335.18
+    },
+    {
+     "w": "casas;",
+     "ini": 335.18,
+     "fim": 335.7
+    },
+    {
+     "w": "derruba",
+     "ini": 335.7,
+     "fim": 336.88
+    },
+    {
+     "w": "os",
+     "ini": 336.88,
+     "fim": 337.02
+    },
+    {
+     "w": "muros",
+     "ini": 337.02,
+     "fim": 337.34
+    },
+    {
+     "w": "que",
+     "ini": 337.34,
+     "fim": 337.48
+    },
+    {
+     "w": "foram",
+     "ini": 337.48,
+     "fim": 337.7
+    },
+    {
+     "w": "levantados,",
+     "ini": 337.7,
+     "fim": 338.76
+    },
+    {
+     "w": "e",
+     "ini": 338.76,
+     "fim": 339.28
+    },
+    {
+     "w": "reconstrói",
+     "ini": 339.28,
+     "fim": 339.8
+    },
+    {
+     "w": "o",
+     "ini": 339.8,
+     "fim": 339.94
+    },
+    {
+     "w": "que",
+     "ini": 339.94,
+     "fim": 339.99
+    },
+    {
+     "w": "o",
+     "ini": 339.96,
+     "fim": 340.224
+    },
+    {
+     "w": "tempo",
+     "ini": 340.224,
+     "fim": 340.84
+    },
+    {
+     "w": "e",
+     "ini": 340.84,
+     "fim": 341.1
+    },
+    {
+     "w": "as",
+     "ini": 341.1,
+     "fim": 341.26
+    },
+    {
+     "w": "mágoas",
+     "ini": 341.26,
+     "fim": 341.66
+    },
+    {
+     "w": "destruíram.",
+     "ini": 341.66,
+     "fim": 343.58
+    }
+   ]
+  },
+  {
+   "bloco": "porvoce",
+   "titulo_bloco": "Cada família aqui",
+   "frase": "Eu oro também pelas famílias que estão de luto, pelas que estão separadas pela distância, e pelas que estão enfrentando uma doença; sê o consolo e a força de cada uma delas.",
+   "tag_visual": "vale_nevoa",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 32,
+   "wav": "work/r13/x.wav",
+   "inicio": 343.58,
+   "fim": 355.02,
+   "duracao": 11.44,
+   "palavras": [
+    {
+     "w": "Eu",
+     "ini": 343.58,
+     "fim": 343.88
+    },
+    {
+     "w": "oro",
+     "ini": 343.88,
+     "fim": 344.08
+    },
+    {
+     "w": "também",
+     "ini": 344.08,
+     "fim": 344.38
+    },
+    {
+     "w": "pelas",
+     "ini": 344.38,
+     "fim": 344.68
+    },
+    {
+     "w": "famílias",
+     "ini": 344.68,
+     "fim": 345.14
+    },
+    {
+     "w": "que",
+     "ini": 345.14,
+     "fim": 345.24
+    },
+    {
+     "w": "estão",
+     "ini": 345.24,
+     "fim": 345.46
+    },
+    {
+     "w": "de",
+     "ini": 345.46,
+     "fim": 345.6
+    },
+    {
+     "w": "luto,",
+     "ini": 345.6,
+     "fim": 346.19
+    },
+    {
+     "w": "pelas",
+     "ini": 346.19,
+     "fim": 346.78
+    },
+    {
+     "w": "que",
+     "ini": 346.78,
+     "fim": 346.98
+    },
+    {
+     "w": "estão",
+     "ini": 346.98,
+     "fim": 347.16
+    },
+    {
+     "w": "separadas",
+     "ini": 347.16,
+     "fim": 347.7
+    },
+    {
+     "w": "pela",
+     "ini": 347.7,
+     "fim": 347.94
+    },
+    {
+     "w": "distância,",
+     "ini": 347.94,
+     "fim": 348.48
+    },
+    {
+     "w": "e",
+     "ini": 348.48,
+     "fim": 349.3
+    },
+    {
+     "w": "pelas",
+     "ini": 349.3,
+     "fim": 349.52
+    },
+    {
+     "w": "que",
+     "ini": 349.52,
+     "fim": 349.62
+    },
+    {
+     "w": "estão",
+     "ini": 349.62,
+     "fim": 349.84
+    },
+    {
+     "w": "enfrentando",
+     "ini": 349.84,
+     "fim": 350.38
+    },
+    {
+     "w": "uma",
+     "ini": 350.38,
+     "fim": 350.56
+    },
+    {
+     "w": "doença;",
+     "ini": 350.56,
+     "fim": 351.0
+    },
+    {
+     "w": "sê",
+     "ini": 351.0,
+     "fim": 351.415
+    },
+    {
+     "w": "o",
+     "ini": 351.415,
+     "fim": 351.726
+    },
+    {
+     "w": "consolo",
+     "ini": 351.726,
+     "fim": 352.66
+    },
+    {
+     "w": "e",
+     "ini": 352.66,
+     "fim": 352.84
+    },
+    {
+     "w": "a",
+     "ini": 352.84,
+     "fim": 352.9
+    },
+    {
+     "w": "força",
+     "ini": 352.9,
+     "fim": 353.12
+    },
+    {
+     "w": "de",
+     "ini": 353.12,
+     "fim": 353.44
+    },
+    {
+     "w": "cada",
+     "ini": 353.44,
+     "fim": 353.64
+    },
+    {
+     "w": "uma",
+     "ini": 353.64,
+     "fim": 353.82
+    },
+    {
+     "w": "delas.",
+     "ini": 353.82,
+     "fim": 355.02
+    }
+   ]
+  },
+  {
+   "bloco": "porvoce",
+   "titulo_bloco": "Cada família aqui",
+   "frase": "E pelas famílias que estão começando agora, os casais recém-casados e os pais de primeira viagem: que eles construam a casa sobre a rocha desde o primeiro dia.",
+   "tag_visual": "por_do_sol",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 33,
+   "wav": "work/r13/x.wav",
+   "inicio": 355.02,
+   "fim": 365.18,
+   "duracao": 10.16,
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 355.02,
+     "fim": 355.28
+    },
+    {
+     "w": "pelas",
+     "ini": 355.28,
+     "fim": 355.5
+    },
+    {
+     "w": "famílias",
+     "ini": 355.5,
+     "fim": 355.92
+    },
+    {
+     "w": "que",
+     "ini": 355.92,
+     "fim": 356.04
+    },
+    {
+     "w": "estão",
+     "ini": 356.04,
+     "fim": 356.22
+    },
+    {
+     "w": "começando",
+     "ini": 356.22,
+     "fim": 356.72
+    },
+    {
+     "w": "agora,",
+     "ini": 356.72,
+     "fim": 357.08
+    },
+    {
+     "w": "os",
+     "ini": 358.04,
+     "fim": 358.12
+    },
+    {
+     "w": "casais",
+     "ini": 358.12,
+     "fim": 358.48
+    },
+    {
+     "w": "recém-casados",
+     "ini": 358.48,
+     "fim": 358.53
+    },
+    {
+     "w": "e",
+     "ini": 358.48,
+     "fim": 358.7
+    },
+    {
+     "w": "os",
+     "ini": 358.7,
+     "fim": 359.58
+    },
+    {
+     "w": "pais",
+     "ini": 359.58,
+     "fim": 359.84
+    },
+    {
+     "w": "de",
+     "ini": 359.84,
+     "fim": 360.097
+    },
+    {
+     "w": "primeira",
+     "ini": 360.097,
+     "fim": 360.741
+    },
+    {
+     "w": "viagem:",
+     "ini": 360.741,
+     "fim": 361.32
+    },
+    {
+     "w": "que",
+     "ini": 361.32,
+     "fim": 361.88
+    },
+    {
+     "w": "eles",
+     "ini": 361.88,
+     "fim": 362.06
+    },
+    {
+     "w": "construam",
+     "ini": 362.06,
+     "fim": 362.56
+    },
+    {
+     "w": "a",
+     "ini": 362.56,
+     "fim": 362.7
+    },
+    {
+     "w": "casa",
+     "ini": 362.7,
+     "fim": 362.98
+    },
+    {
+     "w": "sobre",
+     "ini": 362.98,
+     "fim": 363.364
+    },
+    {
+     "w": "a",
+     "ini": 363.364,
+     "fim": 363.528
+    },
+    {
+     "w": "rocha",
+     "ini": 363.528,
+     "fim": 363.912
+    },
+    {
+     "w": "desde",
+     "ini": 363.912,
+     "fim": 364.296
+    },
+    {
+     "w": "o",
+     "ini": 364.296,
+     "fim": 364.46
+    },
+    {
+     "w": "primeiro",
+     "ini": 364.46,
+     "fim": 364.66
+    },
+    {
+     "w": "dia.",
+     "ini": 364.66,
+     "fim": 365.18
+    }
+   ]
+  },
+  {
+   "bloco": "porvoce",
+   "titulo_bloco": "Cada família aqui",
+   "frase": "E que, a partir de hoje, cada uma dessas casas possa dizer: eu e a minha casa serviremos ao Senhor.",
+   "tag_visual": "alpes",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 34,
+   "wav": "work/r13/x.wav",
+   "inicio": 366.72,
+   "fim": 373.9,
+   "duracao": 7.18,
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 366.72,
+     "fim": 367.02
+    },
+    {
+     "w": "que,",
+     "ini": 367.02,
+     "fim": 367.07
+    },
+    {
+     "w": "a",
+     "ini": 367.06,
+     "fim": 367.14
+    },
+    {
+     "w": "partir",
+     "ini": 367.14,
+     "fim": 367.36
+    },
+    {
+     "w": "de",
+     "ini": 367.36,
+     "fim": 367.58
+    },
+    {
+     "w": "hoje,",
+     "ini": 367.58,
+     "fim": 367.86
+    },
+    {
+     "w": "cada",
+     "ini": 368.56,
+     "fim": 369.0
+    },
+    {
+     "w": "uma",
+     "ini": 369.0,
+     "fim": 369.24
+    },
+    {
+     "w": "dessas",
+     "ini": 369.24,
+     "fim": 369.46
+    },
+    {
+     "w": "casas",
+     "ini": 369.46,
+     "fim": 369.92
+    },
+    {
+     "w": "possa",
+     "ini": 369.92,
+     "fim": 370.16
+    },
+    {
+     "w": "dizer:",
+     "ini": 370.16,
+     "fim": 371.24
+    },
+    {
+     "w": "eu",
+     "ini": 371.24,
+     "fim": 371.8
+    },
+    {
+     "w": "e",
+     "ini": 371.8,
+     "fim": 372.36
+    },
+    {
+     "w": "a",
+     "ini": 372.36,
+     "fim": 372.44
+    },
+    {
+     "w": "minha",
+     "ini": 372.44,
+     "fim": 372.56
+    },
+    {
+     "w": "casa",
+     "ini": 372.56,
+     "fim": 372.92
+    },
+    {
+     "w": "serviremos",
+     "ini": 372.92,
+     "fim": 373.54
+    },
+    {
+     "w": "ao",
+     "ini": 373.54,
+     "fim": 373.72
+    },
+    {
+     "w": "Senhor.",
+     "ini": 373.72,
+     "fim": 373.9
+    }
+   ]
+  },
+  {
+   "bloco": "porvoce",
+   "titulo_bloco": "Cada família aqui",
+   "frase": "Em nome de Jesus, amém.",
+   "tag_visual": "por_do_sol",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 35,
+   "wav": "work/r13/x.wav",
+   "inicio": 374.58,
+   "fim": 378.56,
+   "duracao": 3.98,
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 374.58,
+     "fim": 375.18
+    },
+    {
+     "w": "nome",
+     "ini": 375.18,
+     "fim": 375.36
+    },
+    {
+     "w": "de",
+     "ini": 375.36,
+     "fim": 375.58
+    },
+    {
+     "w": "Jesus,",
+     "ini": 375.58,
+     "fim": 375.84
+    },
+    {
+     "w": "amém.",
+     "ini": 375.84,
+     "fim": 378.56
+    }
+   ]
+  },
+  {
+   "bloco": "passo",
+   "titulo_bloco": "Um passo hoje",
+   "frase": "Quero te deixar um desafio para hoje: faça uma coisa pequena para a sua família; um abraço, um pedido de perdão, uma mensagem de carinho, ou uma oração juntos antes de dormir.",
+   "tag_visual": "campo_flores",
+   "mostrar_texto": false,
+   "referencia": null,
+   "destaque": "Um passo *hoje*.",
+   "rodape": "O PERDÃO ABRE A PORTA",
+   "idx": 36,
+   "wav": "work/r13/x.wav",
+   "inicio": 378.56,
+   "fim": 391.32,
+   "duracao": 12.76,
+   "palavras": [
+    {
+     "w": "Quero",
+     "ini": 378.56,
+     "fim": 379.16
+    },
+    {
+     "w": "te",
+     "ini": 379.16,
+     "fim": 379.34
+    },
+    {
+     "w": "deixar",
+     "ini": 379.34,
+     "fim": 379.64
+    },
+    {
+     "w": "um",
+     "ini": 379.64,
+     "fim": 379.76
+    },
+    {
+     "w": "desafio",
+     "ini": 379.76,
+     "fim": 380.2
+    },
+    {
+     "w": "para",
+     "ini": 380.2,
+     "fim": 380.38
+    },
+    {
+     "w": "hoje:",
+     "ini": 380.38,
+     "fim": 380.68
+    },
+    {
+     "w": "faça",
+     "ini": 381.6,
+     "fim": 382.06
+    },
+    {
+     "w": "uma",
+     "ini": 382.06,
+     "fim": 382.2
+    },
+    {
+     "w": "coisa",
+     "ini": 382.2,
+     "fim": 382.44
+    },
+    {
+     "w": "pequena",
+     "ini": 382.44,
+     "fim": 382.9
+    },
+    {
+     "w": "para",
+     "ini": 382.9,
+     "fim": 383.1
+    },
+    {
+     "w": "a",
+     "ini": 383.1,
+     "fim": 383.24
+    },
+    {
+     "w": "sua",
+     "ini": 383.24,
+     "fim": 383.29
+    },
+    {
+     "w": "família;",
+     "ini": 383.28,
+     "fim": 383.68
+    },
+    {
+     "w": "um",
+     "ini": 384.6,
+     "fim": 384.78
+    },
+    {
+     "w": "abraço,",
+     "ini": 384.78,
+     "fim": 385.28
+    },
+    {
+     "w": "um",
+     "ini": 385.66,
+     "fim": 385.72
+    },
+    {
+     "w": "pedido",
+     "ini": 385.72,
+     "fim": 385.98
+    },
+    {
+     "w": "de",
+     "ini": 385.98,
+     "fim": 386.12
+    },
+    {
+     "w": "perdão,",
+     "ini": 386.12,
+     "fim": 386.5
+    },
+    {
+     "w": "uma",
+     "ini": 387.32,
+     "fim": 387.6
+    },
+    {
+     "w": "mensagem",
+     "ini": 387.6,
+     "fim": 387.98
+    },
+    {
+     "w": "de",
+     "ini": 387.98,
+     "fim": 388.2
+    },
+    {
+     "w": "carinho,",
+     "ini": 388.2,
+     "fim": 388.56
+    },
+    {
+     "w": "ou",
+     "ini": 388.56,
+     "fim": 389.54
+    },
+    {
+     "w": "uma",
+     "ini": 389.54,
+     "fim": 389.68
+    },
+    {
+     "w": "oração",
+     "ini": 389.68,
+     "fim": 390.08
+    },
+    {
+     "w": "juntos",
+     "ini": 390.08,
+     "fim": 390.56
+    },
+    {
+     "w": "antes",
+     "ini": 390.56,
+     "fim": 390.9
+    },
+    {
+     "w": "de",
+     "ini": 390.9,
+     "fim": 391.1
+    },
+    {
+     "w": "dormir.",
+     "ini": 391.1,
+     "fim": 391.32
+    }
+   ]
+  },
+  {
+   "bloco": "passo",
+   "titulo_bloco": "Um passo hoje",
+   "frase": "E se for difícil começar, comece orando em silêncio pelo nome de cada um, antes de dormir.",
+   "tag_visual": "lago_montanha",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 37,
+   "wav": "work/r13/x.wav",
+   "inicio": 391.32,
+   "fim": 399.8,
+   "duracao": 8.48,
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 391.32,
+     "fim": 393.46
+    },
+    {
+     "w": "se",
+     "ini": 393.46,
+     "fim": 393.82
+    },
+    {
+     "w": "for",
+     "ini": 393.82,
+     "fim": 394.02
+    },
+    {
+     "w": "difícil",
+     "ini": 394.02,
+     "fim": 394.2
+    },
+    {
+     "w": "começar,",
+     "ini": 394.2,
+     "fim": 394.82
+    },
+    {
+     "w": "comece",
+     "ini": 395.64,
+     "fim": 396.1
+    },
+    {
+     "w": "orando",
+     "ini": 396.1,
+     "fim": 396.42
+    },
+    {
+     "w": "em",
+     "ini": 396.42,
+     "fim": 396.58
+    },
+    {
+     "w": "silêncio",
+     "ini": 396.58,
+     "fim": 396.92
+    },
+    {
+     "w": "pelo",
+     "ini": 396.92,
+     "fim": 397.14
+    },
+    {
+     "w": "nome",
+     "ini": 397.14,
+     "fim": 397.36
+    },
+    {
+     "w": "de",
+     "ini": 397.36,
+     "fim": 397.54
+    },
+    {
+     "w": "cada",
+     "ini": 397.54,
+     "fim": 397.68
+    },
+    {
+     "w": "um,",
+     "ini": 397.68,
+     "fim": 398.0
+    },
+    {
+     "w": "antes",
+     "ini": 398.86,
+     "fim": 399.46
+    },
+    {
+     "w": "de",
+     "ini": 399.46,
+     "fim": 399.62
+    },
+    {
+     "w": "dormir.",
+     "ini": 399.62,
+     "fim": 399.8
+    }
+   ]
+  },
+  {
+   "bloco": "passo",
+   "titulo_bloco": "Um passo hoje",
+   "frase": "Deus constrói a casa, mas Ele usa as nossas mãos para colocar cada tijolo.",
+   "tag_visual": "nascer_sol",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 38,
+   "wav": "work/r13/x.wav",
+   "inicio": 411.36,
+   "fim": 417.58,
+   "duracao": 6.22,
+   "palavras": [
+    {
+     "w": "Deus",
+     "ini": 411.36,
+     "fim": 411.41
+    },
+    {
+     "w": "constrói",
+     "ini": 411.36,
+     "fim": 412.04
+    },
+    {
+     "w": "a",
+     "ini": 412.04,
+     "fim": 412.12
+    },
+    {
+     "w": "casa,",
+     "ini": 412.12,
+     "fim": 412.54
+    },
+    {
+     "w": "mas",
+     "ini": 413.7,
+     "fim": 414.12
+    },
+    {
+     "w": "Ele",
+     "ini": 414.12,
+     "fim": 414.3
+    },
+    {
+     "w": "usa",
+     "ini": 414.3,
+     "fim": 414.62
+    },
+    {
+     "w": "as",
+     "ini": 414.62,
+     "fim": 414.78
+    },
+    {
+     "w": "nossas",
+     "ini": 414.78,
+     "fim": 415.04
+    },
+    {
+     "w": "mãos",
+     "ini": 415.04,
+     "fim": 415.66
+    },
+    {
+     "w": "para",
+     "ini": 415.66,
+     "fim": 415.9
+    },
+    {
+     "w": "colocar",
+     "ini": 415.9,
+     "fim": 416.46
+    },
+    {
+     "w": "cada",
+     "ini": 416.46,
+     "fim": 416.96
+    },
+    {
+     "w": "tijolo.",
+     "ini": 416.96,
+     "fim": 417.58
+    }
+   ]
+  },
+  {
+   "bloco": "final",
+   "titulo_bloco": "Fica com Deus",
+   "frase": "Se esta oração tocou o seu coração, se inscreva no canal e ative o sininho, e deixa o seu like, para que esta mensagem chegue a mais famílias que precisam de restauração.",
+   "tag_visual": "lago_montanha",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 39,
+   "wav": "work/r13/x.wav",
+   "inicio": 420.0,
+   "fim": 435.26,
+   "duracao": 15.26,
+   "palavras": [
+    {
+     "w": "Se",
+     "ini": 420.0,
+     "fim": 420.84
+    },
+    {
+     "w": "esta",
+     "ini": 420.84,
+     "fim": 421.04
+    },
+    {
+     "w": "oração",
+     "ini": 421.04,
+     "fim": 421.48
+    },
+    {
+     "w": "tocou",
+     "ini": 421.48,
+     "fim": 422.16
+    },
+    {
+     "w": "o",
+     "ini": 422.16,
+     "fim": 422.36
+    },
+    {
+     "w": "seu",
+     "ini": 422.36,
+     "fim": 422.42
+    },
+    {
+     "w": "coração,",
+     "ini": 422.42,
+     "fim": 422.98
+    },
+    {
+     "w": "se",
+     "ini": 424.26,
+     "fim": 424.5
+    },
+    {
+     "w": "inscreva",
+     "ini": 424.5,
+     "fim": 425.02
+    },
+    {
+     "w": "no",
+     "ini": 425.02,
+     "fim": 425.16
+    },
+    {
+     "w": "canal",
+     "ini": 425.16,
+     "fim": 425.58
+    },
+    {
+     "w": "e",
+     "ini": 425.58,
+     "fim": 425.84
+    },
+    {
+     "w": "ative",
+     "ini": 425.84,
+     "fim": 426.24
+    },
+    {
+     "w": "o",
+     "ini": 426.24,
+     "fim": 426.42
+    },
+    {
+     "w": "sininho,",
+     "ini": 426.42,
+     "fim": 426.96
+    },
+    {
+     "w": "e",
+     "ini": 426.96,
+     "fim": 428.1
+    },
+    {
+     "w": "deixa",
+     "ini": 428.1,
+     "fim": 428.44
+    },
+    {
+     "w": "o",
+     "ini": 428.44,
+     "fim": 428.58
+    },
+    {
+     "w": "seu",
+     "ini": 428.58,
+     "fim": 428.7
+    },
+    {
+     "w": "like,",
+     "ini": 428.7,
+     "fim": 429.1
+    },
+    {
+     "w": "para",
+     "ini": 430.14,
+     "fim": 430.86
+    },
+    {
+     "w": "que",
+     "ini": 430.86,
+     "fim": 431.06
+    },
+    {
+     "w": "esta",
+     "ini": 431.06,
+     "fim": 431.24
+    },
+    {
+     "w": "mensagem",
+     "ini": 431.24,
+     "fim": 431.92
+    },
+    {
+     "w": "chegue",
+     "ini": 431.92,
+     "fim": 432.44
+    },
+    {
+     "w": "a",
+     "ini": 432.44,
+     "fim": 432.56
+    },
+    {
+     "w": "mais",
+     "ini": 432.56,
+     "fim": 432.82
+    },
+    {
+     "w": "famílias",
+     "ini": 432.82,
+     "fim": 433.48
+    },
+    {
+     "w": "que",
+     "ini": 433.48,
+     "fim": 433.66
+    },
+    {
+     "w": "precisam",
+     "ini": 433.66,
+     "fim": 434.22
+    },
+    {
+     "w": "de",
+     "ini": 434.22,
+     "fim": 434.38
+    },
+    {
+     "w": "restauração.",
+     "ini": 434.38,
+     "fim": 435.26
+    }
+   ]
+  },
+  {
+   "bloco": "final",
+   "titulo_bloco": "Fica com Deus",
+   "frase": "E nos comentários, deixa o nome de cada pessoa da sua casa, que eu também vou orar por elas; e compartilha este vídeo no grupo da sua família.",
+   "tag_visual": "alpes",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 40,
+   "wav": "work/r13/x.wav",
+   "inicio": 436.82,
+   "fim": 449.3,
+   "duracao": 12.48,
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 436.82,
+     "fim": 437.18
+    },
+    {
+     "w": "nos",
+     "ini": 437.18,
+     "fim": 437.32
+    },
+    {
+     "w": "comentários,",
+     "ini": 437.32,
+     "fim": 437.98
+    },
+    {
+     "w": "deixa",
+     "ini": 437.98,
+     "fim": 439.82
+    },
+    {
+     "w": "o",
+     "ini": 439.82,
+     "fim": 439.87
+    },
+    {
+     "w": "nome",
+     "ini": 439.86,
+     "fim": 440.14
+    },
+    {
+     "w": "de",
+     "ini": 440.14,
+     "fim": 440.28
+    },
+    {
+     "w": "cada",
+     "ini": 440.28,
+     "fim": 440.52
+    },
+    {
+     "w": "pessoa",
+     "ini": 440.52,
+     "fim": 441.06
+    },
+    {
+     "w": "da",
+     "ini": 441.06,
+     "fim": 441.24
+    },
+    {
+     "w": "sua",
+     "ini": 441.24,
+     "fim": 441.44
+    },
+    {
+     "w": "casa,",
+     "ini": 441.44,
+     "fim": 441.9
+    },
+    {
+     "w": "que",
+     "ini": 442.72,
+     "fim": 443.12
+    },
+    {
+     "w": "eu",
+     "ini": 443.12,
+     "fim": 443.24
+    },
+    {
+     "w": "também",
+     "ini": 443.24,
+     "fim": 443.48
+    },
+    {
+     "w": "vou",
+     "ini": 443.48,
+     "fim": 443.78
+    },
+    {
+     "w": "orar",
+     "ini": 443.78,
+     "fim": 444.02
+    },
+    {
+     "w": "por",
+     "ini": 444.02,
+     "fim": 444.28
+    },
+    {
+     "w": "elas;",
+     "ini": 444.28,
+     "fim": 444.56
+    },
+    {
+     "w": "e",
+     "ini": 445.46,
+     "fim": 446.18
+    },
+    {
+     "w": "compartilha",
+     "ini": 446.18,
+     "fim": 446.9
+    },
+    {
+     "w": "este",
+     "ini": 446.9,
+     "fim": 447.16
+    },
+    {
+     "w": "vídeo",
+     "ini": 447.16,
+     "fim": 447.64
+    },
+    {
+     "w": "no",
+     "ini": 447.64,
+     "fim": 447.98
+    },
+    {
+     "w": "grupo",
+     "ini": 447.98,
+     "fim": 448.34
+    },
+    {
+     "w": "da",
+     "ini": 448.34,
+     "fim": 448.52
+    },
+    {
+     "w": "sua",
+     "ini": 448.52,
+     "fim": 448.74
+    },
+    {
+     "w": "família.",
+     "ini": 448.74,
+     "fim": 449.3
+    }
+   ]
+  },
+  {
+   "bloco": "final",
+   "titulo_bloco": "Fica com Deus",
+   "frase": "Eu e a minha casa serviremos ao Senhor. Até a próxima oração. Fica com Deus.",
+   "tag_visual": "vale_nevoa",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 41,
+   "wav": "work/r13/x.wav",
+   "inicio": 452.44,
+   "fim": 462.4,
+   "duracao": 9.96,
+   "palavras": [
+    {
+     "w": "Eu",
+     "ini": 452.44,
+     "fim": 453.16
+    },
+    {
+     "w": "e",
+     "ini": 453.16,
+     "fim": 453.88
+    },
+    {
+     "w": "a",
+     "ini": 453.88,
+     "fim": 453.98
+    },
+    {
+     "w": "minha",
+     "ini": 453.98,
+     "fim": 454.12
+    },
+    {
+     "w": "casa",
+     "ini": 454.12,
+     "fim": 454.54
+    },
+    {
+     "w": "serviremos",
+     "ini": 454.54,
+     "fim": 455.28
+    },
+    {
+     "w": "ao",
+     "ini": 455.28,
+     "fim": 455.44
+    },
+    {
+     "w": "Senhor.",
+     "ini": 455.44,
+     "fim": 455.8
+    },
+    {
+     "w": "Até",
+     "ini": 457.62,
+     "fim": 458.62
+    },
+    {
+     "w": "a",
+     "ini": 458.62,
+     "fim": 458.78
+    },
+    {
+     "w": "próxima",
+     "ini": 458.78,
+     "fim": 459.1
+    },
+    {
+     "w": "oração.",
+     "ini": 459.1,
+     "fim": 459.7
+    },
+    {
+     "w": "Fica",
+     "ini": 461.44,
+     "fim": 461.94
+    },
+    {
+     "w": "com",
+     "ini": 461.94,
+     "fim": 462.16
+    },
+    {
+     "w": "Deus.",
+     "ini": 462.16,
+     "fim": 462.4
+    }
+   ]
+  },
+  {
+   "bloco": "final",
+   "titulo_bloco": "Fica com Deus",
+   "frase": "Escreva amém nos comentários",
+   "tag_visual": "alpes",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 42,
+   "destaque": "Escreva *amém* nos comentários.",
+   "rodape": "DEIXE O SEU PEDIDO DE ORAÇÃO",
+   "so_destaque": true,
+   "wav": null,
+   "inicio": 469.0,
+   "fim": 476.5,
+   "duracao": 7.5,
+   "palavras": [
+    {
+     "w": "Escreva",
+     "ini": 469.0,
+     "fim": 469.6
+    },
+    {
+     "w": "amém",
+     "ini": 469.6,
+     "fim": 470.2
+    },
+    {
+     "w": "nos",
+     "ini": 470.2,
+     "fim": 470.8
+    },
+    {
+     "w": "comentários",
+     "ini": 470.8,
+     "fim": 471.4
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,346 @@
+[
+ {
+  "bloco": "manha",
+  "titulo_bloco": "Antes de tudo começar",
+  "frase": "Antes de abrir as mensagens, antes de pensar nas contas, antes de ouvir as notícias, existe um momento precioso: os primeiros minutos do dia.",
+  "tag_visual": "picos_neve",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "manha",
+  "titulo_bloco": "Antes de tudo começar",
+  "frase": "Talvez você tenha acordado cansado, com o corpo pesado e a cabeça já cheia de preocupações, pensando em tudo o que precisa resolver hoje.",
+  "tag_visual": "nascer_sol",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "manha",
+  "titulo_bloco": "Antes de tudo começar",
+  "frase": "Ou talvez você acorde todo dia com um aperto no peito, sem vontade de levantar, sem saber de onde vai tirar forças para mais um dia.",
+  "tag_visual": "lago_nevoa",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "manha",
+  "titulo_bloco": "Antes de tudo começar",
+  "frase": "E às vezes, antes mesmo de sair da cama, você já está cansado de um dia que ainda nem começou.",
+  "tag_visual": "nascer_sol",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "manha",
+  "titulo_bloco": "Antes de tudo começar",
+  "frase": "E a gente costuma entregar o melhor das nossas manhãs para o celular, para a pressa e para o medo, e só lembra de Deus quando tudo já deu errado.",
+  "tag_visual": "campo_flores",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "manha",
+  "titulo_bloco": "Antes de tudo começar",
+  "frase": "Se é assim que você está começando o seu dia, eu quero orar com você agora, porque um dia que começa nas mãos de Deus termina debaixo do Seu cuidado.",
+  "tag_visual": "alpes_verde",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "palavra",
+  "titulo_bloco": "De manhã ouves a minha voz",
+  "frase": "Ouça a Palavra do Senhor no livro de Salmos, capítulo cinco, versículo três.",
+  "tag_visual": "picos_neve",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "palavra",
+  "titulo_bloco": "De manhã ouves a minha voz",
+  "frase": "De manhã, Senhor, Tu ouves a minha voz; de manhã eu apresento a Ti os meus pedidos, e fico esperando a Tua resposta.",
+  "tag_visual": "nascer_sol",
+  "mostrar_texto": true,
+  "referencia": "Salmo 5:3",
+  "destaque": "De manhã, *Senhor*.",
+  "rodape": "TU OUVES A MINHA VOZ"
+ },
+ {
+  "bloco": "palavra",
+  "titulo_bloco": "De manhã ouves a minha voz",
+  "frase": "E Davi pede em outro salmo: faz-me ouvir de manhã o Teu amor, porque em Ti eu confio; mostra-me o caminho por onde eu devo andar.",
+  "tag_visual": "lago_nevoa",
+  "mostrar_texto": true,
+  "referencia": "Salmo 143:8"
+ },
+ {
+  "bloco": "palavra",
+  "titulo_bloco": "De manhã ouves a minha voz",
+  "frase": "E o salmista celebra: este é o dia que o Senhor fez; vamos nos alegrar e ficar felizes nele.",
+  "tag_visual": "campo_flores",
+  "mostrar_texto": true,
+  "referencia": "Salmo 118:24",
+  "destaque": "Este é o *dia* que o Senhor fez.",
+  "rodape": "ALEGRE-SE NELE"
+ },
+ {
+  "bloco": "davi",
+  "titulo_bloco": "O primeiro encontro do dia",
+  "frase": "Repara que Davi era rei, tinha exércitos, problemas e decisões difíceis, e mesmo assim ele começava o dia falando com Deus.",
+  "tag_visual": "alpes_verde",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "davi",
+  "titulo_bloco": "O primeiro encontro do dia",
+  "frase": "E os Evangelhos contam que Jesus, de madrugada, quando ainda estava escuro, se levantou e foi para um lugar tranquilo para orar.",
+  "tag_visual": "riacho",
+  "mostrar_texto": true,
+  "referencia": "Marcos 1:35"
+ },
+ {
+  "bloco": "davi",
+  "titulo_bloco": "O primeiro encontro do dia",
+  "frase": "Se o próprio Filho de Deus começava o dia em oração, quanto mais nós precisamos disso.",
+  "tag_visual": "picos_neve",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "davi",
+  "titulo_bloco": "O primeiro encontro do dia",
+  "frase": "Orar de manhã não é cumprir uma obrigação; é colocar Deus no comando antes que o dia tente tomar o comando de você.",
+  "tag_visual": "nascer_sol",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "davi",
+  "titulo_bloco": "O primeiro encontro do dia",
+  "frase": "Quando o dia começa com Deus, a pressa não manda em você, e as preocupações perdem o tamanho que pareciam ter.",
+  "tag_visual": "lago_nevoa",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "hoje",
+  "titulo_bloco": "Um dia de cada vez",
+  "frase": "E o salmista diz: este é o dia que o Senhor fez; não é o dia de ontem, com os seus erros, nem o de amanhã, com as suas preocupações; é hoje.",
+  "tag_visual": "lago_nevoa",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "hoje",
+  "titulo_bloco": "Um dia de cada vez",
+  "frase": "Deus dá graça para um dia de cada vez; Ele não te pede para carregar a semana inteira nas costas logo cedo.",
+  "tag_visual": "campo_flores",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "hoje",
+  "titulo_bloco": "Um dia de cada vez",
+  "frase": "Por isso, entregue a Ele a sua agenda, os seus encontros, o seu trabalho, a sua família e até as conversas difíceis que você vai ter hoje.",
+  "tag_visual": "alpes_verde",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "hoje",
+  "titulo_bloco": "Um dia de cada vez",
+  "frase": "Vamos orar; e se você quer começar o seu dia com Deus, escreve nos comentários: bom dia, Senhor, este dia é Teu.",
+  "tag_visual": "riacho",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "oracao",
+  "titulo_bloco": "Este dia é Teu",
+  "frase": "Bom dia, Senhor; obrigado por mais um dia de vida, pelo ar que eu respiro, pela cama onde eu dormi e pela oportunidade de recomeçar.",
+  "tag_visual": "picos_neve",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "oracao",
+  "titulo_bloco": "Este dia é Teu",
+  "frase": "Antes de qualquer coisa, eu coloco este dia nas Tuas mãos: as minhas tarefas, os meus compromissos, as minhas saídas e as minhas chegadas.",
+  "tag_visual": "nascer_sol",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "oracao",
+  "titulo_bloco": "Este dia é Teu",
+  "frase": "Faz-me ouvir de manhã o Teu amor; enche o meu coração de paz antes que a pressa e as preocupações tentem entrar.",
+  "tag_visual": "lago_nevoa",
+  "mostrar_texto": false,
+  "referencia": null,
+  "destaque": "Este dia é *Teu*, Senhor.",
+  "rodape": "EU ENTREGO A MINHA MANHÃ"
+ },
+ {
+  "bloco": "oracao",
+  "titulo_bloco": "Este dia é Teu",
+  "frase": "Guarda os meus passos no caminho, no trânsito e no trabalho; protege a minha casa enquanto eu estiver fora, e quem eu amo onde estiver.",
+  "tag_visual": "campo_flores",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "oracao",
+  "titulo_bloco": "Este dia é Teu",
+  "frase": "Me dá sabedoria nas decisões, paciência com as pessoas difíceis, e um coração manso nas conversas que me tiram do sério.",
+  "tag_visual": "alpes_verde",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "oracao",
+  "titulo_bloco": "Este dia é Teu",
+  "frase": "E abençoa o trabalho das minhas mãos, para que não falte o pão de hoje na minha mesa.",
+  "tag_visual": "riacho",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "oracao",
+  "titulo_bloco": "Este dia é Teu",
+  "frase": "E que eu não corra o dia inteiro esquecendo de Ti; me lembra de parar, respirar e conversar contigo no meio das tarefas.",
+  "tag_visual": "picos_neve",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "forca",
+  "titulo_bloco": "Renova as minhas forças",
+  "frase": "Senhor, se eu acordei cansado, renova as minhas forças; se eu acordei triste, me dá alegria; se eu acordei com medo, me dá coragem.",
+  "tag_visual": "picos_neve",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "forca",
+  "titulo_bloco": "Renova as minhas forças",
+  "frase": "Tira de mim o peso de ontem; eu não quero carregar para hoje as mágoas, as culpas e as frustrações que ficaram para trás.",
+  "tag_visual": "nascer_sol",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "forca",
+  "titulo_bloco": "Renova as minhas forças",
+  "frase": "Que as minhas palavras hoje sejam de bênção, e não de reclamação; e que as pessoas sintam a Tua paz quando estiverem perto de mim.",
+  "tag_visual": "lago_nevoa",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "forca",
+  "titulo_bloco": "Renova as minhas forças",
+  "frase": "E quando a noite chegar, que eu possa olhar para trás e dizer: o Senhor esteve comigo em cada hora deste dia.",
+  "tag_visual": "campo_flores",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "porvoce",
+  "titulo_bloco": "Por quem está começando o dia",
+  "frase": "Agora, Senhor, eu levanto em oração cada pessoa que está ouvindo esta oração no começo do dia.",
+  "tag_visual": "alpes_verde",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "porvoce",
+  "titulo_bloco": "Por quem está começando o dia",
+  "frase": "Tu conheces quem está saindo cedo para trabalhar, quem vai enfrentar uma prova ou uma entrevista, quem vai para o hospital, e quem acordou sem vontade de viver.",
+  "tag_visual": "riacho",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "porvoce",
+  "titulo_bloco": "Por quem está começando o dia",
+  "frase": "Pai, vai na frente de cada um deles; abre caminhos, livra de acidentes, de violência e de todo mal, e traz cada um de volta para casa em paz.",
+  "tag_visual": "picos_neve",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "porvoce",
+  "titulo_bloco": "Por quem está começando o dia",
+  "frase": "E pelas mães que acordam antes de todo mundo para cuidar da casa e dos filhos, Senhor, renova as forças delas.",
+  "tag_visual": "campo_flores",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "porvoce",
+  "titulo_bloco": "Por quem está começando o dia",
+  "frase": "E se alguém aqui acordou sem forças para continuar, Senhor, abraça essa pessoa agora; e você, não fique sozinho: procure ajuda e ligue para o CVV, no número cento e oitenta e oito.",
+  "tag_visual": "nascer_sol",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "porvoce",
+  "titulo_bloco": "Por quem está começando o dia",
+  "frase": "Em nome de Jesus, amém.",
+  "tag_visual": "lago_nevoa",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "passo",
+  "titulo_bloco": "Uma palavra para você",
+  "frase": "Quero te deixar uma palavra para hoje: antes de pegar o celular, pegue na mão de Deus.",
+  "tag_visual": "campo_flores",
+  "mostrar_texto": false,
+  "referencia": null,
+  "destaque": "Antes do celular, *Deus*.",
+  "rodape": "OS PRIMEIROS MINUTOS DO DIA"
+ },
+ {
+  "bloco": "passo",
+  "titulo_bloco": "Uma palavra para você",
+  "frase": "Amanhã cedo, separe os primeiros cinco minutos do seu dia para agradecer e entregar a sua agenda a Deus; você vai ver como o seu dia muda.",
+  "tag_visual": "alpes_verde",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "passo",
+  "titulo_bloco": "Uma palavra para você",
+  "frase": "E quando o dia ficar difícil, lembre: este é o dia que o Senhor fez, e Ele está nele com você.",
+  "tag_visual": "riacho",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "final",
+  "titulo_bloco": "Fica com Deus",
+  "frase": "Se esta oração tocou o seu coração, se inscreva no canal e ative o sininho, e deixa o seu like, para que esta mensagem chegue a mais pessoas que querem começar o dia com Deus.",
+  "tag_visual": "picos_neve",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "final",
+  "titulo_bloco": "Fica com Deus",
+  "frase": "E nos comentários, deixa o seu bom dia e o seu pedido de oração; e compartilha este vídeo com alguém para começar o dia abençoado.",
+  "tag_visual": "nascer_sol",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "final",
+  "titulo_bloco": "Fica com Deus",
+  "frase": "Este é o dia que o Senhor fez. Até a próxima oração. Fica com Deus.",
+  "tag_visual": "lago_nevoa",
+  "mostrar_texto": false,
+  "referencia": null
+ }
+]

@@ -1,0 +1,318 @@
+[
+ {
+  "bloco": "medo",
+  "titulo_bloco": "Quando o medo bate à porta",
+  "frase": "Tem dias em que o medo chega antes de qualquer notícia: medo pela saúde de quem você ama, medo da violência lá fora, medo de um acidente na estrada, medo de perder o pouco que você conquistou com tanto esforço.",
+  "tag_visual": "dolomitas",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "medo",
+  "titulo_bloco": "Quando o medo bate à porta",
+  "frase": "E à noite, quando a casa fica em silêncio, esse medo parece crescer, e você se pega imaginando o pior e vigiando cada barulho.",
+  "tag_visual": "rochedo",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "medo",
+  "titulo_bloco": "Quando o medo bate à porta",
+  "frase": "Se é assim que você chegou aqui hoje, eu quero orar por você e pela sua casa, e lembrar que existe um lugar onde a sua família pode se esconder.",
+  "tag_visual": "picos_neve",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "medo",
+  "titulo_bloco": "Quando o medo bate à porta",
+  "frase": "Esse lugar não é um endereço; é uma pessoa, e o nome Dele é o Senhor.",
+  "tag_visual": "montanha",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "palavra",
+  "titulo_bloco": "O abrigo do Altíssimo",
+  "frase": "Ouça a Palavra do Senhor no Salmo noventa e um.",
+  "tag_visual": "dolomitas",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "palavra",
+  "titulo_bloco": "O abrigo do Altíssimo",
+  "frase": "Quem mora no abrigo do Deus Altíssimo descansa debaixo da sombra do Todo-Poderoso; por isso eu digo ao Senhor: Tu és o meu refúgio e a minha fortaleza, o meu Deus, em quem eu confio.",
+  "tag_visual": "rocha",
+  "mostrar_texto": true,
+  "referencia": "Salmo 91:1-2",
+  "destaque": "Tu és a minha *fortaleza*.",
+  "rodape": "O ABRIGO DO ALTÍSSIMO"
+ },
+ {
+  "bloco": "palavra",
+  "titulo_bloco": "O abrigo do Altíssimo",
+  "frase": "Ele vai te cobrir com as suas penas, e debaixo das suas asas você vai encontrar proteção; a fidelidade Dele é o seu escudo e a sua muralha.",
+  "tag_visual": "aguia_voo",
+  "mostrar_texto": true,
+  "referencia": "Salmo 91:4",
+  "destaque": "Debaixo das suas *asas*.",
+  "rodape": "A FIDELIDADE É ESCUDO"
+ },
+ {
+  "bloco": "palavra",
+  "titulo_bloco": "O abrigo do Altíssimo",
+  "frase": "Você não vai precisar temer o pavor que chega de noite, nem a flecha que voa de dia, nem a doença que anda no escuro, nem a destruição que ataca ao meio-dia.",
+  "tag_visual": "vale_nevoa",
+  "mostrar_texto": true,
+  "referencia": "Salmo 91:5-6"
+ },
+ {
+  "bloco": "palavra",
+  "titulo_bloco": "O abrigo do Altíssimo",
+  "frase": "E Ele vai mandar os seus anjos cuidarem de você, para te guardar em cada caminho por onde você andar.",
+  "tag_visual": "picos_neve",
+  "mostrar_texto": true,
+  "referencia": "Salmo 91:11"
+ },
+ {
+  "bloco": "abrigo",
+  "titulo_bloco": "Morar, e não só visitar",
+  "frase": "Repara numa palavra desse salmo: ele não fala de quem visita o abrigo de vez em quando, ele fala de quem mora lá.",
+  "tag_visual": "rochedo",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "abrigo",
+  "titulo_bloco": "Morar, e não só visitar",
+  "frase": "Muita gente corre para Deus só quando o perigo aparece, e depois vai embora; mas a promessa é para quem faz da presença de Deus a sua casa, todos os dias.",
+  "tag_visual": "montanha",
+  "mostrar_texto": false,
+  "referencia": null,
+  "destaque": "Quem *mora* no abrigo.",
+  "rodape": "NÃO SÓ QUEM VISITA"
+ },
+ {
+  "bloco": "abrigo",
+  "titulo_bloco": "Morar, e não só visitar",
+  "frase": "E a imagem que o salmista usa é a de uma ave cobrindo os filhotes com as asas: quando vem a tempestade, eles não precisam ser fortes, eles só precisam ficar perto.",
+  "tag_visual": "dolomitas",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "fortaleza",
+  "titulo_bloco": "Refúgio no meio da batalha",
+  "frase": "Esse salmo não promete uma vida sem flechas; ele diz que você não precisa ter medo delas. O perigo pode até existir lá fora, mas ele não manda no seu coração quando você está escondido em Deus.",
+  "tag_visual": "rocha",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "fortaleza",
+  "titulo_bloco": "Refúgio no meio da batalha",
+  "frase": "Davi conhecia isso de perto: ele foi perseguido, dormiu em cavernas e fugiu pelo deserto, e foi lá, no meio das rochas, que ele aprendeu a chamar Deus de rocha e de fortaleza.",
+  "tag_visual": "vale_nevoa",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "fortaleza",
+  "titulo_bloco": "Refúgio no meio da batalha",
+  "frase": "E o salmo termina com o próprio Deus falando: porque ele me ama, eu vou livrá-lo; quando ele me chamar, eu vou responder, e na hora da angústia eu vou estar com ele.",
+  "tag_visual": "montanha",
+  "mostrar_texto": true,
+  "referencia": "Salmo 91:14-15",
+  "destaque": "Eu vou estar com *ele*.",
+  "rodape": "NA HORA DA ANGÚSTIA"
+ },
+ {
+  "bloco": "fortaleza",
+  "titulo_bloco": "Refúgio no meio da batalha",
+  "frase": "Vamos orar; e se você quer colocar a sua família debaixo dessa proteção, escreve nos comentários: a minha casa está debaixo das asas do Senhor; e deixa o seu pedido de oração com o seu nome.",
+  "tag_visual": "picos_neve",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "escondo",
+  "titulo_bloco": "Eu me escondo em Ti",
+  "frase": "Senhor meu Deus, hoje eu escolho morar no Teu abrigo; eu não quero Te procurar só na hora do aperto, eu quero fazer da Tua presença a minha casa.",
+  "tag_visual": "rochedo",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "escondo",
+  "titulo_bloco": "Eu me escondo em Ti",
+  "frase": "Tu és o meu refúgio e a minha fortaleza, o meu Deus, em quem eu confio; e eu declaro isso agora sobre a minha vida, sobre o meu corpo, sobre a minha mente e sobre tudo o que é meu.",
+  "tag_visual": "montanha",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "escondo",
+  "titulo_bloco": "Eu me escondo em Ti",
+  "frase": "Pai, cobre a minha casa com as Tuas asas; guarda a porta de entrada e a porta de saída, guarda o meu sono e guarda os meus caminhos.",
+  "tag_visual": "dolomitas",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "escondo",
+  "titulo_bloco": "Eu me escondo em Ti",
+  "frase": "Livra a minha família de todo mal: de acidentes, de violência, de doenças e de toda armadilha que eu nem consigo ver.",
+  "tag_visual": "rocha",
+  "mostrar_texto": false,
+  "referencia": null,
+  "destaque": "Guarda a minha *casa*.",
+  "rodape": "DEBAIXO DAS TUAS ASAS"
+ },
+ {
+  "bloco": "semmedo",
+  "titulo_bloco": "Tira o medo de mim",
+  "frase": "E tira de mim esse medo que tem me roubado a paz: o medo da notícia ruim, o medo do futuro, o medo do que pode acontecer com quem eu amo.",
+  "tag_visual": "vale_nevoa",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "semmedo",
+  "titulo_bloco": "Tira o medo de mim",
+  "frase": "Que a Tua fidelidade seja o meu escudo, e que eu possa deitar e dormir sabendo que Tu não dormes, e que nada chega até mim sem passar primeiro por Ti.",
+  "tag_visual": "picos_neve",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "semmedo",
+  "titulo_bloco": "Tira o medo de mim",
+  "frase": "Manda os Teus anjos acamparem ao redor da minha casa, Senhor, e que eu ande pela rua, pelo trabalho e pela estrada com a certeza de que eu não estou desprotegido.",
+  "tag_visual": "rochedo",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "semmedo",
+  "titulo_bloco": "Tira o medo de mim",
+  "frase": "Guarda também a minha mente, Senhor, dos pensamentos de pavor que chegam de madrugada, e das notícias ruins que entram pela tela e enchem a minha casa de medo.",
+  "tag_visual": "vale_nevoa",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "semmedo",
+  "titulo_bloco": "Tira o medo de mim",
+  "frase": "E quando a flecha vier, que ela não encontre um coração desesperado, mas encontre um coração escondido em Ti.",
+  "tag_visual": "montanha",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "porvoce",
+  "titulo_bloco": "Proteção sobre cada casa",
+  "frase": "Agora, Senhor, eu levanto em oração cada pessoa que está ouvindo, e a casa de cada uma delas.",
+  "tag_visual": "dolomitas",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "porvoce",
+  "titulo_bloco": "Proteção sobre cada casa",
+  "frase": "Tu conheces quem está com medo de sair de casa, quem tem um filho na rua até tarde, quem trabalha à noite, e quem está vivendo um perigo que não pode contar para ninguém.",
+  "tag_visual": "rocha",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "porvoce",
+  "titulo_bloco": "Proteção sobre cada casa",
+  "frase": "Pai, coloca cada uma dessas famílias debaixo das Tuas asas; guarda as crianças, os idosos, os doentes e os que estão longe de casa.",
+  "tag_visual": "picos_neve",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "porvoce",
+  "titulo_bloco": "Proteção sobre cada casa",
+  "frase": "Livra do mal os que vão pegar a estrada amanhã cedo, os que trabalham em lugares perigosos, e os que estão enfrentando uma batalha que ninguém vê.",
+  "tag_visual": "vale_nevoa",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "porvoce",
+  "titulo_bloco": "Proteção sobre cada casa",
+  "frase": "Eu oro também pelos que estão internados num hospital, pelos que moram em lugares perigosos e por quem tem medo dentro da própria casa; Pai, sê o refúgio dessas pessoas e abre portas de livramento.",
+  "tag_visual": "dolomitas",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "porvoce",
+  "titulo_bloco": "Proteção sobre cada casa",
+  "frase": "E onde houver medo, coloca paz; onde houver ameaça, coloca o Teu livramento; e onde houver um coração cansado de vigiar, ensina esse coração a descansar em Ti.",
+  "tag_visual": "rochedo",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "porvoce",
+  "titulo_bloco": "Proteção sobre cada casa",
+  "frase": "Em nome de Jesus, amém.",
+  "tag_visual": "montanha",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "passo",
+  "titulo_bloco": "Uma palavra para você",
+  "frase": "Quero te deixar uma palavra para hoje: proteção não é só sobre o que Deus afasta de você, é sobre onde você escolhe morar.",
+  "tag_visual": "dolomitas",
+  "mostrar_texto": false,
+  "referencia": null,
+  "destaque": "Escolha *morar* em Deus.",
+  "rodape": "REFÚGIO E FORTALEZA"
+ },
+ {
+  "bloco": "passo",
+  "titulo_bloco": "Uma palavra para você",
+  "frase": "E toda vez que o medo bater na sua porta, responda com as palavras de Davi: Tu és o meu refúgio e a minha fortaleza, o meu Deus, em quem eu confio.",
+  "tag_visual": "rocha",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "passo",
+  "titulo_bloco": "Uma palavra para você",
+  "frase": "Leia o Salmo noventa e um em voz alta com a sua família esta semana, e lembre que o mesmo Deus que guardou Davi nas cavernas está guardando você agora.",
+  "tag_visual": "picos_neve",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "final",
+  "titulo_bloco": "Fica com Deus",
+  "frase": "Se esta oração trouxe paz para o seu coração, se inscreva no canal e ative o sininho, e deixa o seu like, para que esta mensagem chegue a mais famílias que precisam de proteção.",
+  "tag_visual": "rocha",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "final",
+  "titulo_bloco": "Fica com Deus",
+  "frase": "E nos comentários, deixa o seu nome e o nome de quem você quer colocar debaixo dessa proteção; e compartilha este vídeo com alguém que está com medo hoje.",
+  "tag_visual": "montanha",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "final",
+  "titulo_bloco": "Fica com Deus",
+  "frase": "O Senhor é o seu refúgio e a sua fortaleza. Até a próxima oração. Fica com Deus.",
+  "tag_visual": "vale_nevoa",
+  "mostrar_texto": false,
+  "referencia": null
+ }
+]

@@ -1,0 +1,324 @@
+[
+ {
+  "bloco": "decisao",
+  "titulo_bloco": "Quando você não sabe que caminho seguir",
+  "frase": "Tem momentos em que a vida coloca duas estradas na nossa frente, e a gente fica parado no meio, com medo de escolher errado e se arrepender depois.",
+  "tag_visual": "alpes",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "decisao",
+  "titulo_bloco": "Quando você não sabe que caminho seguir",
+  "frase": "Talvez você esteja diante de uma decisão importante: mudar de emprego, de cidade, começar um negócio, terminar ou começar um relacionamento, ou voltar a estudar.",
+  "tag_visual": "nascer_sol",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "decisao",
+  "titulo_bloco": "Quando você não sabe que caminho seguir",
+  "frase": "Você já pediu conselho para todo mundo, já fez lista de prós e contras, já perdeu noites de sono pensando, e mesmo assim o coração continua dividido.",
+  "tag_visual": "lago_alpino",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "decisao",
+  "titulo_bloco": "Quando você não sabe que caminho seguir",
+  "frase": "E às vezes o medo não é só de errar; é de perder tempo, de decepcionar alguém, ou de descobrir lá na frente que não era a vontade de Deus.",
+  "tag_visual": "rio",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "decisao",
+  "titulo_bloco": "Quando você não sabe que caminho seguir",
+  "frase": "Se é assim que você chegou aqui hoje, eu quero orar por você, porque Deus não te deixa sozinho na encruzilhada; Ele conhece o fim da estrada antes de você dar o primeiro passo.",
+  "tag_visual": "cachoeira",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "palavra",
+  "titulo_bloco": "Ele endireita as veredas",
+  "frase": "Ouça a Palavra do Senhor no livro de Provérbios, capítulo três, versículos cinco e seis.",
+  "tag_visual": "alpes",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "palavra",
+  "titulo_bloco": "Ele endireita as veredas",
+  "frase": "Confie no Senhor de todo o seu coração, e não se apoie apenas no seu próprio entendimento; reconheça o Senhor em todos os seus caminhos, e Ele vai endireitar as suas veredas.",
+  "tag_visual": "nascer_sol",
+  "mostrar_texto": true,
+  "referencia": "Provérbios 3:5-6",
+  "destaque": "Ele *endireita* as veredas.",
+  "rodape": "CONFIE DE TODO O CORAÇÃO"
+ },
+ {
+  "bloco": "palavra",
+  "titulo_bloco": "Ele endireita as veredas",
+  "frase": "E o Senhor promete no salmo: eu vou te instruir e te ensinar o caminho que você deve seguir; eu vou te aconselhar e cuidar de você.",
+  "tag_visual": "lago_alpino",
+  "mostrar_texto": true,
+  "referencia": "Salmo 32:8",
+  "destaque": "Eu vou te *ensinar* o caminho.",
+  "rodape": "SALMO 32:8"
+ },
+ {
+  "bloco": "palavra",
+  "titulo_bloco": "Ele endireita as veredas",
+  "frase": "E Tiago completa: se alguém tem falta de sabedoria, peça a Deus, que dá a todos com generosidade, sem humilhar ninguém.",
+  "tag_visual": "rio",
+  "mostrar_texto": true,
+  "referencia": "Tiago 1:5"
+ },
+ {
+  "bloco": "confiar",
+  "titulo_bloco": "De todo o coração",
+  "frase": "Repara que o sábio não diz: confie no Senhor só quando entender tudo; ele diz: confie de todo o coração, mesmo quando você não entende.",
+  "tag_visual": "cachoeira",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "confiar",
+  "titulo_bloco": "De todo o coração",
+  "frase": "A nossa visão é curta: a gente enxerga o próximo metro da estrada; Deus enxerga a estrada inteira, as curvas, os buracos e o lugar onde ela termina.",
+  "tag_visual": "campo_flores",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "confiar",
+  "titulo_bloco": "De todo o coração",
+  "frase": "E reconhecer o Senhor em todos os caminhos é chamar Deus para a conversa antes de decidir, e não só depois que deu errado.",
+  "tag_visual": "alpes",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "confiar",
+  "titulo_bloco": "De todo o coração",
+  "frase": "Deus nem sempre mostra o mapa inteiro de uma vez; muitas vezes Ele ilumina só o próximo passo, como uma lâmpada para os pés, e pede que a gente confie Nele para o resto.",
+  "tag_visual": "nascer_sol",
+  "mostrar_texto": false,
+  "referencia": null,
+  "destaque": "Uma *lâmpada* para os pés.",
+  "rodape": "UM PASSO DE CADA VEZ"
+ },
+ {
+  "bloco": "sabedoria",
+  "titulo_bloco": "Como Deus guia",
+  "frase": "E Deus guia de muitas formas: pela Sua Palavra, pela oração, por conselhos sábios de pessoas maduras, por portas que se abrem e se fecham, e por uma paz que acompanha a decisão certa.",
+  "tag_visual": "lago_alpino",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "sabedoria",
+  "titulo_bloco": "Como Deus guia",
+  "frase": "Se a escolha te afasta de Deus, machuca alguém ou exige que você minta, isso já é uma resposta.",
+  "tag_visual": "rio",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "sabedoria",
+  "titulo_bloco": "Como Deus guia",
+  "frase": "Mas se você buscou a Deus com sinceridade e as duas portas são boas, descanse: Ele é capaz de abençoar você em qualquer uma delas e de corrigir a rota se for preciso.",
+  "tag_visual": "cachoeira",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "sabedoria",
+  "titulo_bloco": "Como Deus guia",
+  "frase": "Vamos orar; e se você está diante de uma decisão, escreve nos comentários: Senhor, guia os meus passos; e conta em poucas palavras que decisão é essa, que eu vou orar por ela.",
+  "tag_visual": "campo_flores",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "oracao",
+  "titulo_bloco": "Guia os meus passos",
+  "frase": "Senhor, eu estou diante de uma decisão, e eu não quero escolher sozinho; eu chamo o Senhor para dentro dessa escolha.",
+  "tag_visual": "alpes",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "oracao",
+  "titulo_bloco": "Guia os meus passos",
+  "frase": "Tu conheces todas as possibilidades, todas as consequências e todos os detalhes que eu ainda não enxergo.",
+  "tag_visual": "nascer_sol",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "oracao",
+  "titulo_bloco": "Guia os meus passos",
+  "frase": "Me dá sabedoria, Pai, como Tu prometeste dar a quem pede; clareia a minha mente, acalma o meu coração e tira de mim a pressa e a ansiedade.",
+  "tag_visual": "lago_alpino",
+  "mostrar_texto": false,
+  "referencia": null,
+  "destaque": "Me dá *sabedoria*, Pai.",
+  "rodape": "COMO TU PROMETESTE"
+ },
+ {
+  "bloco": "oracao",
+  "titulo_bloco": "Guia os meus passos",
+  "frase": "Fecha as portas que não são para mim, mesmo que eu queira muito entrar nelas; e abre as portas certas, mesmo que elas me assustem no começo.",
+  "tag_visual": "rio",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "oracao",
+  "titulo_bloco": "Guia os meus passos",
+  "frase": "Coloca no meu caminho pessoas sábias, que me aconselhem com sinceridade; e me dá humildade para ouvir.",
+  "tag_visual": "cachoeira",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "oracao",
+  "titulo_bloco": "Guia os meus passos",
+  "frase": "E que a Tua paz seja o meu guia: onde a Tua paz estiver, é para lá que eu quero ir.",
+  "tag_visual": "campo_flores",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "entrega",
+  "titulo_bloco": "Eu reconheço o Senhor",
+  "frase": "Senhor, eu reconheço que eu não sei tudo, e que muitas vezes eu confiei demais no meu próprio entendimento.",
+  "tag_visual": "alpes",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "entrega",
+  "titulo_bloco": "Eu reconheço o Senhor",
+  "frase": "Hoje eu entrego os meus planos nas Tuas mãos: o meu trabalho, a minha família, o meu futuro e os meus sonhos.",
+  "tag_visual": "nascer_sol",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "entrega",
+  "titulo_bloco": "Eu reconheço o Senhor",
+  "frase": "Endireita as minhas veredas, como diz a Tua Palavra; e se eu já tomei decisões erradas no passado, transforma até os meus erros em aprendizado.",
+  "tag_visual": "lago_alpino",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "entrega",
+  "titulo_bloco": "Eu reconheço o Senhor",
+  "frase": "Me livra do medo de errar que paralisa, e me dá coragem para dar o próximo passo com fé.",
+  "tag_visual": "rio",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "entrega",
+  "titulo_bloco": "Eu reconheço o Senhor",
+  "frase": "Porque eu sei que, quando eu confio em Ti de todo o coração, eu nunca caminho sozinho.",
+  "tag_visual": "cachoeira",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "porvoce",
+  "titulo_bloco": "Por quem está numa encruzilhada",
+  "frase": "Agora, Senhor, eu levanto em oração cada pessoa que está ouvindo e que está diante de uma decisão.",
+  "tag_visual": "campo_flores",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "porvoce",
+  "titulo_bloco": "Por quem está numa encruzilhada",
+  "frase": "Tu conheces o jovem que não sabe que curso fazer, quem está pensando em mudar de cidade, quem está com medo de largar um emprego, e quem precisa decidir sobre um relacionamento.",
+  "tag_visual": "alpes",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "porvoce",
+  "titulo_bloco": "Por quem está numa encruzilhada",
+  "frase": "Pai, dá a cada um deles sabedoria do alto, conselho certo e paz no coração; e não deixa ninguém tomar uma decisão importante movido pelo desespero.",
+  "tag_visual": "nascer_sol",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "porvoce",
+  "titulo_bloco": "Por quem está numa encruzilhada",
+  "frase": "E pelos que estão perdidos, sem saber nem por onde começar, Senhor, acende uma luz no caminho deles hoje.",
+  "tag_visual": "lago_alpino",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "porvoce",
+  "titulo_bloco": "Por quem está numa encruzilhada",
+  "frase": "Em nome de Jesus, amém.",
+  "tag_visual": "rio",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "passo",
+  "titulo_bloco": "Uma palavra para você",
+  "frase": "Quero te deixar uma palavra para hoje: antes de decidir, ore; depois de decidir, confie; e enquanto caminha, continue ouvindo a voz de Deus na Sua Palavra.",
+  "tag_visual": "cachoeira",
+  "mostrar_texto": false,
+  "referencia": null,
+  "destaque": "Ore, *confie* e caminhe.",
+  "rodape": "ELE ENDIREITA AS VEREDAS"
+ },
+ {
+  "bloco": "passo",
+  "titulo_bloco": "Uma palavra para você",
+  "frase": "Hoje, antes de dormir, escreva num papel a decisão que você precisa tomar, coloque esse papel ao lado da sua Bíblia e entregue a Deus em oração.",
+  "tag_visual": "campo_flores",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "passo",
+  "titulo_bloco": "Uma palavra para você",
+  "frase": "E não tenha pressa: decisão boa raramente nasce do desespero; ela nasce da paz.",
+  "tag_visual": "alpes",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "final",
+  "titulo_bloco": "Fica com Deus",
+  "frase": "Se esta oração tocou o seu coração, se inscreva no canal e ative o sininho, e deixa o seu like, para que esta mensagem chegue a mais pessoas que precisam de direção.",
+  "tag_visual": "nascer_sol",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "final",
+  "titulo_bloco": "Fica com Deus",
+  "frase": "E nos comentários, deixa o seu pedido de oração; e compartilha este vídeo com alguém que está com uma decisão difícil para tomar.",
+  "tag_visual": "lago_alpino",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "final",
+  "titulo_bloco": "Fica com Deus",
+  "frase": "O Senhor vai endireitar as suas veredas. Até a próxima oração. Fica com Deus.",
+  "tag_visual": "rio",
+  "mostrar_texto": false,
+  "referencia": null
+ }
+]

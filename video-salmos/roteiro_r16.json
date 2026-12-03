@@ -1,0 +1,364 @@
+[
+ {
+  "bloco": "medo",
+  "titulo_bloco": "Quando o medo aperta o peito",
+  "frase": "Tem um tipo de medo que não avisa quando chega: o coração dispara, o ar parece faltar, as mãos ficam geladas, e a cabeça grita que alguma coisa ruim vai acontecer.",
+  "tag_visual": "picos_neve",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "medo",
+  "titulo_bloco": "Quando o medo aperta o peito",
+  "frase": "Talvez você já tenha sentido isso no meio do dia, no trânsito, no trabalho ou deitado na cama, e ficou com vergonha de contar para alguém.",
+  "tag_visual": "mar_calmo",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "medo",
+  "titulo_bloco": "Quando o medo aperta o peito",
+  "frase": "Ou talvez o seu medo seja de perder alguém, de receber uma notícia ruim, de ficar doente, de não dar conta das contas, ou de que o pior aconteça com os seus filhos.",
+  "tag_visual": "nuvens",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "medo",
+  "titulo_bloco": "Quando o medo aperta o peito",
+  "frase": "E quanto mais você tenta controlar o medo, mais ele cresce, até o ponto de você evitar lugares, pessoas e até sair de casa.",
+  "tag_visual": "lago_alpino",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "medo",
+  "titulo_bloco": "Quando o medo aperta o peito",
+  "frase": "E à noite é pior: o silêncio da casa aumenta os pensamentos, e a cabeça fica imaginando todos os cenários ruins que podem acontecer.",
+  "tag_visual": "nascer_sol",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "medo",
+  "titulo_bloco": "Quando o medo aperta o peito",
+  "frase": "Se é assim que você chegou aqui hoje, eu quero orar por você, porque o medo pode até gritar alto, mas ele não tem a última palavra sobre a sua vida.",
+  "tag_visual": "luz_divina",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "palavra",
+  "titulo_bloco": "Poder, amor e equilíbrio",
+  "frase": "Ouça a Palavra do Senhor na segunda carta de Paulo a Timóteo, capítulo um, versículo sete.",
+  "tag_visual": "picos_neve",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "palavra",
+  "titulo_bloco": "Poder, amor e equilíbrio",
+  "frase": "Deus não nos deu um espírito de medo, mas um espírito de poder, de amor e de equilíbrio.",
+  "tag_visual": "mar_calmo",
+  "mostrar_texto": true,
+  "referencia": "2 Timóteo 1:7",
+  "destaque": "Não é espírito de *medo*.",
+  "rodape": "PODER, AMOR E EQUILÍBRIO"
+ },
+ {
+  "bloco": "palavra",
+  "titulo_bloco": "Poder, amor e equilíbrio",
+  "frase": "E Davi confessou: quando eu tiver medo, eu vou confiar em Ti.",
+  "tag_visual": "nuvens",
+  "mostrar_texto": true,
+  "referencia": "Salmo 56:3",
+  "destaque": "Quando eu tiver medo, eu *confio*.",
+  "rodape": "SALMO 56"
+ },
+ {
+  "bloco": "palavra",
+  "titulo_bloco": "Poder, amor e equilíbrio",
+  "frase": "E ainda disse: eu busquei o Senhor, e Ele me respondeu; Ele me livrou de todos os meus medos.",
+  "tag_visual": "lago_alpino",
+  "mostrar_texto": true,
+  "referencia": "Salmo 34:4"
+ },
+ {
+  "bloco": "davi",
+  "titulo_bloco": "Até Davi teve medo",
+  "frase": "Repara que Davi, o mesmo que enfrentou o gigante, não disse: se eu tiver medo; ele disse: quando eu tiver medo.",
+  "tag_visual": "nascer_sol",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "davi",
+  "titulo_bloco": "Até Davi teve medo",
+  "frase": "Sentir medo não é falta de fé; até os homens mais corajosos da Bíblia tremeram; o que muda tudo é para onde você leva o seu medo.",
+  "tag_visual": "luz_divina",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "davi",
+  "titulo_bloco": "Até Davi teve medo",
+  "frase": "E Paulo escreveu para Timóteo, um jovem tímido e cheio de receios, lembrando que o Espírito que mora em nós é de poder para enfrentar, de amor para não desistir, e de equilíbrio para pensar com clareza.",
+  "tag_visual": "picos_neve",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "davi",
+  "titulo_bloco": "Até Davi teve medo",
+  "frase": "O medo grita sobre tudo o que pode dar errado; a fé lembra de tudo o que Deus já fez por você até aqui.",
+  "tag_visual": "mar_calmo",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "tempestade",
+  "titulo_bloco": "Silêncio, acalme-se",
+  "frase": "Os discípulos eram pescadores experientes, mas entraram em pânico no meio da tempestade; então Jesus se levantou, repreendeu o vento e disse ao mar: silêncio, acalme-se; e houve uma grande calma.",
+  "tag_visual": "mar_calmo",
+  "mostrar_texto": true,
+  "referencia": "Marcos 4:39",
+  "destaque": "Silêncio, *acalme-se*.",
+  "rodape": "E HOUVE GRANDE CALMA"
+ },
+ {
+  "bloco": "tempestade",
+  "titulo_bloco": "Silêncio, acalme-se",
+  "frase": "O mesmo Jesus que acalmou aquele mar pode falar com a tempestade que acontece dentro de você.",
+  "tag_visual": "nuvens",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "tempestade",
+  "titulo_bloco": "Silêncio, acalme-se",
+  "frase": "E repara que Ele estava no mesmo barco que eles; Jesus não assistiu à tempestade de longe, Ele estava ali dentro, bem perto.",
+  "tag_visual": "luz_divina",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "tempestade",
+  "titulo_bloco": "Silêncio, acalme-se",
+  "frase": "E buscar ajuda também é um ato de fé: conversar com um médico ou com um psicólogo não é vergonha; Deus usa pessoas para cuidar de nós.",
+  "tag_visual": "lago_alpino",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "tempestade",
+  "titulo_bloco": "Silêncio, acalme-se",
+  "frase": "Vamos orar; e se você quer vencer o medo, escreve nos comentários: Deus não me deu espírito de medo.",
+  "tag_visual": "nascer_sol",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "oracao",
+  "titulo_bloco": "Acalma o meu coração",
+  "frase": "Senhor, Tu conheces o medo que eu sinto, até aquele que eu não consigo explicar para ninguém.",
+  "tag_visual": "luz_divina",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "oracao",
+  "titulo_bloco": "Acalma o meu coração",
+  "frase": "Quando o meu coração disparar, acalma o meu coração; quando o ar faltar, me ensina a respirar devagar na Tua presença.",
+  "tag_visual": "picos_neve",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "oracao",
+  "titulo_bloco": "Acalma o meu coração",
+  "frase": "Fala com a tempestade da minha mente como falou com o mar: silêncio, acalme-se; e que haja uma grande calma dentro de mim.",
+  "tag_visual": "mar_calmo",
+  "mostrar_texto": false,
+  "referencia": null,
+  "destaque": "*Acalma* o meu coração.",
+  "rodape": "SILÊNCIO, ACALME-SE"
+ },
+ {
+  "bloco": "oracao",
+  "titulo_bloco": "Acalma o meu coração",
+  "frase": "Quebra os pensamentos ruins que se repetem na minha cabeça, e coloca no lugar deles a Tua verdade.",
+  "tag_visual": "nuvens",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "oracao",
+  "titulo_bloco": "Acalma o meu coração",
+  "frase": "Tira de mim a sensação de que algo ruim vai acontecer a qualquer momento, e me ensina a viver um dia de cada vez, debaixo do Teu cuidado.",
+  "tag_visual": "luz_divina",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "oracao",
+  "titulo_bloco": "Acalma o meu coração",
+  "frase": "Me devolve o sono tranquilo, o apetite, a vontade de sair de casa e a coragem para viver o dia de hoje.",
+  "tag_visual": "lago_alpino",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "oracao",
+  "titulo_bloco": "Acalma o meu coração",
+  "frase": "E me dá sabedoria para buscar ajuda, e humildade para aceitar o cuidado das pessoas que Tu colocas no meu caminho.",
+  "tag_visual": "nascer_sol",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "coragem",
+  "titulo_bloco": "Eu escolho confiar",
+  "frase": "Senhor, quando eu tiver medo, eu vou confiar em Ti; eu não preciso ter todas as respostas para descansar nas Tuas mãos.",
+  "tag_visual": "luz_divina",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "coragem",
+  "titulo_bloco": "Eu escolho confiar",
+  "frase": "Tu és maior do que o pânico, maior do que o diagnóstico, maior do que a notícia ruim e maior do que o futuro que me assusta.",
+  "tag_visual": "picos_neve",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "coragem",
+  "titulo_bloco": "Eu escolho confiar",
+  "frase": "Enche o meu coração do Teu poder, do Teu amor e do Teu equilíbrio, como diz a Tua Palavra.",
+  "tag_visual": "mar_calmo",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "coragem",
+  "titulo_bloco": "Eu escolho confiar",
+  "frase": "E se o medo voltar amanhã, eu vou voltar para Ti também, quantas vezes for preciso.",
+  "tag_visual": "lago_alpino",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "coragem",
+  "titulo_bloco": "Eu escolho confiar",
+  "frase": "E que eu possa dizer como Davi: eu busquei o Senhor, e Ele me respondeu, e me livrou de todos os meus medos.",
+  "tag_visual": "nuvens",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "porvoce",
+  "titulo_bloco": "Por quem está com medo",
+  "frase": "Agora, Senhor, eu levanto em oração cada pessoa que está ouvindo e que está com medo.",
+  "tag_visual": "lago_alpino",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "porvoce",
+  "titulo_bloco": "Por quem está com medo",
+  "frase": "Tu conheces quem tem crise de pânico, quem não consegue dormir, quem tem medo de perder o emprego, quem está esperando o resultado de um exame, e quem tem medo da violência.",
+  "tag_visual": "nascer_sol",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "porvoce",
+  "titulo_bloco": "Por quem está com medo",
+  "frase": "Pai, abraça cada um deles agora; acalma a respiração, desacelera o coração e traz uma paz que a gente não sabe explicar.",
+  "tag_visual": "luz_divina",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "porvoce",
+  "titulo_bloco": "Por quem está com medo",
+  "frase": "Cuida também das mães que têm medo pelos filhos, e dos idosos que têm medo de ficar sozinhos.",
+  "tag_visual": "picos_neve",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "porvoce",
+  "titulo_bloco": "Por quem está com medo",
+  "frase": "E pelos que têm medo de dirigir, de sair de casa, de falar em público ou de ficar sozinhos à noite, Senhor, devolve a liberdade.",
+  "tag_visual": "lago_alpino",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "porvoce",
+  "titulo_bloco": "Por quem está com medo",
+  "frase": "E se alguém aqui já pensou em desistir de tudo, Senhor, segura essa pessoa; e você, não fique sozinho: procure ajuda e ligue para o CVV, no número cento e oitenta e oito.",
+  "tag_visual": "mar_calmo",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "porvoce",
+  "titulo_bloco": "Por quem está com medo",
+  "frase": "Em nome de Jesus, amém.",
+  "tag_visual": "nuvens",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "passo",
+  "titulo_bloco": "Uma palavra para você",
+  "frase": "Quero te deixar uma palavra para hoje: quando o medo vier, respire fundo, solte o ar devagar e diga: Deus não me deu espírito de medo.",
+  "tag_visual": "lago_alpino",
+  "mostrar_texto": false,
+  "referencia": null,
+  "destaque": "Respire e *confie*.",
+  "rodape": "DEUS ESTÁ NO CONTROLE"
+ },
+ {
+  "bloco": "passo",
+  "titulo_bloco": "Uma palavra para você",
+  "frase": "Escreva esse versículo num papel ou na tela do celular, e leia toda vez que o medo tentar falar mais alto.",
+  "tag_visual": "nascer_sol",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "passo",
+  "titulo_bloco": "Uma palavra para você",
+  "frase": "O medo pode bater na porta, mas não precisa morar na sua casa.",
+  "tag_visual": "luz_divina",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "final",
+  "titulo_bloco": "Fica com Deus",
+  "frase": "Se esta oração tocou o seu coração, se inscreva no canal e ative o sininho, e deixa o seu like, para que esta mensagem chegue a mais pessoas que estão lutando contra o medo.",
+  "tag_visual": "picos_neve",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "final",
+  "titulo_bloco": "Fica com Deus",
+  "frase": "E nos comentários, deixa o seu pedido de oração; e compartilha este vídeo com alguém que está ansioso ou com medo.",
+  "tag_visual": "mar_calmo",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "final",
+  "titulo_bloco": "Fica com Deus",
+  "frase": "Deus não te deu espírito de medo. Até a próxima oração. Fica com Deus.",
+  "tag_visual": "nuvens",
+  "mostrar_texto": false,
+  "referencia": null
+ }
+]

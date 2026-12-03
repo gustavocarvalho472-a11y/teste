@@ -153,7 +153,7 @@ POOLS = {
  **{f"kv{t}": [V(PK, float(t), t + 2.5)] for t in (30, 121, 252, 452, 520, 642, 182, 402, 762, 851)},   # one 2.5 s window each (rights: max ~3 s per take)
  "cc_a":    [V(CC, 5.0, 7.5), V(CC, 9.5, 12.0)],     # Carragher in the Anfield commentary box before kick-off (1080p)
  "cc_b":    [V(CC, 232.0, 234.5), V(CC, 236.0, 238.5)],
- "cc_pre":  [V(CC, 53.0, 56.2)],   # Carragher in the box seconds before the Wirtz goal; runs straight into the bite at 56.3
+ "cc_pre":  [V(CC, 50.0, 52.6)],   # Carragher in the box seconds before the Wirtz goal; runs straight into the bite at 56.3
  "pod_b":   [V(POD, 240.0, 242.5), V(POD, 300.0, 302.5)],
  "car":     P("car_sky", "car_box2", "car_anf", "car_sky2", "car_box"),
 }
@@ -165,13 +165,13 @@ SEQ = [
     l3=("Jamie Carragher", "The Jamie Carragher Podcast · Sky Sports · 20 September 2026"), safe=PODS, zcap=1.0, fo=0.15, after="@car_sky", vcut=12, punch=False),
  L("i01", F(.12, "cc_a"), F(.17, "@wl_stairs", cut=12), F(.12, "pod_b"), F(.17, "@wl_train_oct", cut=12), F(.12, "pod_b"),
       PLT(.28, "impact", big="£116M", label="British record fee · Liverpool, June 2025", **bgfit("lev_cele18"), size=300, sfx="hit", focus=(0.3, 0.35)), music="drone"),
- L("i02", F(.38, "@kl_red,kl_cap", cut=12), F(.12, "kv30", L3("Jürgen Klopp", "Germany head coach · since July 2026", a=0.3, b=-0.1)),
-      F(.38, "@kl_jacket,kl_arms", cut=12), F(.12, "kv121")),
+ L("i02", F(.45, "@kl_red,kl_cap,kl_sit,kl_fist,kl_cry,kl_cap2", cut=3.3), F(.12, "kv30", L3("Jürgen Klopp", "Germany head coach · since July 2026", a=0.3, b=-0.1)),
+      F(.31, "@kl_jacket,kl_arms,kl_suit,kl_train", cut=3.4), F(.12, "kv121")),
  L("i03", F(.32, "@kl_dfb_712", SL("16 · 11 · 2026 — Berlin", a=0.3, b=-0.2), cut=12),
       F(.36, "@ger_cele26", SC("GER", "5 – 0", "NED", "FT · Berlin · 16.11.2026", "Wirtz · two goals", a=0.3), cut=12), F(.32, "@ger_fist", cut=12)),
  SB(PK, 709.45, 9.45, [(0.0, 4.2, "But Flo will take *this confidence* from here back there,", "Jürgen Klopp · 16 November 2026"),
-                       (4.25, 9.4, "and step by step he'll become *the player Liverpool signed.*", None)], safe=PKS, zcap=1.6, after="@kl_int52,kl_hand", vcut=12, punch=False),
- L("i04a", F(1, "@wl_mu_fans", SL("22 · 11 · 2026 — Anfield", a=0.3, b=-0.2), cut=12)),
+                       (4.25, 9.4, "and step by step he'll become *the player Liverpool signed.*", None)], safe=PKS, zcap=1.6, after="@kl_int52,kl_hand,kl_eye,kl_sit2", vcut=3.2, punch=False),
+ L("i04a", F(.33, "cc_pre", SL("22 · 11 · 2026 — Anfield", a=0.3, b=-0.2)), F(.67, "@wl_mu_fans", cut=12)),
  SB(CC, 56.3, 3.0, [(0.0, 2.95, "And it's *Florian Wirtz!*", "Sky Sports commentary · Liverpool 4–0 Man Utd")], safe=CCS, punch=False, zcap=1.25, tail=0.0),
  L("i04b", F(.5, "@wl_cele5,wl_cele6", SL("25 · 11 · 2026 — Bruges", a=0.3, b=-0.2), cut=12), F(.5, "@anf_sign", cut=12)),
  CARD("title", 3.2, sfx="title", kicker="A football story", l1="Liverpool Fans Gave Up on Wirtz.", l2="<i>Klopp Never Did.</i>",
@@ -238,7 +238,7 @@ SEQ = [
  # ---------------------------------------------------------------- verdict
  L("n29", F(.3, "@kl_smile40", cut=12), F(.3, "@kl_wave,kl_vvd", cut=12),
       PLT(.4, "impact", big="Never<br>did.", label="Jürgen Klopp · Florian Wirtz · 2025 → 2026", **bgfit("kl_heart"), size=250, sfx="hit", focus=(0.3, 0.35)), music="finale", pad=1.4),
- CARD("end", 7.0, sfx=None, title="Liverpool Fans Gave Up<br>on Wirtz. <i>Klopp<br>Never Did.</i>", next=ph("kl_fist"),
+ CARD("end", 7.0, sfx=None, title="Liverpool Fans Gave Up<br>on Wirtz. <i>Klopp<br>Never Did.</i>", next=ph("anf_night"),
       next_title="Mourinho Was Right About <i>Real Madrid.</i>",
       credits="Footage: DFB press conference (via BILD) · photos: Liverpool FC (liverpoolfc.com), press photography via Pinterest · quotes: Sky Sports, Sky Germany, German media — full credits in the description<br>Narration: AI voice · Music: AI-generated"),
 ]

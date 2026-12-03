@@ -1,0 +1,5585 @@
+{
+ "duracao_total": 441.0,
+ "motor": "externo",
+ "voz": "work/r15/x.wav",
+ "frases": [
+  {
+   "bloco": "saude",
+   "titulo_bloco": "Quando o corpo pede socorro",
+   "frase": "Tem dias em que o corpo pesa mais do que a alma aguenta: a dor que não passa, o exame que não sai, o remédio que não faz efeito, e aquela espera no corredor do hospital que parece não ter fim.",
+   "tag_visual": "alpes",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 0,
+   "wav": "work/r15/x.wav",
+   "inicio": 1.76,
+   "fim": 15.64,
+   "duracao": 13.88,
+   "palavras": [
+    {
+     "w": "Tem",
+     "ini": 1.76,
+     "fim": 2.34
+    },
+    {
+     "w": "dias",
+     "ini": 2.34,
+     "fim": 2.62
+    },
+    {
+     "w": "em",
+     "ini": 2.62,
+     "fim": 2.82
+    },
+    {
+     "w": "que",
+     "ini": 2.82,
+     "fim": 2.9
+    },
+    {
+     "w": "o",
+     "ini": 2.9,
+     "fim": 3.04
+    },
+    {
+     "w": "corpo",
+     "ini": 3.04,
+     "fim": 3.32
+    },
+    {
+     "w": "pesa",
+     "ini": 3.32,
+     "fim": 3.82
+    },
+    {
+     "w": "mais",
+     "ini": 3.82,
+     "fim": 4.14
+    },
+    {
+     "w": "do",
+     "ini": 4.14,
+     "fim": 4.36
+    },
+    {
+     "w": "que",
+     "ini": 4.36,
+     "fim": 4.5
+    },
+    {
+     "w": "a",
+     "ini": 4.5,
+     "fim": 4.6
+    },
+    {
+     "w": "alma",
+     "ini": 4.6,
+     "fim": 4.78
+    },
+    {
+     "w": "aguenta:",
+     "ini": 4.78,
+     "fim": 5.28
+    },
+    {
+     "w": "a",
+     "ini": 5.74,
+     "fim": 6.24
+    },
+    {
+     "w": "dor",
+     "ini": 6.24,
+     "fim": 6.44
+    },
+    {
+     "w": "que",
+     "ini": 6.44,
+     "fim": 6.6
+    },
+    {
+     "w": "não",
+     "ini": 6.6,
+     "fim": 6.74
+    },
+    {
+     "w": "passa,",
+     "ini": 6.74,
+     "fim": 7.22
+    },
+    {
+     "w": "o",
+     "ini": 7.68,
+     "fim": 7.76
+    },
+    {
+     "w": "exame",
+     "ini": 7.76,
+     "fim": 8.14
+    },
+    {
+     "w": "que",
+     "ini": 8.14,
+     "fim": 8.32
+    },
+    {
+     "w": "não",
+     "ini": 8.32,
+     "fim": 8.46
+    },
+    {
+     "w": "sai,",
+     "ini": 8.46,
+     "fim": 8.86
+    },
+    {
+     "w": "o",
+     "ini": 9.76,
+     "fim": 9.86
+    },
+    {
+     "w": "remédio",
+     "ini": 9.86,
+     "fim": 10.34
+    },
+    {
+     "w": "que",
+     "ini": 10.34,
+     "fim": 10.48
+    },
+    {
+     "w": "não",
+     "ini": 10.48,
+     "fim": 10.6
+    },
+    {
+     "w": "faz",
+     "ini": 10.6,
+     "fim": 10.86
+    },
+    {
+     "w": "efeito,",
+     "ini": 10.86,
+     "fim": 11.48
+    },
+    {
+     "w": "e",
+     "ini": 12.18,
+     "fim": 12.34
+    },
+    {
+     "w": "aquela",
+     "ini": 12.34,
+     "fim": 12.52
+    },
+    {
+     "w": "espera",
+     "ini": 12.52,
+     "fim": 13.0
+    },
+    {
+     "w": "no",
+     "ini": 13.0,
+     "fim": 13.18
+    },
+    {
+     "w": "corredor",
+     "ini": 13.18,
+     "fim": 13.7
+    },
+    {
+     "w": "do",
+     "ini": 13.7,
+     "fim": 13.84
+    },
+    {
+     "w": "hospital",
+     "ini": 13.84,
+     "fim": 14.28
+    },
+    {
+     "w": "que",
+     "ini": 14.28,
+     "fim": 14.5
+    },
+    {
+     "w": "parece",
+     "ini": 14.5,
+     "fim": 14.9
+    },
+    {
+     "w": "não",
+     "ini": 14.9,
+     "fim": 15.14
+    },
+    {
+     "w": "ter",
+     "ini": 15.14,
+     "fim": 15.34
+    },
+    {
+     "w": "fim.",
+     "ini": 15.34,
+     "fim": 15.64
+    }
+   ]
+  },
+  {
+   "bloco": "saude",
+   "titulo_bloco": "Quando o corpo pede socorro",
+   "frase": "Talvez você esteja enfrentando uma doença agora, ou cuidando de alguém que você ama e que está doente, e já não sabe mais de onde tirar forças.",
+   "tag_visual": "nascer_sol",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 1,
+   "wav": "work/r15/x.wav",
+   "inicio": 16.78,
+   "fim": 26.04,
+   "duracao": 9.26,
+   "palavras": [
+    {
+     "w": "Talvez",
+     "ini": 16.78,
+     "fim": 17.24
+    },
+    {
+     "w": "você",
+     "ini": 17.24,
+     "fim": 17.48
+    },
+    {
+     "w": "esteja",
+     "ini": 17.48,
+     "fim": 17.92
+    },
+    {
+     "w": "enfrentando",
+     "ini": 17.92,
+     "fim": 18.52
+    },
+    {
+     "w": "uma",
+     "ini": 18.52,
+     "fim": 18.68
+    },
+    {
+     "w": "doença",
+     "ini": 18.68,
+     "fim": 19.16
+    },
+    {
+     "w": "agora,",
+     "ini": 19.16,
+     "fim": 19.52
+    },
+    {
+     "w": "ou",
+     "ini": 19.84,
+     "fim": 20.38
+    },
+    {
+     "w": "cuidando",
+     "ini": 20.38,
+     "fim": 20.68
+    },
+    {
+     "w": "de",
+     "ini": 20.68,
+     "fim": 20.86
+    },
+    {
+     "w": "alguém",
+     "ini": 20.86,
+     "fim": 21.1
+    },
+    {
+     "w": "que",
+     "ini": 21.1,
+     "fim": 21.32
+    },
+    {
+     "w": "você",
+     "ini": 21.32,
+     "fim": 21.62
+    },
+    {
+     "w": "ama",
+     "ini": 21.62,
+     "fim": 21.98
+    },
+    {
+     "w": "e",
+     "ini": 21.98,
+     "fim": 22.1
+    },
+    {
+     "w": "que",
+     "ini": 22.1,
+     "fim": 22.2
+    },
+    {
+     "w": "está",
+     "ini": 22.2,
+     "fim": 22.42
+    },
+    {
+     "w": "doente,",
+     "ini": 22.42,
+     "fim": 22.98
+    },
+    {
+     "w": "e",
+     "ini": 23.48,
+     "fim": 23.9
+    },
+    {
+     "w": "já",
+     "ini": 23.9,
+     "fim": 24.02
+    },
+    {
+     "w": "não",
+     "ini": 24.02,
+     "fim": 24.14
+    },
+    {
+     "w": "sabe",
+     "ini": 24.14,
+     "fim": 24.48
+    },
+    {
+     "w": "mais",
+     "ini": 24.48,
+     "fim": 24.8
+    },
+    {
+     "w": "de",
+     "ini": 24.8,
+     "fim": 25.02
+    },
+    {
+     "w": "onde",
+     "ini": 25.02,
+     "fim": 25.16
+    },
+    {
+     "w": "tirar",
+     "ini": 25.16,
+     "fim": 25.48
+    },
+    {
+     "w": "forças.",
+     "ini": 25.48,
+     "fim": 26.04
+    }
+   ]
+  },
+  {
+   "bloco": "saude",
+   "titulo_bloco": "Quando o corpo pede socorro",
+   "frase": "Talvez o médico tenha falado uma palavra difícil, e desde então o medo não sai da sua cabeça, nem de dia, nem de noite.",
+   "tag_visual": "lago_alpino",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 2,
+   "wav": "work/r15/x.wav",
+   "inicio": 27.32,
+   "fim": 36.5,
+   "duracao": 9.18,
+   "palavras": [
+    {
+     "w": "Talvez",
+     "ini": 27.32,
+     "fim": 27.9
+    },
+    {
+     "w": "o",
+     "ini": 27.9,
+     "fim": 28.04
+    },
+    {
+     "w": "médico",
+     "ini": 28.04,
+     "fim": 28.38
+    },
+    {
+     "w": "tenha",
+     "ini": 28.38,
+     "fim": 28.7
+    },
+    {
+     "w": "falado",
+     "ini": 28.7,
+     "fim": 29.24
+    },
+    {
+     "w": "uma",
+     "ini": 29.24,
+     "fim": 29.42
+    },
+    {
+     "w": "palavra",
+     "ini": 29.42,
+     "fim": 29.76
+    },
+    {
+     "w": "difícil,",
+     "ini": 29.76,
+     "fim": 30.36
+    },
+    {
+     "w": "e",
+     "ini": 31.24,
+     "fim": 31.44
+    },
+    {
+     "w": "desde",
+     "ini": 31.44,
+     "fim": 31.66
+    },
+    {
+     "w": "então",
+     "ini": 31.66,
+     "fim": 32.04
+    },
+    {
+     "w": "o",
+     "ini": 32.04,
+     "fim": 32.22
+    },
+    {
+     "w": "medo",
+     "ini": 32.22,
+     "fim": 32.42
+    },
+    {
+     "w": "não",
+     "ini": 32.42,
+     "fim": 32.64
+    },
+    {
+     "w": "sai",
+     "ini": 32.64,
+     "fim": 32.96
+    },
+    {
+     "w": "da",
+     "ini": 32.96,
+     "fim": 33.12
+    },
+    {
+     "w": "sua",
+     "ini": 33.12,
+     "fim": 33.26
+    },
+    {
+     "w": "cabeça,",
+     "ini": 33.26,
+     "fim": 33.88
+    },
+    {
+     "w": "nem",
+     "ini": 34.46,
+     "fim": 34.74
+    },
+    {
+     "w": "de",
+     "ini": 34.74,
+     "fim": 34.9
+    },
+    {
+     "w": "dia,",
+     "ini": 34.9,
+     "fim": 35.28
+    },
+    {
+     "w": "nem",
+     "ini": 35.86,
+     "fim": 36.0
+    },
+    {
+     "w": "de",
+     "ini": 36.0,
+     "fim": 36.16
+    },
+    {
+     "w": "noite.",
+     "ini": 36.16,
+     "fim": 36.5
+    }
+   ]
+  },
+  {
+   "bloco": "saude",
+   "titulo_bloco": "Quando o corpo pede socorro",
+   "frase": "E no silêncio do quarto você pergunta: Senhor, até quando?",
+   "tag_visual": "cachoeira",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 3,
+   "wav": "work/r15/x.wav",
+   "inicio": 37.7,
+   "fim": 42.12,
+   "duracao": 4.42,
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 37.7,
+     "fim": 37.82
+    },
+    {
+     "w": "no",
+     "ini": 37.82,
+     "fim": 37.9
+    },
+    {
+     "w": "silêncio",
+     "ini": 37.9,
+     "fim": 38.36
+    },
+    {
+     "w": "do",
+     "ini": 38.36,
+     "fim": 38.5
+    },
+    {
+     "w": "quarto",
+     "ini": 38.5,
+     "fim": 38.84
+    },
+    {
+     "w": "você",
+     "ini": 38.84,
+     "fim": 39.18
+    },
+    {
+     "w": "pergunta:",
+     "ini": 39.18,
+     "fim": 39.74
+    },
+    {
+     "w": "Senhor,",
+     "ini": 40.56,
+     "fim": 40.74
+    },
+    {
+     "w": "até",
+     "ini": 41.54,
+     "fim": 41.74
+    },
+    {
+     "w": "quando?",
+     "ini": 41.74,
+     "fim": 42.12
+    }
+   ]
+  },
+  {
+   "bloco": "saude",
+   "titulo_bloco": "Quando o corpo pede socorro",
+   "frase": "Se é assim que você chegou aqui hoje, eu quero orar por você e pela sua saúde, porque o Deus que formou o seu corpo conhece cada parte dele e cada dor que você sente.",
+   "tag_visual": "campo_flores",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 4,
+   "wav": "work/r15/x.wav",
+   "inicio": 43.56,
+   "fim": 55.5,
+   "duracao": 11.94,
+   "palavras": [
+    {
+     "w": "Se",
+     "ini": 43.56,
+     "fim": 43.8
+    },
+    {
+     "w": "é",
+     "ini": 43.8,
+     "fim": 43.9
+    },
+    {
+     "w": "assim",
+     "ini": 43.9,
+     "fim": 44.18
+    },
+    {
+     "w": "que",
+     "ini": 44.18,
+     "fim": 44.32
+    },
+    {
+     "w": "você",
+     "ini": 44.32,
+     "fim": 44.56
+    },
+    {
+     "w": "chegou",
+     "ini": 44.56,
+     "fim": 44.94
+    },
+    {
+     "w": "aqui",
+     "ini": 44.94,
+     "fim": 45.18
+    },
+    {
+     "w": "hoje,",
+     "ini": 45.18,
+     "fim": 45.56
+    },
+    {
+     "w": "eu",
+     "ini": 46.42,
+     "fim": 46.54
+    },
+    {
+     "w": "quero",
+     "ini": 46.54,
+     "fim": 46.7
+    },
+    {
+     "w": "orar",
+     "ini": 46.7,
+     "fim": 47.0
+    },
+    {
+     "w": "por",
+     "ini": 47.0,
+     "fim": 47.16
+    },
+    {
+     "w": "você",
+     "ini": 47.16,
+     "fim": 47.6
+    },
+    {
+     "w": "e",
+     "ini": 47.6,
+     "fim": 47.76
+    },
+    {
+     "w": "pela",
+     "ini": 47.76,
+     "fim": 47.98
+    },
+    {
+     "w": "sua",
+     "ini": 47.98,
+     "fim": 48.22
+    },
+    {
+     "w": "saúde,",
+     "ini": 48.22,
+     "fim": 48.74
+    },
+    {
+     "w": "porque",
+     "ini": 49.12,
+     "fim": 49.9
+    },
+    {
+     "w": "o",
+     "ini": 49.9,
+     "fim": 50.06
+    },
+    {
+     "w": "Deus",
+     "ini": 50.06,
+     "fim": 50.22
+    },
+    {
+     "w": "que",
+     "ini": 50.22,
+     "fim": 50.42
+    },
+    {
+     "w": "formou",
+     "ini": 50.42,
+     "fim": 50.86
+    },
+    {
+     "w": "o",
+     "ini": 50.86,
+     "fim": 51.02
+    },
+    {
+     "w": "seu",
+     "ini": 51.02,
+     "fim": 51.1
+    },
+    {
+     "w": "corpo",
+     "ini": 51.1,
+     "fim": 51.52
+    },
+    {
+     "w": "conhece",
+     "ini": 51.52,
+     "fim": 52.1
+    },
+    {
+     "w": "cada",
+     "ini": 52.1,
+     "fim": 52.36
+    },
+    {
+     "w": "parte",
+     "ini": 52.36,
+     "fim": 52.78
+    },
+    {
+     "w": "dele",
+     "ini": 52.78,
+     "fim": 53.22
+    },
+    {
+     "w": "e",
+     "ini": 53.22,
+     "fim": 53.27
+    },
+    {
+     "w": "cada",
+     "ini": 53.26,
+     "fim": 54.22
+    },
+    {
+     "w": "dor",
+     "ini": 54.22,
+     "fim": 54.6
+    },
+    {
+     "w": "que",
+     "ini": 54.6,
+     "fim": 54.76
+    },
+    {
+     "w": "você",
+     "ini": 54.76,
+     "fim": 55.02
+    },
+    {
+     "w": "sente.",
+     "ini": 55.02,
+     "fim": 55.5
+    }
+   ]
+  },
+  {
+   "bloco": "palavra",
+   "titulo_bloco": "Eu vou restaurar a sua saúde",
+   "frase": "Ouça a Palavra do Senhor no livro de Jeremias, capítulo trinta, versículo dezessete.",
+   "tag_visual": "alpes",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 5,
+   "wav": "work/r15/x.wav",
+   "inicio": 57.02,
+   "fim": 63.82,
+   "duracao": 6.8,
+   "palavras": [
+    {
+     "w": "Ouça",
+     "ini": 57.02,
+     "fim": 57.58
+    },
+    {
+     "w": "a",
+     "ini": 57.58,
+     "fim": 57.78
+    },
+    {
+     "w": "Palavra",
+     "ini": 57.78,
+     "fim": 58.0
+    },
+    {
+     "w": "do",
+     "ini": 58.0,
+     "fim": 58.22
+    },
+    {
+     "w": "Senhor",
+     "ini": 58.22,
+     "fim": 58.52
+    },
+    {
+     "w": "no",
+     "ini": 58.52,
+     "fim": 58.8
+    },
+    {
+     "w": "livro",
+     "ini": 58.8,
+     "fim": 59.1
+    },
+    {
+     "w": "de",
+     "ini": 59.1,
+     "fim": 59.28
+    },
+    {
+     "w": "Jeremias,",
+     "ini": 59.28,
+     "fim": 60.02
+    },
+    {
+     "w": "capítulo",
+     "ini": 60.42,
+     "fim": 60.94
+    },
+    {
+     "w": "trinta,",
+     "ini": 60.94,
+     "fim": 61.64
+    },
+    {
+     "w": "versículo",
+     "ini": 61.64,
+     "fim": 62.2
+    },
+    {
+     "w": "dezessete.",
+     "ini": 62.2,
+     "fim": 63.82
+    }
+   ]
+  },
+  {
+   "bloco": "palavra",
+   "titulo_bloco": "Eu vou restaurar a sua saúde",
+   "frase": "Eu vou restaurar a sua saúde e vou curar as suas feridas, diz o Senhor.",
+   "tag_visual": "nascer_sol",
+   "mostrar_texto": true,
+   "referencia": "Jeremias 30:17",
+   "destaque": "Eu vou restaurar a sua *saúde*.",
+   "rodape": "DIZ O SENHOR",
+   "idx": 6,
+   "wav": "work/r15/x.wav",
+   "inicio": 63.82,
+   "fim": 68.9,
+   "duracao": 5.08,
+   "palavras": [
+    {
+     "w": "Eu",
+     "ini": 63.82,
+     "fim": 63.94
+    },
+    {
+     "w": "vou",
+     "ini": 63.94,
+     "fim": 64.06
+    },
+    {
+     "w": "restaurar",
+     "ini": 64.06,
+     "fim": 64.6
+    },
+    {
+     "w": "a",
+     "ini": 64.6,
+     "fim": 64.7
+    },
+    {
+     "w": "sua",
+     "ini": 64.7,
+     "fim": 64.84
+    },
+    {
+     "w": "saúde",
+     "ini": 64.84,
+     "fim": 65.4
+    },
+    {
+     "w": "e",
+     "ini": 65.4,
+     "fim": 66.2
+    },
+    {
+     "w": "vou",
+     "ini": 66.2,
+     "fim": 66.36
+    },
+    {
+     "w": "curar",
+     "ini": 66.36,
+     "fim": 66.68
+    },
+    {
+     "w": "as",
+     "ini": 66.68,
+     "fim": 66.86
+    },
+    {
+     "w": "suas",
+     "ini": 66.86,
+     "fim": 66.98
+    },
+    {
+     "w": "feridas,",
+     "ini": 66.98,
+     "fim": 67.5
+    },
+    {
+     "w": "diz",
+     "ini": 68.28,
+     "fim": 68.48
+    },
+    {
+     "w": "o",
+     "ini": 68.48,
+     "fim": 68.64
+    },
+    {
+     "w": "Senhor.",
+     "ini": 68.64,
+     "fim": 68.9
+    }
+   ]
+  },
+  {
+   "bloco": "palavra",
+   "titulo_bloco": "Eu vou restaurar a sua saúde",
+   "frase": "E o salmista diz: bendiga ao Senhor, ó minha alma, e não se esqueça de nenhum dos Seus benefícios; é Ele quem perdoa as suas culpas e cura as suas doenças.",
+   "tag_visual": "lago_alpino",
+   "mostrar_texto": true,
+   "referencia": "Salmo 103:2-3",
+   "destaque": "Ele *cura* as tuas doenças.",
+   "rodape": "NÃO ESQUEÇA NENHUM BENEFÍCIO",
+   "idx": 7,
+   "wav": "work/r15/x.wav",
+   "inicio": 70.06,
+   "fim": 81.02,
+   "duracao": 10.96,
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 70.06,
+     "fim": 70.18
+    },
+    {
+     "w": "o",
+     "ini": 70.18,
+     "fim": 70.3
+    },
+    {
+     "w": "salmista",
+     "ini": 70.3,
+     "fim": 70.68
+    },
+    {
+     "w": "diz:",
+     "ini": 70.68,
+     "fim": 71.14
+    },
+    {
+     "w": "bendiga",
+     "ini": 71.76,
+     "fim": 72.18
+    },
+    {
+     "w": "ao",
+     "ini": 72.18,
+     "fim": 72.36
+    },
+    {
+     "w": "Senhor,",
+     "ini": 72.36,
+     "fim": 72.58
+    },
+    {
+     "w": "ó",
+     "ini": 72.58,
+     "fim": 72.86
+    },
+    {
+     "w": "minha",
+     "ini": 72.86,
+     "fim": 73.02
+    },
+    {
+     "w": "alma,",
+     "ini": 73.02,
+     "fim": 73.48
+    },
+    {
+     "w": "e",
+     "ini": 74.08,
+     "fim": 74.3
+    },
+    {
+     "w": "não",
+     "ini": 74.3,
+     "fim": 74.42
+    },
+    {
+     "w": "se",
+     "ini": 74.42,
+     "fim": 74.58
+    },
+    {
+     "w": "esqueça",
+     "ini": 74.58,
+     "fim": 75.08
+    },
+    {
+     "w": "de",
+     "ini": 75.08,
+     "fim": 75.22
+    },
+    {
+     "w": "nenhum",
+     "ini": 75.22,
+     "fim": 75.44
+    },
+    {
+     "w": "dos",
+     "ini": 75.44,
+     "fim": 75.64
+    },
+    {
+     "w": "Seus",
+     "ini": 75.64,
+     "fim": 75.86
+    },
+    {
+     "w": "benefícios;",
+     "ini": 75.86,
+     "fim": 76.6
+    },
+    {
+     "w": "é",
+     "ini": 77.44,
+     "fim": 77.72
+    },
+    {
+     "w": "Ele",
+     "ini": 77.72,
+     "fim": 77.94
+    },
+    {
+     "w": "quem",
+     "ini": 77.94,
+     "fim": 78.12
+    },
+    {
+     "w": "perdoa",
+     "ini": 78.12,
+     "fim": 78.64
+    },
+    {
+     "w": "as",
+     "ini": 78.64,
+     "fim": 78.69
+    },
+    {
+     "w": "suas",
+     "ini": 78.64,
+     "fim": 78.86
+    },
+    {
+     "w": "culpas",
+     "ini": 78.86,
+     "fim": 79.56
+    },
+    {
+     "w": "e",
+     "ini": 79.56,
+     "fim": 79.8
+    },
+    {
+     "w": "cura",
+     "ini": 79.8,
+     "fim": 80.22
+    },
+    {
+     "w": "as",
+     "ini": 80.22,
+     "fim": 80.27
+    },
+    {
+     "w": "suas",
+     "ini": 80.22,
+     "fim": 80.44
+    },
+    {
+     "w": "doenças.",
+     "ini": 80.44,
+     "fim": 81.02
+    }
+   ]
+  },
+  {
+   "bloco": "palavra",
+   "titulo_bloco": "Eu vou restaurar a sua saúde",
+   "frase": "E o profeta anunciou sobre Jesus: Ele foi ferido por causa das nossas faltas, e pelas feridas Dele nós fomos curados.",
+   "tag_visual": "cachoeira",
+   "mostrar_texto": true,
+   "referencia": "Isaías 53:5",
+   "idx": 8,
+   "wav": "work/r15/x.wav",
+   "inicio": 81.02,
+   "fim": 90.8,
+   "duracao": 9.78,
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 81.02,
+     "fim": 81.98
+    },
+    {
+     "w": "o",
+     "ini": 81.98,
+     "fim": 82.04
+    },
+    {
+     "w": "profeta",
+     "ini": 82.04,
+     "fim": 82.52
+    },
+    {
+     "w": "anunciou",
+     "ini": 82.52,
+     "fim": 83.0
+    },
+    {
+     "w": "sobre",
+     "ini": 83.0,
+     "fim": 83.3
+    },
+    {
+     "w": "Jesus:",
+     "ini": 83.3,
+     "fim": 83.64
+    },
+    {
+     "w": "Ele",
+     "ini": 84.7,
+     "fim": 84.82
+    },
+    {
+     "w": "foi",
+     "ini": 84.82,
+     "fim": 85.0
+    },
+    {
+     "w": "ferido",
+     "ini": 85.0,
+     "fim": 85.52
+    },
+    {
+     "w": "por",
+     "ini": 85.52,
+     "fim": 85.88
+    },
+    {
+     "w": "causa",
+     "ini": 85.88,
+     "fim": 86.14
+    },
+    {
+     "w": "das",
+     "ini": 86.14,
+     "fim": 86.36
+    },
+    {
+     "w": "nossas",
+     "ini": 86.36,
+     "fim": 86.56
+    },
+    {
+     "w": "faltas,",
+     "ini": 86.56,
+     "fim": 87.2
+    },
+    {
+     "w": "e",
+     "ini": 87.56,
+     "fim": 87.98
+    },
+    {
+     "w": "pelas",
+     "ini": 87.98,
+     "fim": 88.28
+    },
+    {
+     "w": "feridas",
+     "ini": 88.28,
+     "fim": 88.64
+    },
+    {
+     "w": "Dele",
+     "ini": 88.64,
+     "fim": 89.0
+    },
+    {
+     "w": "nós",
+     "ini": 89.4,
+     "fim": 89.88
+    },
+    {
+     "w": "fomos",
+     "ini": 89.88,
+     "fim": 90.24
+    },
+    {
+     "w": "curados.",
+     "ini": 90.24,
+     "fim": 90.8
+    }
+   ]
+  },
+  {
+   "bloco": "feridas",
+   "titulo_bloco": "Jesus para por você",
+   "frase": "Repara que a promessa de Jeremias foi feita para um povo ferido, cansado e longe de casa; Deus não esperou eles ficarem fortes para prometer cura.",
+   "tag_visual": "riacho",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 9,
+   "wav": "work/r15/x.wav",
+   "inicio": 92.24,
+   "fim": 102.28,
+   "duracao": 10.04,
+   "palavras": [
+    {
+     "w": "Repara",
+     "ini": 92.24,
+     "fim": 92.76
+    },
+    {
+     "w": "que",
+     "ini": 92.76,
+     "fim": 92.94
+    },
+    {
+     "w": "a",
+     "ini": 92.94,
+     "fim": 93.0
+    },
+    {
+     "w": "promessa",
+     "ini": 93.0,
+     "fim": 93.46
+    },
+    {
+     "w": "de",
+     "ini": 93.46,
+     "fim": 93.62
+    },
+    {
+     "w": "Jeremias",
+     "ini": 93.62,
+     "fim": 94.26
+    },
+    {
+     "w": "foi",
+     "ini": 94.26,
+     "fim": 94.46
+    },
+    {
+     "w": "feita",
+     "ini": 94.46,
+     "fim": 94.9
+    },
+    {
+     "w": "para",
+     "ini": 94.9,
+     "fim": 95.08
+    },
+    {
+     "w": "um",
+     "ini": 95.08,
+     "fim": 95.24
+    },
+    {
+     "w": "povo",
+     "ini": 95.24,
+     "fim": 95.44
+    },
+    {
+     "w": "ferido,",
+     "ini": 95.44,
+     "fim": 96.0
+    },
+    {
+     "w": "cansado",
+     "ini": 96.58,
+     "fim": 97.28
+    },
+    {
+     "w": "e",
+     "ini": 97.28,
+     "fim": 97.4
+    },
+    {
+     "w": "longe",
+     "ini": 97.4,
+     "fim": 97.62
+    },
+    {
+     "w": "de",
+     "ini": 97.62,
+     "fim": 97.8
+    },
+    {
+     "w": "casa;",
+     "ini": 97.8,
+     "fim": 98.18
+    },
+    {
+     "w": "Deus",
+     "ini": 99.14,
+     "fim": 99.34
+    },
+    {
+     "w": "não",
+     "ini": 99.34,
+     "fim": 99.52
+    },
+    {
+     "w": "esperou",
+     "ini": 99.52,
+     "fim": 99.9
+    },
+    {
+     "w": "eles",
+     "ini": 99.9,
+     "fim": 100.2
+    },
+    {
+     "w": "ficarem",
+     "ini": 100.2,
+     "fim": 100.62
+    },
+    {
+     "w": "fortes",
+     "ini": 100.62,
+     "fim": 101.26
+    },
+    {
+     "w": "para",
+     "ini": 101.26,
+     "fim": 101.46
+    },
+    {
+     "w": "prometer",
+     "ini": 101.46,
+     "fim": 101.94
+    },
+    {
+     "w": "cura.",
+     "ini": 101.94,
+     "fim": 102.28
+    }
+   ]
+  },
+  {
+   "bloco": "feridas",
+   "titulo_bloco": "Jesus para por você",
+   "frase": "E quando o salmista conta os benefícios de Deus, ele coloca o perdão e a cura lado a lado, porque o Senhor cuida da alma e do corpo.",
+   "tag_visual": "campo_flores",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 10,
+   "wav": "work/r15/x.wav",
+   "inicio": 103.44,
+   "fim": 112.04,
+   "duracao": 8.6,
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 103.44,
+     "fim": 103.74
+    },
+    {
+     "w": "quando",
+     "ini": 103.74,
+     "fim": 103.9
+    },
+    {
+     "w": "o",
+     "ini": 103.9,
+     "fim": 104.12
+    },
+    {
+     "w": "salmista",
+     "ini": 104.12,
+     "fim": 104.46
+    },
+    {
+     "w": "conta",
+     "ini": 104.46,
+     "fim": 104.8
+    },
+    {
+     "w": "os",
+     "ini": 104.8,
+     "fim": 104.98
+    },
+    {
+     "w": "benefícios",
+     "ini": 104.98,
+     "fim": 105.54
+    },
+    {
+     "w": "de",
+     "ini": 105.54,
+     "fim": 105.76
+    },
+    {
+     "w": "Deus,",
+     "ini": 105.76,
+     "fim": 106.0
+    },
+    {
+     "w": "ele",
+     "ini": 106.74,
+     "fim": 106.9
+    },
+    {
+     "w": "coloca",
+     "ini": 106.9,
+     "fim": 107.24
+    },
+    {
+     "w": "o",
+     "ini": 107.24,
+     "fim": 107.4
+    },
+    {
+     "w": "perdão",
+     "ini": 107.4,
+     "fim": 107.84
+    },
+    {
+     "w": "e",
+     "ini": 107.84,
+     "fim": 108.06
+    },
+    {
+     "w": "a",
+     "ini": 108.06,
+     "fim": 108.14
+    },
+    {
+     "w": "cura",
+     "ini": 108.14,
+     "fim": 108.52
+    },
+    {
+     "w": "lado",
+     "ini": 108.52,
+     "fim": 108.74
+    },
+    {
+     "w": "a",
+     "ini": 108.74,
+     "fim": 108.88
+    },
+    {
+     "w": "lado,",
+     "ini": 108.88,
+     "fim": 109.18
+    },
+    {
+     "w": "porque",
+     "ini": 109.18,
+     "fim": 110.2
+    },
+    {
+     "w": "o",
+     "ini": 110.2,
+     "fim": 110.36
+    },
+    {
+     "w": "Senhor",
+     "ini": 110.36,
+     "fim": 110.56
+    },
+    {
+     "w": "cuida",
+     "ini": 110.56,
+     "fim": 111.04
+    },
+    {
+     "w": "da",
+     "ini": 111.04,
+     "fim": 111.24
+    },
+    {
+     "w": "alma",
+     "ini": 111.24,
+     "fim": 111.5
+    },
+    {
+     "w": "e",
+     "ini": 111.5,
+     "fim": 111.6
+    },
+    {
+     "w": "do",
+     "ini": 111.6,
+     "fim": 111.72
+    },
+    {
+     "w": "corpo.",
+     "ini": 111.72,
+     "fim": 112.04
+    }
+   ]
+  },
+  {
+   "bloco": "feridas",
+   "titulo_bloco": "Jesus para por você",
+   "frase": "Jesus passou boa parte do Seu ministério perto dos doentes: tocou no leproso que ninguém tocava, parou a multidão por causa de uma mulher que sofria havia doze anos, e chamou pelo nome quem estava à beira do caminho.",
+   "tag_visual": "alpes",
+   "mostrar_texto": false,
+   "referencia": null,
+   "destaque": "Jesus *parou* por ela.",
+   "rodape": "DOZE ANOS DE SOFRIMENTO",
+   "idx": 11,
+   "wav": "work/r15/x.wav",
+   "inicio": 113.22,
+   "fim": 127.54,
+   "duracao": 14.32,
+   "palavras": [
+    {
+     "w": "Jesus",
+     "ini": 113.22,
+     "fim": 113.54
+    },
+    {
+     "w": "passou",
+     "ini": 113.54,
+     "fim": 113.94
+    },
+    {
+     "w": "boa",
+     "ini": 113.94,
+     "fim": 114.26
+    },
+    {
+     "w": "parte",
+     "ini": 114.26,
+     "fim": 114.66
+    },
+    {
+     "w": "do",
+     "ini": 114.66,
+     "fim": 114.86
+    },
+    {
+     "w": "Seu",
+     "ini": 114.86,
+     "fim": 115.04
+    },
+    {
+     "w": "ministério",
+     "ini": 115.04,
+     "fim": 115.62
+    },
+    {
+     "w": "perto",
+     "ini": 115.62,
+     "fim": 115.94
+    },
+    {
+     "w": "dos",
+     "ini": 115.94,
+     "fim": 116.2
+    },
+    {
+     "w": "doentes:",
+     "ini": 116.2,
+     "fim": 116.62
+    },
+    {
+     "w": "tocou",
+     "ini": 117.56,
+     "fim": 117.9
+    },
+    {
+     "w": "no",
+     "ini": 117.9,
+     "fim": 118.04
+    },
+    {
+     "w": "leproso",
+     "ini": 118.04,
+     "fim": 118.5
+    },
+    {
+     "w": "que",
+     "ini": 118.5,
+     "fim": 118.72
+    },
+    {
+     "w": "ninguém",
+     "ini": 118.72,
+     "fim": 118.94
+    },
+    {
+     "w": "tocava,",
+     "ini": 118.94,
+     "fim": 119.6
+    },
+    {
+     "w": "parou",
+     "ini": 120.4,
+     "fim": 120.7
+    },
+    {
+     "w": "a",
+     "ini": 120.7,
+     "fim": 120.8
+    },
+    {
+     "w": "multidão",
+     "ini": 120.8,
+     "fim": 121.3
+    },
+    {
+     "w": "por",
+     "ini": 121.3,
+     "fim": 121.52
+    },
+    {
+     "w": "causa",
+     "ini": 121.52,
+     "fim": 121.74
+    },
+    {
+     "w": "de",
+     "ini": 121.74,
+     "fim": 121.92
+    },
+    {
+     "w": "uma",
+     "ini": 121.92,
+     "fim": 122.04
+    },
+    {
+     "w": "mulher",
+     "ini": 122.04,
+     "fim": 122.36
+    },
+    {
+     "w": "que",
+     "ini": 122.36,
+     "fim": 122.54
+    },
+    {
+     "w": "sofria",
+     "ini": 122.54,
+     "fim": 123.02
+    },
+    {
+     "w": "havia",
+     "ini": 123.02,
+     "fim": 123.44
+    },
+    {
+     "w": "doze",
+     "ini": 123.44,
+     "fim": 123.8
+    },
+    {
+     "w": "anos,",
+     "ini": 123.8,
+     "fim": 124.24
+    },
+    {
+     "w": "e",
+     "ini": 124.24,
+     "fim": 125.1
+    },
+    {
+     "w": "chamou",
+     "ini": 125.1,
+     "fim": 125.42
+    },
+    {
+     "w": "pelo",
+     "ini": 125.42,
+     "fim": 125.6
+    },
+    {
+     "w": "nome",
+     "ini": 125.6,
+     "fim": 125.96
+    },
+    {
+     "w": "quem",
+     "ini": 125.96,
+     "fim": 126.5
+    },
+    {
+     "w": "estava",
+     "ini": 126.5,
+     "fim": 126.78
+    },
+    {
+     "w": "à",
+     "ini": 126.78,
+     "fim": 127.04
+    },
+    {
+     "w": "beira",
+     "ini": 127.04,
+     "fim": 127.18
+    },
+    {
+     "w": "do",
+     "ini": 127.18,
+     "fim": 127.32
+    },
+    {
+     "w": "caminho.",
+     "ini": 127.32,
+     "fim": 127.54
+    }
+   ]
+  },
+  {
+   "bloco": "feridas",
+   "titulo_bloco": "Jesus para por você",
+   "frase": "Ele não tem pressa de passar por você; Ele para, olha nos seus olhos e se importa com a sua dor.",
+   "tag_visual": "nascer_sol",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 12,
+   "wav": "work/r15/x.wav",
+   "inicio": 128.94,
+   "fim": 135.94,
+   "duracao": 7.0,
+   "palavras": [
+    {
+     "w": "Ele",
+     "ini": 128.94,
+     "fim": 129.12
+    },
+    {
+     "w": "não",
+     "ini": 129.12,
+     "fim": 129.24
+    },
+    {
+     "w": "tem",
+     "ini": 129.24,
+     "fim": 129.42
+    },
+    {
+     "w": "pressa",
+     "ini": 129.42,
+     "fim": 129.84
+    },
+    {
+     "w": "de",
+     "ini": 129.84,
+     "fim": 129.94
+    },
+    {
+     "w": "passar",
+     "ini": 129.94,
+     "fim": 130.22
+    },
+    {
+     "w": "por",
+     "ini": 130.22,
+     "fim": 130.48
+    },
+    {
+     "w": "você;",
+     "ini": 130.48,
+     "fim": 130.86
+    },
+    {
+     "w": "Ele",
+     "ini": 131.64,
+     "fim": 131.9
+    },
+    {
+     "w": "para,",
+     "ini": 131.9,
+     "fim": 132.22
+    },
+    {
+     "w": "olha",
+     "ini": 132.92,
+     "fim": 133.18
+    },
+    {
+     "w": "nos",
+     "ini": 133.18,
+     "fim": 133.34
+    },
+    {
+     "w": "seus",
+     "ini": 133.34,
+     "fim": 133.52
+    },
+    {
+     "w": "olhos",
+     "ini": 133.52,
+     "fim": 133.9
+    },
+    {
+     "w": "e",
+     "ini": 133.9,
+     "fim": 134.66
+    },
+    {
+     "w": "se",
+     "ini": 134.66,
+     "fim": 134.76
+    },
+    {
+     "w": "importa",
+     "ini": 134.76,
+     "fim": 135.18
+    },
+    {
+     "w": "com",
+     "ini": 135.18,
+     "fim": 135.42
+    },
+    {
+     "w": "a",
+     "ini": 135.42,
+     "fim": 135.5
+    },
+    {
+     "w": "sua",
+     "ini": 135.5,
+     "fim": 135.64
+    },
+    {
+     "w": "dor.",
+     "ini": 135.64,
+     "fim": 135.94
+    }
+   ]
+  },
+  {
+   "bloco": "medicos",
+   "titulo_bloco": "Fé e tratamento",
+   "frase": "E ter fé não é largar o tratamento; Deus também usa médicos, enfermeiros, exames e remédios para cuidar de nós.",
+   "tag_visual": "lago_alpino",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 13,
+   "wav": "work/r15/x.wav",
+   "inicio": 137.22,
+   "fim": 144.98,
+   "duracao": 7.76,
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 137.22,
+     "fim": 137.78
+    },
+    {
+     "w": "ter",
+     "ini": 137.78,
+     "fim": 137.98
+    },
+    {
+     "w": "fé",
+     "ini": 137.98,
+     "fim": 138.26
+    },
+    {
+     "w": "não",
+     "ini": 138.26,
+     "fim": 138.42
+    },
+    {
+     "w": "é",
+     "ini": 138.42,
+     "fim": 138.56
+    },
+    {
+     "w": "largar",
+     "ini": 138.56,
+     "fim": 138.9
+    },
+    {
+     "w": "o",
+     "ini": 138.9,
+     "fim": 139.04
+    },
+    {
+     "w": "tratamento;",
+     "ini": 139.04,
+     "fim": 139.62
+    },
+    {
+     "w": "Deus",
+     "ini": 140.38,
+     "fim": 140.74
+    },
+    {
+     "w": "também",
+     "ini": 140.74,
+     "fim": 141.06
+    },
+    {
+     "w": "usa",
+     "ini": 141.06,
+     "fim": 141.26
+    },
+    {
+     "w": "médicos,",
+     "ini": 141.26,
+     "fim": 141.86
+    },
+    {
+     "w": "enfermeiros,",
+     "ini": 142.18,
+     "fim": 142.78
+    },
+    {
+     "w": "exames",
+     "ini": 143.04,
+     "fim": 143.48
+    },
+    {
+     "w": "e",
+     "ini": 143.48,
+     "fim": 143.6
+    },
+    {
+     "w": "remédios",
+     "ini": 143.6,
+     "fim": 144.08
+    },
+    {
+     "w": "para",
+     "ini": 144.08,
+     "fim": 144.26
+    },
+    {
+     "w": "cuidar",
+     "ini": 144.26,
+     "fim": 144.64
+    },
+    {
+     "w": "de",
+     "ini": 144.64,
+     "fim": 144.78
+    },
+    {
+     "w": "nós.",
+     "ini": 144.78,
+     "fim": 144.98
+    }
+   ]
+  },
+  {
+   "bloco": "medicos",
+   "titulo_bloco": "Fé e tratamento",
+   "frase": "Às vezes a cura vem de uma vez, às vezes vem aos poucos, e às vezes vem como força para atravessar o tratamento um dia de cada vez.",
+   "tag_visual": "cachoeira",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 14,
+   "wav": "work/r15/x.wav",
+   "inicio": 146.14,
+   "fim": 154.68,
+   "duracao": 8.54,
+   "palavras": [
+    {
+     "w": "Às",
+     "ini": 146.14,
+     "fim": 146.54
+    },
+    {
+     "w": "vezes",
+     "ini": 146.54,
+     "fim": 146.66
+    },
+    {
+     "w": "a",
+     "ini": 146.66,
+     "fim": 146.88
+    },
+    {
+     "w": "cura",
+     "ini": 146.88,
+     "fim": 147.22
+    },
+    {
+     "w": "vem",
+     "ini": 147.22,
+     "fim": 147.4
+    },
+    {
+     "w": "de",
+     "ini": 147.4,
+     "fim": 147.5
+    },
+    {
+     "w": "uma",
+     "ini": 147.5,
+     "fim": 147.62
+    },
+    {
+     "w": "vez,",
+     "ini": 147.62,
+     "fim": 148.0
+    },
+    {
+     "w": "às",
+     "ini": 148.62,
+     "fim": 148.78
+    },
+    {
+     "w": "vezes",
+     "ini": 148.78,
+     "fim": 149.06
+    },
+    {
+     "w": "vem",
+     "ini": 149.06,
+     "fim": 149.32
+    },
+    {
+     "w": "aos",
+     "ini": 149.32,
+     "fim": 149.46
+    },
+    {
+     "w": "poucos,",
+     "ini": 149.46,
+     "fim": 150.04
+    },
+    {
+     "w": "e",
+     "ini": 150.04,
+     "fim": 150.72
+    },
+    {
+     "w": "às",
+     "ini": 150.72,
+     "fim": 150.86
+    },
+    {
+     "w": "vezes",
+     "ini": 150.86,
+     "fim": 151.1
+    },
+    {
+     "w": "vem",
+     "ini": 151.1,
+     "fim": 151.38
+    },
+    {
+     "w": "como",
+     "ini": 151.38,
+     "fim": 151.62
+    },
+    {
+     "w": "força",
+     "ini": 151.62,
+     "fim": 152.12
+    },
+    {
+     "w": "para",
+     "ini": 152.12,
+     "fim": 152.42
+    },
+    {
+     "w": "atravessar",
+     "ini": 152.42,
+     "fim": 152.98
+    },
+    {
+     "w": "o",
+     "ini": 152.98,
+     "fim": 153.1
+    },
+    {
+     "w": "tratamento",
+     "ini": 153.1,
+     "fim": 153.52
+    },
+    {
+     "w": "um",
+     "ini": 153.52,
+     "fim": 153.8
+    },
+    {
+     "w": "dia",
+     "ini": 153.8,
+     "fim": 153.98
+    },
+    {
+     "w": "de",
+     "ini": 153.98,
+     "fim": 154.12
+    },
+    {
+     "w": "cada",
+     "ini": 154.12,
+     "fim": 154.32
+    },
+    {
+     "w": "vez.",
+     "ini": 154.32,
+     "fim": 154.68
+    }
+   ]
+  },
+  {
+   "bloco": "medicos",
+   "titulo_bloco": "Fé e tratamento",
+   "frase": "Em todas elas Deus continua presente, segurando a sua mão em cada consulta e em cada noite sem dormir.",
+   "tag_visual": "riacho",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 15,
+   "wav": "work/r15/x.wav",
+   "inicio": 155.76,
+   "fim": 162.44,
+   "duracao": 6.68,
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 155.76,
+     "fim": 156.02
+    },
+    {
+     "w": "todas",
+     "ini": 156.02,
+     "fim": 156.18
+    },
+    {
+     "w": "elas",
+     "ini": 156.18,
+     "fim": 156.56
+    },
+    {
+     "w": "Deus",
+     "ini": 156.86,
+     "fim": 157.1
+    },
+    {
+     "w": "continua",
+     "ini": 157.1,
+     "fim": 157.56
+    },
+    {
+     "w": "presente,",
+     "ini": 157.56,
+     "fim": 158.06
+    },
+    {
+     "w": "segurando",
+     "ini": 158.88,
+     "fim": 159.42
+    },
+    {
+     "w": "a",
+     "ini": 159.42,
+     "fim": 159.56
+    },
+    {
+     "w": "sua",
+     "ini": 159.56,
+     "fim": 159.68
+    },
+    {
+     "w": "mão",
+     "ini": 159.68,
+     "fim": 159.96
+    },
+    {
+     "w": "em",
+     "ini": 159.96,
+     "fim": 160.12
+    },
+    {
+     "w": "cada",
+     "ini": 160.12,
+     "fim": 160.32
+    },
+    {
+     "w": "consulta",
+     "ini": 160.32,
+     "fim": 161.04
+    },
+    {
+     "w": "e",
+     "ini": 161.04,
+     "fim": 161.32
+    },
+    {
+     "w": "em",
+     "ini": 161.32,
+     "fim": 161.42
+    },
+    {
+     "w": "cada",
+     "ini": 161.42,
+     "fim": 161.6
+    },
+    {
+     "w": "noite",
+     "ini": 161.6,
+     "fim": 161.92
+    },
+    {
+     "w": "sem",
+     "ini": 161.92,
+     "fim": 162.2
+    },
+    {
+     "w": "dormir.",
+     "ini": 162.2,
+     "fim": 162.44
+    }
+   ]
+  },
+  {
+   "bloco": "medicos",
+   "titulo_bloco": "Fé e tratamento",
+   "frase": "Por isso, enquanto você faz a sua parte, entregue o resultado nas mãos de quem tem a última palavra sobre a sua vida.",
+   "tag_visual": "campo_flores",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 16,
+   "wav": "work/r15/x.wav",
+   "inicio": 163.22,
+   "fim": 171.66,
+   "duracao": 8.44,
+   "palavras": [
+    {
+     "w": "Por",
+     "ini": 163.22,
+     "fim": 163.86
+    },
+    {
+     "w": "isso,",
+     "ini": 163.86,
+     "fim": 164.18
+    },
+    {
+     "w": "enquanto",
+     "ini": 164.88,
+     "fim": 165.4
+    },
+    {
+     "w": "você",
+     "ini": 165.4,
+     "fim": 165.8
+    },
+    {
+     "w": "faz",
+     "ini": 165.8,
+     "fim": 166.08
+    },
+    {
+     "w": "a",
+     "ini": 166.08,
+     "fim": 166.2
+    },
+    {
+     "w": "sua",
+     "ini": 166.2,
+     "fim": 166.32
+    },
+    {
+     "w": "parte,",
+     "ini": 166.32,
+     "fim": 166.78
+    },
+    {
+     "w": "entregue",
+     "ini": 167.56,
+     "fim": 168.2
+    },
+    {
+     "w": "o",
+     "ini": 168.2,
+     "fim": 168.26
+    },
+    {
+     "w": "resultado",
+     "ini": 168.26,
+     "fim": 168.66
+    },
+    {
+     "w": "nas",
+     "ini": 168.66,
+     "fim": 168.94
+    },
+    {
+     "w": "mãos",
+     "ini": 168.94,
+     "fim": 169.32
+    },
+    {
+     "w": "de",
+     "ini": 169.32,
+     "fim": 169.42
+    },
+    {
+     "w": "quem",
+     "ini": 169.42,
+     "fim": 169.58
+    },
+    {
+     "w": "tem",
+     "ini": 169.58,
+     "fim": 169.8
+    },
+    {
+     "w": "a",
+     "ini": 169.8,
+     "fim": 169.92
+    },
+    {
+     "w": "última",
+     "ini": 169.92,
+     "fim": 170.16
+    },
+    {
+     "w": "palavra",
+     "ini": 170.16,
+     "fim": 170.72
+    },
+    {
+     "w": "sobre",
+     "ini": 170.72,
+     "fim": 171.06
+    },
+    {
+     "w": "a",
+     "ini": 171.06,
+     "fim": 171.2
+    },
+    {
+     "w": "sua",
+     "ini": 171.2,
+     "fim": 171.34
+    },
+    {
+     "w": "vida.",
+     "ini": 171.34,
+     "fim": 171.66
+    }
+   ]
+  },
+  {
+   "bloco": "medicos",
+   "titulo_bloco": "Fé e tratamento",
+   "frase": "Vamos orar; e se você precisa de cura, escreve nos comentários: eu recebo a cura do Senhor; e deixa o nome de quem você quer que eu coloque nesta oração.",
+   "tag_visual": "alpes",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 17,
+   "wav": "work/r15/x.wav",
+   "inicio": 173.06,
+   "fim": 186.72,
+   "duracao": 13.66,
+   "palavras": [
+    {
+     "w": "Vamos",
+     "ini": 173.06,
+     "fim": 173.44
+    },
+    {
+     "w": "orar;",
+     "ini": 173.44,
+     "fim": 173.8
+    },
+    {
+     "w": "e",
+     "ini": 174.9,
+     "fim": 175.14
+    },
+    {
+     "w": "se",
+     "ini": 175.14,
+     "fim": 175.22
+    },
+    {
+     "w": "você",
+     "ini": 175.22,
+     "fim": 175.48
+    },
+    {
+     "w": "precisa",
+     "ini": 175.48,
+     "fim": 175.88
+    },
+    {
+     "w": "de",
+     "ini": 175.88,
+     "fim": 176.12
+    },
+    {
+     "w": "cura,",
+     "ini": 176.12,
+     "fim": 177.14
+    },
+    {
+     "w": "escreve",
+     "ini": 177.46,
+     "fim": 177.92
+    },
+    {
+     "w": "nos",
+     "ini": 177.92,
+     "fim": 178.1
+    },
+    {
+     "w": "comentários:",
+     "ini": 178.1,
+     "fim": 178.64
+    },
+    {
+     "w": "eu",
+     "ini": 179.86,
+     "fim": 180.0
+    },
+    {
+     "w": "recebo",
+     "ini": 180.0,
+     "fim": 180.44
+    },
+    {
+     "w": "a",
+     "ini": 180.44,
+     "fim": 180.56
+    },
+    {
+     "w": "cura",
+     "ini": 180.56,
+     "fim": 180.84
+    },
+    {
+     "w": "do",
+     "ini": 180.84,
+     "fim": 180.96
+    },
+    {
+     "w": "Senhor;",
+     "ini": 180.96,
+     "fim": 181.26
+    },
+    {
+     "w": "e",
+     "ini": 182.02,
+     "fim": 182.66
+    },
+    {
+     "w": "deixa",
+     "ini": 182.66,
+     "fim": 182.98
+    },
+    {
+     "w": "o",
+     "ini": 182.98,
+     "fim": 183.06
+    },
+    {
+     "w": "nome",
+     "ini": 183.06,
+     "fim": 183.24
+    },
+    {
+     "w": "de",
+     "ini": 183.24,
+     "fim": 183.46
+    },
+    {
+     "w": "quem",
+     "ini": 183.46,
+     "fim": 183.64
+    },
+    {
+     "w": "você",
+     "ini": 183.64,
+     "fim": 183.92
+    },
+    {
+     "w": "quer",
+     "ini": 183.92,
+     "fim": 184.22
+    },
+    {
+     "w": "que",
+     "ini": 184.22,
+     "fim": 185.4
+    },
+    {
+     "w": "eu",
+     "ini": 185.4,
+     "fim": 185.5
+    },
+    {
+     "w": "coloque",
+     "ini": 185.5,
+     "fim": 185.9
+    },
+    {
+     "w": "nesta",
+     "ini": 185.9,
+     "fim": 186.26
+    },
+    {
+     "w": "oração.",
+     "ini": 186.26,
+     "fim": 186.72
+    }
+   ]
+  },
+  {
+   "bloco": "oracao",
+   "titulo_bloco": "Toca em mim, Senhor",
+   "frase": "Senhor Jesus, eu venho a Ti do jeito que eu estou, com o corpo cansado e o coração apertado, e eu Te peço: toca em mim.",
+   "tag_visual": "nascer_sol",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 18,
+   "wav": "work/r15/x.wav",
+   "inicio": 188.02,
+   "fim": 198.2,
+   "duracao": 10.18,
+   "palavras": [
+    {
+     "w": "Senhor",
+     "ini": 188.02,
+     "fim": 188.66
+    },
+    {
+     "w": "Jesus,",
+     "ini": 188.66,
+     "fim": 189.14
+    },
+    {
+     "w": "eu",
+     "ini": 189.78,
+     "fim": 190.26
+    },
+    {
+     "w": "venho",
+     "ini": 190.26,
+     "fim": 190.54
+    },
+    {
+     "w": "a",
+     "ini": 190.54,
+     "fim": 190.68
+    },
+    {
+     "w": "Ti",
+     "ini": 190.68,
+     "fim": 190.9
+    },
+    {
+     "w": "do",
+     "ini": 190.9,
+     "fim": 191.02
+    },
+    {
+     "w": "jeito",
+     "ini": 191.02,
+     "fim": 191.24
+    },
+    {
+     "w": "que",
+     "ini": 191.24,
+     "fim": 191.46
+    },
+    {
+     "w": "eu",
+     "ini": 191.46,
+     "fim": 191.54
+    },
+    {
+     "w": "estou,",
+     "ini": 191.54,
+     "fim": 191.82
+    },
+    {
+     "w": "com",
+     "ini": 192.58,
+     "fim": 192.92
+    },
+    {
+     "w": "o",
+     "ini": 192.92,
+     "fim": 193.12
+    },
+    {
+     "w": "corpo",
+     "ini": 193.12,
+     "fim": 193.28
+    },
+    {
+     "w": "cansado",
+     "ini": 193.28,
+     "fim": 194.02
+    },
+    {
+     "w": "e",
+     "ini": 194.02,
+     "fim": 194.16
+    },
+    {
+     "w": "o",
+     "ini": 194.16,
+     "fim": 194.22
+    },
+    {
+     "w": "coração",
+     "ini": 194.22,
+     "fim": 194.48
+    },
+    {
+     "w": "apertado,",
+     "ini": 194.48,
+     "fim": 195.24
+    },
+    {
+     "w": "e",
+     "ini": 195.98,
+     "fim": 196.2
+    },
+    {
+     "w": "eu",
+     "ini": 196.2,
+     "fim": 196.3
+    },
+    {
+     "w": "Te",
+     "ini": 196.3,
+     "fim": 196.4
+    },
+    {
+     "w": "peço:",
+     "ini": 196.4,
+     "fim": 196.76
+    },
+    {
+     "w": "toca",
+     "ini": 196.76,
+     "fim": 197.9
+    },
+    {
+     "w": "em",
+     "ini": 197.9,
+     "fim": 198.04
+    },
+    {
+     "w": "mim.",
+     "ini": 198.04,
+     "fim": 198.2
+    }
+   ]
+  },
+  {
+   "bloco": "oracao",
+   "titulo_bloco": "Toca em mim, Senhor",
+   "frase": "Tu conheces a minha dor melhor do que qualquer exame; Tu sabes o que está acontecendo dentro de mim, até aquilo que os médicos ainda não descobriram.",
+   "tag_visual": "lago_alpino",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 19,
+   "wav": "work/r15/x.wav",
+   "inicio": 199.56,
+   "fim": 209.26,
+   "duracao": 9.7,
+   "palavras": [
+    {
+     "w": "Tu",
+     "ini": 199.56,
+     "fim": 199.94
+    },
+    {
+     "w": "conheces",
+     "ini": 199.94,
+     "fim": 200.4
+    },
+    {
+     "w": "a",
+     "ini": 200.4,
+     "fim": 200.56
+    },
+    {
+     "w": "minha",
+     "ini": 200.56,
+     "fim": 200.7
+    },
+    {
+     "w": "dor",
+     "ini": 200.7,
+     "fim": 200.94
+    },
+    {
+     "w": "melhor",
+     "ini": 200.94,
+     "fim": 201.4
+    },
+    {
+     "w": "do",
+     "ini": 201.4,
+     "fim": 201.56
+    },
+    {
+     "w": "que",
+     "ini": 201.56,
+     "fim": 201.68
+    },
+    {
+     "w": "qualquer",
+     "ini": 201.68,
+     "fim": 202.02
+    },
+    {
+     "w": "exame;",
+     "ini": 202.02,
+     "fim": 202.5
+    },
+    {
+     "w": "Tu",
+     "ini": 203.36,
+     "fim": 203.58
+    },
+    {
+     "w": "sabes",
+     "ini": 203.58,
+     "fim": 203.92
+    },
+    {
+     "w": "o",
+     "ini": 203.92,
+     "fim": 204.14
+    },
+    {
+     "w": "que",
+     "ini": 204.14,
+     "fim": 204.19
+    },
+    {
+     "w": "está",
+     "ini": 204.18,
+     "fim": 204.4
+    },
+    {
+     "w": "acontecendo",
+     "ini": 204.4,
+     "fim": 204.98
+    },
+    {
+     "w": "dentro",
+     "ini": 204.98,
+     "fim": 205.36
+    },
+    {
+     "w": "de",
+     "ini": 205.36,
+     "fim": 205.56
+    },
+    {
+     "w": "mim,",
+     "ini": 205.56,
+     "fim": 205.78
+    },
+    {
+     "w": "até",
+     "ini": 206.64,
+     "fim": 206.94
+    },
+    {
+     "w": "aquilo",
+     "ini": 206.94,
+     "fim": 207.28
+    },
+    {
+     "w": "que",
+     "ini": 207.28,
+     "fim": 207.46
+    },
+    {
+     "w": "os",
+     "ini": 207.46,
+     "fim": 207.58
+    },
+    {
+     "w": "médicos",
+     "ini": 207.58,
+     "fim": 208.06
+    },
+    {
+     "w": "ainda",
+     "ini": 208.06,
+     "fim": 208.3
+    },
+    {
+     "w": "não",
+     "ini": 208.3,
+     "fim": 208.54
+    },
+    {
+     "w": "descobriram.",
+     "ini": 208.54,
+     "fim": 209.26
+    }
+   ]
+  },
+  {
+   "bloco": "oracao",
+   "titulo_bloco": "Toca em mim, Senhor",
+   "frase": "Restaura a minha saúde, Pai; cura as minhas feridas, as que todo mundo vê e as que ninguém vê.",
+   "tag_visual": "cachoeira",
+   "mostrar_texto": false,
+   "referencia": null,
+   "destaque": "*Restaura* a minha saúde.",
+   "rodape": "CURA AS MINHAS FERIDAS",
+   "idx": 20,
+   "wav": "work/r15/x.wav",
+   "inicio": 209.26,
+   "fim": 217.12,
+   "duracao": 7.86,
+   "palavras": [
+    {
+     "w": "Restaura",
+     "ini": 209.26,
+     "fim": 210.68
+    },
+    {
+     "w": "a",
+     "ini": 210.68,
+     "fim": 210.74
+    },
+    {
+     "w": "minha",
+     "ini": 210.74,
+     "fim": 210.9
+    },
+    {
+     "w": "saúde,",
+     "ini": 210.9,
+     "fim": 211.32
+    },
+    {
+     "w": "Pai;",
+     "ini": 211.56,
+     "fim": 211.66
+    },
+    {
+     "w": "cura",
+     "ini": 212.84,
+     "fim": 213.1
+    },
+    {
+     "w": "as",
+     "ini": 213.1,
+     "fim": 213.24
+    },
+    {
+     "w": "minhas",
+     "ini": 213.24,
+     "fim": 213.48
+    },
+    {
+     "w": "feridas,",
+     "ini": 213.48,
+     "fim": 213.94
+    },
+    {
+     "w": "as",
+     "ini": 214.66,
+     "fim": 214.76
+    },
+    {
+     "w": "que",
+     "ini": 214.76,
+     "fim": 214.9
+    },
+    {
+     "w": "todo",
+     "ini": 214.9,
+     "fim": 215.1
+    },
+    {
+     "w": "mundo",
+     "ini": 215.1,
+     "fim": 215.3
+    },
+    {
+     "w": "vê",
+     "ini": 215.3,
+     "fim": 215.66
+    },
+    {
+     "w": "e",
+     "ini": 215.66,
+     "fim": 216.28
+    },
+    {
+     "w": "as",
+     "ini": 216.28,
+     "fim": 216.42
+    },
+    {
+     "w": "que",
+     "ini": 216.42,
+     "fim": 216.54
+    },
+    {
+     "w": "ninguém",
+     "ini": 216.54,
+     "fim": 216.74
+    },
+    {
+     "w": "vê.",
+     "ini": 216.74,
+     "fim": 217.12
+    }
+   ]
+  },
+  {
+   "bloco": "oracao",
+   "titulo_bloco": "Toca em mim, Senhor",
+   "frase": "Abençoa as mãos dos médicos e das enfermeiras que cuidam de mim; dá a eles sabedoria para acertar o diagnóstico e o tratamento.",
+   "tag_visual": "riacho",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 21,
+   "wav": "work/r15/x.wav",
+   "inicio": 217.12,
+   "fim": 225.86,
+   "duracao": 8.74,
+   "palavras": [
+    {
+     "w": "Abençoa",
+     "ini": 217.12,
+     "fim": 218.7
+    },
+    {
+     "w": "as",
+     "ini": 218.7,
+     "fim": 218.88
+    },
+    {
+     "w": "mãos",
+     "ini": 218.88,
+     "fim": 219.14
+    },
+    {
+     "w": "dos",
+     "ini": 219.14,
+     "fim": 219.24
+    },
+    {
+     "w": "médicos",
+     "ini": 219.24,
+     "fim": 219.74
+    },
+    {
+     "w": "e",
+     "ini": 219.74,
+     "fim": 219.9
+    },
+    {
+     "w": "das",
+     "ini": 219.9,
+     "fim": 220.0
+    },
+    {
+     "w": "enfermeiras",
+     "ini": 220.0,
+     "fim": 220.64
+    },
+    {
+     "w": "que",
+     "ini": 220.64,
+     "fim": 220.84
+    },
+    {
+     "w": "cuidam",
+     "ini": 220.84,
+     "fim": 221.2
+    },
+    {
+     "w": "de",
+     "ini": 221.2,
+     "fim": 221.36
+    },
+    {
+     "w": "mim;",
+     "ini": 221.36,
+     "fim": 221.56
+    },
+    {
+     "w": "dá",
+     "ini": 222.44,
+     "fim": 222.76
+    },
+    {
+     "w": "a",
+     "ini": 222.76,
+     "fim": 222.847
+    },
+    {
+     "w": "eles",
+     "ini": 222.847,
+     "fim": 223.02
+    },
+    {
+     "w": "sabedoria",
+     "ini": 223.02,
+     "fim": 223.68
+    },
+    {
+     "w": "para",
+     "ini": 223.68,
+     "fim": 223.98
+    },
+    {
+     "w": "acertar",
+     "ini": 223.98,
+     "fim": 224.44
+    },
+    {
+     "w": "o",
+     "ini": 224.44,
+     "fim": 224.54
+    },
+    {
+     "w": "diagnóstico",
+     "ini": 224.54,
+     "fim": 225.22
+    },
+    {
+     "w": "e",
+     "ini": 225.22,
+     "fim": 225.34
+    },
+    {
+     "w": "o",
+     "ini": 225.34,
+     "fim": 225.42
+    },
+    {
+     "w": "tratamento.",
+     "ini": 225.42,
+     "fim": 225.86
+    }
+   ]
+  },
+  {
+   "bloco": "oracao",
+   "titulo_bloco": "Toca em mim, Senhor",
+   "frase": "Faz o remédio fazer efeito, faz o exame voltar limpo, e faz o meu corpo responder ao tratamento.",
+   "tag_visual": "campo_flores",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 22,
+   "wav": "work/r15/x.wav",
+   "inicio": 226.98,
+   "fim": 233.92,
+   "duracao": 6.94,
+   "palavras": [
+    {
+     "w": "Faz",
+     "ini": 226.98,
+     "fim": 227.12
+    },
+    {
+     "w": "o",
+     "ini": 227.12,
+     "fim": 227.28
+    },
+    {
+     "w": "remédio",
+     "ini": 227.28,
+     "fim": 227.7
+    },
+    {
+     "w": "fazer",
+     "ini": 227.7,
+     "fim": 227.94
+    },
+    {
+     "w": "efeito,",
+     "ini": 227.94,
+     "fim": 228.44
+    },
+    {
+     "w": "faz",
+     "ini": 229.0,
+     "fim": 229.42
+    },
+    {
+     "w": "o",
+     "ini": 229.42,
+     "fim": 229.52
+    },
+    {
+     "w": "exame",
+     "ini": 229.52,
+     "fim": 229.8
+    },
+    {
+     "w": "voltar",
+     "ini": 229.8,
+     "fim": 230.12
+    },
+    {
+     "w": "limpo,",
+     "ini": 230.12,
+     "fim": 230.84
+    },
+    {
+     "w": "e",
+     "ini": 231.36,
+     "fim": 231.88
+    },
+    {
+     "w": "faz",
+     "ini": 231.88,
+     "fim": 232.02
+    },
+    {
+     "w": "o",
+     "ini": 232.02,
+     "fim": 232.18
+    },
+    {
+     "w": "meu",
+     "ini": 232.18,
+     "fim": 232.26
+    },
+    {
+     "w": "corpo",
+     "ini": 232.26,
+     "fim": 232.62
+    },
+    {
+     "w": "responder",
+     "ini": 232.62,
+     "fim": 233.14
+    },
+    {
+     "w": "ao",
+     "ini": 233.14,
+     "fim": 233.4
+    },
+    {
+     "w": "tratamento.",
+     "ini": 233.4,
+     "fim": 233.92
+    }
+   ]
+  },
+  {
+   "bloco": "oracao",
+   "titulo_bloco": "Toca em mim, Senhor",
+   "frase": "E tira de mim o medo que paralisa; enche o meu quarto da Tua paz e o meu coração de esperança.",
+   "tag_visual": "alpes",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 23,
+   "wav": "work/r15/x.wav",
+   "inicio": 235.36,
+   "fim": 242.4,
+   "duracao": 7.04,
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 235.36,
+     "fim": 235.48
+    },
+    {
+     "w": "tira",
+     "ini": 235.48,
+     "fim": 235.7
+    },
+    {
+     "w": "de",
+     "ini": 235.7,
+     "fim": 235.84
+    },
+    {
+     "w": "mim",
+     "ini": 235.84,
+     "fim": 236.06
+    },
+    {
+     "w": "o",
+     "ini": 236.06,
+     "fim": 236.24
+    },
+    {
+     "w": "medo",
+     "ini": 236.24,
+     "fim": 236.48
+    },
+    {
+     "w": "que",
+     "ini": 236.48,
+     "fim": 236.68
+    },
+    {
+     "w": "paralisa;",
+     "ini": 236.68,
+     "fim": 237.3
+    },
+    {
+     "w": "enche",
+     "ini": 238.3,
+     "fim": 238.56
+    },
+    {
+     "w": "o",
+     "ini": 238.56,
+     "fim": 238.64
+    },
+    {
+     "w": "meu",
+     "ini": 238.64,
+     "fim": 238.74
+    },
+    {
+     "w": "quarto",
+     "ini": 238.74,
+     "fim": 239.1
+    },
+    {
+     "w": "da",
+     "ini": 239.1,
+     "fim": 239.3
+    },
+    {
+     "w": "Tua",
+     "ini": 239.3,
+     "fim": 239.5
+    },
+    {
+     "w": "paz",
+     "ini": 239.5,
+     "fim": 239.94
+    },
+    {
+     "w": "e",
+     "ini": 239.94,
+     "fim": 240.98
+    },
+    {
+     "w": "o",
+     "ini": 240.98,
+     "fim": 241.04
+    },
+    {
+     "w": "meu",
+     "ini": 241.04,
+     "fim": 241.14
+    },
+    {
+     "w": "coração",
+     "ini": 241.14,
+     "fim": 241.62
+    },
+    {
+     "w": "de",
+     "ini": 241.62,
+     "fim": 241.82
+    },
+    {
+     "w": "esperança.",
+     "ini": 241.82,
+     "fim": 242.4
+    }
+   ]
+  },
+  {
+   "bloco": "confianca",
+   "titulo_bloco": "Eu escolho confiar",
+   "frase": "Senhor, eu não sei como vai ser amanhã, mas eu sei que Tu estás comigo hoje; e isso me basta para dar mais um passo.",
+   "tag_visual": "nascer_sol",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 24,
+   "wav": "work/r15/x.wav",
+   "inicio": 244.1,
+   "fim": 253.32,
+   "duracao": 9.22,
+   "palavras": [
+    {
+     "w": "Senhor,",
+     "ini": 244.1,
+     "fim": 244.58
+    },
+    {
+     "w": "eu",
+     "ini": 245.44,
+     "fim": 245.8
+    },
+    {
+     "w": "não",
+     "ini": 245.8,
+     "fim": 245.92
+    },
+    {
+     "w": "sei",
+     "ini": 245.92,
+     "fim": 246.14
+    },
+    {
+     "w": "como",
+     "ini": 246.14,
+     "fim": 246.32
+    },
+    {
+     "w": "vai",
+     "ini": 246.32,
+     "fim": 246.5
+    },
+    {
+     "w": "ser",
+     "ini": 246.5,
+     "fim": 246.74
+    },
+    {
+     "w": "amanhã,",
+     "ini": 246.74,
+     "fim": 247.18
+    },
+    {
+     "w": "mas",
+     "ini": 248.1,
+     "fim": 248.58
+    },
+    {
+     "w": "eu",
+     "ini": 248.58,
+     "fim": 248.68
+    },
+    {
+     "w": "sei",
+     "ini": 248.68,
+     "fim": 248.88
+    },
+    {
+     "w": "que",
+     "ini": 248.88,
+     "fim": 249.04
+    },
+    {
+     "w": "Tu",
+     "ini": 249.04,
+     "fim": 249.14
+    },
+    {
+     "w": "estás",
+     "ini": 249.14,
+     "fim": 249.38
+    },
+    {
+     "w": "comigo",
+     "ini": 249.38,
+     "fim": 249.66
+    },
+    {
+     "w": "hoje;",
+     "ini": 249.66,
+     "fim": 250.16
+    },
+    {
+     "w": "e",
+     "ini": 251.3,
+     "fim": 251.52
+    },
+    {
+     "w": "isso",
+     "ini": 251.52,
+     "fim": 251.72
+    },
+    {
+     "w": "me",
+     "ini": 251.72,
+     "fim": 251.86
+    },
+    {
+     "w": "basta",
+     "ini": 251.86,
+     "fim": 252.18
+    },
+    {
+     "w": "para",
+     "ini": 252.18,
+     "fim": 252.42
+    },
+    {
+     "w": "dar",
+     "ini": 252.42,
+     "fim": 252.62
+    },
+    {
+     "w": "mais",
+     "ini": 252.62,
+     "fim": 252.84
+    },
+    {
+     "w": "um",
+     "ini": 252.84,
+     "fim": 252.98
+    },
+    {
+     "w": "passo.",
+     "ini": 252.98,
+     "fim": 253.32
+    }
+   ]
+  },
+  {
+   "bloco": "confianca",
+   "titulo_bloco": "Eu escolho confiar",
+   "frase": "Mesmo quando a dor aperta, eu escolho confiar; mesmo quando o resultado demora, eu escolho esperar em Ti.",
+   "tag_visual": "lago_alpino",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 25,
+   "wav": "work/r15/x.wav",
+   "inicio": 254.4,
+   "fim": 262.28,
+   "duracao": 7.88,
+   "palavras": [
+    {
+     "w": "Mesmo",
+     "ini": 254.4,
+     "fim": 254.82
+    },
+    {
+     "w": "quando",
+     "ini": 254.82,
+     "fim": 254.98
+    },
+    {
+     "w": "a",
+     "ini": 254.98,
+     "fim": 255.18
+    },
+    {
+     "w": "dor",
+     "ini": 255.18,
+     "fim": 255.23
+    },
+    {
+     "w": "aperta,",
+     "ini": 255.22,
+     "fim": 255.82
+    },
+    {
+     "w": "eu",
+     "ini": 256.38,
+     "fim": 256.62
+    },
+    {
+     "w": "escolho",
+     "ini": 256.62,
+     "fim": 257.06
+    },
+    {
+     "w": "confiar;",
+     "ini": 257.06,
+     "fim": 257.54
+    },
+    {
+     "w": "mesmo",
+     "ini": 258.22,
+     "fim": 258.7
+    },
+    {
+     "w": "quando",
+     "ini": 258.7,
+     "fim": 258.9
+    },
+    {
+     "w": "o",
+     "ini": 258.9,
+     "fim": 259.02
+    },
+    {
+     "w": "resultado",
+     "ini": 259.02,
+     "fim": 259.4
+    },
+    {
+     "w": "demora,",
+     "ini": 259.4,
+     "fim": 259.94
+    },
+    {
+     "w": "eu",
+     "ini": 261.02,
+     "fim": 261.08
+    },
+    {
+     "w": "escolho",
+     "ini": 261.08,
+     "fim": 261.54
+    },
+    {
+     "w": "esperar",
+     "ini": 261.54,
+     "fim": 261.94
+    },
+    {
+     "w": "em",
+     "ini": 261.94,
+     "fim": 262.16
+    },
+    {
+     "w": "Ti.",
+     "ini": 262.16,
+     "fim": 262.28
+    }
+   ]
+  },
+  {
+   "bloco": "confianca",
+   "titulo_bloco": "Eu escolho confiar",
+   "frase": "Renova as minhas forças a cada manhã, e me dá descanso a cada noite.",
+   "tag_visual": "cachoeira",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 26,
+   "wav": "work/r15/x.wav",
+   "inicio": 262.28,
+   "fim": 267.98,
+   "duracao": 5.7,
+   "palavras": [
+    {
+     "w": "Renova",
+     "ini": 262.28,
+     "fim": 263.493
+    },
+    {
+     "w": "as",
+     "ini": 263.493,
+     "fim": 264.1
+    },
+    {
+     "w": "minhas",
+     "ini": 264.1,
+     "fim": 264.34
+    },
+    {
+     "w": "forças",
+     "ini": 264.34,
+     "fim": 264.8
+    },
+    {
+     "w": "a",
+     "ini": 264.8,
+     "fim": 264.94
+    },
+    {
+     "w": "cada",
+     "ini": 264.94,
+     "fim": 265.12
+    },
+    {
+     "w": "manhã,",
+     "ini": 265.12,
+     "fim": 265.52
+    },
+    {
+     "w": "e",
+     "ini": 266.14,
+     "fim": 266.62
+    },
+    {
+     "w": "me",
+     "ini": 266.62,
+     "fim": 266.74
+    },
+    {
+     "w": "dá",
+     "ini": 266.74,
+     "fim": 266.86
+    },
+    {
+     "w": "descanso",
+     "ini": 266.86,
+     "fim": 267.44
+    },
+    {
+     "w": "a",
+     "ini": 267.44,
+     "fim": 267.52
+    },
+    {
+     "w": "cada",
+     "ini": 267.52,
+     "fim": 267.64
+    },
+    {
+     "w": "noite.",
+     "ini": 267.64,
+     "fim": 267.98
+    }
+   ]
+  },
+  {
+   "bloco": "confianca",
+   "titulo_bloco": "Eu escolho confiar",
+   "frase": "E se eu precisar atravessar um tratamento longo, que eu atravesse de mãos dadas Contigo, sem perder a fé e sem perder a alegria.",
+   "tag_visual": "riacho",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 27,
+   "wav": "work/r15/x.wav",
+   "inicio": 269.02,
+   "fim": 278.6,
+   "duracao": 9.58,
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 269.02,
+     "fim": 269.64
+    },
+    {
+     "w": "se",
+     "ini": 269.64,
+     "fim": 269.76
+    },
+    {
+     "w": "eu",
+     "ini": 269.76,
+     "fim": 269.84
+    },
+    {
+     "w": "precisar",
+     "ini": 269.84,
+     "fim": 270.26
+    },
+    {
+     "w": "atravessar",
+     "ini": 270.26,
+     "fim": 270.88
+    },
+    {
+     "w": "um",
+     "ini": 270.88,
+     "fim": 271.02
+    },
+    {
+     "w": "tratamento",
+     "ini": 271.02,
+     "fim": 271.44
+    },
+    {
+     "w": "longo,",
+     "ini": 271.44,
+     "fim": 271.9
+    },
+    {
+     "w": "que",
+     "ini": 271.9,
+     "fim": 272.86
+    },
+    {
+     "w": "eu",
+     "ini": 272.86,
+     "fim": 272.94
+    },
+    {
+     "w": "atravesse",
+     "ini": 272.94,
+     "fim": 273.46
+    },
+    {
+     "w": "de",
+     "ini": 273.46,
+     "fim": 273.64
+    },
+    {
+     "w": "mãos",
+     "ini": 273.64,
+     "fim": 273.86
+    },
+    {
+     "w": "dadas",
+     "ini": 273.86,
+     "fim": 274.22
+    },
+    {
+     "w": "Contigo,",
+     "ini": 274.22,
+     "fim": 274.76
+    },
+    {
+     "w": "sem",
+     "ini": 275.8,
+     "fim": 276.0
+    },
+    {
+     "w": "perder",
+     "ini": 276.0,
+     "fim": 276.3
+    },
+    {
+     "w": "a",
+     "ini": 276.3,
+     "fim": 276.46
+    },
+    {
+     "w": "fé",
+     "ini": 276.46,
+     "fim": 276.72
+    },
+    {
+     "w": "e",
+     "ini": 276.72,
+     "fim": 277.56
+    },
+    {
+     "w": "sem",
+     "ini": 277.56,
+     "fim": 277.72
+    },
+    {
+     "w": "perder",
+     "ini": 277.72,
+     "fim": 278.04
+    },
+    {
+     "w": "a",
+     "ini": 278.04,
+     "fim": 278.22
+    },
+    {
+     "w": "alegria.",
+     "ini": 278.22,
+     "fim": 278.6
+    }
+   ]
+  },
+  {
+   "bloco": "confianca",
+   "titulo_bloco": "Eu escolho confiar",
+   "frase": "Porque Tu és o Deus que restaura, e eu recebo hoje a Tua promessa: Tu vais restaurar a minha saúde e curar as minhas feridas.",
+   "tag_visual": "campo_flores",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 28,
+   "wav": "work/r15/x.wav",
+   "inicio": 279.96,
+   "fim": 290.36,
+   "duracao": 10.4,
+   "palavras": [
+    {
+     "w": "Porque",
+     "ini": 279.96,
+     "fim": 280.3
+    },
+    {
+     "w": "Tu",
+     "ini": 280.3,
+     "fim": 280.54
+    },
+    {
+     "w": "és",
+     "ini": 280.54,
+     "fim": 280.72
+    },
+    {
+     "w": "o",
+     "ini": 280.72,
+     "fim": 280.86
+    },
+    {
+     "w": "Deus",
+     "ini": 280.86,
+     "fim": 281.0
+    },
+    {
+     "w": "que",
+     "ini": 281.0,
+     "fim": 281.24
+    },
+    {
+     "w": "restaura,",
+     "ini": 281.24,
+     "fim": 281.84
+    },
+    {
+     "w": "e",
+     "ini": 282.82,
+     "fim": 283.22
+    },
+    {
+     "w": "eu",
+     "ini": 283.22,
+     "fim": 283.32
+    },
+    {
+     "w": "recebo",
+     "ini": 283.32,
+     "fim": 283.8
+    },
+    {
+     "w": "hoje",
+     "ini": 283.8,
+     "fim": 284.1
+    },
+    {
+     "w": "a",
+     "ini": 284.1,
+     "fim": 284.28
+    },
+    {
+     "w": "Tua",
+     "ini": 284.28,
+     "fim": 284.36
+    },
+    {
+     "w": "promessa:",
+     "ini": 284.36,
+     "fim": 284.82
+    },
+    {
+     "w": "Tu",
+     "ini": 286.2,
+     "fim": 286.32
+    },
+    {
+     "w": "vais",
+     "ini": 286.32,
+     "fim": 286.54
+    },
+    {
+     "w": "restaurar",
+     "ini": 286.54,
+     "fim": 287.12
+    },
+    {
+     "w": "a",
+     "ini": 287.12,
+     "fim": 287.26
+    },
+    {
+     "w": "minha",
+     "ini": 287.26,
+     "fim": 287.44
+    },
+    {
+     "w": "saúde",
+     "ini": 287.44,
+     "fim": 287.94
+    },
+    {
+     "w": "e",
+     "ini": 288.6,
+     "fim": 289.22
+    },
+    {
+     "w": "curar",
+     "ini": 289.22,
+     "fim": 289.52
+    },
+    {
+     "w": "as",
+     "ini": 289.52,
+     "fim": 289.68
+    },
+    {
+     "w": "minhas",
+     "ini": 289.68,
+     "fim": 289.94
+    },
+    {
+     "w": "feridas.",
+     "ini": 289.94,
+     "fim": 290.36
+    }
+   ]
+  },
+  {
+   "bloco": "porvoce",
+   "titulo_bloco": "Por cada pessoa doente",
+   "frase": "Agora, Senhor, eu levanto em oração cada pessoa doente que está ouvindo, e cada um que está cuidando de alguém doente.",
+   "tag_visual": "alpes",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 29,
+   "wav": "work/r15/x.wav",
+   "inicio": 291.52,
+   "fim": 299.22,
+   "duracao": 7.7,
+   "palavras": [
+    {
+     "w": "Agora,",
+     "ini": 291.52,
+     "fim": 292.02
+    },
+    {
+     "w": "Senhor,",
+     "ini": 292.28,
+     "fim": 292.4
+    },
+    {
+     "w": "eu",
+     "ini": 293.5,
+     "fim": 293.62
+    },
+    {
+     "w": "levanto",
+     "ini": 293.62,
+     "fim": 294.02
+    },
+    {
+     "w": "em",
+     "ini": 294.02,
+     "fim": 294.08
+    },
+    {
+     "w": "oração",
+     "ini": 294.08,
+     "fim": 294.46
+    },
+    {
+     "w": "cada",
+     "ini": 294.46,
+     "fim": 294.78
+    },
+    {
+     "w": "pessoa",
+     "ini": 294.78,
+     "fim": 295.18
+    },
+    {
+     "w": "doente",
+     "ini": 295.18,
+     "fim": 295.64
+    },
+    {
+     "w": "que",
+     "ini": 295.64,
+     "fim": 295.82
+    },
+    {
+     "w": "está",
+     "ini": 295.82,
+     "fim": 295.96
+    },
+    {
+     "w": "ouvindo,",
+     "ini": 295.96,
+     "fim": 296.36
+    },
+    {
+     "w": "e",
+     "ini": 296.36,
+     "fim": 297.32
+    },
+    {
+     "w": "cada",
+     "ini": 297.32,
+     "fim": 297.5
+    },
+    {
+     "w": "um",
+     "ini": 297.5,
+     "fim": 297.66
+    },
+    {
+     "w": "que",
+     "ini": 297.66,
+     "fim": 297.8
+    },
+    {
+     "w": "está",
+     "ini": 297.8,
+     "fim": 297.94
+    },
+    {
+     "w": "cuidando",
+     "ini": 297.94,
+     "fim": 298.34
+    },
+    {
+     "w": "de",
+     "ini": 298.34,
+     "fim": 298.5
+    },
+    {
+     "w": "alguém",
+     "ini": 298.5,
+     "fim": 298.72
+    },
+    {
+     "w": "doente.",
+     "ini": 298.72,
+     "fim": 299.22
+    }
+   ]
+  },
+  {
+   "bloco": "porvoce",
+   "titulo_bloco": "Por cada pessoa doente",
+   "frase": "Tu conheces quem está internado hoje, quem está esperando uma cirurgia, quem está fazendo quimioterapia, quem vive com dor todos os dias e quem recebeu um diagnóstico difícil.",
+   "tag_visual": "nascer_sol",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 30,
+   "wav": "work/r15/x.wav",
+   "inicio": 300.3,
+   "fim": 312.92,
+   "duracao": 12.62,
+   "palavras": [
+    {
+     "w": "Tu",
+     "ini": 300.3,
+     "fim": 300.86
+    },
+    {
+     "w": "conheces",
+     "ini": 300.86,
+     "fim": 301.36
+    },
+    {
+     "w": "quem",
+     "ini": 301.36,
+     "fim": 301.56
+    },
+    {
+     "w": "está",
+     "ini": 301.56,
+     "fim": 301.78
+    },
+    {
+     "w": "internado",
+     "ini": 301.78,
+     "fim": 302.28
+    },
+    {
+     "w": "hoje,",
+     "ini": 302.28,
+     "fim": 302.66
+    },
+    {
+     "w": "quem",
+     "ini": 303.6,
+     "fim": 303.98
+    },
+    {
+     "w": "está",
+     "ini": 303.98,
+     "fim": 304.16
+    },
+    {
+     "w": "esperando",
+     "ini": 304.16,
+     "fim": 304.54
+    },
+    {
+     "w": "uma",
+     "ini": 304.54,
+     "fim": 304.8
+    },
+    {
+     "w": "cirurgia,",
+     "ini": 304.8,
+     "fim": 305.4
+    },
+    {
+     "w": "quem",
+     "ini": 306.24,
+     "fim": 306.34
+    },
+    {
+     "w": "está",
+     "ini": 306.34,
+     "fim": 306.5
+    },
+    {
+     "w": "fazendo",
+     "ini": 306.5,
+     "fim": 306.84
+    },
+    {
+     "w": "quimioterapia,",
+     "ini": 306.84,
+     "fim": 307.74
+    },
+    {
+     "w": "quem",
+     "ini": 308.38,
+     "fim": 308.52
+    },
+    {
+     "w": "vive",
+     "ini": 308.52,
+     "fim": 308.74
+    },
+    {
+     "w": "com",
+     "ini": 308.74,
+     "fim": 308.98
+    },
+    {
+     "w": "dor",
+     "ini": 308.98,
+     "fim": 309.2
+    },
+    {
+     "w": "todos",
+     "ini": 309.2,
+     "fim": 309.54
+    },
+    {
+     "w": "os",
+     "ini": 309.54,
+     "fim": 309.86
+    },
+    {
+     "w": "dias",
+     "ini": 309.86,
+     "fim": 310.06
+    },
+    {
+     "w": "e",
+     "ini": 310.68,
+     "fim": 311.24
+    },
+    {
+     "w": "quem",
+     "ini": 311.24,
+     "fim": 311.38
+    },
+    {
+     "w": "recebeu",
+     "ini": 311.38,
+     "fim": 311.88
+    },
+    {
+     "w": "um",
+     "ini": 311.88,
+     "fim": 311.96
+    },
+    {
+     "w": "diagnóstico",
+     "ini": 311.96,
+     "fim": 312.58
+    },
+    {
+     "w": "difícil.",
+     "ini": 312.58,
+     "fim": 312.92
+    }
+   ]
+  },
+  {
+   "bloco": "porvoce",
+   "titulo_bloco": "Por cada pessoa doente",
+   "frase": "Pai, estende a Tua mão sobre cada um deles; alivia a dor, fortalece o corpo, acalma a mente e traz a cura.",
+   "tag_visual": "lago_alpino",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 31,
+   "wav": "work/r15/x.wav",
+   "inicio": 314.0,
+   "fim": 324.56,
+   "duracao": 10.56,
+   "palavras": [
+    {
+     "w": "Pai,",
+     "ini": 314.0,
+     "fim": 314.56
+    },
+    {
+     "w": "estende",
+     "ini": 314.56,
+     "fim": 315.88
+    },
+    {
+     "w": "a",
+     "ini": 315.88,
+     "fim": 316.08
+    },
+    {
+     "w": "Tua",
+     "ini": 316.08,
+     "fim": 316.13
+    },
+    {
+     "w": "mão",
+     "ini": 316.12,
+     "fim": 316.36
+    },
+    {
+     "w": "sobre",
+     "ini": 316.36,
+     "fim": 316.62
+    },
+    {
+     "w": "cada",
+     "ini": 316.62,
+     "fim": 316.86
+    },
+    {
+     "w": "um",
+     "ini": 316.86,
+     "fim": 317.06
+    },
+    {
+     "w": "deles;",
+     "ini": 317.06,
+     "fim": 317.28
+    },
+    {
+     "w": "alivia",
+     "ini": 318.44,
+     "fim": 318.7
+    },
+    {
+     "w": "a",
+     "ini": 318.7,
+     "fim": 318.75
+    },
+    {
+     "w": "dor,",
+     "ini": 318.7,
+     "fim": 319.1
+    },
+    {
+     "w": "fortalece",
+     "ini": 319.84,
+     "fim": 320.34
+    },
+    {
+     "w": "o",
+     "ini": 320.34,
+     "fim": 320.54
+    },
+    {
+     "w": "corpo,",
+     "ini": 320.54,
+     "fim": 320.84
+    },
+    {
+     "w": "acalma",
+     "ini": 321.74,
+     "fim": 322.12
+    },
+    {
+     "w": "a",
+     "ini": 322.12,
+     "fim": 322.32
+    },
+    {
+     "w": "mente",
+     "ini": 322.32,
+     "fim": 322.58
+    },
+    {
+     "w": "e",
+     "ini": 322.58,
+     "fim": 323.16
+    },
+    {
+     "w": "traz",
+     "ini": 323.16,
+     "fim": 323.32
+    },
+    {
+     "w": "a",
+     "ini": 323.32,
+     "fim": 323.54
+    },
+    {
+     "w": "cura.",
+     "ini": 323.54,
+     "fim": 324.56
+    }
+   ]
+  },
+  {
+   "bloco": "porvoce",
+   "titulo_bloco": "Por cada pessoa doente",
+   "frase": "E sustenta também quem cuida: as mães que passam a noite acordadas, os filhos que cuidam dos pais idosos, e os profissionais de saúde que já estão cansados.",
+   "tag_visual": "cachoeira",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 32,
+   "wav": "work/r15/x.wav",
+   "inicio": 324.56,
+   "fim": 335.74,
+   "duracao": 11.18,
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 324.56,
+     "fim": 325.1
+    },
+    {
+     "w": "sustenta",
+     "ini": 325.1,
+     "fim": 325.46
+    },
+    {
+     "w": "também",
+     "ini": 325.46,
+     "fim": 325.88
+    },
+    {
+     "w": "quem",
+     "ini": 325.88,
+     "fim": 326.02
+    },
+    {
+     "w": "cuida:",
+     "ini": 326.02,
+     "fim": 326.38
+    },
+    {
+     "w": "as",
+     "ini": 327.5,
+     "fim": 327.76
+    },
+    {
+     "w": "mães",
+     "ini": 327.76,
+     "fim": 328.12
+    },
+    {
+     "w": "que",
+     "ini": 328.12,
+     "fim": 328.22
+    },
+    {
+     "w": "passam",
+     "ini": 328.22,
+     "fim": 328.64
+    },
+    {
+     "w": "a",
+     "ini": 328.64,
+     "fim": 328.74
+    },
+    {
+     "w": "noite",
+     "ini": 328.74,
+     "fim": 328.92
+    },
+    {
+     "w": "acordadas,",
+     "ini": 328.92,
+     "fim": 329.52
+    },
+    {
+     "w": "os",
+     "ini": 330.6,
+     "fim": 330.8
+    },
+    {
+     "w": "filhos",
+     "ini": 330.8,
+     "fim": 331.1
+    },
+    {
+     "w": "que",
+     "ini": 331.1,
+     "fim": 331.3
+    },
+    {
+     "w": "cuidam",
+     "ini": 331.3,
+     "fim": 331.6
+    },
+    {
+     "w": "dos",
+     "ini": 331.6,
+     "fim": 331.78
+    },
+    {
+     "w": "pais",
+     "ini": 331.78,
+     "fim": 331.98
+    },
+    {
+     "w": "idosos,",
+     "ini": 331.98,
+     "fim": 332.42
+    },
+    {
+     "w": "e",
+     "ini": 332.42,
+     "fim": 332.82
+    },
+    {
+     "w": "os",
+     "ini": 332.82,
+     "fim": 333.58
+    },
+    {
+     "w": "profissionais",
+     "ini": 333.58,
+     "fim": 334.14
+    },
+    {
+     "w": "de",
+     "ini": 334.14,
+     "fim": 334.36
+    },
+    {
+     "w": "saúde",
+     "ini": 334.36,
+     "fim": 334.66
+    },
+    {
+     "w": "que",
+     "ini": 334.66,
+     "fim": 334.88
+    },
+    {
+     "w": "já",
+     "ini": 334.88,
+     "fim": 335.0
+    },
+    {
+     "w": "estão",
+     "ini": 335.0,
+     "fim": 335.2
+    },
+    {
+     "w": "cansados.",
+     "ini": 335.2,
+     "fim": 335.74
+    }
+   ]
+  },
+  {
+   "bloco": "porvoce",
+   "titulo_bloco": "Por cada pessoa doente",
+   "frase": "E se alguém aqui está lutando contra a tristeza e a depressão, Senhor, cura também a alma; e se for o seu caso, não fique sozinho: procure ajuda e ligue para o CVV, no número cento e oitenta e oito.",
+   "tag_visual": "riacho",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 33,
+   "wav": "work/r15/x.wav",
+   "inicio": 337.26,
+   "fim": 354.68,
+   "duracao": 17.42,
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 337.26,
+     "fim": 337.5
+    },
+    {
+     "w": "se",
+     "ini": 337.5,
+     "fim": 337.56
+    },
+    {
+     "w": "alguém",
+     "ini": 337.56,
+     "fim": 337.82
+    },
+    {
+     "w": "aqui",
+     "ini": 337.82,
+     "fim": 338.06
+    },
+    {
+     "w": "está",
+     "ini": 338.06,
+     "fim": 338.32
+    },
+    {
+     "w": "lutando",
+     "ini": 338.32,
+     "fim": 338.72
+    },
+    {
+     "w": "contra",
+     "ini": 338.72,
+     "fim": 339.0
+    },
+    {
+     "w": "a",
+     "ini": 339.0,
+     "fim": 339.38
+    },
+    {
+     "w": "tristeza",
+     "ini": 339.38,
+     "fim": 339.62
+    },
+    {
+     "w": "e",
+     "ini": 339.62,
+     "fim": 339.76
+    },
+    {
+     "w": "a",
+     "ini": 339.76,
+     "fim": 339.82
+    },
+    {
+     "w": "depressão,",
+     "ini": 339.82,
+     "fim": 340.24
+    },
+    {
+     "w": "Senhor,",
+     "ini": 340.24,
+     "fim": 341.7
+    },
+    {
+     "w": "cura",
+     "ini": 341.7,
+     "fim": 342.22
+    },
+    {
+     "w": "também",
+     "ini": 342.22,
+     "fim": 342.52
+    },
+    {
+     "w": "a",
+     "ini": 342.52,
+     "fim": 342.7
+    },
+    {
+     "w": "alma;",
+     "ini": 342.7,
+     "fim": 342.88
+    },
+    {
+     "w": "e",
+     "ini": 344.56,
+     "fim": 344.74
+    },
+    {
+     "w": "se",
+     "ini": 344.74,
+     "fim": 344.8
+    },
+    {
+     "w": "for",
+     "ini": 344.8,
+     "fim": 345.04
+    },
+    {
+     "w": "o",
+     "ini": 345.04,
+     "fim": 345.09
+    },
+    {
+     "w": "seu",
+     "ini": 345.04,
+     "fim": 345.24
+    },
+    {
+     "w": "caso,",
+     "ini": 345.24,
+     "fim": 345.56
+    },
+    {
+     "w": "não",
+     "ini": 346.7,
+     "fim": 346.92
+    },
+    {
+     "w": "fique",
+     "ini": 346.92,
+     "fim": 347.12
+    },
+    {
+     "w": "sozinho:",
+     "ini": 347.12,
+     "fim": 347.58
+    },
+    {
+     "w": "procure",
+     "ini": 348.56,
+     "fim": 348.94
+    },
+    {
+     "w": "ajuda",
+     "ini": 348.94,
+     "fim": 349.26
+    },
+    {
+     "w": "e",
+     "ini": 349.26,
+     "fim": 349.48
+    },
+    {
+     "w": "ligue",
+     "ini": 349.48,
+     "fim": 349.78
+    },
+    {
+     "w": "para",
+     "ini": 349.78,
+     "fim": 350.0
+    },
+    {
+     "w": "o",
+     "ini": 350.0,
+     "fim": 350.34
+    },
+    {
+     "w": "CVV,",
+     "ini": 350.34,
+     "fim": 351.02
+    },
+    {
+     "w": "no",
+     "ini": 351.02,
+     "fim": 351.54
+    },
+    {
+     "w": "número",
+     "ini": 351.54,
+     "fim": 351.78
+    },
+    {
+     "w": "cento",
+     "ini": 351.78,
+     "fim": 352.48
+    },
+    {
+     "w": "e",
+     "ini": 352.48,
+     "fim": 352.78
+    },
+    {
+     "w": "oitenta",
+     "ini": 352.78,
+     "fim": 353.68
+    },
+    {
+     "w": "e",
+     "ini": 353.68,
+     "fim": 353.98
+    },
+    {
+     "w": "oito.",
+     "ini": 353.98,
+     "fim": 354.68
+    }
+   ]
+  },
+  {
+   "bloco": "porvoce",
+   "titulo_bloco": "Por cada pessoa doente",
+   "frase": "Em nome de Jesus, amém.",
+   "tag_visual": "campo_flores",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 34,
+   "wav": "work/r15/x.wav",
+   "inicio": 354.68,
+   "fim": 357.52,
+   "duracao": 2.84,
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 354.68,
+     "fim": 355.2
+    },
+    {
+     "w": "nome",
+     "ini": 355.2,
+     "fim": 355.34
+    },
+    {
+     "w": "de",
+     "ini": 355.34,
+     "fim": 355.56
+    },
+    {
+     "w": "Jesus,",
+     "ini": 355.56,
+     "fim": 355.84
+    },
+    {
+     "w": "amém.",
+     "ini": 357.14,
+     "fim": 357.52
+    }
+   ]
+  },
+  {
+   "bloco": "passo",
+   "titulo_bloco": "Uma palavra para você",
+   "frase": "Quero te deixar uma palavra para hoje: a sua doença não é maior do que o seu Deus, e Ele não abandona ninguém no meio do caminho.",
+   "tag_visual": "alpes",
+   "mostrar_texto": false,
+   "referencia": null,
+   "destaque": "Ele *não* te abandona.",
+   "rodape": "NO MEIO DO CAMINHO",
+   "idx": 35,
+   "wav": "work/r15/x.wav",
+   "inicio": 357.52,
+   "fim": 369.6,
+   "duracao": 12.08,
+   "palavras": [
+    {
+     "w": "Quero",
+     "ini": 357.52,
+     "fim": 360.282
+    },
+    {
+     "w": "te",
+     "ini": 360.282,
+     "fim": 361.86
+    },
+    {
+     "w": "deixar",
+     "ini": 361.86,
+     "fim": 362.12
+    },
+    {
+     "w": "uma",
+     "ini": 362.12,
+     "fim": 362.32
+    },
+    {
+     "w": "palavra",
+     "ini": 362.32,
+     "fim": 362.72
+    },
+    {
+     "w": "para",
+     "ini": 362.72,
+     "fim": 362.92
+    },
+    {
+     "w": "hoje:",
+     "ini": 362.92,
+     "fim": 363.26
+    },
+    {
+     "w": "a",
+     "ini": 364.38,
+     "fim": 364.56
+    },
+    {
+     "w": "sua",
+     "ini": 364.56,
+     "fim": 364.76
+    },
+    {
+     "w": "doença",
+     "ini": 364.76,
+     "fim": 365.14
+    },
+    {
+     "w": "não",
+     "ini": 365.14,
+     "fim": 365.32
+    },
+    {
+     "w": "é",
+     "ini": 365.32,
+     "fim": 365.42
+    },
+    {
+     "w": "maior",
+     "ini": 365.42,
+     "fim": 365.78
+    },
+    {
+     "w": "do",
+     "ini": 365.78,
+     "fim": 365.9
+    },
+    {
+     "w": "que",
+     "ini": 365.9,
+     "fim": 366.0
+    },
+    {
+     "w": "o",
+     "ini": 366.0,
+     "fim": 366.1
+    },
+    {
+     "w": "seu",
+     "ini": 366.1,
+     "fim": 366.22
+    },
+    {
+     "w": "Deus,",
+     "ini": 366.22,
+     "fim": 366.44
+    },
+    {
+     "w": "e",
+     "ini": 367.64,
+     "fim": 367.82
+    },
+    {
+     "w": "Ele",
+     "ini": 367.82,
+     "fim": 367.92
+    },
+    {
+     "w": "não",
+     "ini": 367.92,
+     "fim": 368.1
+    },
+    {
+     "w": "abandona",
+     "ini": 368.1,
+     "fim": 368.58
+    },
+    {
+     "w": "ninguém",
+     "ini": 368.58,
+     "fim": 368.82
+    },
+    {
+     "w": "no",
+     "ini": 368.82,
+     "fim": 369.12
+    },
+    {
+     "w": "meio",
+     "ini": 369.12,
+     "fim": 369.24
+    },
+    {
+     "w": "do",
+     "ini": 369.24,
+     "fim": 369.4
+    },
+    {
+     "w": "caminho.",
+     "ini": 369.4,
+     "fim": 369.6
+    }
+   ]
+  },
+  {
+   "bloco": "passo",
+   "titulo_bloco": "Uma palavra para você",
+   "frase": "Hoje, antes de dormir, coloque a mão sobre o lugar que dói e diga baixinho: Senhor, eu confio em Ti.",
+   "tag_visual": "nascer_sol",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 36,
+   "wav": "work/r15/x.wav",
+   "inicio": 371.3,
+   "fim": 380.62,
+   "duracao": 9.32,
+   "palavras": [
+    {
+     "w": "Hoje,",
+     "ini": 371.3,
+     "fim": 371.68
+    },
+    {
+     "w": "antes",
+     "ini": 372.48,
+     "fim": 372.84
+    },
+    {
+     "w": "de",
+     "ini": 372.84,
+     "fim": 373.0
+    },
+    {
+     "w": "dormir,",
+     "ini": 373.0,
+     "fim": 373.28
+    },
+    {
+     "w": "coloque",
+     "ini": 374.16,
+     "fim": 374.6
+    },
+    {
+     "w": "a",
+     "ini": 374.6,
+     "fim": 374.72
+    },
+    {
+     "w": "mão",
+     "ini": 374.72,
+     "fim": 374.88
+    },
+    {
+     "w": "sobre",
+     "ini": 374.88,
+     "fim": 375.16
+    },
+    {
+     "w": "o",
+     "ini": 375.16,
+     "fim": 375.28
+    },
+    {
+     "w": "lugar",
+     "ini": 375.28,
+     "fim": 375.44
+    },
+    {
+     "w": "que",
+     "ini": 375.44,
+     "fim": 375.58
+    },
+    {
+     "w": "dói",
+     "ini": 375.58,
+     "fim": 375.96
+    },
+    {
+     "w": "e",
+     "ini": 376.48,
+     "fim": 376.72
+    },
+    {
+     "w": "diga",
+     "ini": 376.72,
+     "fim": 376.92
+    },
+    {
+     "w": "baixinho:",
+     "ini": 376.92,
+     "fim": 377.4
+    },
+    {
+     "w": "Senhor,",
+     "ini": 377.4,
+     "fim": 378.5
+    },
+    {
+     "w": "eu",
+     "ini": 379.54,
+     "fim": 379.92
+    },
+    {
+     "w": "confio",
+     "ini": 379.92,
+     "fim": 380.28
+    },
+    {
+     "w": "em",
+     "ini": 380.28,
+     "fim": 380.5
+    },
+    {
+     "w": "Ti.",
+     "ini": 380.5,
+     "fim": 380.62
+    }
+   ]
+  },
+  {
+   "bloco": "passo",
+   "titulo_bloco": "Uma palavra para você",
+   "frase": "E continue cuidando do seu corpo: tome o remédio na hora certa, vá às consultas, e deixe Deus cuidar daquilo que está fora do seu alcance.",
+   "tag_visual": "lago_alpino",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 37,
+   "wav": "work/r15/x.wav",
+   "inicio": 381.5,
+   "fim": 391.54,
+   "duracao": 10.04,
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 381.5,
+     "fim": 382.06
+    },
+    {
+     "w": "continue",
+     "ini": 382.06,
+     "fim": 382.62
+    },
+    {
+     "w": "cuidando",
+     "ini": 382.62,
+     "fim": 383.08
+    },
+    {
+     "w": "do",
+     "ini": 383.08,
+     "fim": 383.24
+    },
+    {
+     "w": "seu",
+     "ini": 383.24,
+     "fim": 383.46
+    },
+    {
+     "w": "corpo:",
+     "ini": 383.46,
+     "fim": 383.74
+    },
+    {
+     "w": "tome",
+     "ini": 384.7,
+     "fim": 384.96
+    },
+    {
+     "w": "o",
+     "ini": 384.96,
+     "fim": 385.08
+    },
+    {
+     "w": "remédio",
+     "ini": 385.08,
+     "fim": 385.52
+    },
+    {
+     "w": "na",
+     "ini": 385.52,
+     "fim": 385.68
+    },
+    {
+     "w": "hora",
+     "ini": 385.68,
+     "fim": 385.8
+    },
+    {
+     "w": "certa,",
+     "ini": 385.8,
+     "fim": 386.2
+    },
+    {
+     "w": "vá",
+     "ini": 386.2,
+     "fim": 386.79
+    },
+    {
+     "w": "às",
+     "ini": 386.79,
+     "fim": 387.38
+    },
+    {
+     "w": "consultas,",
+     "ini": 387.38,
+     "fim": 388.12
+    },
+    {
+     "w": "e",
+     "ini": 388.12,
+     "fim": 389.1
+    },
+    {
+     "w": "deixe",
+     "ini": 389.1,
+     "fim": 389.3
+    },
+    {
+     "w": "Deus",
+     "ini": 389.3,
+     "fim": 389.5
+    },
+    {
+     "w": "cuidar",
+     "ini": 389.5,
+     "fim": 389.84
+    },
+    {
+     "w": "daquilo",
+     "ini": 389.84,
+     "fim": 390.18
+    },
+    {
+     "w": "que",
+     "ini": 390.18,
+     "fim": 390.32
+    },
+    {
+     "w": "está",
+     "ini": 390.32,
+     "fim": 390.46
+    },
+    {
+     "w": "fora",
+     "ini": 390.46,
+     "fim": 390.8
+    },
+    {
+     "w": "do",
+     "ini": 390.8,
+     "fim": 391.0
+    },
+    {
+     "w": "seu",
+     "ini": 391.0,
+     "fim": 391.1
+    },
+    {
+     "w": "alcance.",
+     "ini": 391.1,
+     "fim": 391.54
+    }
+   ]
+  },
+  {
+   "bloco": "final",
+   "titulo_bloco": "Fica com Deus",
+   "frase": "Se esta oração tocou o seu coração, se inscreva no canal e ative o sininho, e deixa o seu like, para que esta mensagem chegue a mais pessoas que estão precisando de cura.",
+   "tag_visual": "cachoeira",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 38,
+   "wav": "work/r15/x.wav",
+   "inicio": 394.28,
+   "fim": 405.8,
+   "duracao": 11.52,
+   "palavras": [
+    {
+     "w": "Se",
+     "ini": 394.28,
+     "fim": 394.58
+    },
+    {
+     "w": "esta",
+     "ini": 394.58,
+     "fim": 394.829
+    },
+    {
+     "w": "oração",
+     "ini": 394.829,
+     "fim": 395.16
+    },
+    {
+     "w": "tocou",
+     "ini": 395.16,
+     "fim": 395.5
+    },
+    {
+     "w": "o",
+     "ini": 395.5,
+     "fim": 395.68
+    },
+    {
+     "w": "seu",
+     "ini": 395.68,
+     "fim": 395.73
+    },
+    {
+     "w": "coração,",
+     "ini": 395.68,
+     "fim": 396.06
+    },
+    {
+     "w": "se",
+     "ini": 397.06,
+     "fim": 397.12
+    },
+    {
+     "w": "inscreva",
+     "ini": 397.12,
+     "fim": 397.46
+    },
+    {
+     "w": "no",
+     "ini": 397.46,
+     "fim": 397.58
+    },
+    {
+     "w": "canal",
+     "ini": 397.58,
+     "fim": 397.9
+    },
+    {
+     "w": "e",
+     "ini": 397.9,
+     "fim": 398.08
+    },
+    {
+     "w": "ative",
+     "ini": 398.08,
+     "fim": 398.458
+    },
+    {
+     "w": "o",
+     "ini": 398.458,
+     "fim": 398.62
+    },
+    {
+     "w": "sininho,",
+     "ini": 398.62,
+     "fim": 398.82
+    },
+    {
+     "w": "e",
+     "ini": 399.98,
+     "fim": 400.18
+    },
+    {
+     "w": "deixa",
+     "ini": 400.18,
+     "fim": 400.38
+    },
+    {
+     "w": "o",
+     "ini": 400.38,
+     "fim": 400.52
+    },
+    {
+     "w": "seu",
+     "ini": 400.52,
+     "fim": 400.58
+    },
+    {
+     "w": "like,",
+     "ini": 400.58,
+     "fim": 400.86
+    },
+    {
+     "w": "para",
+     "ini": 401.58,
+     "fim": 402.14
+    },
+    {
+     "w": "que",
+     "ini": 402.14,
+     "fim": 402.26
+    },
+    {
+     "w": "esta",
+     "ini": 402.26,
+     "fim": 402.4
+    },
+    {
+     "w": "mensagem",
+     "ini": 402.4,
+     "fim": 402.88
+    },
+    {
+     "w": "chegue",
+     "ini": 402.88,
+     "fim": 403.24
+    },
+    {
+     "w": "a",
+     "ini": 403.24,
+     "fim": 403.3
+    },
+    {
+     "w": "mais",
+     "ini": 403.3,
+     "fim": 403.48
+    },
+    {
+     "w": "pessoas",
+     "ini": 403.48,
+     "fim": 403.84
+    },
+    {
+     "w": "que",
+     "ini": 403.84,
+     "fim": 404.04
+    },
+    {
+     "w": "estão",
+     "ini": 404.04,
+     "fim": 404.2
+    },
+    {
+     "w": "precisando",
+     "ini": 404.2,
+     "fim": 404.64
+    },
+    {
+     "w": "de",
+     "ini": 404.64,
+     "fim": 404.8
+    },
+    {
+     "w": "cura.",
+     "ini": 404.8,
+     "fim": 405.8
+    }
+   ]
+  },
+  {
+   "bloco": "final",
+   "titulo_bloco": "Fica com Deus",
+   "frase": "E nos comentários, deixa o seu pedido de oração e o nome de quem está doente; e compartilha este vídeo com alguém que está internado ou em tratamento.",
+   "tag_visual": "riacho",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 39,
+   "wav": "work/r15/x.wav",
+   "inicio": 405.8,
+   "fim": 417.74,
+   "duracao": 11.94,
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 405.8,
+     "fim": 406.135
+    },
+    {
+     "w": "nos",
+     "ini": 406.135,
+     "fim": 406.694
+    },
+    {
+     "w": "comentários,",
+     "ini": 406.694,
+     "fim": 408.258
+    },
+    {
+     "w": "deixa",
+     "ini": 408.258,
+     "fim": 409.04
+    },
+    {
+     "w": "o",
+     "ini": 409.04,
+     "fim": 409.14
+    },
+    {
+     "w": "seu",
+     "ini": 409.14,
+     "fim": 409.26
+    },
+    {
+     "w": "pedido",
+     "ini": 409.26,
+     "fim": 409.548
+    },
+    {
+     "w": "de",
+     "ini": 409.548,
+     "fim": 409.692
+    },
+    {
+     "w": "oração",
+     "ini": 409.692,
+     "fim": 409.98
+    },
+    {
+     "w": "e",
+     "ini": 409.98,
+     "fim": 411.1
+    },
+    {
+     "w": "o",
+     "ini": 411.1,
+     "fim": 411.18
+    },
+    {
+     "w": "nome",
+     "ini": 411.18,
+     "fim": 411.36
+    },
+    {
+     "w": "de",
+     "ini": 411.36,
+     "fim": 411.56
+    },
+    {
+     "w": "quem",
+     "ini": 411.56,
+     "fim": 412.063
+    },
+    {
+     "w": "está",
+     "ini": 412.063,
+     "fim": 412.566
+    },
+    {
+     "w": "doente;",
+     "ini": 412.566,
+     "fim": 413.32
+    },
+    {
+     "w": "e",
+     "ini": 413.32,
+     "fim": 413.96
+    },
+    {
+     "w": "compartilha",
+     "ini": 413.96,
+     "fim": 414.42
+    },
+    {
+     "w": "este",
+     "ini": 414.42,
+     "fim": 414.74
+    },
+    {
+     "w": "vídeo",
+     "ini": 414.74,
+     "fim": 415.02
+    },
+    {
+     "w": "com",
+     "ini": 415.02,
+     "fim": 415.22
+    },
+    {
+     "w": "alguém",
+     "ini": 415.22,
+     "fim": 415.46
+    },
+    {
+     "w": "que",
+     "ini": 415.46,
+     "fim": 415.54
+    },
+    {
+     "w": "está",
+     "ini": 415.54,
+     "fim": 415.74
+    },
+    {
+     "w": "internado",
+     "ini": 415.74,
+     "fim": 416.34
+    },
+    {
+     "w": "ou",
+     "ini": 416.34,
+     "fim": 417.14
+    },
+    {
+     "w": "em",
+     "ini": 417.14,
+     "fim": 417.28
+    },
+    {
+     "w": "tratamento.",
+     "ini": 417.28,
+     "fim": 417.74
+    }
+   ]
+  },
+  {
+   "bloco": "final",
+   "titulo_bloco": "Fica com Deus",
+   "frase": "O Senhor vai restaurar a sua saúde. Até a próxima oração. Fica com Deus.",
+   "tag_visual": "campo_flores",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 40,
+   "wav": "work/r15/x.wav",
+   "inicio": 419.66,
+   "fim": 426.32,
+   "duracao": 6.66,
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 419.66,
+     "fim": 420.18
+    },
+    {
+     "w": "Senhor",
+     "ini": 420.18,
+     "fim": 420.3
+    },
+    {
+     "w": "vai",
+     "ini": 420.3,
+     "fim": 420.56
+    },
+    {
+     "w": "restaurar",
+     "ini": 420.56,
+     "fim": 421.04
+    },
+    {
+     "w": "a",
+     "ini": 421.04,
+     "fim": 421.115
+    },
+    {
+     "w": "sua",
+     "ini": 421.115,
+     "fim": 421.24
+    },
+    {
+     "w": "saúde.",
+     "ini": 421.24,
+     "fim": 421.66
+    },
+    {
+     "w": "Até",
+     "ini": 423.3,
+     "fim": 423.62
+    },
+    {
+     "w": "a",
+     "ini": 423.62,
+     "fim": 423.78
+    },
+    {
+     "w": "próxima",
+     "ini": 423.78,
+     "fim": 424.04
+    },
+    {
+     "w": "oração.",
+     "ini": 424.04,
+     "fim": 425.62
+    },
+    {
+     "w": "Fica",
+     "ini": 425.62,
+     "fim": 425.94
+    },
+    {
+     "w": "com",
+     "ini": 425.94,
+     "fim": 426.16
+    },
+    {
+     "w": "Deus.",
+     "ini": 426.16,
+     "fim": 426.32
+    }
+   ]
+  },
+  {
+   "bloco": "final",
+   "titulo_bloco": "Fica com Deus",
+   "frase": "Escreva amém nos comentários",
+   "tag_visual": "alpes",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 41,
+   "destaque": "Escreva *amém* nos comentários.",
+   "rodape": "DEIXE O SEU PEDIDO DE ORAÇÃO",
+   "so_destaque": true,
+   "wav": null,
+   "inicio": 432.5,
+   "fim": 440.0,
+   "duracao": 7.5,
+   "palavras": [
+    {
+     "w": "Escreva",
+     "ini": 432.5,
+     "fim": 433.1
+    },
+    {
+     "w": "amém",
+     "ini": 433.1,
+     "fim": 433.7
+    },
+    {
+     "w": "nos",
+     "ini": 433.7,
+     "fim": 434.3
+    },
+    {
+     "w": "comentários",
+     "ini": 434.3,
+     "fim": 434.9
+    }
+   ]
+  }
+ ]
+}

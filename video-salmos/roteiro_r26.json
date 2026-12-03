@@ -34,6 +34,14 @@
  {
   "bloco": "tempestade",
   "titulo_bloco": "Quando tudo treme",
+  "frase": "Você fica forte para todo mundo, resolve os problemas de todos, mas por dentro está tremendo e ninguém percebe.",
+  "tag_visual": "nuvens",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "tempestade",
+  "titulo_bloco": "Quando tudo treme",
   "frase": "Se é assim que você chegou aqui hoje, eu quero orar por você com o Salmo quarenta e seis, porque existe um lugar seguro que nenhuma tempestade alcança.",
   "tag_visual": "campo_flores",
   "mostrar_texto": false,
@@ -104,6 +112,14 @@
   "titulo_bloco": "Um lugar para correr",
   "frase": "Enquanto tudo lá fora se agita, existe um rio de paz correndo no lugar onde Deus habita; e esse lugar pode ser o seu coração.",
   "tag_visual": "nuvens",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "refugio",
+  "titulo_bloco": "Um lugar para correr",
+  "frase": "E o salmo termina com uma certeza que se repete duas vezes: o Senhor dos Exércitos está conosco; o Deus de Jacó é a nossa fortaleza.",
+  "tag_visual": "cachoeira",
   "mostrar_texto": false,
   "referencia": null
  },
@@ -186,6 +202,14 @@
  {
   "bloco": "oracao",
   "titulo_bloco": "Sê o meu refúgio",
+  "frase": "Quando eu não souber o que fazer, me lembra que eu não preciso ter todas as respostas; eu só preciso estar perto de Ti.",
+  "tag_visual": "picos_neve",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "oracao",
+  "titulo_bloco": "Sê o meu refúgio",
   "frase": "E protege a minha casa, a minha família e tudo o que Tu me deste, debaixo da Tua fortaleza.",
   "tag_visual": "nuvens",
   "mostrar_texto": false,
@@ -244,6 +268,14 @@
   "titulo_bloco": "Por quem está na tempestade",
   "frase": "Pai, sê refúgio para cada um deles; acalma o coração, firma os pés, e mostra que o Senhor está presente no meio da angústia.",
   "tag_visual": "campo_flores",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "porvoce",
+  "titulo_bloco": "Por quem está na tempestade",
+  "frase": "Cuida das famílias que estão passando por crises, das pessoas que perderam a casa, o trabalho ou a saúde, e de quem está enfrentando tudo sozinho.",
+  "tag_visual": "nuvens",
   "mostrar_texto": false,
   "referencia": null
  },

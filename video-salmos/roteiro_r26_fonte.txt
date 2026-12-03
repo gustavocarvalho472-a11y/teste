@@ -3,6 +3,7 @@ picos_neve||Tem fases da vida em que parece que o chão treme debaixo dos nossos
 lago_alpino||E tudo aquilo que parecia firme começa a balançar ao mesmo tempo: o trabalho, a saúde, a família e até a fé.
 nuvens||Talvez hoje você esteja exatamente assim, tentando segurar tudo com as próprias mãos, sem saber por quanto tempo vai aguentar.
 cachoeira||E no meio de tanto barulho, notícias, opiniões e preocupações, a sua alma está cansada e sem descanso.
+nuvens||Você fica forte para todo mundo, resolve os problemas de todos, mas por dentro está tremendo e ninguém percebe.
 campo_flores||Se é assim que você chegou aqui hoje, eu quero orar por você com o Salmo quarenta e seis, porque existe um lugar seguro que nenhuma tempestade alcança.
 # palavra | Refúgio e fortaleza
 picos_neve||Ouça a Palavra do Senhor no livro de Salmos, capítulo quarenta e seis.
@@ -16,6 +17,7 @@ campo_flores||Repara que o salmista não nega a tempestade: a terra treme, os mo
 picos_neve||A coragem dele não vinha da ausência de problemas, mas da certeza de que Deus é um refúgio, um lugar para onde a gente corre quando tudo desaba.
 lago_alpino||E ele chama Deus de socorro sempre presente; não é um socorro que chega atrasado, é um socorro que já está ali, no meio da angústia.
 nuvens||Enquanto tudo lá fora se agita, existe um rio de paz correndo no lugar onde Deus habita; e esse lugar pode ser o seu coração.
+cachoeira||E o salmo termina com uma certeza que se repete duas vezes: o Senhor dos Exércitos está conosco; o Deus de Jacó é a nossa fortaleza.
 # aquietar | Pare de lutar sozinho
 cachoeira||E então Deus fala: parem de lutar; aquietem-se; isso não é um convite para desistir, é um convite para descansar Nele.
 campo_flores||Às vezes a gente está tão ocupado tentando resolver tudo que esquece de lembrar quem é Deus.
@@ -30,6 +32,7 @@ campo_flores||Quando a terra tremer debaixo dos meus pés, me firma na Tua mão;
 @ Me firma na Tua *mão*. / QUANDO TUDO TREMER
 picos_neve||Acalma o barulho dentro de mim: os pensamentos acelerados, as notícias, as opiniões e as vozes que me assustam.
 lago_alpino||Faz correr dentro do meu coração o Teu rio de paz, que alegra e renova, mesmo nos dias mais difíceis.
+picos_neve||Quando eu não souber o que fazer, me lembra que eu não preciso ter todas as respostas; eu só preciso estar perto de Ti.
 nuvens||E protege a minha casa, a minha família e tudo o que Tu me deste, debaixo da Tua fortaleza.
 # quieto | Eu me aquieto em Ti
 cachoeira||Senhor, eu paro de lutar sozinho; eu solto aquilo que eu não consigo controlar, e descanso em quem Tu és.
@@ -41,6 +44,7 @@ lago_alpino||Porque Tu és o meu refúgio, eu não vou ter medo.
 nuvens||Agora, Senhor, eu levanto em oração cada pessoa que está ouvindo e que está no meio de uma tempestade.
 cachoeira||Tu conheces quem perdeu o emprego, quem está com a família em crise, quem recebeu uma notícia difícil, e quem está com medo do que vem pela frente.
 campo_flores||Pai, sê refúgio para cada um deles; acalma o coração, firma os pés, e mostra que o Senhor está presente no meio da angústia.
+nuvens||Cuida das famílias que estão passando por crises, das pessoas que perderam a casa, o trabalho ou a saúde, e de quem está enfrentando tudo sozinho.
 picos_neve||E se alguém aqui sente que não aguenta mais e pensa em desistir de tudo, Senhor, segura essa pessoa agora; e você, não fique sozinho: ligue para o CVV, no número cento e oitenta e oito.
 lago_alpino||Em nome de Jesus, amém.
 # passo | Uma palavra para você

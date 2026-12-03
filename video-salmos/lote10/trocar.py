@@ -6,7 +6,9 @@ spec = importlib.util.spec_from_file_location("px", "02_pexels.py"); px = import
 sys.argv, args = ["x"], sys.argv[1:]
 spec.loader.exec_module(px)
 arq, ruins = args[0], {int(x) for x in args[1:]}
-b = set(json.load(open("clips/bloqueados.json"))) | ruins; json.dump(sorted(b), open("clips/bloqueados.json", "w"))
+# NAO_BLOQUEAR=id1,id2: troca estes clipes (bons, mas repetitivos) sem bloqueá-los para vídeos futuros
+nb = {int(x) for x in os.environ.get("NAO_BLOQUEAR", "").split(",") if x}
+b = set(json.load(open("clips/bloqueados.json"))) | (ruins - nb); json.dump(sorted(b), open("clips/bloqueados.json", "w"))
 usados = set(json.load(open("clips/usados.json")))
 em_uso = {c["clip"]["id"] for f in glob.glob("lote10/cenas_r*.json") + ["cenas.json"] for c in json.load(open(f))}
 pools = json.load(open("clips/pools.json"))
@@ -17,10 +19,13 @@ def colorido(k):
     if not os.path.exists(th): return True
     s_ = ImageStat.Stat(Image.open(th).convert("HSV")).mean[1]
     return s_ > 25  # descarta preto e branco / quase sem cor
+rr = 0  # com TAGS_SUB, alterna as buscas (rodízio) para não encher o vídeo de um tipo só
 for c in cenas:
     if c["clip"]["id"] not in ruins: continue
     esc = None
-    for tag in (SUB or [c["tag"]] + px.RELACIONADAS[c["tag"]]):
+    ordem = (SUB[rr % len(SUB):] + SUB[:rr % len(SUB)]) if SUB else [c["tag"]] + px.RELACIONADAS[c["tag"]]
+    rr += 1
+    for tag in ordem:
         livres = [k for k in pools.get(tag, []) if k["id"] not in b | usados | em_uso and colorido(k)]
         if livres: esc = livres[0]; break
     if esc is None: print("sem substituto para", c["clip"]["id"], c["tag"]); continue

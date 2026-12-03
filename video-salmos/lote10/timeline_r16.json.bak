@@ -1,0 +1,5700 @@
+{
+ "duracao_total": 485.7,
+ "motor": "externo",
+ "voz": "work/r16/x_nivel.wav",
+ "frases": [
+  {
+   "bloco": "medo",
+   "titulo_bloco": "Quando o medo aperta o peito",
+   "frase": "Tem um tipo de medo que não avisa quando chega: o coração dispara, o ar parece faltar, as mãos ficam geladas, e a cabeça grita que alguma coisa ruim vai acontecer.",
+   "tag_visual": "picos_neve",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 0,
+   "wav": "work/r16/x_nivel.wav",
+   "inicio": 2.88,
+   "fim": 16.82,
+   "duracao": 13.94,
+   "palavras": [
+    {
+     "w": "Tem",
+     "ini": 2.88,
+     "fim": 3.56
+    },
+    {
+     "w": "um",
+     "ini": 3.56,
+     "fim": 3.72
+    },
+    {
+     "w": "tipo",
+     "ini": 3.72,
+     "fim": 3.96
+    },
+    {
+     "w": "de",
+     "ini": 3.96,
+     "fim": 4.18
+    },
+    {
+     "w": "medo",
+     "ini": 4.18,
+     "fim": 4.54
+    },
+    {
+     "w": "que",
+     "ini": 4.54,
+     "fim": 4.76
+    },
+    {
+     "w": "não",
+     "ini": 4.76,
+     "fim": 4.92
+    },
+    {
+     "w": "avisa",
+     "ini": 4.92,
+     "fim": 5.28
+    },
+    {
+     "w": "quando",
+     "ini": 5.28,
+     "fim": 5.5
+    },
+    {
+     "w": "chega:",
+     "ini": 5.5,
+     "fim": 5.98
+    },
+    {
+     "w": "o",
+     "ini": 6.42,
+     "fim": 7.1
+    },
+    {
+     "w": "coração",
+     "ini": 7.1,
+     "fim": 7.54
+    },
+    {
+     "w": "dispara,",
+     "ini": 7.54,
+     "fim": 8.48
+    },
+    {
+     "w": "o",
+     "ini": 8.98,
+     "fim": 9.08
+    },
+    {
+     "w": "ar",
+     "ini": 9.08,
+     "fim": 9.24
+    },
+    {
+     "w": "parece",
+     "ini": 9.24,
+     "fim": 9.64
+    },
+    {
+     "w": "faltar,",
+     "ini": 9.64,
+     "fim": 10.24
+    },
+    {
+     "w": "as",
+     "ini": 11.48,
+     "fim": 11.64
+    },
+    {
+     "w": "mãos",
+     "ini": 11.64,
+     "fim": 11.96
+    },
+    {
+     "w": "ficam",
+     "ini": 11.96,
+     "fim": 12.2
+    },
+    {
+     "w": "geladas,",
+     "ini": 12.2,
+     "fim": 12.84
+    },
+    {
+     "w": "e",
+     "ini": 12.84,
+     "fim": 13.84
+    },
+    {
+     "w": "a",
+     "ini": 13.84,
+     "fim": 13.96
+    },
+    {
+     "w": "cabeça",
+     "ini": 13.96,
+     "fim": 14.24
+    },
+    {
+     "w": "grita",
+     "ini": 14.24,
+     "fim": 14.76
+    },
+    {
+     "w": "que",
+     "ini": 14.76,
+     "fim": 14.92
+    },
+    {
+     "w": "alguma",
+     "ini": 14.92,
+     "fim": 15.2
+    },
+    {
+     "w": "coisa",
+     "ini": 15.2,
+     "fim": 15.6
+    },
+    {
+     "w": "ruim",
+     "ini": 15.6,
+     "fim": 15.96
+    },
+    {
+     "w": "vai",
+     "ini": 15.96,
+     "fim": 16.18
+    },
+    {
+     "w": "acontecer.",
+     "ini": 16.18,
+     "fim": 16.82
+    }
+   ]
+  },
+  {
+   "bloco": "medo",
+   "titulo_bloco": "Quando o medo aperta o peito",
+   "frase": "Talvez você já tenha sentido isso no meio do dia, no trânsito, no trabalho ou deitado na cama, e ficou com vergonha de contar para alguém.",
+   "tag_visual": "mar_calmo",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 1,
+   "wav": "work/r16/x_nivel.wav",
+   "inicio": 18.9,
+   "fim": 28.04,
+   "duracao": 9.14,
+   "palavras": [
+    {
+     "w": "Talvez",
+     "ini": 18.9,
+     "fim": 19.24
+    },
+    {
+     "w": "você",
+     "ini": 19.24,
+     "fim": 19.48
+    },
+    {
+     "w": "já",
+     "ini": 19.48,
+     "fim": 19.7
+    },
+    {
+     "w": "tenha",
+     "ini": 19.7,
+     "fim": 19.92
+    },
+    {
+     "w": "sentido",
+     "ini": 19.92,
+     "fim": 20.42
+    },
+    {
+     "w": "isso",
+     "ini": 20.42,
+     "fim": 20.84
+    },
+    {
+     "w": "no",
+     "ini": 20.84,
+     "fim": 21.04
+    },
+    {
+     "w": "meio",
+     "ini": 21.04,
+     "fim": 21.26
+    },
+    {
+     "w": "do",
+     "ini": 21.26,
+     "fim": 21.38
+    },
+    {
+     "w": "dia,",
+     "ini": 21.38,
+     "fim": 21.76
+    },
+    {
+     "w": "no",
+     "ini": 22.38,
+     "fim": 22.68
+    },
+    {
+     "w": "trânsito,",
+     "ini": 22.68,
+     "fim": 23.26
+    },
+    {
+     "w": "no",
+     "ini": 23.42,
+     "fim": 23.48
+    },
+    {
+     "w": "trabalho",
+     "ini": 23.48,
+     "fim": 23.92
+    },
+    {
+     "w": "ou",
+     "ini": 24.14,
+     "fim": 24.19
+    },
+    {
+     "w": "deitado",
+     "ini": 24.18,
+     "fim": 24.54
+    },
+    {
+     "w": "na",
+     "ini": 24.54,
+     "fim": 24.7
+    },
+    {
+     "w": "cama,",
+     "ini": 24.7,
+     "fim": 25.14
+    },
+    {
+     "w": "e",
+     "ini": 25.14,
+     "fim": 26.1
+    },
+    {
+     "w": "ficou",
+     "ini": 26.1,
+     "fim": 26.34
+    },
+    {
+     "w": "com",
+     "ini": 26.34,
+     "fim": 26.5
+    },
+    {
+     "w": "vergonha",
+     "ini": 26.5,
+     "fim": 26.94
+    },
+    {
+     "w": "de",
+     "ini": 26.94,
+     "fim": 27.08
+    },
+    {
+     "w": "contar",
+     "ini": 27.08,
+     "fim": 27.36
+    },
+    {
+     "w": "para",
+     "ini": 27.36,
+     "fim": 27.66
+    },
+    {
+     "w": "alguém.",
+     "ini": 27.66,
+     "fim": 28.04
+    }
+   ]
+  },
+  {
+   "bloco": "medo",
+   "titulo_bloco": "Quando o medo aperta o peito",
+   "frase": "Ou talvez o seu medo seja de perder alguém, de receber uma notícia ruim, de ficar doente, de não dar conta das contas, ou de que o pior aconteça com os seus filhos.",
+   "tag_visual": "nuvens",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 2,
+   "wav": "work/r16/x_nivel.wav",
+   "inicio": 28.7,
+   "fim": 41.56,
+   "duracao": 12.86,
+   "palavras": [
+    {
+     "w": "Ou",
+     "ini": 28.7,
+     "fim": 30.0
+    },
+    {
+     "w": "talvez",
+     "ini": 30.0,
+     "fim": 30.32
+    },
+    {
+     "w": "o",
+     "ini": 30.32,
+     "fim": 30.48
+    },
+    {
+     "w": "seu",
+     "ini": 30.48,
+     "fim": 30.58
+    },
+    {
+     "w": "medo",
+     "ini": 30.58,
+     "fim": 30.92
+    },
+    {
+     "w": "seja",
+     "ini": 30.92,
+     "fim": 31.2
+    },
+    {
+     "w": "de",
+     "ini": 31.2,
+     "fim": 31.4
+    },
+    {
+     "w": "perder",
+     "ini": 31.4,
+     "fim": 31.68
+    },
+    {
+     "w": "alguém,",
+     "ini": 31.68,
+     "fim": 32.14
+    },
+    {
+     "w": "de",
+     "ini": 33.12,
+     "fim": 33.38
+    },
+    {
+     "w": "receber",
+     "ini": 33.38,
+     "fim": 33.72
+    },
+    {
+     "w": "uma",
+     "ini": 33.72,
+     "fim": 33.96
+    },
+    {
+     "w": "notícia",
+     "ini": 33.96,
+     "fim": 34.44
+    },
+    {
+     "w": "ruim,",
+     "ini": 34.44,
+     "fim": 34.84
+    },
+    {
+     "w": "de",
+     "ini": 35.3,
+     "fim": 35.52
+    },
+    {
+     "w": "ficar",
+     "ini": 35.52,
+     "fim": 35.76
+    },
+    {
+     "w": "doente,",
+     "ini": 35.76,
+     "fim": 36.34
+    },
+    {
+     "w": "de",
+     "ini": 36.94,
+     "fim": 37.1
+    },
+    {
+     "w": "não",
+     "ini": 37.1,
+     "fim": 37.24
+    },
+    {
+     "w": "dar",
+     "ini": 37.24,
+     "fim": 37.38
+    },
+    {
+     "w": "conta",
+     "ini": 37.38,
+     "fim": 37.7
+    },
+    {
+     "w": "das",
+     "ini": 37.7,
+     "fim": 37.9
+    },
+    {
+     "w": "contas,",
+     "ini": 37.9,
+     "fim": 38.6
+    },
+    {
+     "w": "ou",
+     "ini": 39.08,
+     "fim": 39.46
+    },
+    {
+     "w": "de",
+     "ini": 39.46,
+     "fim": 39.54
+    },
+    {
+     "w": "que",
+     "ini": 39.54,
+     "fim": 39.66
+    },
+    {
+     "w": "o",
+     "ini": 39.66,
+     "fim": 39.72
+    },
+    {
+     "w": "pior",
+     "ini": 39.72,
+     "fim": 39.94
+    },
+    {
+     "w": "aconteça",
+     "ini": 39.94,
+     "fim": 40.68
+    },
+    {
+     "w": "com",
+     "ini": 40.68,
+     "fim": 40.84
+    },
+    {
+     "w": "os",
+     "ini": 40.84,
+     "fim": 40.89
+    },
+    {
+     "w": "seus",
+     "ini": 40.84,
+     "fim": 41.08
+    },
+    {
+     "w": "filhos.",
+     "ini": 41.08,
+     "fim": 41.56
+    }
+   ]
+  },
+  {
+   "bloco": "medo",
+   "titulo_bloco": "Quando o medo aperta o peito",
+   "frase": "E quanto mais você tenta controlar o medo, mais ele cresce, até o ponto de você evitar lugares, pessoas e até sair de casa.",
+   "tag_visual": "lago_alpino",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 3,
+   "wav": "work/r16/x_nivel.wav",
+   "inicio": 43.2,
+   "fim": 53.46,
+   "duracao": 10.26,
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 43.2,
+     "fim": 43.5
+    },
+    {
+     "w": "quanto",
+     "ini": 43.5,
+     "fim": 43.72
+    },
+    {
+     "w": "mais",
+     "ini": 43.72,
+     "fim": 44.02
+    },
+    {
+     "w": "você",
+     "ini": 44.02,
+     "fim": 44.3
+    },
+    {
+     "w": "tenta",
+     "ini": 44.3,
+     "fim": 44.66
+    },
+    {
+     "w": "controlar",
+     "ini": 44.66,
+     "fim": 45.14
+    },
+    {
+     "w": "o",
+     "ini": 45.14,
+     "fim": 45.28
+    },
+    {
+     "w": "medo,",
+     "ini": 45.28,
+     "fim": 45.6
+    },
+    {
+     "w": "mais",
+     "ini": 45.6,
+     "fim": 46.72
+    },
+    {
+     "w": "ele",
+     "ini": 46.72,
+     "fim": 46.88
+    },
+    {
+     "w": "cresce,",
+     "ini": 46.88,
+     "fim": 47.58
+    },
+    {
+     "w": "até",
+     "ini": 48.15,
+     "fim": 48.44
+    },
+    {
+     "w": "o",
+     "ini": 48.44,
+     "fim": 48.62
+    },
+    {
+     "w": "ponto",
+     "ini": 48.62,
+     "fim": 48.86
+    },
+    {
+     "w": "de",
+     "ini": 48.86,
+     "fim": 49.04
+    },
+    {
+     "w": "você",
+     "ini": 49.04,
+     "fim": 49.32
+    },
+    {
+     "w": "evitar",
+     "ini": 49.32,
+     "fim": 49.66
+    },
+    {
+     "w": "lugares,",
+     "ini": 49.66,
+     "fim": 50.22
+    },
+    {
+     "w": "pessoas",
+     "ini": 50.64,
+     "fim": 51.5
+    },
+    {
+     "w": "e",
+     "ini": 51.5,
+     "fim": 52.46
+    },
+    {
+     "w": "até",
+     "ini": 52.46,
+     "fim": 52.62
+    },
+    {
+     "w": "sair",
+     "ini": 52.62,
+     "fim": 52.96
+    },
+    {
+     "w": "de",
+     "ini": 52.96,
+     "fim": 53.12
+    },
+    {
+     "w": "casa.",
+     "ini": 53.12,
+     "fim": 53.46
+    }
+   ]
+  },
+  {
+   "bloco": "medo",
+   "titulo_bloco": "Quando o medo aperta o peito",
+   "frase": "E à noite é pior: o silêncio da casa aumenta os pensamentos, e a cabeça fica imaginando todos os cenários ruins que podem acontecer.",
+   "tag_visual": "nascer_sol",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 4,
+   "wav": "work/r16/x_nivel.wav",
+   "inicio": 54.78,
+   "fim": 64.28,
+   "duracao": 9.5,
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 54.78,
+     "fim": 55.36
+    },
+    {
+     "w": "à",
+     "ini": 55.36,
+     "fim": 55.44
+    },
+    {
+     "w": "noite",
+     "ini": 55.44,
+     "fim": 55.62
+    },
+    {
+     "w": "é",
+     "ini": 55.62,
+     "fim": 55.84
+    },
+    {
+     "w": "pior:",
+     "ini": 55.84,
+     "fim": 56.04
+    },
+    {
+     "w": "o",
+     "ini": 57.14,
+     "fim": 57.34
+    },
+    {
+     "w": "silêncio",
+     "ini": 57.34,
+     "fim": 57.7
+    },
+    {
+     "w": "da",
+     "ini": 57.7,
+     "fim": 57.86
+    },
+    {
+     "w": "casa",
+     "ini": 57.86,
+     "fim": 58.08
+    },
+    {
+     "w": "aumenta",
+     "ini": 58.08,
+     "fim": 58.56
+    },
+    {
+     "w": "os",
+     "ini": 58.56,
+     "fim": 58.68
+    },
+    {
+     "w": "pensamentos,",
+     "ini": 58.68,
+     "fim": 59.34
+    },
+    {
+     "w": "e",
+     "ini": 59.34,
+     "fim": 60.3
+    },
+    {
+     "w": "a",
+     "ini": 60.3,
+     "fim": 60.38
+    },
+    {
+     "w": "cabeça",
+     "ini": 60.38,
+     "fim": 60.66
+    },
+    {
+     "w": "fica",
+     "ini": 60.66,
+     "fim": 60.92
+    },
+    {
+     "w": "imaginando",
+     "ini": 60.92,
+     "fim": 61.6
+    },
+    {
+     "w": "todos",
+     "ini": 61.6,
+     "fim": 61.98
+    },
+    {
+     "w": "os",
+     "ini": 61.98,
+     "fim": 62.26
+    },
+    {
+     "w": "cenários",
+     "ini": 62.26,
+     "fim": 62.72
+    },
+    {
+     "w": "ruins",
+     "ini": 62.72,
+     "fim": 63.18
+    },
+    {
+     "w": "que",
+     "ini": 63.18,
+     "fim": 63.38
+    },
+    {
+     "w": "podem",
+     "ini": 63.38,
+     "fim": 63.7
+    },
+    {
+     "w": "acontecer.",
+     "ini": 63.7,
+     "fim": 64.28
+    }
+   ]
+  },
+  {
+   "bloco": "medo",
+   "titulo_bloco": "Quando o medo aperta o peito",
+   "frase": "Se é assim que você chegou aqui hoje, eu quero orar por você, porque o medo pode até gritar alto, mas ele não tem a última palavra sobre a sua vida.",
+   "tag_visual": "luz_divina",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 5,
+   "wav": "work/r16/x_nivel.wav",
+   "inicio": 66.0,
+   "fim": 76.76,
+   "duracao": 10.76,
+   "palavras": [
+    {
+     "w": "Se",
+     "ini": 66.0,
+     "fim": 66.52
+    },
+    {
+     "w": "é",
+     "ini": 66.52,
+     "fim": 66.62
+    },
+    {
+     "w": "assim",
+     "ini": 66.62,
+     "fim": 66.84
+    },
+    {
+     "w": "que",
+     "ini": 66.84,
+     "fim": 66.98
+    },
+    {
+     "w": "você",
+     "ini": 66.98,
+     "fim": 67.22
+    },
+    {
+     "w": "chegou",
+     "ini": 67.22,
+     "fim": 67.58
+    },
+    {
+     "w": "aqui",
+     "ini": 67.58,
+     "fim": 67.82
+    },
+    {
+     "w": "hoje,",
+     "ini": 67.82,
+     "fim": 68.24
+    },
+    {
+     "w": "eu",
+     "ini": 69.04,
+     "fim": 69.2
+    },
+    {
+     "w": "quero",
+     "ini": 69.2,
+     "fim": 69.38
+    },
+    {
+     "w": "orar",
+     "ini": 69.38,
+     "fim": 69.64
+    },
+    {
+     "w": "por",
+     "ini": 69.64,
+     "fim": 69.82
+    },
+    {
+     "w": "você,",
+     "ini": 69.82,
+     "fim": 70.22
+    },
+    {
+     "w": "porque",
+     "ini": 70.92,
+     "fim": 71.38
+    },
+    {
+     "w": "o",
+     "ini": 71.38,
+     "fim": 71.5
+    },
+    {
+     "w": "medo",
+     "ini": 71.5,
+     "fim": 71.62
+    },
+    {
+     "w": "pode",
+     "ini": 71.62,
+     "fim": 71.96
+    },
+    {
+     "w": "até",
+     "ini": 71.96,
+     "fim": 72.16
+    },
+    {
+     "w": "gritar",
+     "ini": 72.16,
+     "fim": 72.48
+    },
+    {
+     "w": "alto,",
+     "ini": 72.48,
+     "fim": 72.92
+    },
+    {
+     "w": "mas",
+     "ini": 73.42,
+     "fim": 73.9
+    },
+    {
+     "w": "ele",
+     "ini": 73.9,
+     "fim": 74.04
+    },
+    {
+     "w": "não",
+     "ini": 74.04,
+     "fim": 74.24
+    },
+    {
+     "w": "tem",
+     "ini": 74.24,
+     "fim": 74.44
+    },
+    {
+     "w": "a",
+     "ini": 74.44,
+     "fim": 74.56
+    },
+    {
+     "w": "última",
+     "ini": 74.56,
+     "fim": 74.8
+    },
+    {
+     "w": "palavra",
+     "ini": 74.8,
+     "fim": 75.48
+    },
+    {
+     "w": "sobre",
+     "ini": 75.48,
+     "fim": 76.22
+    },
+    {
+     "w": "a",
+     "ini": 76.22,
+     "fim": 76.36
+    },
+    {
+     "w": "sua",
+     "ini": 76.36,
+     "fim": 76.46
+    },
+    {
+     "w": "vida.",
+     "ini": 76.46,
+     "fim": 76.76
+    }
+   ]
+  },
+  {
+   "bloco": "palavra",
+   "titulo_bloco": "Poder, amor e equilíbrio",
+   "frase": "Ouça a Palavra do Senhor na segunda carta de Paulo a Timóteo, capítulo um, versículo sete.",
+   "tag_visual": "picos_neve",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 6,
+   "wav": "work/r16/x_nivel.wav",
+   "inicio": 79.16,
+   "fim": 86.34,
+   "duracao": 7.18,
+   "palavras": [
+    {
+     "w": "Ouça",
+     "ini": 79.16,
+     "fim": 79.72
+    },
+    {
+     "w": "a",
+     "ini": 79.72,
+     "fim": 79.9
+    },
+    {
+     "w": "Palavra",
+     "ini": 79.9,
+     "fim": 80.08
+    },
+    {
+     "w": "do",
+     "ini": 80.08,
+     "fim": 80.3
+    },
+    {
+     "w": "Senhor",
+     "ini": 80.3,
+     "fim": 80.58
+    },
+    {
+     "w": "na",
+     "ini": 80.58,
+     "fim": 80.86
+    },
+    {
+     "w": "segunda",
+     "ini": 80.86,
+     "fim": 81.12
+    },
+    {
+     "w": "carta",
+     "ini": 81.12,
+     "fim": 81.6
+    },
+    {
+     "w": "de",
+     "ini": 81.6,
+     "fim": 81.78
+    },
+    {
+     "w": "Paulo",
+     "ini": 81.78,
+     "fim": 82.08
+    },
+    {
+     "w": "a",
+     "ini": 82.08,
+     "fim": 82.389
+    },
+    {
+     "w": "Timóteo,",
+     "ini": 82.389,
+     "fim": 83.42
+    },
+    {
+     "w": "capítulo",
+     "ini": 83.42,
+     "fim": 83.94
+    },
+    {
+     "w": "um,",
+     "ini": 83.94,
+     "fim": 84.4
+    },
+    {
+     "w": "versículo",
+     "ini": 84.4,
+     "fim": 84.86
+    },
+    {
+     "w": "sete.",
+     "ini": 84.86,
+     "fim": 86.34
+    }
+   ]
+  },
+  {
+   "bloco": "palavra",
+   "titulo_bloco": "Poder, amor e equilíbrio",
+   "frase": "Deus não nos deu um espírito de medo, mas um espírito de poder, de amor e de equilíbrio.",
+   "tag_visual": "mar_calmo",
+   "mostrar_texto": true,
+   "referencia": "2 Timóteo 1:7",
+   "destaque": "Não é espírito de *medo*.",
+   "rodape": "PODER, AMOR E EQUILÍBRIO",
+   "idx": 7,
+   "wav": "work/r16/x_nivel.wav",
+   "inicio": 86.34,
+   "fim": 92.08,
+   "duracao": 5.74,
+   "palavras": [
+    {
+     "w": "Deus",
+     "ini": 86.34,
+     "fim": 86.72
+    },
+    {
+     "w": "não",
+     "ini": 86.72,
+     "fim": 86.9
+    },
+    {
+     "w": "nos",
+     "ini": 86.9,
+     "fim": 87.08
+    },
+    {
+     "w": "deu",
+     "ini": 87.08,
+     "fim": 87.22
+    },
+    {
+     "w": "um",
+     "ini": 87.22,
+     "fim": 87.36
+    },
+    {
+     "w": "espírito",
+     "ini": 87.36,
+     "fim": 87.84
+    },
+    {
+     "w": "de",
+     "ini": 87.84,
+     "fim": 88.02
+    },
+    {
+     "w": "medo,",
+     "ini": 88.02,
+     "fim": 88.36
+    },
+    {
+     "w": "mas",
+     "ini": 89.1,
+     "fim": 89.42
+    },
+    {
+     "w": "um",
+     "ini": 89.42,
+     "fim": 89.54
+    },
+    {
+     "w": "espírito",
+     "ini": 89.54,
+     "fim": 90.02
+    },
+    {
+     "w": "de",
+     "ini": 90.02,
+     "fim": 90.18
+    },
+    {
+     "w": "poder,",
+     "ini": 90.18,
+     "fim": 90.54
+    },
+    {
+     "w": "de",
+     "ini": 90.84,
+     "fim": 90.89
+    },
+    {
+     "w": "amor",
+     "ini": 90.88,
+     "fim": 91.18
+    },
+    {
+     "w": "e",
+     "ini": 91.18,
+     "fim": 91.44
+    },
+    {
+     "w": "de",
+     "ini": 91.44,
+     "fim": 91.52
+    },
+    {
+     "w": "equilíbrio.",
+     "ini": 91.52,
+     "fim": 92.08
+    }
+   ]
+  },
+  {
+   "bloco": "palavra",
+   "titulo_bloco": "Poder, amor e equilíbrio",
+   "frase": "E Davi confessou: quando eu tiver medo, eu vou confiar em Ti.",
+   "tag_visual": "nuvens",
+   "mostrar_texto": true,
+   "referencia": "Salmo 56:3",
+   "destaque": "Quando eu tiver medo, eu *confio*.",
+   "rodape": "SALMO 56",
+   "idx": 8,
+   "wav": "work/r16/x_nivel.wav",
+   "inicio": 93.64,
+   "fim": 98.44,
+   "duracao": 4.8,
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 93.64,
+     "fim": 93.9
+    },
+    {
+     "w": "Davi",
+     "ini": 93.9,
+     "fim": 94.22
+    },
+    {
+     "w": "confessou:",
+     "ini": 94.22,
+     "fim": 95.54
+    },
+    {
+     "w": "quando",
+     "ini": 95.54,
+     "fim": 95.7
+    },
+    {
+     "w": "eu",
+     "ini": 95.7,
+     "fim": 95.82
+    },
+    {
+     "w": "tiver",
+     "ini": 95.82,
+     "fim": 96.04
+    },
+    {
+     "w": "medo,",
+     "ini": 96.04,
+     "fim": 96.48
+    },
+    {
+     "w": "eu",
+     "ini": 97.32,
+     "fim": 97.52
+    },
+    {
+     "w": "vou",
+     "ini": 97.52,
+     "fim": 97.66
+    },
+    {
+     "w": "confiar",
+     "ini": 97.66,
+     "fim": 98.08
+    },
+    {
+     "w": "em",
+     "ini": 98.08,
+     "fim": 98.34
+    },
+    {
+     "w": "Ti.",
+     "ini": 98.34,
+     "fim": 98.44
+    }
+   ]
+  },
+  {
+   "bloco": "palavra",
+   "titulo_bloco": "Poder, amor e equilíbrio",
+   "frase": "E ainda disse: eu busquei o Senhor, e Ele me respondeu; Ele me livrou de todos os meus medos.",
+   "tag_visual": "lago_alpino",
+   "mostrar_texto": true,
+   "referencia": "Salmo 34:4",
+   "idx": 9,
+   "wav": "work/r16/x_nivel.wav",
+   "inicio": 99.42,
+   "fim": 106.18,
+   "duracao": 6.76,
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 99.42,
+     "fim": 99.58
+    },
+    {
+     "w": "ainda",
+     "ini": 99.58,
+     "fim": 99.76
+    },
+    {
+     "w": "disse:",
+     "ini": 99.76,
+     "fim": 100.14
+    },
+    {
+     "w": "eu",
+     "ini": 100.66,
+     "fim": 100.76
+    },
+    {
+     "w": "busquei",
+     "ini": 100.76,
+     "fim": 101.18
+    },
+    {
+     "w": "o",
+     "ini": 101.18,
+     "fim": 101.26
+    },
+    {
+     "w": "Senhor,",
+     "ini": 101.26,
+     "fim": 101.5
+    },
+    {
+     "w": "e",
+     "ini": 102.28,
+     "fim": 102.46
+    },
+    {
+     "w": "Ele",
+     "ini": 102.46,
+     "fim": 102.56
+    },
+    {
+     "w": "me",
+     "ini": 102.56,
+     "fim": 102.7
+    },
+    {
+     "w": "respondeu;",
+     "ini": 102.7,
+     "fim": 103.26
+    },
+    {
+     "w": "Ele",
+     "ini": 104.18,
+     "fim": 104.34
+    },
+    {
+     "w": "me",
+     "ini": 104.34,
+     "fim": 104.48
+    },
+    {
+     "w": "livrou",
+     "ini": 104.48,
+     "fim": 104.8
+    },
+    {
+     "w": "de",
+     "ini": 104.8,
+     "fim": 104.98
+    },
+    {
+     "w": "todos",
+     "ini": 104.98,
+     "fim": 105.3
+    },
+    {
+     "w": "os",
+     "ini": 105.3,
+     "fim": 105.56
+    },
+    {
+     "w": "meus",
+     "ini": 105.56,
+     "fim": 105.7
+    },
+    {
+     "w": "medos.",
+     "ini": 105.7,
+     "fim": 106.18
+    }
+   ]
+  },
+  {
+   "bloco": "davi",
+   "titulo_bloco": "Até Davi teve medo",
+   "frase": "Repara que Davi, o mesmo que enfrentou o gigante, não disse: se eu tiver medo; ele disse: quando eu tiver medo.",
+   "tag_visual": "nascer_sol",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 10,
+   "wav": "work/r16/x_nivel.wav",
+   "inicio": 108.04,
+   "fim": 116.92,
+   "duracao": 8.88,
+   "palavras": [
+    {
+     "w": "Repara",
+     "ini": 108.04,
+     "fim": 108.6
+    },
+    {
+     "w": "que",
+     "ini": 108.6,
+     "fim": 108.76
+    },
+    {
+     "w": "Davi,",
+     "ini": 108.76,
+     "fim": 109.18
+    },
+    {
+     "w": "o",
+     "ini": 109.72,
+     "fim": 109.9
+    },
+    {
+     "w": "mesmo",
+     "ini": 109.9,
+     "fim": 110.08
+    },
+    {
+     "w": "que",
+     "ini": 110.08,
+     "fim": 110.3
+    },
+    {
+     "w": "enfrentou",
+     "ini": 110.3,
+     "fim": 110.8
+    },
+    {
+     "w": "o",
+     "ini": 110.8,
+     "fim": 110.9
+    },
+    {
+     "w": "gigante,",
+     "ini": 110.9,
+     "fim": 111.34
+    },
+    {
+     "w": "não",
+     "ini": 112.0,
+     "fim": 112.26
+    },
+    {
+     "w": "disse:",
+     "ini": 112.26,
+     "fim": 112.52
+    },
+    {
+     "w": "se",
+     "ini": 112.52,
+     "fim": 113.32
+    },
+    {
+     "w": "eu",
+     "ini": 113.32,
+     "fim": 113.4
+    },
+    {
+     "w": "tiver",
+     "ini": 113.4,
+     "fim": 113.58
+    },
+    {
+     "w": "medo;",
+     "ini": 113.58,
+     "fim": 113.96
+    },
+    {
+     "w": "ele",
+     "ini": 115.02,
+     "fim": 115.18
+    },
+    {
+     "w": "disse:",
+     "ini": 115.18,
+     "fim": 115.5
+    },
+    {
+     "w": "quando",
+     "ini": 115.96,
+     "fim": 116.22
+    },
+    {
+     "w": "eu",
+     "ini": 116.22,
+     "fim": 116.32
+    },
+    {
+     "w": "tiver",
+     "ini": 116.32,
+     "fim": 116.52
+    },
+    {
+     "w": "medo.",
+     "ini": 116.52,
+     "fim": 116.92
+    }
+   ]
+  },
+  {
+   "bloco": "davi",
+   "titulo_bloco": "Até Davi teve medo",
+   "frase": "Sentir medo não é falta de fé; até os homens mais corajosos da Bíblia tremeram; o que muda tudo é para onde você leva o seu medo.",
+   "tag_visual": "luz_divina",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 11,
+   "wav": "work/r16/x_nivel.wav",
+   "inicio": 117.92,
+   "fim": 127.28,
+   "duracao": 9.36,
+   "palavras": [
+    {
+     "w": "Sentir",
+     "ini": 117.92,
+     "fim": 118.28
+    },
+    {
+     "w": "medo",
+     "ini": 118.28,
+     "fim": 118.8
+    },
+    {
+     "w": "não",
+     "ini": 118.8,
+     "fim": 118.94
+    },
+    {
+     "w": "é",
+     "ini": 118.94,
+     "fim": 119.1
+    },
+    {
+     "w": "falta",
+     "ini": 119.1,
+     "fim": 119.32
+    },
+    {
+     "w": "de",
+     "ini": 119.32,
+     "fim": 119.6
+    },
+    {
+     "w": "fé;",
+     "ini": 119.6,
+     "fim": 119.82
+    },
+    {
+     "w": "até",
+     "ini": 120.66,
+     "fim": 121.36
+    },
+    {
+     "w": "os",
+     "ini": 121.36,
+     "fim": 121.56
+    },
+    {
+     "w": "homens",
+     "ini": 121.56,
+     "fim": 121.82
+    },
+    {
+     "w": "mais",
+     "ini": 121.82,
+     "fim": 122.1
+    },
+    {
+     "w": "corajosos",
+     "ini": 122.1,
+     "fim": 122.74
+    },
+    {
+     "w": "da",
+     "ini": 122.74,
+     "fim": 122.98
+    },
+    {
+     "w": "Bíblia",
+     "ini": 122.98,
+     "fim": 123.32
+    },
+    {
+     "w": "tremeram;",
+     "ini": 123.32,
+     "fim": 124.76
+    },
+    {
+     "w": "o",
+     "ini": 124.76,
+     "fim": 124.88
+    },
+    {
+     "w": "que",
+     "ini": 124.88,
+     "fim": 124.96
+    },
+    {
+     "w": "muda",
+     "ini": 124.96,
+     "fim": 125.24
+    },
+    {
+     "w": "tudo",
+     "ini": 125.24,
+     "fim": 125.58
+    },
+    {
+     "w": "é",
+     "ini": 125.58,
+     "fim": 125.76
+    },
+    {
+     "w": "para",
+     "ini": 125.76,
+     "fim": 125.92
+    },
+    {
+     "w": "onde",
+     "ini": 125.92,
+     "fim": 126.14
+    },
+    {
+     "w": "você",
+     "ini": 126.14,
+     "fim": 126.48
+    },
+    {
+     "w": "leva",
+     "ini": 126.48,
+     "fim": 126.72
+    },
+    {
+     "w": "o",
+     "ini": 126.72,
+     "fim": 126.86
+    },
+    {
+     "w": "seu",
+     "ini": 126.86,
+     "fim": 126.96
+    },
+    {
+     "w": "medo.",
+     "ini": 126.96,
+     "fim": 127.28
+    }
+   ]
+  },
+  {
+   "bloco": "davi",
+   "titulo_bloco": "Até Davi teve medo",
+   "frase": "E Paulo escreveu para Timóteo, um jovem tímido e cheio de receios, lembrando que o Espírito que mora em nós é de poder para enfrentar, de amor para não desistir, e de equilíbrio para pensar com clareza.",
+   "tag_visual": "picos_neve",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 12,
+   "wav": "work/r16/x_nivel.wav",
+   "inicio": 128.58,
+   "fim": 142.92,
+   "duracao": 14.34,
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 128.58,
+     "fim": 128.78
+    },
+    {
+     "w": "Paulo",
+     "ini": 128.78,
+     "fim": 129.04
+    },
+    {
+     "w": "escreveu",
+     "ini": 129.04,
+     "fim": 129.6
+    },
+    {
+     "w": "para",
+     "ini": 129.6,
+     "fim": 129.78
+    },
+    {
+     "w": "Timóteo,",
+     "ini": 129.78,
+     "fim": 131.1
+    },
+    {
+     "w": "um",
+     "ini": 131.1,
+     "fim": 131.26
+    },
+    {
+     "w": "jovem",
+     "ini": 131.26,
+     "fim": 131.58
+    },
+    {
+     "w": "tímido",
+     "ini": 131.58,
+     "fim": 132.1
+    },
+    {
+     "w": "e",
+     "ini": 132.1,
+     "fim": 132.26
+    },
+    {
+     "w": "cheio",
+     "ini": 132.26,
+     "fim": 132.54
+    },
+    {
+     "w": "de",
+     "ini": 132.54,
+     "fim": 132.64
+    },
+    {
+     "w": "receios,",
+     "ini": 132.64,
+     "fim": 133.28
+    },
+    {
+     "w": "lembrando",
+     "ini": 133.98,
+     "fim": 134.36
+    },
+    {
+     "w": "que",
+     "ini": 134.36,
+     "fim": 134.56
+    },
+    {
+     "w": "o",
+     "ini": 134.56,
+     "fim": 134.64
+    },
+    {
+     "w": "Espírito",
+     "ini": 134.64,
+     "fim": 135.02
+    },
+    {
+     "w": "que",
+     "ini": 135.02,
+     "fim": 135.2
+    },
+    {
+     "w": "mora",
+     "ini": 135.2,
+     "fim": 135.5
+    },
+    {
+     "w": "em",
+     "ini": 135.5,
+     "fim": 135.58
+    },
+    {
+     "w": "nós",
+     "ini": 135.58,
+     "fim": 135.84
+    },
+    {
+     "w": "é",
+     "ini": 135.84,
+     "fim": 136.02
+    },
+    {
+     "w": "de",
+     "ini": 136.02,
+     "fim": 136.14
+    },
+    {
+     "w": "poder",
+     "ini": 136.14,
+     "fim": 136.54
+    },
+    {
+     "w": "para",
+     "ini": 136.54,
+     "fim": 136.84
+    },
+    {
+     "w": "enfrentar,",
+     "ini": 136.84,
+     "fim": 137.46
+    },
+    {
+     "w": "de",
+     "ini": 138.12,
+     "fim": 138.48
+    },
+    {
+     "w": "amor",
+     "ini": 138.48,
+     "fim": 138.76
+    },
+    {
+     "w": "para",
+     "ini": 138.76,
+     "fim": 139.08
+    },
+    {
+     "w": "não",
+     "ini": 139.08,
+     "fim": 139.26
+    },
+    {
+     "w": "desistir,",
+     "ini": 139.26,
+     "fim": 139.9
+    },
+    {
+     "w": "e",
+     "ini": 139.9,
+     "fim": 141.02
+    },
+    {
+     "w": "de",
+     "ini": 141.02,
+     "fim": 141.08
+    },
+    {
+     "w": "equilíbrio",
+     "ini": 141.08,
+     "fim": 141.58
+    },
+    {
+     "w": "para",
+     "ini": 141.58,
+     "fim": 141.8
+    },
+    {
+     "w": "pensar",
+     "ini": 141.8,
+     "fim": 142.2
+    },
+    {
+     "w": "com",
+     "ini": 142.2,
+     "fim": 142.42
+    },
+    {
+     "w": "clareza.",
+     "ini": 142.42,
+     "fim": 142.92
+    }
+   ]
+  },
+  {
+   "bloco": "davi",
+   "titulo_bloco": "Até Davi teve medo",
+   "frase": "O medo grita sobre tudo o que pode dar errado; a fé lembra de tudo o que Deus já fez por você até aqui.",
+   "tag_visual": "mar_calmo",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 13,
+   "wav": "work/r16/x_nivel.wav",
+   "inicio": 144.38,
+   "fim": 151.6,
+   "duracao": 7.22,
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 144.38,
+     "fim": 144.5
+    },
+    {
+     "w": "medo",
+     "ini": 144.5,
+     "fim": 144.66
+    },
+    {
+     "w": "grita",
+     "ini": 144.66,
+     "fim": 145.06
+    },
+    {
+     "w": "sobre",
+     "ini": 145.06,
+     "fim": 145.36
+    },
+    {
+     "w": "tudo",
+     "ini": 145.36,
+     "fim": 145.72
+    },
+    {
+     "w": "o",
+     "ini": 145.72,
+     "fim": 145.77
+    },
+    {
+     "w": "que",
+     "ini": 145.72,
+     "fim": 145.94
+    },
+    {
+     "w": "pode",
+     "ini": 145.94,
+     "fim": 146.22
+    },
+    {
+     "w": "dar",
+     "ini": 146.22,
+     "fim": 146.42
+    },
+    {
+     "w": "errado;",
+     "ini": 146.42,
+     "fim": 146.82
+    },
+    {
+     "w": "a",
+     "ini": 147.74,
+     "fim": 147.96
+    },
+    {
+     "w": "fé",
+     "ini": 147.96,
+     "fim": 148.12
+    },
+    {
+     "w": "lembra",
+     "ini": 148.12,
+     "fim": 148.42
+    },
+    {
+     "w": "de",
+     "ini": 148.42,
+     "fim": 148.6
+    },
+    {
+     "w": "tudo",
+     "ini": 148.6,
+     "fim": 148.88
+    },
+    {
+     "w": "o",
+     "ini": 148.88,
+     "fim": 148.93
+    },
+    {
+     "w": "que",
+     "ini": 148.88,
+     "fim": 149.14
+    },
+    {
+     "w": "Deus",
+     "ini": 149.14,
+     "fim": 149.36
+    },
+    {
+     "w": "já",
+     "ini": 149.36,
+     "fim": 149.6
+    },
+    {
+     "w": "fez",
+     "ini": 149.6,
+     "fim": 149.84
+    },
+    {
+     "w": "por",
+     "ini": 149.84,
+     "fim": 150.1
+    },
+    {
+     "w": "você",
+     "ini": 150.1,
+     "fim": 150.5
+    },
+    {
+     "w": "até",
+     "ini": 150.88,
+     "fim": 151.26
+    },
+    {
+     "w": "aqui.",
+     "ini": 151.26,
+     "fim": 151.6
+    }
+   ]
+  },
+  {
+   "bloco": "tempestade",
+   "titulo_bloco": "Silêncio, acalme-se",
+   "frase": "Os discípulos eram pescadores experientes, mas entraram em pânico no meio da tempestade; então Jesus se levantou, repreendeu o vento e disse ao mar: silêncio, acalme-se; e houve uma grande calma.",
+   "tag_visual": "mar_calmo",
+   "mostrar_texto": true,
+   "referencia": "Marcos 4:39",
+   "destaque": "Silêncio, *acalme-se*.",
+   "rodape": "E HOUVE GRANDE CALMA",
+   "idx": 14,
+   "wav": "work/r16/x_nivel.wav",
+   "inicio": 153.9,
+   "fim": 169.8,
+   "duracao": 15.9,
+   "palavras": [
+    {
+     "w": "Os",
+     "ini": 153.9,
+     "fim": 154.08
+    },
+    {
+     "w": "discípulos",
+     "ini": 154.08,
+     "fim": 154.62
+    },
+    {
+     "w": "eram",
+     "ini": 154.62,
+     "fim": 154.84
+    },
+    {
+     "w": "pescadores",
+     "ini": 154.84,
+     "fim": 155.38
+    },
+    {
+     "w": "experientes,",
+     "ini": 155.38,
+     "fim": 156.92
+    },
+    {
+     "w": "mas",
+     "ini": 156.92,
+     "fim": 157.4
+    },
+    {
+     "w": "entraram",
+     "ini": 157.4,
+     "fim": 157.82
+    },
+    {
+     "w": "em",
+     "ini": 157.82,
+     "fim": 157.98
+    },
+    {
+     "w": "pânico",
+     "ini": 157.98,
+     "fim": 158.34
+    },
+    {
+     "w": "no",
+     "ini": 158.34,
+     "fim": 158.48
+    },
+    {
+     "w": "meio",
+     "ini": 158.48,
+     "fim": 158.68
+    },
+    {
+     "w": "da",
+     "ini": 158.68,
+     "fim": 158.84
+    },
+    {
+     "w": "tempestade;",
+     "ini": 158.84,
+     "fim": 159.5
+    },
+    {
+     "w": "então",
+     "ini": 160.38,
+     "fim": 161.06
+    },
+    {
+     "w": "Jesus",
+     "ini": 161.06,
+     "fim": 161.4
+    },
+    {
+     "w": "se",
+     "ini": 161.4,
+     "fim": 161.68
+    },
+    {
+     "w": "levantou,",
+     "ini": 161.68,
+     "fim": 162.26
+    },
+    {
+     "w": "repreendeu",
+     "ini": 162.92,
+     "fim": 163.54
+    },
+    {
+     "w": "o",
+     "ini": 163.54,
+     "fim": 163.74
+    },
+    {
+     "w": "vento",
+     "ini": 163.74,
+     "fim": 164.1
+    },
+    {
+     "w": "e",
+     "ini": 164.1,
+     "fim": 164.181
+    },
+    {
+     "w": "disse",
+     "ini": 164.181,
+     "fim": 164.371
+    },
+    {
+     "w": "ao",
+     "ini": 164.371,
+     "fim": 164.48
+    },
+    {
+     "w": "mar:",
+     "ini": 164.48,
+     "fim": 164.78
+    },
+    {
+     "w": "silêncio,",
+     "ini": 165.62,
+     "fim": 166.48
+    },
+    {
+     "w": "acalme-se;",
+     "ini": 166.48,
+     "fim": 168.58
+    },
+    {
+     "w": "e",
+     "ini": 168.58,
+     "fim": 168.68
+    },
+    {
+     "w": "houve",
+     "ini": 168.68,
+     "fim": 168.86
+    },
+    {
+     "w": "uma",
+     "ini": 168.86,
+     "fim": 169.06
+    },
+    {
+     "w": "grande",
+     "ini": 169.06,
+     "fim": 169.3
+    },
+    {
+     "w": "calma.",
+     "ini": 169.3,
+     "fim": 169.8
+    }
+   ]
+  },
+  {
+   "bloco": "tempestade",
+   "titulo_bloco": "Silêncio, acalme-se",
+   "frase": "O mesmo Jesus que acalmou aquele mar pode falar com a tempestade que acontece dentro de você.",
+   "tag_visual": "nuvens",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 15,
+   "wav": "work/r16/x_nivel.wav",
+   "inicio": 171.32,
+   "fim": 176.8,
+   "duracao": 5.48,
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 171.32,
+     "fim": 171.5
+    },
+    {
+     "w": "mesmo",
+     "ini": 171.5,
+     "fim": 171.7
+    },
+    {
+     "w": "Jesus",
+     "ini": 171.7,
+     "fim": 172.06
+    },
+    {
+     "w": "que",
+     "ini": 172.06,
+     "fim": 172.34
+    },
+    {
+     "w": "acalmou",
+     "ini": 172.34,
+     "fim": 172.7
+    },
+    {
+     "w": "aquele",
+     "ini": 172.7,
+     "fim": 173.0
+    },
+    {
+     "w": "mar",
+     "ini": 173.0,
+     "fim": 173.28
+    },
+    {
+     "w": "pode",
+     "ini": 173.28,
+     "fim": 174.16
+    },
+    {
+     "w": "falar",
+     "ini": 174.16,
+     "fim": 174.42
+    },
+    {
+     "w": "com",
+     "ini": 174.42,
+     "fim": 174.64
+    },
+    {
+     "w": "a",
+     "ini": 174.64,
+     "fim": 174.74
+    },
+    {
+     "w": "tempestade",
+     "ini": 174.74,
+     "fim": 175.28
+    },
+    {
+     "w": "que",
+     "ini": 175.28,
+     "fim": 175.44
+    },
+    {
+     "w": "acontece",
+     "ini": 175.44,
+     "fim": 175.86
+    },
+    {
+     "w": "dentro",
+     "ini": 175.86,
+     "fim": 176.28
+    },
+    {
+     "w": "de",
+     "ini": 176.28,
+     "fim": 176.46
+    },
+    {
+     "w": "você.",
+     "ini": 176.46,
+     "fim": 176.8
+    }
+   ]
+  },
+  {
+   "bloco": "tempestade",
+   "titulo_bloco": "Silêncio, acalme-se",
+   "frase": "E repara que Ele estava no mesmo barco que eles; Jesus não assistiu à tempestade de longe, Ele estava ali dentro, bem perto.",
+   "tag_visual": "luz_divina",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 16,
+   "wav": "work/r16/x_nivel.wav",
+   "inicio": 178.16,
+   "fim": 186.76,
+   "duracao": 8.6,
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 178.16,
+     "fim": 178.5
+    },
+    {
+     "w": "repara",
+     "ini": 178.5,
+     "fim": 178.86
+    },
+    {
+     "w": "que",
+     "ini": 178.86,
+     "fim": 179.04
+    },
+    {
+     "w": "Ele",
+     "ini": 179.04,
+     "fim": 179.12
+    },
+    {
+     "w": "estava",
+     "ini": 179.12,
+     "fim": 179.38
+    },
+    {
+     "w": "no",
+     "ini": 179.38,
+     "fim": 179.52
+    },
+    {
+     "w": "mesmo",
+     "ini": 179.52,
+     "fim": 179.72
+    },
+    {
+     "w": "barco",
+     "ini": 179.72,
+     "fim": 180.14
+    },
+    {
+     "w": "que",
+     "ini": 180.14,
+     "fim": 180.36
+    },
+    {
+     "w": "eles;",
+     "ini": 180.36,
+     "fim": 180.54
+    },
+    {
+     "w": "Jesus",
+     "ini": 181.38,
+     "fim": 181.96
+    },
+    {
+     "w": "não",
+     "ini": 181.96,
+     "fim": 182.2
+    },
+    {
+     "w": "assistiu",
+     "ini": 182.2,
+     "fim": 182.64
+    },
+    {
+     "w": "à",
+     "ini": 182.64,
+     "fim": 182.78
+    },
+    {
+     "w": "tempestade",
+     "ini": 182.78,
+     "fim": 183.3
+    },
+    {
+     "w": "de",
+     "ini": 183.3,
+     "fim": 183.48
+    },
+    {
+     "w": "longe,",
+     "ini": 183.48,
+     "fim": 183.82
+    },
+    {
+     "w": "Ele",
+     "ini": 184.52,
+     "fim": 184.72
+    },
+    {
+     "w": "estava",
+     "ini": 184.72,
+     "fim": 184.98
+    },
+    {
+     "w": "ali",
+     "ini": 184.98,
+     "fim": 185.22
+    },
+    {
+     "w": "dentro,",
+     "ini": 185.22,
+     "fim": 185.62
+    },
+    {
+     "w": "bem",
+     "ini": 186.2,
+     "fim": 186.34
+    },
+    {
+     "w": "perto.",
+     "ini": 186.34,
+     "fim": 186.76
+    }
+   ]
+  },
+  {
+   "bloco": "tempestade",
+   "titulo_bloco": "Silêncio, acalme-se",
+   "frase": "E buscar ajuda também é um ato de fé: conversar com um médico ou com um psicólogo não é vergonha; Deus usa pessoas para cuidar de nós.",
+   "tag_visual": "lago_alpino",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 17,
+   "wav": "work/r16/x_nivel.wav",
+   "inicio": 188.2,
+   "fim": 197.18,
+   "duracao": 8.98,
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 188.2,
+     "fim": 188.54
+    },
+    {
+     "w": "buscar",
+     "ini": 188.54,
+     "fim": 188.76
+    },
+    {
+     "w": "ajuda",
+     "ini": 188.76,
+     "fim": 189.18
+    },
+    {
+     "w": "também",
+     "ini": 189.18,
+     "fim": 189.62
+    },
+    {
+     "w": "é",
+     "ini": 189.62,
+     "fim": 189.74
+    },
+    {
+     "w": "um",
+     "ini": 189.74,
+     "fim": 189.82
+    },
+    {
+     "w": "ato",
+     "ini": 189.82,
+     "fim": 190.04
+    },
+    {
+     "w": "de",
+     "ini": 190.04,
+     "fim": 190.2
+    },
+    {
+     "w": "fé:",
+     "ini": 190.2,
+     "fim": 190.4
+    },
+    {
+     "w": "conversar",
+     "ini": 191.32,
+     "fim": 191.92
+    },
+    {
+     "w": "com",
+     "ini": 191.92,
+     "fim": 192.1
+    },
+    {
+     "w": "um",
+     "ini": 192.1,
+     "fim": 192.24
+    },
+    {
+     "w": "médico",
+     "ini": 192.24,
+     "fim": 192.58
+    },
+    {
+     "w": "ou",
+     "ini": 192.58,
+     "fim": 192.86
+    },
+    {
+     "w": "com",
+     "ini": 192.86,
+     "fim": 193.02
+    },
+    {
+     "w": "um",
+     "ini": 193.02,
+     "fim": 193.12
+    },
+    {
+     "w": "psicólogo",
+     "ini": 193.12,
+     "fim": 193.64
+    },
+    {
+     "w": "não",
+     "ini": 193.64,
+     "fim": 193.84
+    },
+    {
+     "w": "é",
+     "ini": 193.84,
+     "fim": 193.98
+    },
+    {
+     "w": "vergonha;",
+     "ini": 193.98,
+     "fim": 194.42
+    },
+    {
+     "w": "Deus",
+     "ini": 195.32,
+     "fim": 195.62
+    },
+    {
+     "w": "usa",
+     "ini": 195.62,
+     "fim": 195.96
+    },
+    {
+     "w": "pessoas",
+     "ini": 195.96,
+     "fim": 196.28
+    },
+    {
+     "w": "para",
+     "ini": 196.28,
+     "fim": 196.54
+    },
+    {
+     "w": "cuidar",
+     "ini": 196.54,
+     "fim": 196.86
+    },
+    {
+     "w": "de",
+     "ini": 196.86,
+     "fim": 196.98
+    },
+    {
+     "w": "nós.",
+     "ini": 196.98,
+     "fim": 197.18
+    }
+   ]
+  },
+  {
+   "bloco": "tempestade",
+   "titulo_bloco": "Silêncio, acalme-se",
+   "frase": "Vamos orar; e se você quer vencer o medo, escreve nos comentários: Deus não me deu espírito de medo.",
+   "tag_visual": "nascer_sol",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 18,
+   "wav": "work/r16/x_nivel.wav",
+   "inicio": 198.24,
+   "fim": 207.64,
+   "duracao": 9.4,
+   "palavras": [
+    {
+     "w": "Vamos",
+     "ini": 198.24,
+     "fim": 198.68
+    },
+    {
+     "w": "orar;",
+     "ini": 198.68,
+     "fim": 199.08
+    },
+    {
+     "w": "e",
+     "ini": 200.04,
+     "fim": 200.56
+    },
+    {
+     "w": "se",
+     "ini": 200.56,
+     "fim": 200.66
+    },
+    {
+     "w": "você",
+     "ini": 200.66,
+     "fim": 200.86
+    },
+    {
+     "w": "quer",
+     "ini": 200.86,
+     "fim": 201.08
+    },
+    {
+     "w": "vencer",
+     "ini": 201.08,
+     "fim": 201.4
+    },
+    {
+     "w": "o",
+     "ini": 201.4,
+     "fim": 201.54
+    },
+    {
+     "w": "medo,",
+     "ini": 201.54,
+     "fim": 201.76
+    },
+    {
+     "w": "escreve",
+     "ini": 202.84,
+     "fim": 203.3
+    },
+    {
+     "w": "nos",
+     "ini": 203.3,
+     "fim": 203.48
+    },
+    {
+     "w": "comentários:",
+     "ini": 203.48,
+     "fim": 203.94
+    },
+    {
+     "w": "Deus",
+     "ini": 205.28,
+     "fim": 205.88
+    },
+    {
+     "w": "não",
+     "ini": 205.88,
+     "fim": 206.48
+    },
+    {
+     "w": "me",
+     "ini": 206.48,
+     "fim": 206.62
+    },
+    {
+     "w": "deu",
+     "ini": 206.62,
+     "fim": 206.72
+    },
+    {
+     "w": "espírito",
+     "ini": 206.72,
+     "fim": 207.24
+    },
+    {
+     "w": "de",
+     "ini": 207.24,
+     "fim": 207.38
+    },
+    {
+     "w": "medo.",
+     "ini": 207.38,
+     "fim": 207.64
+    }
+   ]
+  },
+  {
+   "bloco": "oracao",
+   "titulo_bloco": "Acalma o meu coração",
+   "frase": "Senhor, Tu conheces o medo que eu sinto, até aquele que eu não consigo explicar para ninguém.",
+   "tag_visual": "luz_divina",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 19,
+   "wav": "work/r16/x_nivel.wav",
+   "inicio": 209.28,
+   "fim": 215.84,
+   "duracao": 6.56,
+   "palavras": [
+    {
+     "w": "Senhor,",
+     "ini": 209.28,
+     "fim": 209.88
+    },
+    {
+     "w": "Tu",
+     "ini": 210.8,
+     "fim": 211.12
+    },
+    {
+     "w": "conheces",
+     "ini": 211.12,
+     "fim": 211.58
+    },
+    {
+     "w": "o",
+     "ini": 211.58,
+     "fim": 211.72
+    },
+    {
+     "w": "medo",
+     "ini": 211.72,
+     "fim": 211.86
+    },
+    {
+     "w": "que",
+     "ini": 211.86,
+     "fim": 212.06
+    },
+    {
+     "w": "eu",
+     "ini": 212.06,
+     "fim": 212.14
+    },
+    {
+     "w": "sinto,",
+     "ini": 212.14,
+     "fim": 212.54
+    },
+    {
+     "w": "até",
+     "ini": 213.56,
+     "fim": 213.9
+    },
+    {
+     "w": "aquele",
+     "ini": 213.9,
+     "fim": 214.22
+    },
+    {
+     "w": "que",
+     "ini": 214.22,
+     "fim": 214.38
+    },
+    {
+     "w": "eu",
+     "ini": 214.38,
+     "fim": 214.46
+    },
+    {
+     "w": "não",
+     "ini": 214.46,
+     "fim": 214.56
+    },
+    {
+     "w": "consigo",
+     "ini": 214.56,
+     "fim": 214.94
+    },
+    {
+     "w": "explicar",
+     "ini": 214.94,
+     "fim": 215.28
+    },
+    {
+     "w": "para",
+     "ini": 215.28,
+     "fim": 215.48
+    },
+    {
+     "w": "ninguém.",
+     "ini": 215.48,
+     "fim": 215.84
+    }
+   ]
+  },
+  {
+   "bloco": "oracao",
+   "titulo_bloco": "Acalma o meu coração",
+   "frase": "Quando o meu coração disparar, acalma o meu coração; quando o ar faltar, me ensina a respirar devagar na Tua presença.",
+   "tag_visual": "picos_neve",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 20,
+   "wav": "work/r16/x_nivel.wav",
+   "inicio": 217.08,
+   "fim": 225.54,
+   "duracao": 8.46,
+   "palavras": [
+    {
+     "w": "Quando",
+     "ini": 217.08,
+     "fim": 217.42
+    },
+    {
+     "w": "o",
+     "ini": 217.42,
+     "fim": 217.47
+    },
+    {
+     "w": "meu",
+     "ini": 217.42,
+     "fim": 217.62
+    },
+    {
+     "w": "coração",
+     "ini": 217.62,
+     "fim": 218.02
+    },
+    {
+     "w": "disparar,",
+     "ini": 218.02,
+     "fim": 219.0
+    },
+    {
+     "w": "acalma",
+     "ini": 219.48,
+     "fim": 219.92
+    },
+    {
+     "w": "o",
+     "ini": 219.92,
+     "fim": 220.14
+    },
+    {
+     "w": "meu",
+     "ini": 220.14,
+     "fim": 220.19
+    },
+    {
+     "w": "coração;",
+     "ini": 220.14,
+     "fim": 220.54
+    },
+    {
+     "w": "quando",
+     "ini": 221.5,
+     "fim": 221.78
+    },
+    {
+     "w": "o",
+     "ini": 221.78,
+     "fim": 221.92
+    },
+    {
+     "w": "ar",
+     "ini": 221.92,
+     "fim": 222.0
+    },
+    {
+     "w": "faltar,",
+     "ini": 222.0,
+     "fim": 222.942
+    },
+    {
+     "w": "me",
+     "ini": 222.942,
+     "fim": 223.36
+    },
+    {
+     "w": "ensina",
+     "ini": 223.36,
+     "fim": 223.82
+    },
+    {
+     "w": "a",
+     "ini": 223.82,
+     "fim": 224.0
+    },
+    {
+     "w": "respirar",
+     "ini": 224.0,
+     "fim": 224.36
+    },
+    {
+     "w": "devagar",
+     "ini": 224.36,
+     "fim": 224.74
+    },
+    {
+     "w": "na",
+     "ini": 224.74,
+     "fim": 224.96
+    },
+    {
+     "w": "Tua",
+     "ini": 224.96,
+     "fim": 225.01
+    },
+    {
+     "w": "presença.",
+     "ini": 224.96,
+     "fim": 225.54
+    }
+   ]
+  },
+  {
+   "bloco": "oracao",
+   "titulo_bloco": "Acalma o meu coração",
+   "frase": "Fala com a tempestade da minha mente como falou com o mar: silêncio, acalme-se; e que haja uma grande calma dentro de mim.",
+   "tag_visual": "mar_calmo",
+   "mostrar_texto": false,
+   "referencia": null,
+   "destaque": "*Acalma* o meu coração.",
+   "rodape": "SILÊNCIO, ACALME-SE",
+   "idx": 21,
+   "wav": "work/r16/x_nivel.wav",
+   "inicio": 226.84,
+   "fim": 235.62,
+   "duracao": 8.78,
+   "palavras": [
+    {
+     "w": "Fala",
+     "ini": 226.84,
+     "fim": 227.28
+    },
+    {
+     "w": "com",
+     "ini": 227.28,
+     "fim": 227.42
+    },
+    {
+     "w": "a",
+     "ini": 227.42,
+     "fim": 227.47
+    },
+    {
+     "w": "tempestade",
+     "ini": 227.46,
+     "fim": 228.0
+    },
+    {
+     "w": "da",
+     "ini": 228.0,
+     "fim": 228.2
+    },
+    {
+     "w": "minha",
+     "ini": 228.2,
+     "fim": 228.32
+    },
+    {
+     "w": "mente",
+     "ini": 228.32,
+     "fim": 228.68
+    },
+    {
+     "w": "como",
+     "ini": 228.68,
+     "fim": 228.9
+    },
+    {
+     "w": "falou",
+     "ini": 228.9,
+     "fim": 229.4
+    },
+    {
+     "w": "com",
+     "ini": 229.4,
+     "fim": 229.757
+    },
+    {
+     "w": "o",
+     "ini": 229.757,
+     "fim": 229.971
+    },
+    {
+     "w": "mar:",
+     "ini": 229.971,
+     "fim": 230.4
+    },
+    {
+     "w": "silêncio,",
+     "ini": 230.4,
+     "fim": 231.0
+    },
+    {
+     "w": "acalme-se;",
+     "ini": 231.0,
+     "fim": 233.74
+    },
+    {
+     "w": "e",
+     "ini": 233.74,
+     "fim": 233.86
+    },
+    {
+     "w": "que",
+     "ini": 233.86,
+     "fim": 233.96
+    },
+    {
+     "w": "haja",
+     "ini": 233.96,
+     "fim": 234.18
+    },
+    {
+     "w": "uma",
+     "ini": 234.18,
+     "fim": 234.32
+    },
+    {
+     "w": "grande",
+     "ini": 234.32,
+     "fim": 234.54
+    },
+    {
+     "w": "calma",
+     "ini": 234.54,
+     "fim": 234.98
+    },
+    {
+     "w": "dentro",
+     "ini": 234.98,
+     "fim": 235.22
+    },
+    {
+     "w": "de",
+     "ini": 235.22,
+     "fim": 235.44
+    },
+    {
+     "w": "mim.",
+     "ini": 235.44,
+     "fim": 235.62
+    }
+   ]
+  },
+  {
+   "bloco": "oracao",
+   "titulo_bloco": "Acalma o meu coração",
+   "frase": "Quebra os pensamentos ruins que se repetem na minha cabeça, e coloca no lugar deles a Tua verdade.",
+   "tag_visual": "nuvens",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 22,
+   "wav": "work/r16/x_nivel.wav",
+   "inicio": 235.62,
+   "fim": 242.5,
+   "duracao": 6.88,
+   "palavras": [
+    {
+     "w": "Quebra",
+     "ini": 235.62,
+     "fim": 236.66
+    },
+    {
+     "w": "os",
+     "ini": 236.66,
+     "fim": 237.18
+    },
+    {
+     "w": "pensamentos",
+     "ini": 237.18,
+     "fim": 237.68
+    },
+    {
+     "w": "ruins",
+     "ini": 237.68,
+     "fim": 238.06
+    },
+    {
+     "w": "que",
+     "ini": 238.06,
+     "fim": 238.34
+    },
+    {
+     "w": "se",
+     "ini": 238.34,
+     "fim": 238.44
+    },
+    {
+     "w": "repetem",
+     "ini": 238.44,
+     "fim": 238.9
+    },
+    {
+     "w": "na",
+     "ini": 238.9,
+     "fim": 239.02
+    },
+    {
+     "w": "minha",
+     "ini": 239.02,
+     "fim": 239.14
+    },
+    {
+     "w": "cabeça,",
+     "ini": 239.14,
+     "fim": 239.54
+    },
+    {
+     "w": "e",
+     "ini": 240.42,
+     "fim": 240.88
+    },
+    {
+     "w": "coloca",
+     "ini": 240.88,
+     "fim": 241.04
+    },
+    {
+     "w": "no",
+     "ini": 241.04,
+     "fim": 241.3
+    },
+    {
+     "w": "lugar",
+     "ini": 241.3,
+     "fim": 241.54
+    },
+    {
+     "w": "deles",
+     "ini": 241.54,
+     "fim": 241.8
+    },
+    {
+     "w": "a",
+     "ini": 241.8,
+     "fim": 242.0
+    },
+    {
+     "w": "Tua",
+     "ini": 242.0,
+     "fim": 242.12
+    },
+    {
+     "w": "verdade.",
+     "ini": 242.12,
+     "fim": 242.5
+    }
+   ]
+  },
+  {
+   "bloco": "oracao",
+   "titulo_bloco": "Acalma o meu coração",
+   "frase": "Tira de mim a sensação de que algo ruim vai acontecer a qualquer momento, e me ensina a viver um dia de cada vez, debaixo do Teu cuidado.",
+   "tag_visual": "luz_divina",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 23,
+   "wav": "work/r16/x_nivel.wav",
+   "inicio": 242.5,
+   "fim": 253.14,
+   "duracao": 10.64,
+   "palavras": [
+    {
+     "w": "Tira",
+     "ini": 242.5,
+     "fim": 244.22
+    },
+    {
+     "w": "de",
+     "ini": 244.22,
+     "fim": 244.36
+    },
+    {
+     "w": "mim",
+     "ini": 244.36,
+     "fim": 244.52
+    },
+    {
+     "w": "a",
+     "ini": 244.52,
+     "fim": 244.72
+    },
+    {
+     "w": "sensação",
+     "ini": 244.72,
+     "fim": 245.24
+    },
+    {
+     "w": "de",
+     "ini": 245.24,
+     "fim": 245.44
+    },
+    {
+     "w": "que",
+     "ini": 245.44,
+     "fim": 245.56
+    },
+    {
+     "w": "algo",
+     "ini": 245.56,
+     "fim": 245.8
+    },
+    {
+     "w": "ruim",
+     "ini": 245.8,
+     "fim": 246.1
+    },
+    {
+     "w": "vai",
+     "ini": 246.1,
+     "fim": 246.74
+    },
+    {
+     "w": "acontecer",
+     "ini": 246.74,
+     "fim": 247.14
+    },
+    {
+     "w": "a",
+     "ini": 247.14,
+     "fim": 247.4
+    },
+    {
+     "w": "qualquer",
+     "ini": 247.4,
+     "fim": 247.56
+    },
+    {
+     "w": "momento,",
+     "ini": 247.56,
+     "fim": 248.12
+    },
+    {
+     "w": "e",
+     "ini": 248.12,
+     "fim": 249.0
+    },
+    {
+     "w": "me",
+     "ini": 249.0,
+     "fim": 249.52
+    },
+    {
+     "w": "ensina",
+     "ini": 249.52,
+     "fim": 249.9
+    },
+    {
+     "w": "a",
+     "ini": 249.9,
+     "fim": 250.04
+    },
+    {
+     "w": "viver",
+     "ini": 250.04,
+     "fim": 250.09
+    },
+    {
+     "w": "um",
+     "ini": 250.08,
+     "fim": 250.32
+    },
+    {
+     "w": "dia",
+     "ini": 250.32,
+     "fim": 250.52
+    },
+    {
+     "w": "de",
+     "ini": 250.52,
+     "fim": 250.6
+    },
+    {
+     "w": "cada",
+     "ini": 250.6,
+     "fim": 250.8
+    },
+    {
+     "w": "vez,",
+     "ini": 250.8,
+     "fim": 251.18
+    },
+    {
+     "w": "debaixo",
+     "ini": 251.18,
+     "fim": 252.44
+    },
+    {
+     "w": "do",
+     "ini": 252.44,
+     "fim": 252.66
+    },
+    {
+     "w": "Teu",
+     "ini": 252.66,
+     "fim": 252.76
+    },
+    {
+     "w": "cuidado.",
+     "ini": 252.76,
+     "fim": 253.14
+    }
+   ]
+  },
+  {
+   "bloco": "oracao",
+   "titulo_bloco": "Acalma o meu coração",
+   "frase": "Me devolve o sono tranquilo, o apetite, a vontade de sair de casa e a coragem para viver o dia de hoje.",
+   "tag_visual": "lago_alpino",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 24,
+   "wav": "work/r16/x_nivel.wav",
+   "inicio": 253.14,
+   "fim": 262.82,
+   "duracao": 9.68,
+   "palavras": [
+    {
+     "w": "Me",
+     "ini": 253.14,
+     "fim": 254.7
+    },
+    {
+     "w": "devolve",
+     "ini": 254.7,
+     "fim": 255.0
+    },
+    {
+     "w": "o",
+     "ini": 255.0,
+     "fim": 255.206
+    },
+    {
+     "w": "sono",
+     "ini": 255.206,
+     "fim": 255.617
+    },
+    {
+     "w": "tranquilo,",
+     "ini": 255.617,
+     "fim": 256.44
+    },
+    {
+     "w": "o",
+     "ini": 256.44,
+     "fim": 256.96
+    },
+    {
+     "w": "apetite,",
+     "ini": 256.96,
+     "fim": 257.48
+    },
+    {
+     "w": "a",
+     "ini": 258.54,
+     "fim": 258.62
+    },
+    {
+     "w": "vontade",
+     "ini": 258.62,
+     "fim": 258.9
+    },
+    {
+     "w": "de",
+     "ini": 258.9,
+     "fim": 259.16
+    },
+    {
+     "w": "sair",
+     "ini": 259.16,
+     "fim": 259.36
+    },
+    {
+     "w": "de",
+     "ini": 259.36,
+     "fim": 259.56
+    },
+    {
+     "w": "casa",
+     "ini": 259.56,
+     "fim": 259.92
+    },
+    {
+     "w": "e",
+     "ini": 259.92,
+     "fim": 261.0
+    },
+    {
+     "w": "a",
+     "ini": 261.0,
+     "fim": 261.12
+    },
+    {
+     "w": "coragem",
+     "ini": 261.12,
+     "fim": 261.5
+    },
+    {
+     "w": "para",
+     "ini": 261.5,
+     "fim": 261.72
+    },
+    {
+     "w": "viver",
+     "ini": 261.72,
+     "fim": 261.96
+    },
+    {
+     "w": "o",
+     "ini": 261.96,
+     "fim": 262.18
+    },
+    {
+     "w": "dia",
+     "ini": 262.18,
+     "fim": 262.36
+    },
+    {
+     "w": "de",
+     "ini": 262.36,
+     "fim": 262.46
+    },
+    {
+     "w": "hoje.",
+     "ini": 262.46,
+     "fim": 262.82
+    }
+   ]
+  },
+  {
+   "bloco": "oracao",
+   "titulo_bloco": "Acalma o meu coração",
+   "frase": "E me dá sabedoria para buscar ajuda, e humildade para aceitar o cuidado das pessoas que Tu colocas no meu caminho.",
+   "tag_visual": "nascer_sol",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 25,
+   "wav": "work/r16/x_nivel.wav",
+   "inicio": 264.32,
+   "fim": 271.36,
+   "duracao": 7.04,
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 264.32,
+     "fim": 264.72
+    },
+    {
+     "w": "me",
+     "ini": 264.72,
+     "fim": 264.82
+    },
+    {
+     "w": "dá",
+     "ini": 264.82,
+     "fim": 264.92
+    },
+    {
+     "w": "sabedoria",
+     "ini": 264.92,
+     "fim": 265.5
+    },
+    {
+     "w": "para",
+     "ini": 265.5,
+     "fim": 265.74
+    },
+    {
+     "w": "buscar",
+     "ini": 265.74,
+     "fim": 266.08
+    },
+    {
+     "w": "ajuda,",
+     "ini": 266.08,
+     "fim": 266.52
+    },
+    {
+     "w": "e",
+     "ini": 267.64,
+     "fim": 267.86
+    },
+    {
+     "w": "humildade",
+     "ini": 267.86,
+     "fim": 268.32
+    },
+    {
+     "w": "para",
+     "ini": 268.32,
+     "fim": 268.54
+    },
+    {
+     "w": "aceitar",
+     "ini": 268.54,
+     "fim": 268.9
+    },
+    {
+     "w": "o",
+     "ini": 268.9,
+     "fim": 269.08
+    },
+    {
+     "w": "cuidado",
+     "ini": 269.08,
+     "fim": 269.34
+    },
+    {
+     "w": "das",
+     "ini": 269.34,
+     "fim": 269.6
+    },
+    {
+     "w": "pessoas",
+     "ini": 269.6,
+     "fim": 269.98
+    },
+    {
+     "w": "que",
+     "ini": 269.98,
+     "fim": 270.28
+    },
+    {
+     "w": "Tu",
+     "ini": 270.28,
+     "fim": 270.4
+    },
+    {
+     "w": "colocas",
+     "ini": 270.4,
+     "fim": 270.9
+    },
+    {
+     "w": "no",
+     "ini": 270.9,
+     "fim": 271.0
+    },
+    {
+     "w": "meu",
+     "ini": 271.0,
+     "fim": 271.12
+    },
+    {
+     "w": "caminho.",
+     "ini": 271.12,
+     "fim": 271.36
+    }
+   ]
+  },
+  {
+   "bloco": "coragem",
+   "titulo_bloco": "Eu escolho confiar",
+   "frase": "Senhor, quando eu tiver medo, eu vou confiar em Ti; eu não preciso ter todas as respostas para descansar nas Tuas mãos.",
+   "tag_visual": "luz_divina",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 26,
+   "wav": "work/r16/x_nivel.wav",
+   "inicio": 273.2,
+   "fim": 283.66,
+   "duracao": 10.46,
+   "palavras": [
+    {
+     "w": "Senhor,",
+     "ini": 273.2,
+     "fim": 273.72
+    },
+    {
+     "w": "quando",
+     "ini": 274.9,
+     "fim": 275.2
+    },
+    {
+     "w": "eu",
+     "ini": 275.2,
+     "fim": 275.32
+    },
+    {
+     "w": "tiver",
+     "ini": 275.32,
+     "fim": 275.5
+    },
+    {
+     "w": "medo,",
+     "ini": 275.64,
+     "fim": 275.9
+    },
+    {
+     "w": "eu",
+     "ini": 276.7,
+     "fim": 277.28
+    },
+    {
+     "w": "vou",
+     "ini": 277.28,
+     "fim": 277.4
+    },
+    {
+     "w": "confiar",
+     "ini": 277.4,
+     "fim": 277.74
+    },
+    {
+     "w": "em",
+     "ini": 277.74,
+     "fim": 277.96
+    },
+    {
+     "w": "Ti;",
+     "ini": 277.96,
+     "fim": 278.1
+    },
+    {
+     "w": "eu",
+     "ini": 279.88,
+     "fim": 280.3
+    },
+    {
+     "w": "não",
+     "ini": 280.3,
+     "fim": 280.38
+    },
+    {
+     "w": "preciso",
+     "ini": 280.38,
+     "fim": 280.72
+    },
+    {
+     "w": "ter",
+     "ini": 280.72,
+     "fim": 281.0
+    },
+    {
+     "w": "todas",
+     "ini": 281.0,
+     "fim": 281.34
+    },
+    {
+     "w": "as",
+     "ini": 281.34,
+     "fim": 281.6
+    },
+    {
+     "w": "respostas",
+     "ini": 281.6,
+     "fim": 282.14
+    },
+    {
+     "w": "para",
+     "ini": 282.14,
+     "fim": 282.36
+    },
+    {
+     "w": "descansar",
+     "ini": 282.36,
+     "fim": 282.94
+    },
+    {
+     "w": "nas",
+     "ini": 282.94,
+     "fim": 283.12
+    },
+    {
+     "w": "Tuas",
+     "ini": 283.12,
+     "fim": 283.26
+    },
+    {
+     "w": "mãos.",
+     "ini": 283.26,
+     "fim": 283.66
+    }
+   ]
+  },
+  {
+   "bloco": "coragem",
+   "titulo_bloco": "Eu escolho confiar",
+   "frase": "Tu és maior do que o pânico, maior do que o diagnóstico, maior do que a notícia ruim e maior do que o futuro que me assusta.",
+   "tag_visual": "picos_neve",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 27,
+   "wav": "work/r16/x_nivel.wav",
+   "inicio": 285.3,
+   "fim": 293.26,
+   "duracao": 7.96,
+   "palavras": [
+    {
+     "w": "Tu",
+     "ini": 285.3,
+     "fim": 285.82
+    },
+    {
+     "w": "és",
+     "ini": 285.82,
+     "fim": 285.96
+    },
+    {
+     "w": "maior",
+     "ini": 285.96,
+     "fim": 286.22
+    },
+    {
+     "w": "do",
+     "ini": 286.22,
+     "fim": 286.46
+    },
+    {
+     "w": "que",
+     "ini": 286.46,
+     "fim": 286.56
+    },
+    {
+     "w": "o",
+     "ini": 286.56,
+     "fim": 286.62
+    },
+    {
+     "w": "pânico,",
+     "ini": 286.62,
+     "fim": 287.1
+    },
+    {
+     "w": "maior",
+     "ini": 287.84,
+     "fim": 288.1
+    },
+    {
+     "w": "do",
+     "ini": 288.1,
+     "fim": 288.3
+    },
+    {
+     "w": "que",
+     "ini": 288.3,
+     "fim": 288.4
+    },
+    {
+     "w": "o",
+     "ini": 288.4,
+     "fim": 288.46
+    },
+    {
+     "w": "diagnóstico,",
+     "ini": 288.46,
+     "fim": 289.16
+    },
+    {
+     "w": "maior",
+     "ini": 289.86,
+     "fim": 290.28
+    },
+    {
+     "w": "do",
+     "ini": 290.28,
+     "fim": 290.42
+    },
+    {
+     "w": "que",
+     "ini": 290.42,
+     "fim": 290.52
+    },
+    {
+     "w": "a",
+     "ini": 290.52,
+     "fim": 290.6
+    },
+    {
+     "w": "notícia",
+     "ini": 290.6,
+     "fim": 290.88
+    },
+    {
+     "w": "ruim",
+     "ini": 290.88,
+     "fim": 291.26
+    },
+    {
+     "w": "e",
+     "ini": 291.26,
+     "fim": 291.58
+    },
+    {
+     "w": "maior",
+     "ini": 291.58,
+     "fim": 291.8
+    },
+    {
+     "w": "do",
+     "ini": 291.8,
+     "fim": 292.02
+    },
+    {
+     "w": "que",
+     "ini": 292.02,
+     "fim": 292.08
+    },
+    {
+     "w": "o",
+     "ini": 292.08,
+     "fim": 292.2
+    },
+    {
+     "w": "futuro",
+     "ini": 292.2,
+     "fim": 292.5
+    },
+    {
+     "w": "que",
+     "ini": 292.5,
+     "fim": 292.7
+    },
+    {
+     "w": "me",
+     "ini": 292.7,
+     "fim": 292.8
+    },
+    {
+     "w": "assusta.",
+     "ini": 292.8,
+     "fim": 293.26
+    }
+   ]
+  },
+  {
+   "bloco": "coragem",
+   "titulo_bloco": "Eu escolho confiar",
+   "frase": "Enche o meu coração do Teu poder, do Teu amor e do Teu equilíbrio, como diz a Tua Palavra.",
+   "tag_visual": "mar_calmo",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 28,
+   "wav": "work/r16/x_nivel.wav",
+   "inicio": 293.26,
+   "fim": 300.48,
+   "duracao": 7.22,
+   "palavras": [
+    {
+     "w": "Enche",
+     "ini": 293.26,
+     "fim": 294.548
+    },
+    {
+     "w": "o",
+     "ini": 294.548,
+     "fim": 295.1
+    },
+    {
+     "w": "meu",
+     "ini": 295.1,
+     "fim": 295.26
+    },
+    {
+     "w": "coração",
+     "ini": 295.26,
+     "fim": 295.66
+    },
+    {
+     "w": "do",
+     "ini": 295.66,
+     "fim": 295.92
+    },
+    {
+     "w": "Teu",
+     "ini": 295.92,
+     "fim": 295.98
+    },
+    {
+     "w": "poder,",
+     "ini": 295.98,
+     "fim": 296.36
+    },
+    {
+     "w": "do",
+     "ini": 296.92,
+     "fim": 297.34
+    },
+    {
+     "w": "Teu",
+     "ini": 297.34,
+     "fim": 297.48
+    },
+    {
+     "w": "amor",
+     "ini": 297.48,
+     "fim": 297.74
+    },
+    {
+     "w": "e",
+     "ini": 297.74,
+     "fim": 297.98
+    },
+    {
+     "w": "do",
+     "ini": 297.98,
+     "fim": 298.03
+    },
+    {
+     "w": "Teu",
+     "ini": 298.02,
+     "fim": 298.18
+    },
+    {
+     "w": "equilíbrio,",
+     "ini": 298.18,
+     "fim": 299.22
+    },
+    {
+     "w": "como",
+     "ini": 299.22,
+     "fim": 299.66
+    },
+    {
+     "w": "diz",
+     "ini": 299.66,
+     "fim": 299.88
+    },
+    {
+     "w": "a",
+     "ini": 299.88,
+     "fim": 300.02
+    },
+    {
+     "w": "Tua",
+     "ini": 300.02,
+     "fim": 300.14
+    },
+    {
+     "w": "Palavra.",
+     "ini": 300.14,
+     "fim": 300.48
+    }
+   ]
+  },
+  {
+   "bloco": "coragem",
+   "titulo_bloco": "Eu escolho confiar",
+   "frase": "E se o medo voltar amanhã, eu vou voltar para Ti também, quantas vezes for preciso.",
+   "tag_visual": "lago_alpino",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 29,
+   "wav": "work/r16/x_nivel.wav",
+   "inicio": 301.98,
+   "fim": 309.96,
+   "duracao": 7.98,
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 301.98,
+     "fim": 302.42
+    },
+    {
+     "w": "se",
+     "ini": 302.42,
+     "fim": 302.48
+    },
+    {
+     "w": "o",
+     "ini": 302.48,
+     "fim": 302.58
+    },
+    {
+     "w": "medo",
+     "ini": 302.58,
+     "fim": 302.72
+    },
+    {
+     "w": "voltar",
+     "ini": 302.72,
+     "fim": 303.1
+    },
+    {
+     "w": "amanhã,",
+     "ini": 303.1,
+     "fim": 303.56
+    },
+    {
+     "w": "eu",
+     "ini": 304.46,
+     "fim": 304.8
+    },
+    {
+     "w": "vou",
+     "ini": 304.8,
+     "fim": 304.9
+    },
+    {
+     "w": "voltar",
+     "ini": 304.9,
+     "fim": 305.2
+    },
+    {
+     "w": "para",
+     "ini": 305.2,
+     "fim": 305.42
+    },
+    {
+     "w": "Ti",
+     "ini": 305.42,
+     "fim": 305.6
+    },
+    {
+     "w": "também,",
+     "ini": 305.6,
+     "fim": 305.86
+    },
+    {
+     "w": "quantas",
+     "ini": 305.86,
+     "fim": 307.05
+    },
+    {
+     "w": "vezes",
+     "ini": 307.05,
+     "fim": 307.976
+    },
+    {
+     "w": "for",
+     "ini": 307.976,
+     "fim": 308.637
+    },
+    {
+     "w": "preciso.",
+     "ini": 308.637,
+     "fim": 309.96
+    }
+   ]
+  },
+  {
+   "bloco": "coragem",
+   "titulo_bloco": "Eu escolho confiar",
+   "frase": "E que eu possa dizer como Davi: eu busquei o Senhor, e Ele me respondeu, e me livrou de todos os meus medos.",
+   "tag_visual": "nuvens",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 30,
+   "wav": "work/r16/x_nivel.wav",
+   "inicio": 309.96,
+   "fim": 320.94,
+   "duracao": 10.98,
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 309.96,
+     "fim": 310.34
+    },
+    {
+     "w": "que",
+     "ini": 310.34,
+     "fim": 310.4
+    },
+    {
+     "w": "eu",
+     "ini": 310.4,
+     "fim": 310.5
+    },
+    {
+     "w": "possa",
+     "ini": 310.5,
+     "fim": 310.7
+    },
+    {
+     "w": "dizer",
+     "ini": 310.7,
+     "fim": 311.414
+    },
+    {
+     "w": "como",
+     "ini": 311.414,
+     "fim": 312.026
+    },
+    {
+     "w": "Davi:",
+     "ini": 312.026,
+     "fim": 312.74
+    },
+    {
+     "w": "eu",
+     "ini": 312.74,
+     "fim": 312.88
+    },
+    {
+     "w": "busquei",
+     "ini": 312.88,
+     "fim": 313.32
+    },
+    {
+     "w": "o",
+     "ini": 313.32,
+     "fim": 313.37
+    },
+    {
+     "w": "Senhor,",
+     "ini": 313.34,
+     "fim": 313.5
+    },
+    {
+     "w": "e",
+     "ini": 313.5,
+     "fim": 314.98
+    },
+    {
+     "w": "Ele",
+     "ini": 314.98,
+     "fim": 315.12
+    },
+    {
+     "w": "me",
+     "ini": 315.12,
+     "fim": 315.24
+    },
+    {
+     "w": "respondeu,",
+     "ini": 315.24,
+     "fim": 315.86
+    },
+    {
+     "w": "e",
+     "ini": 316.7,
+     "fim": 317.14
+    },
+    {
+     "w": "me",
+     "ini": 317.14,
+     "fim": 317.22
+    },
+    {
+     "w": "livrou",
+     "ini": 317.22,
+     "fim": 317.52
+    },
+    {
+     "w": "de",
+     "ini": 317.52,
+     "fim": 317.7
+    },
+    {
+     "w": "todos",
+     "ini": 317.7,
+     "fim": 318.607
+    },
+    {
+     "w": "os",
+     "ini": 318.607,
+     "fim": 319.126
+    },
+    {
+     "w": "meus",
+     "ini": 319.126,
+     "fim": 319.903
+    },
+    {
+     "w": "medos.",
+     "ini": 319.903,
+     "fim": 320.94
+    }
+   ]
+  },
+  {
+   "bloco": "porvoce",
+   "titulo_bloco": "Por quem está com medo",
+   "frase": "Agora, Senhor, eu levanto em oração cada pessoa que está ouvindo e que está com medo.",
+   "tag_visual": "lago_alpino",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 31,
+   "wav": "work/r16/x_nivel.wav",
+   "inicio": 320.94,
+   "fim": 326.3,
+   "duracao": 5.36,
+   "palavras": [
+    {
+     "w": "Agora,",
+     "ini": 320.94,
+     "fim": 321.38
+    },
+    {
+     "w": "Senhor,",
+     "ini": 321.56,
+     "fim": 321.74
+    },
+    {
+     "w": "eu",
+     "ini": 323.02,
+     "fim": 323.14
+    },
+    {
+     "w": "levanto",
+     "ini": 323.14,
+     "fim": 323.62
+    },
+    {
+     "w": "em",
+     "ini": 323.62,
+     "fim": 323.833
+    },
+    {
+     "w": "oração",
+     "ini": 323.833,
+     "fim": 324.26
+    },
+    {
+     "w": "cada",
+     "ini": 324.26,
+     "fim": 324.42
+    },
+    {
+     "w": "pessoa",
+     "ini": 324.42,
+     "fim": 324.8
+    },
+    {
+     "w": "que",
+     "ini": 324.8,
+     "fim": 325.0
+    },
+    {
+     "w": "está",
+     "ini": 325.0,
+     "fim": 325.16
+    },
+    {
+     "w": "ouvindo",
+     "ini": 325.16,
+     "fim": 325.4
+    },
+    {
+     "w": "e",
+     "ini": 325.4,
+     "fim": 325.58
+    },
+    {
+     "w": "que",
+     "ini": 325.58,
+     "fim": 325.63
+    },
+    {
+     "w": "está",
+     "ini": 325.58,
+     "fim": 325.9
+    },
+    {
+     "w": "com",
+     "ini": 325.9,
+     "fim": 326.08
+    },
+    {
+     "w": "medo.",
+     "ini": 326.08,
+     "fim": 326.3
+    }
+   ]
+  },
+  {
+   "bloco": "porvoce",
+   "titulo_bloco": "Por quem está com medo",
+   "frase": "Tu conheces quem tem crise de pânico, quem não consegue dormir, quem tem medo de perder o emprego, quem está esperando o resultado de um exame, e quem tem medo da violência.",
+   "tag_visual": "nascer_sol",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 32,
+   "wav": "work/r16/x_nivel.wav",
+   "inicio": 328.12,
+   "fim": 340.96,
+   "duracao": 12.84,
+   "palavras": [
+    {
+     "w": "Tu",
+     "ini": 328.12,
+     "fim": 328.66
+    },
+    {
+     "w": "conheces",
+     "ini": 328.66,
+     "fim": 329.08
+    },
+    {
+     "w": "quem",
+     "ini": 329.08,
+     "fim": 329.32
+    },
+    {
+     "w": "tem",
+     "ini": 329.32,
+     "fim": 329.54
+    },
+    {
+     "w": "crise",
+     "ini": 329.54,
+     "fim": 329.74
+    },
+    {
+     "w": "de",
+     "ini": 329.74,
+     "fim": 330.12
+    },
+    {
+     "w": "pânico,",
+     "ini": 330.12,
+     "fim": 330.804
+    },
+    {
+     "w": "quem",
+     "ini": 330.804,
+     "fim": 331.26
+    },
+    {
+     "w": "não",
+     "ini": 331.26,
+     "fim": 331.36
+    },
+    {
+     "w": "consegue",
+     "ini": 331.36,
+     "fim": 332.416
+    },
+    {
+     "w": "dormir,",
+     "ini": 332.416,
+     "fim": 333.366
+    },
+    {
+     "w": "quem",
+     "ini": 333.366,
+     "fim": 334.0
+    },
+    {
+     "w": "tem",
+     "ini": 334.0,
+     "fim": 334.08
+    },
+    {
+     "w": "medo",
+     "ini": 334.08,
+     "fim": 334.24
+    },
+    {
+     "w": "de",
+     "ini": 334.24,
+     "fim": 335.36
+    },
+    {
+     "w": "perder",
+     "ini": 335.36,
+     "fim": 335.618
+    },
+    {
+     "w": "o",
+     "ini": 335.618,
+     "fim": 335.715
+    },
+    {
+     "w": "emprego,",
+     "ini": 335.715,
+     "fim": 336.038
+    },
+    {
+     "w": "quem",
+     "ini": 336.038,
+     "fim": 336.231
+    },
+    {
+     "w": "está",
+     "ini": 336.231,
+     "fim": 336.425
+    },
+    {
+     "w": "esperando",
+     "ini": 336.425,
+     "fim": 336.78
+    },
+    {
+     "w": "o",
+     "ini": 336.78,
+     "fim": 337.06
+    },
+    {
+     "w": "resultado",
+     "ini": 337.06,
+     "fim": 337.24
+    },
+    {
+     "w": "de",
+     "ini": 337.24,
+     "fim": 337.29
+    },
+    {
+     "w": "um",
+     "ini": 337.24,
+     "fim": 337.29
+    },
+    {
+     "w": "exame,",
+     "ini": 337.24,
+     "fim": 337.29
+    },
+    {
+     "w": "e",
+     "ini": 337.24,
+     "fim": 337.29
+    },
+    {
+     "w": "quem",
+     "ini": 337.24,
+     "fim": 337.29
+    },
+    {
+     "w": "tem",
+     "ini": 337.24,
+     "fim": 337.29
+    },
+    {
+     "w": "medo",
+     "ini": 337.24,
+     "fim": 337.29
+    },
+    {
+     "w": "da",
+     "ini": 337.24,
+     "fim": 337.56
+    },
+    {
+     "w": "violência.",
+     "ini": 337.56,
+     "fim": 340.96
+    }
+   ]
+  },
+  {
+   "bloco": "porvoce",
+   "titulo_bloco": "Por quem está com medo",
+   "frase": "Pai, abraça cada um deles agora; acalma a respiração, desacelera o coração e traz uma paz que a gente não sabe explicar.",
+   "tag_visual": "luz_divina",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 33,
+   "wav": "work/r16/x_nivel.wav",
+   "inicio": 340.96,
+   "fim": 355.12,
+   "duracao": 14.16,
+   "palavras": [
+    {
+     "w": "Pai,",
+     "ini": 340.96,
+     "fim": 342.66
+    },
+    {
+     "w": "abraça",
+     "ini": 342.66,
+     "fim": 343.16
+    },
+    {
+     "w": "cada",
+     "ini": 343.16,
+     "fim": 343.34
+    },
+    {
+     "w": "um",
+     "ini": 343.34,
+     "fim": 343.56
+    },
+    {
+     "w": "deles",
+     "ini": 343.56,
+     "fim": 343.72
+    },
+    {
+     "w": "agora;",
+     "ini": 343.72,
+     "fim": 344.02
+    },
+    {
+     "w": "acalma",
+     "ini": 344.02,
+     "fim": 344.873
+    },
+    {
+     "w": "a",
+     "ini": 344.873,
+     "fim": 345.193
+    },
+    {
+     "w": "respiração,",
+     "ini": 345.193,
+     "fim": 346.58
+    },
+    {
+     "w": "desacelera",
+     "ini": 346.58,
+     "fim": 347.86
+    },
+    {
+     "w": "o",
+     "ini": 347.86,
+     "fim": 348.08
+    },
+    {
+     "w": "coração",
+     "ini": 348.08,
+     "fim": 348.34
+    },
+    {
+     "w": "e",
+     "ini": 348.34,
+     "fim": 349.26
+    },
+    {
+     "w": "traz",
+     "ini": 349.26,
+     "fim": 349.38
+    },
+    {
+     "w": "uma",
+     "ini": 349.38,
+     "fim": 349.6
+    },
+    {
+     "w": "paz",
+     "ini": 349.6,
+     "fim": 349.92
+    },
+    {
+     "w": "que",
+     "ini": 349.92,
+     "fim": 350.12
+    },
+    {
+     "w": "a",
+     "ini": 350.12,
+     "fim": 350.22
+    },
+    {
+     "w": "gente",
+     "ini": 350.22,
+     "fim": 350.3
+    },
+    {
+     "w": "não",
+     "ini": 350.3,
+     "fim": 350.52
+    },
+    {
+     "w": "sabe",
+     "ini": 350.52,
+     "fim": 350.72
+    },
+    {
+     "w": "explicar.",
+     "ini": 350.72,
+     "fim": 355.12
+    }
+   ]
+  },
+  {
+   "bloco": "porvoce",
+   "titulo_bloco": "Por quem está com medo",
+   "frase": "Cuida também das mães que têm medo pelos filhos, e dos idosos que têm medo de ficar sozinhos.",
+   "tag_visual": "picos_neve",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 34,
+   "wav": "work/r16/x_nivel.wav",
+   "inicio": 355.12,
+   "fim": 364.22,
+   "duracao": 9.1,
+   "palavras": [
+    {
+     "w": "Cuida",
+     "ini": 355.12,
+     "fim": 357.92
+    },
+    {
+     "w": "também",
+     "ini": 357.92,
+     "fim": 358.48
+    },
+    {
+     "w": "das",
+     "ini": 358.48,
+     "fim": 358.66
+    },
+    {
+     "w": "mães",
+     "ini": 358.66,
+     "fim": 359.12
+    },
+    {
+     "w": "que",
+     "ini": 359.12,
+     "fim": 359.24
+    },
+    {
+     "w": "têm",
+     "ini": 359.24,
+     "fim": 359.42
+    },
+    {
+     "w": "medo",
+     "ini": 359.42,
+     "fim": 359.72
+    },
+    {
+     "w": "pelos",
+     "ini": 359.72,
+     "fim": 360.0
+    },
+    {
+     "w": "filhos,",
+     "ini": 360.0,
+     "fim": 360.7
+    },
+    {
+     "w": "e",
+     "ini": 361.24,
+     "fim": 361.8
+    },
+    {
+     "w": "dos",
+     "ini": 361.8,
+     "fim": 361.94
+    },
+    {
+     "w": "idosos",
+     "ini": 361.94,
+     "fim": 362.34
+    },
+    {
+     "w": "que",
+     "ini": 362.34,
+     "fim": 362.6
+    },
+    {
+     "w": "têm",
+     "ini": 362.6,
+     "fim": 362.78
+    },
+    {
+     "w": "medo",
+     "ini": 362.78,
+     "fim": 363.1
+    },
+    {
+     "w": "de",
+     "ini": 363.1,
+     "fim": 363.26
+    },
+    {
+     "w": "ficar",
+     "ini": 363.26,
+     "fim": 363.58
+    },
+    {
+     "w": "sozinhos.",
+     "ini": 363.58,
+     "fim": 364.22
+    }
+   ]
+  },
+  {
+   "bloco": "porvoce",
+   "titulo_bloco": "Por quem está com medo",
+   "frase": "E pelos que têm medo de dirigir, de sair de casa, de falar em público ou de ficar sozinhos à noite, Senhor, devolve a liberdade.",
+   "tag_visual": "lago_alpino",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 35,
+   "wav": "work/r16/x_nivel.wav",
+   "inicio": 365.66,
+   "fim": 375.8,
+   "duracao": 10.14,
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 365.66,
+     "fim": 366.22
+    },
+    {
+     "w": "pelos",
+     "ini": 366.22,
+     "fim": 366.46
+    },
+    {
+     "w": "que",
+     "ini": 366.46,
+     "fim": 366.62
+    },
+    {
+     "w": "têm",
+     "ini": 366.62,
+     "fim": 366.8
+    },
+    {
+     "w": "medo",
+     "ini": 366.8,
+     "fim": 367.1
+    },
+    {
+     "w": "de",
+     "ini": 367.1,
+     "fim": 367.24
+    },
+    {
+     "w": "dirigir,",
+     "ini": 367.24,
+     "fim": 368.06
+    },
+    {
+     "w": "de",
+     "ini": 368.54,
+     "fim": 368.6
+    },
+    {
+     "w": "sair",
+     "ini": 368.6,
+     "fim": 368.88
+    },
+    {
+     "w": "de",
+     "ini": 368.88,
+     "fim": 369.06
+    },
+    {
+     "w": "casa,",
+     "ini": 369.06,
+     "fim": 369.5
+    },
+    {
+     "w": "de",
+     "ini": 370.14,
+     "fim": 370.36
+    },
+    {
+     "w": "falar",
+     "ini": 370.36,
+     "fim": 370.58
+    },
+    {
+     "w": "em",
+     "ini": 370.58,
+     "fim": 370.8
+    },
+    {
+     "w": "público",
+     "ini": 370.8,
+     "fim": 371.24
+    },
+    {
+     "w": "ou",
+     "ini": 371.24,
+     "fim": 371.56
+    },
+    {
+     "w": "de",
+     "ini": 371.56,
+     "fim": 371.64
+    },
+    {
+     "w": "ficar",
+     "ini": 371.64,
+     "fim": 371.9
+    },
+    {
+     "w": "sozinhos",
+     "ini": 371.9,
+     "fim": 372.46
+    },
+    {
+     "w": "à",
+     "ini": 372.46,
+     "fim": 372.68
+    },
+    {
+     "w": "noite,",
+     "ini": 372.68,
+     "fim": 372.98
+    },
+    {
+     "w": "Senhor,",
+     "ini": 373.16,
+     "fim": 373.4
+    },
+    {
+     "w": "devolve",
+     "ini": 374.56,
+     "fim": 375.0
+    },
+    {
+     "w": "a",
+     "ini": 375.0,
+     "fim": 375.14
+    },
+    {
+     "w": "liberdade.",
+     "ini": 375.14,
+     "fim": 375.8
+    }
+   ]
+  },
+  {
+   "bloco": "porvoce",
+   "titulo_bloco": "Por quem está com medo",
+   "frase": "E se alguém aqui já pensou em desistir de tudo, Senhor, segura essa pessoa; e você, não fique sozinho: procure ajuda e ligue para o CVV, no número cento e oitenta e oito.",
+   "tag_visual": "mar_calmo",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 36,
+   "wav": "work/r16/x_nivel.wav",
+   "inicio": 377.6,
+   "fim": 394.76,
+   "duracao": 17.16,
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 377.6,
+     "fim": 377.84
+    },
+    {
+     "w": "se",
+     "ini": 377.84,
+     "fim": 377.92
+    },
+    {
+     "w": "alguém",
+     "ini": 377.92,
+     "fim": 378.14
+    },
+    {
+     "w": "aqui",
+     "ini": 378.14,
+     "fim": 378.42
+    },
+    {
+     "w": "já",
+     "ini": 378.42,
+     "fim": 378.62
+    },
+    {
+     "w": "pensou",
+     "ini": 378.62,
+     "fim": 379.08
+    },
+    {
+     "w": "em",
+     "ini": 379.08,
+     "fim": 379.22
+    },
+    {
+     "w": "desistir",
+     "ini": 379.22,
+     "fim": 379.78
+    },
+    {
+     "w": "de",
+     "ini": 379.78,
+     "fim": 379.92
+    },
+    {
+     "w": "tudo,",
+     "ini": 379.92,
+     "fim": 380.24
+    },
+    {
+     "w": "Senhor,",
+     "ini": 380.38,
+     "fim": 380.66
+    },
+    {
+     "w": "segura",
+     "ini": 381.8,
+     "fim": 382.26
+    },
+    {
+     "w": "essa",
+     "ini": 382.26,
+     "fim": 382.46
+    },
+    {
+     "w": "pessoa;",
+     "ini": 382.46,
+     "fim": 382.94
+    },
+    {
+     "w": "e",
+     "ini": 382.94,
+     "fim": 383.88
+    },
+    {
+     "w": "você,",
+     "ini": 383.88,
+     "fim": 385.26
+    },
+    {
+     "w": "não",
+     "ini": 385.26,
+     "fim": 385.88
+    },
+    {
+     "w": "fique",
+     "ini": 385.88,
+     "fim": 386.12
+    },
+    {
+     "w": "sozinho:",
+     "ini": 386.12,
+     "fim": 386.72
+    },
+    {
+     "w": "procure",
+     "ini": 387.98,
+     "fim": 388.48
+    },
+    {
+     "w": "ajuda",
+     "ini": 388.48,
+     "fim": 388.92
+    },
+    {
+     "w": "e",
+     "ini": 388.92,
+     "fim": 389.22
+    },
+    {
+     "w": "ligue",
+     "ini": 389.22,
+     "fim": 389.6
+    },
+    {
+     "w": "para",
+     "ini": 389.6,
+     "fim": 389.82
+    },
+    {
+     "w": "o",
+     "ini": 389.82,
+     "fim": 389.96
+    },
+    {
+     "w": "CVV,",
+     "ini": 389.96,
+     "fim": 390.56
+    },
+    {
+     "w": "no",
+     "ini": 391.12,
+     "fim": 391.48
+    },
+    {
+     "w": "número",
+     "ini": 391.48,
+     "fim": 391.8
+    },
+    {
+     "w": "cento",
+     "ini": 391.8,
+     "fim": 392.514
+    },
+    {
+     "w": "e",
+     "ini": 392.514,
+     "fim": 392.821
+    },
+    {
+     "w": "oitenta",
+     "ini": 392.821,
+     "fim": 393.739
+    },
+    {
+     "w": "e",
+     "ini": 393.739,
+     "fim": 394.046
+    },
+    {
+     "w": "oito.",
+     "ini": 394.046,
+     "fim": 394.76
+    }
+   ]
+  },
+  {
+   "bloco": "porvoce",
+   "titulo_bloco": "Por quem está com medo",
+   "frase": "Em nome de Jesus, amém.",
+   "tag_visual": "nuvens",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 37,
+   "wav": "work/r16/x_nivel.wav",
+   "inicio": 394.76,
+   "fim": 396.98,
+   "duracao": 2.22,
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 394.76,
+     "fim": 394.96
+    },
+    {
+     "w": "nome",
+     "ini": 394.96,
+     "fim": 395.16
+    },
+    {
+     "w": "de",
+     "ini": 395.16,
+     "fim": 395.38
+    },
+    {
+     "w": "Jesus,",
+     "ini": 395.38,
+     "fim": 395.7
+    },
+    {
+     "w": "amém.",
+     "ini": 396.64,
+     "fim": 396.98
+    }
+   ]
+  },
+  {
+   "bloco": "passo",
+   "titulo_bloco": "Uma palavra para você",
+   "frase": "Quero te deixar uma palavra para hoje: quando o medo vier, respire fundo, solte o ar devagar e diga: Deus não me deu espírito de medo.",
+   "tag_visual": "lago_alpino",
+   "mostrar_texto": false,
+   "referencia": null,
+   "destaque": "Respire e *confie*.",
+   "rodape": "DEUS ESTÁ NO CONTROLE",
+   "idx": 38,
+   "wav": "work/r16/x_nivel.wav",
+   "inicio": 399.5,
+   "fim": 412.46,
+   "duracao": 12.96,
+   "palavras": [
+    {
+     "w": "Quero",
+     "ini": 399.5,
+     "fim": 400.34
+    },
+    {
+     "w": "te",
+     "ini": 400.34,
+     "fim": 400.5
+    },
+    {
+     "w": "deixar",
+     "ini": 400.5,
+     "fim": 400.86
+    },
+    {
+     "w": "uma",
+     "ini": 400.86,
+     "fim": 401.08
+    },
+    {
+     "w": "palavra",
+     "ini": 401.08,
+     "fim": 401.52
+    },
+    {
+     "w": "para",
+     "ini": 401.52,
+     "fim": 401.78
+    },
+    {
+     "w": "hoje:",
+     "ini": 401.78,
+     "fim": 402.2
+    },
+    {
+     "w": "quando",
+     "ini": 403.28,
+     "fim": 403.76
+    },
+    {
+     "w": "o",
+     "ini": 403.76,
+     "fim": 403.96
+    },
+    {
+     "w": "medo",
+     "ini": 403.96,
+     "fim": 404.06
+    },
+    {
+     "w": "vier,",
+     "ini": 404.06,
+     "fim": 404.48
+    },
+    {
+     "w": "respire",
+     "ini": 405.14,
+     "fim": 405.72
+    },
+    {
+     "w": "fundo,",
+     "ini": 405.72,
+     "fim": 406.22
+    },
+    {
+     "w": "solte",
+     "ini": 407.06,
+     "fim": 407.58
+    },
+    {
+     "w": "o",
+     "ini": 407.58,
+     "fim": 407.7
+    },
+    {
+     "w": "ar",
+     "ini": 407.7,
+     "fim": 407.86
+    },
+    {
+     "w": "devagar",
+     "ini": 407.86,
+     "fim": 408.26
+    },
+    {
+     "w": "e",
+     "ini": 408.26,
+     "fim": 408.62
+    },
+    {
+     "w": "diga:",
+     "ini": 408.62,
+     "fim": 408.94
+    },
+    {
+     "w": "Deus",
+     "ini": 408.94,
+     "fim": 410.1
+    },
+    {
+     "w": "não",
+     "ini": 410.8,
+     "fim": 411.06
+    },
+    {
+     "w": "me",
+     "ini": 411.06,
+     "fim": 411.22
+    },
+    {
+     "w": "deu",
+     "ini": 411.22,
+     "fim": 411.44
+    },
+    {
+     "w": "espírito",
+     "ini": 411.44,
+     "fim": 411.98
+    },
+    {
+     "w": "de",
+     "ini": 411.98,
+     "fim": 412.2
+    },
+    {
+     "w": "medo.",
+     "ini": 412.2,
+     "fim": 412.46
+    }
+   ]
+  },
+  {
+   "bloco": "passo",
+   "titulo_bloco": "Uma palavra para você",
+   "frase": "Escreva esse versículo num papel ou na tela do celular, e leia toda vez que o medo tentar falar mais alto.",
+   "tag_visual": "nascer_sol",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 39,
+   "wav": "work/r16/x_nivel.wav",
+   "inicio": 412.46,
+   "fim": 421.48,
+   "duracao": 9.02,
+   "palavras": [
+    {
+     "w": "Escreva",
+     "ini": 412.46,
+     "fim": 414.68
+    },
+    {
+     "w": "esse",
+     "ini": 414.68,
+     "fim": 414.86
+    },
+    {
+     "w": "versículo",
+     "ini": 414.86,
+     "fim": 415.48
+    },
+    {
+     "w": "num",
+     "ini": 415.48,
+     "fim": 415.7
+    },
+    {
+     "w": "papel",
+     "ini": 415.7,
+     "fim": 416.16
+    },
+    {
+     "w": "ou",
+     "ini": 416.16,
+     "fim": 416.44
+    },
+    {
+     "w": "na",
+     "ini": 416.44,
+     "fim": 416.54
+    },
+    {
+     "w": "tela",
+     "ini": 416.54,
+     "fim": 416.86
+    },
+    {
+     "w": "do",
+     "ini": 416.86,
+     "fim": 417.04
+    },
+    {
+     "w": "celular,",
+     "ini": 417.04,
+     "fim": 417.52
+    },
+    {
+     "w": "e",
+     "ini": 418.18,
+     "fim": 418.68
+    },
+    {
+     "w": "leia",
+     "ini": 418.68,
+     "fim": 418.92
+    },
+    {
+     "w": "toda",
+     "ini": 418.92,
+     "fim": 419.24
+    },
+    {
+     "w": "vez",
+     "ini": 419.24,
+     "fim": 419.56
+    },
+    {
+     "w": "que",
+     "ini": 419.56,
+     "fim": 419.76
+    },
+    {
+     "w": "o",
+     "ini": 419.76,
+     "fim": 419.9
+    },
+    {
+     "w": "medo",
+     "ini": 419.9,
+     "fim": 420.08
+    },
+    {
+     "w": "tentar",
+     "ini": 420.08,
+     "fim": 420.5
+    },
+    {
+     "w": "falar",
+     "ini": 420.5,
+     "fim": 420.78
+    },
+    {
+     "w": "mais",
+     "ini": 420.78,
+     "fim": 421.16
+    },
+    {
+     "w": "alto.",
+     "ini": 421.16,
+     "fim": 421.48
+    }
+   ]
+  },
+  {
+   "bloco": "passo",
+   "titulo_bloco": "Uma palavra para você",
+   "frase": "O medo pode bater na porta, mas não precisa morar na sua casa.",
+   "tag_visual": "luz_divina",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 40,
+   "wav": "work/r16/x_nivel.wav",
+   "inicio": 423.22,
+   "fim": 428.14,
+   "duracao": 4.92,
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 423.22,
+     "fim": 423.38
+    },
+    {
+     "w": "medo",
+     "ini": 423.38,
+     "fim": 423.6
+    },
+    {
+     "w": "pode",
+     "ini": 423.6,
+     "fim": 423.9
+    },
+    {
+     "w": "bater",
+     "ini": 423.9,
+     "fim": 424.22
+    },
+    {
+     "w": "na",
+     "ini": 424.22,
+     "fim": 424.4
+    },
+    {
+     "w": "porta,",
+     "ini": 424.4,
+     "fim": 424.88
+    },
+    {
+     "w": "mas",
+     "ini": 425.96,
+     "fim": 426.38
+    },
+    {
+     "w": "não",
+     "ini": 426.38,
+     "fim": 426.52
+    },
+    {
+     "w": "precisa",
+     "ini": 426.52,
+     "fim": 426.92
+    },
+    {
+     "w": "morar",
+     "ini": 426.92,
+     "fim": 427.38
+    },
+    {
+     "w": "na",
+     "ini": 427.38,
+     "fim": 427.54
+    },
+    {
+     "w": "sua",
+     "ini": 427.54,
+     "fim": 427.74
+    },
+    {
+     "w": "casa.",
+     "ini": 427.74,
+     "fim": 428.14
+    }
+   ]
+  },
+  {
+   "bloco": "final",
+   "titulo_bloco": "Fica com Deus",
+   "frase": "Se esta oração tocou o seu coração, se inscreva no canal e ative o sininho, e deixa o seu like, para que esta mensagem chegue a mais pessoas que estão lutando contra o medo.",
+   "tag_visual": "picos_neve",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 41,
+   "wav": "work/r16/x_nivel.wav",
+   "inicio": 430.32,
+   "fim": 444.5,
+   "duracao": 14.18,
+   "palavras": [
+    {
+     "w": "Se",
+     "ini": 430.32,
+     "fim": 430.94
+    },
+    {
+     "w": "esta",
+     "ini": 430.94,
+     "fim": 431.18
+    },
+    {
+     "w": "oração",
+     "ini": 431.18,
+     "fim": 431.5
+    },
+    {
+     "w": "tocou",
+     "ini": 431.5,
+     "fim": 432.02
+    },
+    {
+     "w": "o",
+     "ini": 432.02,
+     "fim": 432.18
+    },
+    {
+     "w": "seu",
+     "ini": 432.18,
+     "fim": 432.28
+    },
+    {
+     "w": "coração,",
+     "ini": 432.28,
+     "fim": 432.8
+    },
+    {
+     "w": "se",
+     "ini": 433.84,
+     "fim": 434.48
+    },
+    {
+     "w": "inscreva",
+     "ini": 434.48,
+     "fim": 434.94
+    },
+    {
+     "w": "no",
+     "ini": 434.94,
+     "fim": 435.08
+    },
+    {
+     "w": "canal",
+     "ini": 435.08,
+     "fim": 435.52
+    },
+    {
+     "w": "e",
+     "ini": 435.52,
+     "fim": 435.74
+    },
+    {
+     "w": "ative",
+     "ini": 435.74,
+     "fim": 436.16
+    },
+    {
+     "w": "o",
+     "ini": 436.16,
+     "fim": 436.36
+    },
+    {
+     "w": "sininho,",
+     "ini": 436.36,
+     "fim": 436.82
+    },
+    {
+     "w": "e",
+     "ini": 436.82,
+     "fim": 437.84
+    },
+    {
+     "w": "deixa",
+     "ini": 437.84,
+     "fim": 438.1
+    },
+    {
+     "w": "o",
+     "ini": 438.1,
+     "fim": 438.24
+    },
+    {
+     "w": "seu",
+     "ini": 438.24,
+     "fim": 438.38
+    },
+    {
+     "w": "like,",
+     "ini": 438.38,
+     "fim": 438.82
+    },
+    {
+     "w": "para",
+     "ini": 440.02,
+     "fim": 440.54
+    },
+    {
+     "w": "que",
+     "ini": 440.54,
+     "fim": 440.68
+    },
+    {
+     "w": "esta",
+     "ini": 440.68,
+     "fim": 440.84
+    },
+    {
+     "w": "mensagem",
+     "ini": 440.84,
+     "fim": 441.44
+    },
+    {
+     "w": "chegue",
+     "ini": 441.44,
+     "fim": 441.92
+    },
+    {
+     "w": "a",
+     "ini": 441.92,
+     "fim": 442.02
+    },
+    {
+     "w": "mais",
+     "ini": 442.02,
+     "fim": 442.22
+    },
+    {
+     "w": "pessoas",
+     "ini": 442.22,
+     "fim": 442.76
+    },
+    {
+     "w": "que",
+     "ini": 442.76,
+     "fim": 443.0
+    },
+    {
+     "w": "estão",
+     "ini": 443.0,
+     "fim": 443.24
+    },
+    {
+     "w": "lutando",
+     "ini": 443.24,
+     "fim": 443.76
+    },
+    {
+     "w": "contra",
+     "ini": 443.76,
+     "fim": 444.16
+    },
+    {
+     "w": "o",
+     "ini": 444.16,
+     "fim": 444.28
+    },
+    {
+     "w": "medo.",
+     "ini": 444.28,
+     "fim": 444.5
+    }
+   ]
+  },
+  {
+   "bloco": "final",
+   "titulo_bloco": "Fica com Deus",
+   "frase": "E nos comentários, deixa o seu pedido de oração; e compartilha este vídeo com alguém que está ansioso ou com medo.",
+   "tag_visual": "mar_calmo",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 42,
+   "wav": "work/r16/x_nivel.wav",
+   "inicio": 446.02,
+   "fim": 457.46,
+   "duracao": 11.44,
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 446.02,
+     "fim": 446.62
+    },
+    {
+     "w": "nos",
+     "ini": 446.62,
+     "fim": 446.74
+    },
+    {
+     "w": "comentários,",
+     "ini": 446.74,
+     "fim": 447.38
+    },
+    {
+     "w": "deixa",
+     "ini": 447.38,
+     "fim": 448.86
+    },
+    {
+     "w": "o",
+     "ini": 448.86,
+     "fim": 448.96
+    },
+    {
+     "w": "seu",
+     "ini": 448.96,
+     "fim": 449.04
+    },
+    {
+     "w": "pedido",
+     "ini": 449.04,
+     "fim": 449.46
+    },
+    {
+     "w": "de",
+     "ini": 449.46,
+     "fim": 449.62
+    },
+    {
+     "w": "oração;",
+     "ini": 449.62,
+     "fim": 450.04
+    },
+    {
+     "w": "e",
+     "ini": 451.3,
+     "fim": 451.94
+    },
+    {
+     "w": "compartilha",
+     "ini": 451.94,
+     "fim": 452.58
+    },
+    {
+     "w": "este",
+     "ini": 452.58,
+     "fim": 452.82
+    },
+    {
+     "w": "vídeo",
+     "ini": 452.82,
+     "fim": 453.26
+    },
+    {
+     "w": "com",
+     "ini": 453.26,
+     "fim": 453.52
+    },
+    {
+     "w": "alguém",
+     "ini": 453.52,
+     "fim": 453.9
+    },
+    {
+     "w": "que",
+     "ini": 453.9,
+     "fim": 454.42
+    },
+    {
+     "w": "está",
+     "ini": 454.42,
+     "fim": 455.12
+    },
+    {
+     "w": "ansioso",
+     "ini": 455.12,
+     "fim": 455.7
+    },
+    {
+     "w": "ou",
+     "ini": 455.7,
+     "fim": 457.0
+    },
+    {
+     "w": "com",
+     "ini": 457.0,
+     "fim": 457.18
+    },
+    {
+     "w": "medo.",
+     "ini": 457.18,
+     "fim": 457.46
+    }
+   ]
+  },
+  {
+   "bloco": "final",
+   "titulo_bloco": "Fica com Deus",
+   "frase": "Deus não te deu espírito de medo. Até a próxima oração. Fica com Deus.",
+   "tag_visual": "nuvens",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 43,
+   "wav": "work/r16/x_nivel.wav",
+   "inicio": 459.62,
+   "fim": 470.0,
+   "duracao": 10.38,
+   "palavras": [
+    {
+     "w": "Deus",
+     "ini": 459.62,
+     "fim": 460.46
+    },
+    {
+     "w": "não",
+     "ini": 462.0,
+     "fim": 462.28
+    },
+    {
+     "w": "te",
+     "ini": 462.28,
+     "fim": 462.42
+    },
+    {
+     "w": "deu",
+     "ini": 462.42,
+     "fim": 462.62
+    },
+    {
+     "w": "espírito",
+     "ini": 462.62,
+     "fim": 463.1
+    },
+    {
+     "w": "de",
+     "ini": 463.1,
+     "fim": 463.3
+    },
+    {
+     "w": "medo.",
+     "ini": 463.3,
+     "fim": 463.64
+    },
+    {
+     "w": "Até",
+     "ini": 464.64,
+     "fim": 465.6
+    },
+    {
+     "w": "a",
+     "ini": 465.6,
+     "fim": 465.76
+    },
+    {
+     "w": "próxima",
+     "ini": 465.76,
+     "fim": 466.1
+    },
+    {
+     "w": "oração.",
+     "ini": 466.1,
+     "fim": 466.66
+    },
+    {
+     "w": "Fica",
+     "ini": 468.44,
+     "fim": 469.56
+    },
+    {
+     "w": "com",
+     "ini": 469.56,
+     "fim": 469.78
+    },
+    {
+     "w": "Deus.",
+     "ini": 469.78,
+     "fim": 470.0
+    }
+   ]
+  },
+  {
+   "bloco": "final",
+   "titulo_bloco": "Fica com Deus",
+   "frase": "Escreva amém nos comentários",
+   "tag_visual": "picos_neve",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 44,
+   "destaque": "Escreva *amém* nos comentários.",
+   "rodape": "DEIXE O SEU PEDIDO DE ORAÇÃO",
+   "so_destaque": true,
+   "wav": null,
+   "inicio": 477.2,
+   "fim": 484.7,
+   "duracao": 7.5,
+   "palavras": [
+    {
+     "w": "Escreva",
+     "ini": 477.2,
+     "fim": 477.8
+    },
+    {
+     "w": "amém",
+     "ini": 477.8,
+     "fim": 478.4
+    },
+    {
+     "w": "nos",
+     "ini": 478.4,
+     "fim": 479.0
+    },
+    {
+     "w": "comentários",
+     "ini": 479.0,
+     "fim": 479.6
+    }
+   ]
+  }
+ ]
+}

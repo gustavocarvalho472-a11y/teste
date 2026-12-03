@@ -1,0 +1,5240 @@
+{
+ "duracao_total": 468.06,
+ "motor": "externo",
+ "voz": "work/r17/x.wav",
+ "frases": [
+  {
+   "bloco": "emprego",
+   "titulo_bloco": "Quando a porta parece fechada",
+   "frase": "Tem uma dor que pouca gente vê: acordar sem ter para onde ir, abrir o celular esperando uma resposta que não chega, e fazer as contas do mês sabendo que não vai fechar.",
+   "tag_visual": "dolomitas",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 0,
+   "wav": "work/r17/x.wav",
+   "inicio": 1.0,
+   "fim": 15.72,
+   "duracao": 14.72,
+   "palavras": [
+    {
+     "w": "Tem",
+     "ini": 1.0,
+     "fim": 3.04
+    },
+    {
+     "w": "uma",
+     "ini": 3.04,
+     "fim": 3.2
+    },
+    {
+     "w": "dor",
+     "ini": 3.2,
+     "fim": 3.48
+    },
+    {
+     "w": "que",
+     "ini": 3.48,
+     "fim": 3.62
+    },
+    {
+     "w": "pouca",
+     "ini": 3.62,
+     "fim": 3.94
+    },
+    {
+     "w": "gente",
+     "ini": 3.94,
+     "fim": 4.2
+    },
+    {
+     "w": "vê:",
+     "ini": 4.2,
+     "fim": 4.6
+    },
+    {
+     "w": "acordar",
+     "ini": 5.54,
+     "fim": 6.18
+    },
+    {
+     "w": "sem",
+     "ini": 6.18,
+     "fim": 6.4
+    },
+    {
+     "w": "ter",
+     "ini": 6.4,
+     "fim": 6.64
+    },
+    {
+     "w": "para",
+     "ini": 6.64,
+     "fim": 6.84
+    },
+    {
+     "w": "onde",
+     "ini": 6.84,
+     "fim": 7.12
+    },
+    {
+     "w": "ir,",
+     "ini": 7.12,
+     "fim": 7.46
+    },
+    {
+     "w": "abrir",
+     "ini": 8.64,
+     "fim": 8.98
+    },
+    {
+     "w": "o",
+     "ini": 8.98,
+     "fim": 9.12
+    },
+    {
+     "w": "celular",
+     "ini": 9.12,
+     "fim": 9.52
+    },
+    {
+     "w": "esperando",
+     "ini": 9.52,
+     "fim": 10.0
+    },
+    {
+     "w": "uma",
+     "ini": 10.0,
+     "fim": 10.28
+    },
+    {
+     "w": "resposta",
+     "ini": 10.28,
+     "fim": 10.86
+    },
+    {
+     "w": "que",
+     "ini": 10.86,
+     "fim": 11.08
+    },
+    {
+     "w": "não",
+     "ini": 11.08,
+     "fim": 11.22
+    },
+    {
+     "w": "chega,",
+     "ini": 11.22,
+     "fim": 12.6
+    },
+    {
+     "w": "e",
+     "ini": 12.6,
+     "fim": 12.82
+    },
+    {
+     "w": "fazer",
+     "ini": 12.82,
+     "fim": 13.1
+    },
+    {
+     "w": "as",
+     "ini": 13.1,
+     "fim": 13.32
+    },
+    {
+     "w": "contas",
+     "ini": 13.32,
+     "fim": 13.78
+    },
+    {
+     "w": "do",
+     "ini": 13.78,
+     "fim": 13.9
+    },
+    {
+     "w": "mês",
+     "ini": 13.9,
+     "fim": 14.2
+    },
+    {
+     "w": "sabendo",
+     "ini": 14.5,
+     "fim": 14.76
+    },
+    {
+     "w": "que",
+     "ini": 14.76,
+     "fim": 14.98
+    },
+    {
+     "w": "não",
+     "ini": 14.98,
+     "fim": 15.14
+    },
+    {
+     "w": "vai",
+     "ini": 15.14,
+     "fim": 15.32
+    },
+    {
+     "w": "fechar.",
+     "ini": 15.32,
+     "fim": 15.72
+    }
+   ]
+  },
+  {
+   "bloco": "emprego",
+   "titulo_bloco": "Quando a porta parece fechada",
+   "frase": "Talvez você tenha sido demitido, talvez esteja há meses mandando currículo, ou talvez esteja num trabalho que adoece a sua alma e não saiba como sair.",
+   "tag_visual": "nascer_sol",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 1,
+   "wav": "work/r17/x.wav",
+   "inicio": 17.91,
+   "fim": 28.86,
+   "duracao": 10.95,
+   "palavras": [
+    {
+     "w": "Talvez",
+     "ini": 17.91,
+     "fim": 18.2
+    },
+    {
+     "w": "você",
+     "ini": 18.2,
+     "fim": 18.38
+    },
+    {
+     "w": "tenha",
+     "ini": 18.38,
+     "fim": 18.64
+    },
+    {
+     "w": "sido",
+     "ini": 18.64,
+     "fim": 18.88
+    },
+    {
+     "w": "demitido,",
+     "ini": 18.88,
+     "fim": 19.6
+    },
+    {
+     "w": "talvez",
+     "ini": 20.46,
+     "fim": 20.72
+    },
+    {
+     "w": "esteja",
+     "ini": 20.72,
+     "fim": 21.24
+    },
+    {
+     "w": "há",
+     "ini": 21.24,
+     "fim": 21.38
+    },
+    {
+     "w": "meses",
+     "ini": 21.38,
+     "fim": 21.68
+    },
+    {
+     "w": "mandando",
+     "ini": 21.68,
+     "fim": 22.22
+    },
+    {
+     "w": "currículo,",
+     "ini": 22.22,
+     "fim": 22.92
+    },
+    {
+     "w": "ou",
+     "ini": 24.1,
+     "fim": 24.26
+    },
+    {
+     "w": "talvez",
+     "ini": 24.26,
+     "fim": 24.52
+    },
+    {
+     "w": "esteja",
+     "ini": 24.52,
+     "fim": 24.92
+    },
+    {
+     "w": "num",
+     "ini": 24.92,
+     "fim": 25.04
+    },
+    {
+     "w": "trabalho",
+     "ini": 25.04,
+     "fim": 25.46
+    },
+    {
+     "w": "que",
+     "ini": 25.46,
+     "fim": 25.74
+    },
+    {
+     "w": "adoece",
+     "ini": 25.74,
+     "fim": 26.26
+    },
+    {
+     "w": "a",
+     "ini": 26.26,
+     "fim": 26.42
+    },
+    {
+     "w": "sua",
+     "ini": 26.42,
+     "fim": 26.54
+    },
+    {
+     "w": "alma",
+     "ini": 26.54,
+     "fim": 26.96
+    },
+    {
+     "w": "e",
+     "ini": 27.36,
+     "fim": 27.7
+    },
+    {
+     "w": "não",
+     "ini": 27.7,
+     "fim": 27.84
+    },
+    {
+     "w": "saiba",
+     "ini": 27.84,
+     "fim": 28.26
+    },
+    {
+     "w": "como",
+     "ini": 28.26,
+     "fim": 28.5
+    },
+    {
+     "w": "sair.",
+     "ini": 28.5,
+     "fim": 28.86
+    }
+   ]
+  },
+  {
+   "bloco": "emprego",
+   "titulo_bloco": "Quando a porta parece fechada",
+   "frase": "E junto com o desemprego vem a vergonha: de pedir ajuda, de encarar a família, e de responder quando alguém pergunta: e o trabalho, como vai?",
+   "tag_visual": "alpes_verde",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 2,
+   "wav": "work/r17/x.wav",
+   "inicio": 30.72,
+   "fim": 41.24,
+   "duracao": 10.52,
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 30.72,
+     "fim": 30.94
+    },
+    {
+     "w": "junto",
+     "ini": 30.94,
+     "fim": 31.14
+    },
+    {
+     "w": "com",
+     "ini": 31.14,
+     "fim": 31.36
+    },
+    {
+     "w": "o",
+     "ini": 31.36,
+     "fim": 31.42
+    },
+    {
+     "w": "desemprego",
+     "ini": 31.42,
+     "fim": 32.02
+    },
+    {
+     "w": "vem",
+     "ini": 32.02,
+     "fim": 32.22
+    },
+    {
+     "w": "a",
+     "ini": 32.22,
+     "fim": 32.34
+    },
+    {
+     "w": "vergonha:",
+     "ini": 32.34,
+     "fim": 32.84
+    },
+    {
+     "w": "de",
+     "ini": 33.68,
+     "fim": 33.86
+    },
+    {
+     "w": "pedir",
+     "ini": 33.86,
+     "fim": 34.12
+    },
+    {
+     "w": "ajuda,",
+     "ini": 34.12,
+     "fim": 34.64
+    },
+    {
+     "w": "de",
+     "ini": 34.82,
+     "fim": 34.88
+    },
+    {
+     "w": "encarar",
+     "ini": 34.88,
+     "fim": 35.22
+    },
+    {
+     "w": "a",
+     "ini": 35.22,
+     "fim": 35.34
+    },
+    {
+     "w": "família,",
+     "ini": 35.34,
+     "fim": 35.78
+    },
+    {
+     "w": "e",
+     "ini": 36.26,
+     "fim": 36.64
+    },
+    {
+     "w": "de",
+     "ini": 36.64,
+     "fim": 36.74
+    },
+    {
+     "w": "responder",
+     "ini": 36.74,
+     "fim": 37.14
+    },
+    {
+     "w": "quando",
+     "ini": 37.14,
+     "fim": 37.44
+    },
+    {
+     "w": "alguém",
+     "ini": 37.44,
+     "fim": 37.72
+    },
+    {
+     "w": "pergunta:",
+     "ini": 37.72,
+     "fim": 38.32
+    },
+    {
+     "w": "e",
+     "ini": 39.06,
+     "fim": 39.3
+    },
+    {
+     "w": "o",
+     "ini": 39.3,
+     "fim": 39.38
+    },
+    {
+     "w": "trabalho,",
+     "ini": 39.38,
+     "fim": 39.78
+    },
+    {
+     "w": "como",
+     "ini": 40.48,
+     "fim": 40.98
+    },
+    {
+     "w": "vai?",
+     "ini": 40.98,
+     "fim": 41.24
+    }
+   ]
+  },
+  {
+   "bloco": "emprego",
+   "titulo_bloco": "Quando a porta parece fechada",
+   "frase": "Cada entrevista que não deu certo parece dizer que você não serve, e aos poucos você começa a acreditar nisso.",
+   "tag_visual": "lago_alpino",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 3,
+   "wav": "work/r17/x.wav",
+   "inicio": 43.2,
+   "fim": 50.72,
+   "duracao": 7.52,
+   "palavras": [
+    {
+     "w": "Cada",
+     "ini": 43.2,
+     "fim": 43.54
+    },
+    {
+     "w": "entrevista",
+     "ini": 43.54,
+     "fim": 44.08
+    },
+    {
+     "w": "que",
+     "ini": 44.08,
+     "fim": 44.24
+    },
+    {
+     "w": "não",
+     "ini": 44.24,
+     "fim": 44.38
+    },
+    {
+     "w": "deu",
+     "ini": 44.38,
+     "fim": 44.5
+    },
+    {
+     "w": "certo",
+     "ini": 44.5,
+     "fim": 44.92
+    },
+    {
+     "w": "parece",
+     "ini": 44.92,
+     "fim": 45.32
+    },
+    {
+     "w": "dizer",
+     "ini": 45.32,
+     "fim": 45.82
+    },
+    {
+     "w": "que",
+     "ini": 45.82,
+     "fim": 45.96
+    },
+    {
+     "w": "você",
+     "ini": 45.96,
+     "fim": 46.24
+    },
+    {
+     "w": "não",
+     "ini": 46.24,
+     "fim": 46.42
+    },
+    {
+     "w": "serve,",
+     "ini": 46.42,
+     "fim": 46.8
+    },
+    {
+     "w": "e",
+     "ini": 47.7,
+     "fim": 48.38
+    },
+    {
+     "w": "aos",
+     "ini": 48.38,
+     "fim": 48.52
+    },
+    {
+     "w": "poucos",
+     "ini": 48.52,
+     "fim": 48.98
+    },
+    {
+     "w": "você",
+     "ini": 48.98,
+     "fim": 49.28
+    },
+    {
+     "w": "começa",
+     "ini": 49.28,
+     "fim": 49.64
+    },
+    {
+     "w": "a",
+     "ini": 49.64,
+     "fim": 49.86
+    },
+    {
+     "w": "acreditar",
+     "ini": 49.86,
+     "fim": 50.26
+    },
+    {
+     "w": "nisso.",
+     "ini": 50.26,
+     "fim": 50.72
+    }
+   ]
+  },
+  {
+   "bloco": "emprego",
+   "titulo_bloco": "Quando a porta parece fechada",
+   "frase": "Se é assim que você chegou aqui hoje, eu quero orar por você, porque o seu valor não está no crachá que você usa, e Deus ainda tem portas para abrir na sua vida.",
+   "tag_visual": "trigo",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 4,
+   "wav": "work/r17/x.wav",
+   "inicio": 52.0,
+   "fim": 63.02,
+   "duracao": 11.02,
+   "palavras": [
+    {
+     "w": "Se",
+     "ini": 52.0,
+     "fim": 52.58
+    },
+    {
+     "w": "é",
+     "ini": 52.58,
+     "fim": 52.7
+    },
+    {
+     "w": "assim",
+     "ini": 52.7,
+     "fim": 52.94
+    },
+    {
+     "w": "que",
+     "ini": 52.94,
+     "fim": 53.08
+    },
+    {
+     "w": "você",
+     "ini": 53.08,
+     "fim": 53.3
+    },
+    {
+     "w": "chegou",
+     "ini": 53.3,
+     "fim": 53.64
+    },
+    {
+     "w": "aqui",
+     "ini": 53.64,
+     "fim": 53.88
+    },
+    {
+     "w": "hoje,",
+     "ini": 53.88,
+     "fim": 54.28
+    },
+    {
+     "w": "eu",
+     "ini": 54.68,
+     "fim": 54.76
+    },
+    {
+     "w": "quero",
+     "ini": 54.76,
+     "fim": 54.9
+    },
+    {
+     "w": "orar",
+     "ini": 54.9,
+     "fim": 55.22
+    },
+    {
+     "w": "por",
+     "ini": 55.22,
+     "fim": 55.38
+    },
+    {
+     "w": "você,",
+     "ini": 55.38,
+     "fim": 55.78
+    },
+    {
+     "w": "porque",
+     "ini": 56.54,
+     "fim": 57.06
+    },
+    {
+     "w": "o",
+     "ini": 57.06,
+     "fim": 57.2
+    },
+    {
+     "w": "seu",
+     "ini": 57.2,
+     "fim": 57.3
+    },
+    {
+     "w": "valor",
+     "ini": 57.3,
+     "fim": 57.64
+    },
+    {
+     "w": "não",
+     "ini": 57.64,
+     "fim": 57.82
+    },
+    {
+     "w": "está",
+     "ini": 57.82,
+     "fim": 58.06
+    },
+    {
+     "w": "no",
+     "ini": 58.06,
+     "fim": 58.22
+    },
+    {
+     "w": "crachá",
+     "ini": 58.22,
+     "fim": 58.7
+    },
+    {
+     "w": "que",
+     "ini": 58.7,
+     "fim": 58.86
+    },
+    {
+     "w": "você",
+     "ini": 58.86,
+     "fim": 59.16
+    },
+    {
+     "w": "usa,",
+     "ini": 59.16,
+     "fim": 59.52
+    },
+    {
+     "w": "e",
+     "ini": 60.38,
+     "fim": 60.52
+    },
+    {
+     "w": "Deus",
+     "ini": 60.52,
+     "fim": 60.7
+    },
+    {
+     "w": "ainda",
+     "ini": 60.7,
+     "fim": 60.96
+    },
+    {
+     "w": "tem",
+     "ini": 60.96,
+     "fim": 61.22
+    },
+    {
+     "w": "portas",
+     "ini": 61.22,
+     "fim": 61.84
+    },
+    {
+     "w": "para",
+     "ini": 61.84,
+     "fim": 62.06
+    },
+    {
+     "w": "abrir",
+     "ini": 62.06,
+     "fim": 62.36
+    },
+    {
+     "w": "na",
+     "ini": 62.36,
+     "fim": 62.5
+    },
+    {
+     "w": "sua",
+     "ini": 62.5,
+     "fim": 62.68
+    },
+    {
+     "w": "vida.",
+     "ini": 62.68,
+     "fim": 63.02
+    }
+   ]
+  },
+  {
+   "bloco": "palavra",
+   "titulo_bloco": "Uma porta aberta",
+   "frase": "Ouça a Palavra do Senhor no livro do Apocalipse, capítulo três, versículo oito.",
+   "tag_visual": "dolomitas",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 5,
+   "wav": "work/r17/x.wav",
+   "inicio": 65.48,
+   "fim": 72.64,
+   "duracao": 7.16,
+   "palavras": [
+    {
+     "w": "Ouça",
+     "ini": 65.48,
+     "fim": 66.06
+    },
+    {
+     "w": "a",
+     "ini": 66.06,
+     "fim": 66.24
+    },
+    {
+     "w": "Palavra",
+     "ini": 66.24,
+     "fim": 66.4
+    },
+    {
+     "w": "do",
+     "ini": 66.4,
+     "fim": 66.66
+    },
+    {
+     "w": "Senhor",
+     "ini": 66.66,
+     "fim": 66.94
+    },
+    {
+     "w": "no",
+     "ini": 66.94,
+     "fim": 67.24
+    },
+    {
+     "w": "livro",
+     "ini": 67.24,
+     "fim": 67.54
+    },
+    {
+     "w": "do",
+     "ini": 67.54,
+     "fim": 67.72
+    },
+    {
+     "w": "Apocalipse,",
+     "ini": 67.72,
+     "fim": 68.44
+    },
+    {
+     "w": "capítulo",
+     "ini": 69.4,
+     "fim": 69.88
+    },
+    {
+     "w": "três,",
+     "ini": 69.88,
+     "fim": 70.7
+    },
+    {
+     "w": "versículo",
+     "ini": 70.7,
+     "fim": 71.2
+    },
+    {
+     "w": "oito.",
+     "ini": 71.2,
+     "fim": 72.64
+    }
+   ]
+  },
+  {
+   "bloco": "palavra",
+   "titulo_bloco": "Uma porta aberta",
+   "frase": "Eu conheço as suas obras; coloquei diante de você uma porta aberta, que ninguém pode fechar.",
+   "tag_visual": "nascer_sol",
+   "mostrar_texto": true,
+   "referencia": "Apocalipse 3:8",
+   "destaque": "Uma porta *aberta*.",
+   "rodape": "QUE NINGUÉM PODE FECHAR",
+   "idx": 6,
+   "wav": "work/r17/x.wav",
+   "inicio": 72.64,
+   "fim": 79.64,
+   "duracao": 7.0,
+   "palavras": [
+    {
+     "w": "Eu",
+     "ini": 72.64,
+     "fim": 73.28
+    },
+    {
+     "w": "conheço",
+     "ini": 73.28,
+     "fim": 73.68
+    },
+    {
+     "w": "as",
+     "ini": 73.68,
+     "fim": 73.8
+    },
+    {
+     "w": "suas",
+     "ini": 73.8,
+     "fim": 73.94
+    },
+    {
+     "w": "obras;",
+     "ini": 73.94,
+     "fim": 74.34
+    },
+    {
+     "w": "coloquei",
+     "ini": 75.22,
+     "fim": 75.84
+    },
+    {
+     "w": "diante",
+     "ini": 75.84,
+     "fim": 76.1
+    },
+    {
+     "w": "de",
+     "ini": 76.1,
+     "fim": 76.28
+    },
+    {
+     "w": "você",
+     "ini": 76.28,
+     "fim": 76.58
+    },
+    {
+     "w": "uma",
+     "ini": 76.58,
+     "fim": 76.8
+    },
+    {
+     "w": "porta",
+     "ini": 76.8,
+     "fim": 77.14
+    },
+    {
+     "w": "aberta,",
+     "ini": 77.14,
+     "fim": 77.68
+    },
+    {
+     "w": "que",
+     "ini": 77.68,
+     "fim": 78.54
+    },
+    {
+     "w": "ninguém",
+     "ini": 78.54,
+     "fim": 78.74
+    },
+    {
+     "w": "pode",
+     "ini": 78.74,
+     "fim": 79.1
+    },
+    {
+     "w": "fechar.",
+     "ini": 79.1,
+     "fim": 79.64
+    }
+   ]
+  },
+  {
+   "bloco": "palavra",
+   "titulo_bloco": "Uma porta aberta",
+   "frase": "E o sábio aconselha: entregue ao Senhor tudo o que você faz, e os seus planos vão dar certo.",
+   "tag_visual": "alpes_verde",
+   "mostrar_texto": true,
+   "referencia": "Provérbios 16:3",
+   "destaque": "Entregue ao *Senhor*.",
+   "rodape": "E OS PLANOS VÃO DAR CERTO",
+   "idx": 7,
+   "wav": "work/r17/x.wav",
+   "inicio": 81.22,
+   "fim": 87.94,
+   "duracao": 6.72,
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 81.22,
+     "fim": 81.46
+    },
+    {
+     "w": "o",
+     "ini": 81.46,
+     "fim": 81.56
+    },
+    {
+     "w": "sábio",
+     "ini": 81.56,
+     "fim": 81.84
+    },
+    {
+     "w": "aconselha:",
+     "ini": 81.84,
+     "fim": 82.54
+    },
+    {
+     "w": "entregue",
+     "ini": 83.3,
+     "fim": 83.78
+    },
+    {
+     "w": "ao",
+     "ini": 83.78,
+     "fim": 83.92
+    },
+    {
+     "w": "Senhor",
+     "ini": 83.92,
+     "fim": 84.14
+    },
+    {
+     "w": "tudo",
+     "ini": 84.14,
+     "fim": 84.72
+    },
+    {
+     "w": "o",
+     "ini": 84.72,
+     "fim": 84.88
+    },
+    {
+     "w": "que",
+     "ini": 84.88,
+     "fim": 84.93
+    },
+    {
+     "w": "você",
+     "ini": 84.92,
+     "fim": 85.18
+    },
+    {
+     "w": "faz,",
+     "ini": 85.18,
+     "fim": 85.6
+    },
+    {
+     "w": "e",
+     "ini": 86.26,
+     "fim": 86.56
+    },
+    {
+     "w": "os",
+     "ini": 86.56,
+     "fim": 86.66
+    },
+    {
+     "w": "seus",
+     "ini": 86.66,
+     "fim": 86.76
+    },
+    {
+     "w": "planos",
+     "ini": 86.76,
+     "fim": 87.26
+    },
+    {
+     "w": "vão",
+     "ini": 87.26,
+     "fim": 87.38
+    },
+    {
+     "w": "dar",
+     "ini": 87.38,
+     "fim": 87.56
+    },
+    {
+     "w": "certo.",
+     "ini": 87.56,
+     "fim": 87.94
+    }
+   ]
+  },
+  {
+   "bloco": "palavra",
+   "titulo_bloco": "Uma porta aberta",
+   "frase": "E Davi testemunhou: eu fui jovem e agora estou velho, e nunca vi o justo abandonado, nem os seus filhos pedindo pão.",
+   "tag_visual": "lago_alpino",
+   "mostrar_texto": true,
+   "referencia": "Salmo 37:25",
+   "idx": 8,
+   "wav": "work/r17/x.wav",
+   "inicio": 89.28,
+   "fim": 98.92,
+   "duracao": 9.64,
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 89.28,
+     "fim": 89.44
+    },
+    {
+     "w": "Davi",
+     "ini": 89.44,
+     "fim": 89.974
+    },
+    {
+     "w": "testemunhou:",
+     "ini": 89.974,
+     "fim": 91.22
+    },
+    {
+     "w": "eu",
+     "ini": 91.22,
+     "fim": 91.36
+    },
+    {
+     "w": "fui",
+     "ini": 91.36,
+     "fim": 91.54
+    },
+    {
+     "w": "jovem",
+     "ini": 91.54,
+     "fim": 92.04
+    },
+    {
+     "w": "e",
+     "ini": 92.74,
+     "fim": 92.79
+    },
+    {
+     "w": "agora",
+     "ini": 92.78,
+     "fim": 93.0
+    },
+    {
+     "w": "estou",
+     "ini": 93.0,
+     "fim": 93.28
+    },
+    {
+     "w": "velho,",
+     "ini": 93.28,
+     "fim": 93.74
+    },
+    {
+     "w": "e",
+     "ini": 94.9,
+     "fim": 94.98
+    },
+    {
+     "w": "nunca",
+     "ini": 94.98,
+     "fim": 95.18
+    },
+    {
+     "w": "vi",
+     "ini": 95.18,
+     "fim": 95.46
+    },
+    {
+     "w": "o",
+     "ini": 95.46,
+     "fim": 95.56
+    },
+    {
+     "w": "justo",
+     "ini": 95.56,
+     "fim": 95.8
+    },
+    {
+     "w": "abandonado,",
+     "ini": 95.8,
+     "fim": 96.64
+    },
+    {
+     "w": "nem",
+     "ini": 97.2,
+     "fim": 97.52
+    },
+    {
+     "w": "os",
+     "ini": 97.52,
+     "fim": 97.64
+    },
+    {
+     "w": "seus",
+     "ini": 97.64,
+     "fim": 97.74
+    },
+    {
+     "w": "filhos",
+     "ini": 97.74,
+     "fim": 98.16
+    },
+    {
+     "w": "pedindo",
+     "ini": 98.16,
+     "fim": 98.58
+    },
+    {
+     "w": "pão.",
+     "ini": 98.58,
+     "fim": 98.92
+    }
+   ]
+  },
+  {
+   "bloco": "porta",
+   "titulo_bloco": "Quem abre e quem fecha",
+   "frase": "Repara em quem está falando: é Jesus quem tem a chave; Ele abre e ninguém fecha, Ele fecha e ninguém abre.",
+   "tag_visual": "trigo",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 9,
+   "wav": "work/r17/x.wav",
+   "inicio": 98.92,
+   "fim": 109.06,
+   "duracao": 10.14,
+   "palavras": [
+    {
+     "w": "Repara",
+     "ini": 98.92,
+     "fim": 100.52
+    },
+    {
+     "w": "em",
+     "ini": 100.52,
+     "fim": 101.32
+    },
+    {
+     "w": "quem",
+     "ini": 101.32,
+     "fim": 101.52
+    },
+    {
+     "w": "está",
+     "ini": 101.52,
+     "fim": 101.72
+    },
+    {
+     "w": "falando:",
+     "ini": 101.72,
+     "fim": 102.22
+    },
+    {
+     "w": "é",
+     "ini": 102.62,
+     "fim": 103.36
+    },
+    {
+     "w": "Jesus",
+     "ini": 103.36,
+     "fim": 103.6
+    },
+    {
+     "w": "quem",
+     "ini": 103.6,
+     "fim": 103.88
+    },
+    {
+     "w": "tem",
+     "ini": 103.88,
+     "fim": 104.06
+    },
+    {
+     "w": "a",
+     "ini": 104.06,
+     "fim": 104.2
+    },
+    {
+     "w": "chave;",
+     "ini": 104.2,
+     "fim": 104.6
+    },
+    {
+     "w": "Ele",
+     "ini": 105.58,
+     "fim": 105.84
+    },
+    {
+     "w": "abre",
+     "ini": 105.84,
+     "fim": 106.14
+    },
+    {
+     "w": "e",
+     "ini": 106.14,
+     "fim": 106.28
+    },
+    {
+     "w": "ninguém",
+     "ini": 106.28,
+     "fim": 106.46
+    },
+    {
+     "w": "fecha,",
+     "ini": 106.46,
+     "fim": 107.12
+    },
+    {
+     "w": "Ele",
+     "ini": 107.66,
+     "fim": 107.82
+    },
+    {
+     "w": "fecha",
+     "ini": 107.82,
+     "fim": 108.3
+    },
+    {
+     "w": "e",
+     "ini": 108.3,
+     "fim": 108.4
+    },
+    {
+     "w": "ninguém",
+     "ini": 108.4,
+     "fim": 108.62
+    },
+    {
+     "w": "abre.",
+     "ini": 108.62,
+     "fim": 109.06
+    }
+   ]
+  },
+  {
+   "bloco": "porta",
+   "titulo_bloco": "Quem abre e quem fecha",
+   "frase": "Isso quer dizer que a última palavra sobre o seu sustento não está com o mercado, nem com o chefe, nem com a crise; está com Deus.",
+   "tag_visual": "cachoeira",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 10,
+   "wav": "work/r17/x.wav",
+   "inicio": 110.76,
+   "fim": 118.84,
+   "duracao": 8.08,
+   "palavras": [
+    {
+     "w": "Isso",
+     "ini": 110.76,
+     "fim": 111.16
+    },
+    {
+     "w": "quer",
+     "ini": 111.16,
+     "fim": 111.3
+    },
+    {
+     "w": "dizer",
+     "ini": 111.3,
+     "fim": 111.6
+    },
+    {
+     "w": "que",
+     "ini": 111.6,
+     "fim": 111.8
+    },
+    {
+     "w": "a",
+     "ini": 111.8,
+     "fim": 111.88
+    },
+    {
+     "w": "última",
+     "ini": 111.88,
+     "fim": 112.1
+    },
+    {
+     "w": "palavra",
+     "ini": 112.1,
+     "fim": 112.64
+    },
+    {
+     "w": "sobre",
+     "ini": 112.64,
+     "fim": 112.96
+    },
+    {
+     "w": "o",
+     "ini": 112.96,
+     "fim": 113.01
+    },
+    {
+     "w": "seu",
+     "ini": 112.96,
+     "fim": 113.2
+    },
+    {
+     "w": "sustento",
+     "ini": 113.2,
+     "fim": 113.72
+    },
+    {
+     "w": "não",
+     "ini": 113.72,
+     "fim": 113.98
+    },
+    {
+     "w": "está",
+     "ini": 113.98,
+     "fim": 114.22
+    },
+    {
+     "w": "com",
+     "ini": 114.22,
+     "fim": 114.4
+    },
+    {
+     "w": "o",
+     "ini": 114.4,
+     "fim": 114.45
+    },
+    {
+     "w": "mercado,",
+     "ini": 114.4,
+     "fim": 114.86
+    },
+    {
+     "w": "nem",
+     "ini": 115.52,
+     "fim": 115.76
+    },
+    {
+     "w": "com",
+     "ini": 115.76,
+     "fim": 115.9
+    },
+    {
+     "w": "o",
+     "ini": 115.9,
+     "fim": 115.95
+    },
+    {
+     "w": "chefe,",
+     "ini": 115.9,
+     "fim": 116.42
+    },
+    {
+     "w": "nem",
+     "ini": 116.56,
+     "fim": 116.66
+    },
+    {
+     "w": "com",
+     "ini": 116.66,
+     "fim": 116.78
+    },
+    {
+     "w": "a",
+     "ini": 116.78,
+     "fim": 116.86
+    },
+    {
+     "w": "crise;",
+     "ini": 116.86,
+     "fim": 117.12
+    },
+    {
+     "w": "está",
+     "ini": 118.08,
+     "fim": 118.44
+    },
+    {
+     "w": "com",
+     "ini": 118.44,
+     "fim": 118.64
+    },
+    {
+     "w": "Deus.",
+     "ini": 118.64,
+     "fim": 118.84
+    }
+   ]
+  },
+  {
+   "bloco": "porta",
+   "titulo_bloco": "Quem abre e quem fecha",
+   "frase": "Às vezes uma porta se fecha porque Deus está te protegendo de um lugar que ia te ferir, e preparando outro onde você vai florescer.",
+   "tag_visual": "dolomitas",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 11,
+   "wav": "work/r17/x.wav",
+   "inicio": 120.34,
+   "fim": 128.78,
+   "duracao": 8.44,
+   "palavras": [
+    {
+     "w": "Às",
+     "ini": 120.34,
+     "fim": 120.74
+    },
+    {
+     "w": "vezes",
+     "ini": 120.74,
+     "fim": 120.84
+    },
+    {
+     "w": "uma",
+     "ini": 120.84,
+     "fim": 121.06
+    },
+    {
+     "w": "porta",
+     "ini": 121.06,
+     "fim": 121.38
+    },
+    {
+     "w": "se",
+     "ini": 121.38,
+     "fim": 121.64
+    },
+    {
+     "w": "fecha",
+     "ini": 121.64,
+     "fim": 122.06
+    },
+    {
+     "w": "porque",
+     "ini": 122.06,
+     "fim": 122.32
+    },
+    {
+     "w": "Deus",
+     "ini": 122.32,
+     "fim": 122.6
+    },
+    {
+     "w": "está",
+     "ini": 122.6,
+     "fim": 122.86
+    },
+    {
+     "w": "te",
+     "ini": 122.86,
+     "fim": 122.98
+    },
+    {
+     "w": "protegendo",
+     "ini": 122.98,
+     "fim": 123.58
+    },
+    {
+     "w": "de",
+     "ini": 123.58,
+     "fim": 123.76
+    },
+    {
+     "w": "um",
+     "ini": 123.76,
+     "fim": 123.86
+    },
+    {
+     "w": "lugar",
+     "ini": 123.86,
+     "fim": 124.16
+    },
+    {
+     "w": "que",
+     "ini": 124.16,
+     "fim": 124.38
+    },
+    {
+     "w": "ia",
+     "ini": 124.38,
+     "fim": 124.51
+    },
+    {
+     "w": "te",
+     "ini": 124.51,
+     "fim": 124.64
+    },
+    {
+     "w": "ferir,",
+     "ini": 124.64,
+     "fim": 125.04
+    },
+    {
+     "w": "e",
+     "ini": 125.54,
+     "fim": 126.16
+    },
+    {
+     "w": "preparando",
+     "ini": 126.16,
+     "fim": 126.64
+    },
+    {
+     "w": "outro",
+     "ini": 126.64,
+     "fim": 127.06
+    },
+    {
+     "w": "onde",
+     "ini": 127.06,
+     "fim": 127.62
+    },
+    {
+     "w": "você",
+     "ini": 127.62,
+     "fim": 127.98
+    },
+    {
+     "w": "vai",
+     "ini": 127.98,
+     "fim": 128.16
+    },
+    {
+     "w": "florescer.",
+     "ini": 128.16,
+     "fim": 128.78
+    }
+   ]
+  },
+  {
+   "bloco": "porta",
+   "titulo_bloco": "Quem abre e quem fecha",
+   "frase": "E essa promessa foi feita para uma igreja pequena, que tinha pouca força; Deus não esperou que ela ficasse grande para abrir a porta.",
+   "tag_visual": "nascer_sol",
+   "mostrar_texto": false,
+   "referencia": null,
+   "destaque": "Pouca força, porta *aberta*.",
+   "rodape": "APOCALIPSE 3:8",
+   "idx": 12,
+   "wav": "work/r17/x.wav",
+   "inicio": 130.58,
+   "fim": 139.7,
+   "duracao": 9.12,
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 130.58,
+     "fim": 131.02
+    },
+    {
+     "w": "essa",
+     "ini": 131.02,
+     "fim": 131.18
+    },
+    {
+     "w": "promessa",
+     "ini": 131.18,
+     "fim": 131.64
+    },
+    {
+     "w": "foi",
+     "ini": 131.64,
+     "fim": 131.88
+    },
+    {
+     "w": "feita",
+     "ini": 131.88,
+     "fim": 132.24
+    },
+    {
+     "w": "para",
+     "ini": 132.24,
+     "fim": 132.44
+    },
+    {
+     "w": "uma",
+     "ini": 132.44,
+     "fim": 132.58
+    },
+    {
+     "w": "igreja",
+     "ini": 132.58,
+     "fim": 132.92
+    },
+    {
+     "w": "pequena,",
+     "ini": 132.92,
+     "fim": 133.48
+    },
+    {
+     "w": "que",
+     "ini": 133.48,
+     "fim": 134.68
+    },
+    {
+     "w": "tinha",
+     "ini": 134.68,
+     "fim": 134.9
+    },
+    {
+     "w": "pouca",
+     "ini": 134.9,
+     "fim": 135.32
+    },
+    {
+     "w": "força;",
+     "ini": 135.32,
+     "fim": 135.82
+    },
+    {
+     "w": "Deus",
+     "ini": 136.7,
+     "fim": 136.88
+    },
+    {
+     "w": "não",
+     "ini": 136.88,
+     "fim": 137.04
+    },
+    {
+     "w": "esperou",
+     "ini": 137.04,
+     "fim": 137.44
+    },
+    {
+     "w": "que",
+     "ini": 137.44,
+     "fim": 137.64
+    },
+    {
+     "w": "ela",
+     "ini": 137.64,
+     "fim": 137.76
+    },
+    {
+     "w": "ficasse",
+     "ini": 137.76,
+     "fim": 138.1
+    },
+    {
+     "w": "grande",
+     "ini": 138.1,
+     "fim": 138.64
+    },
+    {
+     "w": "para",
+     "ini": 138.64,
+     "fim": 138.96
+    },
+    {
+     "w": "abrir",
+     "ini": 138.96,
+     "fim": 139.22
+    },
+    {
+     "w": "a",
+     "ini": 139.22,
+     "fim": 139.32
+    },
+    {
+     "w": "porta.",
+     "ini": 139.32,
+     "fim": 139.7
+    }
+   ]
+  },
+  {
+   "bloco": "parte",
+   "titulo_bloco": "Fazer a sua parte",
+   "frase": "Entregar ao Senhor não é ficar parado; é mandar o currículo, ir à entrevista, aprender algo novo, aceitar o trabalho honesto que aparecer, e confiar que Deus está guiando os seus passos.",
+   "tag_visual": "alpes_verde",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 13,
+   "wav": "work/r17/x.wav",
+   "inicio": 142.14,
+   "fim": 156.08,
+   "duracao": 13.94,
+   "palavras": [
+    {
+     "w": "Entregar",
+     "ini": 142.14,
+     "fim": 142.54
+    },
+    {
+     "w": "ao",
+     "ini": 142.54,
+     "fim": 142.7
+    },
+    {
+     "w": "Senhor",
+     "ini": 142.7,
+     "fim": 142.96
+    },
+    {
+     "w": "não",
+     "ini": 142.96,
+     "fim": 143.2
+    },
+    {
+     "w": "é",
+     "ini": 143.2,
+     "fim": 143.36
+    },
+    {
+     "w": "ficar",
+     "ini": 143.36,
+     "fim": 143.54
+    },
+    {
+     "w": "parado;",
+     "ini": 143.54,
+     "fim": 144.08
+    },
+    {
+     "w": "é",
+     "ini": 145.12,
+     "fim": 145.32
+    },
+    {
+     "w": "mandar",
+     "ini": 145.32,
+     "fim": 145.58
+    },
+    {
+     "w": "o",
+     "ini": 145.58,
+     "fim": 145.74
+    },
+    {
+     "w": "currículo,",
+     "ini": 145.74,
+     "fim": 146.22
+    },
+    {
+     "w": "ir",
+     "ini": 146.92,
+     "fim": 147.04
+    },
+    {
+     "w": "à",
+     "ini": 147.04,
+     "fim": 147.14
+    },
+    {
+     "w": "entrevista,",
+     "ini": 147.14,
+     "fim": 147.76
+    },
+    {
+     "w": "aprender",
+     "ini": 148.48,
+     "fim": 148.76
+    },
+    {
+     "w": "algo",
+     "ini": 148.76,
+     "fim": 149.04
+    },
+    {
+     "w": "novo,",
+     "ini": 149.04,
+     "fim": 149.38
+    },
+    {
+     "w": "aceitar",
+     "ini": 150.14,
+     "fim": 150.68
+    },
+    {
+     "w": "o",
+     "ini": 150.68,
+     "fim": 150.8
+    },
+    {
+     "w": "trabalho",
+     "ini": 150.8,
+     "fim": 151.12
+    },
+    {
+     "w": "honesto",
+     "ini": 151.12,
+     "fim": 151.7
+    },
+    {
+     "w": "que",
+     "ini": 151.7,
+     "fim": 151.82
+    },
+    {
+     "w": "aparecer,",
+     "ini": 151.82,
+     "fim": 152.22
+    },
+    {
+     "w": "e",
+     "ini": 153.56,
+     "fim": 153.8
+    },
+    {
+     "w": "confiar",
+     "ini": 153.8,
+     "fim": 154.2
+    },
+    {
+     "w": "que",
+     "ini": 154.2,
+     "fim": 154.42
+    },
+    {
+     "w": "Deus",
+     "ini": 154.42,
+     "fim": 154.62
+    },
+    {
+     "w": "está",
+     "ini": 154.62,
+     "fim": 154.88
+    },
+    {
+     "w": "guiando",
+     "ini": 154.88,
+     "fim": 155.26
+    },
+    {
+     "w": "os",
+     "ini": 155.26,
+     "fim": 155.31
+    },
+    {
+     "w": "seus",
+     "ini": 155.26,
+     "fim": 155.46
+    },
+    {
+     "w": "passos.",
+     "ini": 155.46,
+     "fim": 156.08
+    }
+   ]
+  },
+  {
+   "bloco": "parte",
+   "titulo_bloco": "Fazer a sua parte",
+   "frase": "E enquanto a resposta não chega, Deus cuida de você de formas que você nem percebe: um amigo que ajuda, uma cesta que aparece, um serviço que segura o mês.",
+   "tag_visual": "lago_alpino",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 14,
+   "wav": "work/r17/x.wav",
+   "inicio": 156.08,
+   "fim": 170.12,
+   "duracao": 14.04,
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 156.08,
+     "fim": 157.66
+    },
+    {
+     "w": "enquanto",
+     "ini": 157.66,
+     "fim": 158.18
+    },
+    {
+     "w": "a",
+     "ini": 158.18,
+     "fim": 158.3
+    },
+    {
+     "w": "resposta",
+     "ini": 158.3,
+     "fim": 158.58
+    },
+    {
+     "w": "não",
+     "ini": 158.58,
+     "fim": 158.9
+    },
+    {
+     "w": "chega,",
+     "ini": 158.9,
+     "fim": 159.28
+    },
+    {
+     "w": "Deus",
+     "ini": 160.06,
+     "fim": 160.36
+    },
+    {
+     "w": "cuida",
+     "ini": 160.36,
+     "fim": 160.74
+    },
+    {
+     "w": "de",
+     "ini": 160.74,
+     "fim": 160.88
+    },
+    {
+     "w": "você",
+     "ini": 160.88,
+     "fim": 161.16
+    },
+    {
+     "w": "de",
+     "ini": 161.16,
+     "fim": 161.3
+    },
+    {
+     "w": "formas",
+     "ini": 161.3,
+     "fim": 161.68
+    },
+    {
+     "w": "que",
+     "ini": 161.68,
+     "fim": 161.94
+    },
+    {
+     "w": "você",
+     "ini": 161.94,
+     "fim": 162.16
+    },
+    {
+     "w": "nem",
+     "ini": 162.16,
+     "fim": 162.36
+    },
+    {
+     "w": "percebe:",
+     "ini": 162.36,
+     "fim": 162.98
+    },
+    {
+     "w": "um",
+     "ini": 164.44,
+     "fim": 164.64
+    },
+    {
+     "w": "amigo",
+     "ini": 164.64,
+     "fim": 164.92
+    },
+    {
+     "w": "que",
+     "ini": 164.92,
+     "fim": 165.16
+    },
+    {
+     "w": "ajuda,",
+     "ini": 165.16,
+     "fim": 165.56
+    },
+    {
+     "w": "uma",
+     "ini": 166.32,
+     "fim": 166.48
+    },
+    {
+     "w": "cesta",
+     "ini": 166.48,
+     "fim": 166.9
+    },
+    {
+     "w": "que",
+     "ini": 166.9,
+     "fim": 167.08
+    },
+    {
+     "w": "aparece,",
+     "ini": 167.08,
+     "fim": 167.48
+    },
+    {
+     "w": "um",
+     "ini": 168.74,
+     "fim": 168.88
+    },
+    {
+     "w": "serviço",
+     "ini": 168.88,
+     "fim": 169.36
+    },
+    {
+     "w": "que",
+     "ini": 169.36,
+     "fim": 169.5
+    },
+    {
+     "w": "segura",
+     "ini": 169.5,
+     "fim": 169.78
+    },
+    {
+     "w": "o",
+     "ini": 169.78,
+     "fim": 169.88
+    },
+    {
+     "w": "mês.",
+     "ini": 169.88,
+     "fim": 170.12
+    }
+   ]
+  },
+  {
+   "bloco": "parte",
+   "titulo_bloco": "Fazer a sua parte",
+   "frase": "Davi viu isso a vida inteira: Deus pode até nos fazer esperar, mas nunca abandona os Seus filhos.",
+   "tag_visual": "trigo",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 15,
+   "wav": "work/r17/x.wav",
+   "inicio": 170.12,
+   "fim": 178.78,
+   "duracao": 8.66,
+   "palavras": [
+    {
+     "w": "Davi",
+     "ini": 170.12,
+     "fim": 170.798
+    },
+    {
+     "w": "viu",
+     "ini": 170.798,
+     "fim": 171.363
+    },
+    {
+     "w": "isso",
+     "ini": 171.363,
+     "fim": 172.041
+    },
+    {
+     "w": "a",
+     "ini": 172.041,
+     "fim": 172.38
+    },
+    {
+     "w": "vida",
+     "ini": 172.38,
+     "fim": 172.6
+    },
+    {
+     "w": "inteira:",
+     "ini": 172.6,
+     "fim": 173.14
+    },
+    {
+     "w": "Deus",
+     "ini": 173.74,
+     "fim": 174.34
+    },
+    {
+     "w": "pode",
+     "ini": 174.34,
+     "fim": 174.72
+    },
+    {
+     "w": "até",
+     "ini": 174.72,
+     "fim": 174.9
+    },
+    {
+     "w": "nos",
+     "ini": 174.9,
+     "fim": 175.08
+    },
+    {
+     "w": "fazer",
+     "ini": 175.08,
+     "fim": 175.36
+    },
+    {
+     "w": "esperar,",
+     "ini": 175.36,
+     "fim": 175.82
+    },
+    {
+     "w": "mas",
+     "ini": 176.72,
+     "fim": 177.28
+    },
+    {
+     "w": "nunca",
+     "ini": 177.28,
+     "fim": 177.52
+    },
+    {
+     "w": "abandona",
+     "ini": 177.52,
+     "fim": 178.04
+    },
+    {
+     "w": "os",
+     "ini": 178.04,
+     "fim": 178.2
+    },
+    {
+     "w": "Seus",
+     "ini": 178.2,
+     "fim": 178.32
+    },
+    {
+     "w": "filhos.",
+     "ini": 178.32,
+     "fim": 178.78
+    }
+   ]
+  },
+  {
+   "bloco": "parte",
+   "titulo_bloco": "Fazer a sua parte",
+   "frase": "Vamos orar; e se você está precisando de um emprego, escreve nos comentários: Senhor, abre a porta; e conta qual é a sua profissão, que eu vou orar por ela.",
+   "tag_visual": "cachoeira",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 16,
+   "wav": "work/r17/x.wav",
+   "inicio": 180.0,
+   "fim": 197.4,
+   "duracao": 17.4,
+   "palavras": [
+    {
+     "w": "Vamos",
+     "ini": 180.0,
+     "fim": 180.34
+    },
+    {
+     "w": "orar;",
+     "ini": 180.34,
+     "fim": 180.74
+    },
+    {
+     "w": "e",
+     "ini": 182.26,
+     "fim": 182.62
+    },
+    {
+     "w": "se",
+     "ini": 182.62,
+     "fim": 182.68
+    },
+    {
+     "w": "você",
+     "ini": 182.68,
+     "fim": 182.88
+    },
+    {
+     "w": "está",
+     "ini": 182.88,
+     "fim": 183.12
+    },
+    {
+     "w": "precisando",
+     "ini": 183.12,
+     "fim": 183.68
+    },
+    {
+     "w": "de",
+     "ini": 183.68,
+     "fim": 183.82
+    },
+    {
+     "w": "um",
+     "ini": 183.82,
+     "fim": 183.92
+    },
+    {
+     "w": "emprego,",
+     "ini": 183.92,
+     "fim": 184.42
+    },
+    {
+     "w": "escreve",
+     "ini": 185.88,
+     "fim": 186.38
+    },
+    {
+     "w": "nos",
+     "ini": 186.38,
+     "fim": 186.58
+    },
+    {
+     "w": "comentários:",
+     "ini": 186.58,
+     "fim": 187.16
+    },
+    {
+     "w": "Senhor,",
+     "ini": 188.34,
+     "fim": 188.72
+    },
+    {
+     "w": "abre",
+     "ini": 188.72,
+     "fim": 189.56
+    },
+    {
+     "w": "a",
+     "ini": 189.56,
+     "fim": 189.7
+    },
+    {
+     "w": "porta;",
+     "ini": 189.7,
+     "fim": 190.04
+    },
+    {
+     "w": "e",
+     "ini": 190.04,
+     "fim": 192.04
+    },
+    {
+     "w": "conta",
+     "ini": 192.04,
+     "fim": 192.38
+    },
+    {
+     "w": "qual",
+     "ini": 192.87,
+     "fim": 193.22
+    },
+    {
+     "w": "é",
+     "ini": 193.22,
+     "fim": 193.36
+    },
+    {
+     "w": "a",
+     "ini": 193.36,
+     "fim": 193.46
+    },
+    {
+     "w": "sua",
+     "ini": 193.46,
+     "fim": 193.64
+    },
+    {
+     "w": "profissão,",
+     "ini": 193.64,
+     "fim": 194.26
+    },
+    {
+     "w": "que",
+     "ini": 195.92,
+     "fim": 196.46
+    },
+    {
+     "w": "eu",
+     "ini": 196.46,
+     "fim": 196.56
+    },
+    {
+     "w": "vou",
+     "ini": 196.56,
+     "fim": 196.68
+    },
+    {
+     "w": "orar",
+     "ini": 196.68,
+     "fim": 196.94
+    },
+    {
+     "w": "por",
+     "ini": 196.94,
+     "fim": 197.16
+    },
+    {
+     "w": "ela.",
+     "ini": 197.16,
+     "fim": 197.4
+    }
+   ]
+  },
+  {
+   "bloco": "oracao",
+   "titulo_bloco": "Abre a porta, Senhor",
+   "frase": "Senhor, Tu conheces a minha situação melhor do que ninguém: as contas atrasadas, as noites sem dormir e o medo do que vai ser amanhã.",
+   "tag_visual": "dolomitas",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 17,
+   "wav": "work/r17/x.wav",
+   "inicio": 200.26,
+   "fim": 211.9,
+   "duracao": 11.64,
+   "palavras": [
+    {
+     "w": "Senhor,",
+     "ini": 200.26,
+     "fim": 200.86
+    },
+    {
+     "w": "Tu",
+     "ini": 201.96,
+     "fim": 202.34
+    },
+    {
+     "w": "conheces",
+     "ini": 202.34,
+     "fim": 202.8
+    },
+    {
+     "w": "a",
+     "ini": 202.8,
+     "fim": 202.98
+    },
+    {
+     "w": "minha",
+     "ini": 202.98,
+     "fim": 203.08
+    },
+    {
+     "w": "situação",
+     "ini": 203.08,
+     "fim": 203.38
+    },
+    {
+     "w": "melhor",
+     "ini": 203.38,
+     "fim": 203.96
+    },
+    {
+     "w": "do",
+     "ini": 203.96,
+     "fim": 204.14
+    },
+    {
+     "w": "que",
+     "ini": 204.14,
+     "fim": 204.28
+    },
+    {
+     "w": "ninguém:",
+     "ini": 204.28,
+     "fim": 204.56
+    },
+    {
+     "w": "as",
+     "ini": 206.04,
+     "fim": 206.34
+    },
+    {
+     "w": "contas",
+     "ini": 206.34,
+     "fim": 206.66
+    },
+    {
+     "w": "atrasadas,",
+     "ini": 206.66,
+     "fim": 207.36
+    },
+    {
+     "w": "as",
+     "ini": 208.26,
+     "fim": 208.4
+    },
+    {
+     "w": "noites",
+     "ini": 208.4,
+     "fim": 208.74
+    },
+    {
+     "w": "sem",
+     "ini": 208.74,
+     "fim": 209.08
+    },
+    {
+     "w": "dormir",
+     "ini": 209.08,
+     "fim": 209.38
+    },
+    {
+     "w": "e",
+     "ini": 209.38,
+     "fim": 210.6
+    },
+    {
+     "w": "o",
+     "ini": 210.6,
+     "fim": 210.68
+    },
+    {
+     "w": "medo",
+     "ini": 210.68,
+     "fim": 210.88
+    },
+    {
+     "w": "do",
+     "ini": 210.88,
+     "fim": 211.02
+    },
+    {
+     "w": "que",
+     "ini": 211.02,
+     "fim": 211.16
+    },
+    {
+     "w": "vai",
+     "ini": 211.16,
+     "fim": 211.32
+    },
+    {
+     "w": "ser",
+     "ini": 211.32,
+     "fim": 211.56
+    },
+    {
+     "w": "amanhã.",
+     "ini": 211.56,
+     "fim": 211.9
+    }
+   ]
+  },
+  {
+   "bloco": "oracao",
+   "titulo_bloco": "Abre a porta, Senhor",
+   "frase": "Eu Te entrego a minha vida profissional; eu entrego o meu currículo, as minhas entrevistas, os meus planos e até os meus erros.",
+   "tag_visual": "nascer_sol",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 18,
+   "wav": "work/r17/x.wav",
+   "inicio": 213.66,
+   "fim": 222.78,
+   "duracao": 9.12,
+   "palavras": [
+    {
+     "w": "Eu",
+     "ini": 213.66,
+     "fim": 213.96
+    },
+    {
+     "w": "Te",
+     "ini": 213.96,
+     "fim": 214.06
+    },
+    {
+     "w": "entrego",
+     "ini": 214.06,
+     "fim": 214.44
+    },
+    {
+     "w": "a",
+     "ini": 214.44,
+     "fim": 214.5
+    },
+    {
+     "w": "minha",
+     "ini": 214.5,
+     "fim": 214.62
+    },
+    {
+     "w": "vida",
+     "ini": 214.62,
+     "fim": 214.86
+    },
+    {
+     "w": "profissional;",
+     "ini": 214.86,
+     "fim": 215.56
+    },
+    {
+     "w": "eu",
+     "ini": 216.76,
+     "fim": 216.84
+    },
+    {
+     "w": "entrego",
+     "ini": 216.84,
+     "fim": 217.26
+    },
+    {
+     "w": "o",
+     "ini": 217.26,
+     "fim": 217.36
+    },
+    {
+     "w": "meu",
+     "ini": 217.36,
+     "fim": 217.42
+    },
+    {
+     "w": "currículo,",
+     "ini": 217.42,
+     "fim": 218.04
+    },
+    {
+     "w": "as",
+     "ini": 218.64,
+     "fim": 218.72
+    },
+    {
+     "w": "minhas",
+     "ini": 218.72,
+     "fim": 219.0
+    },
+    {
+     "w": "entrevistas,",
+     "ini": 219.0,
+     "fim": 219.64
+    },
+    {
+     "w": "os",
+     "ini": 220.44,
+     "fim": 220.52
+    },
+    {
+     "w": "meus",
+     "ini": 220.52,
+     "fim": 220.66
+    },
+    {
+     "w": "planos",
+     "ini": 220.66,
+     "fim": 221.3
+    },
+    {
+     "w": "e",
+     "ini": 221.3,
+     "fim": 221.84
+    },
+    {
+     "w": "até",
+     "ini": 221.84,
+     "fim": 222.04
+    },
+    {
+     "w": "os",
+     "ini": 222.04,
+     "fim": 222.2
+    },
+    {
+     "w": "meus",
+     "ini": 222.2,
+     "fim": 222.38
+    },
+    {
+     "w": "erros.",
+     "ini": 222.38,
+     "fim": 222.78
+    }
+   ]
+  },
+  {
+   "bloco": "oracao",
+   "titulo_bloco": "Abre a porta, Senhor",
+   "frase": "Abre a porta certa, Pai, aquela que ninguém pode fechar; e fecha as portas que iam me afastar de Ti.",
+   "tag_visual": "alpes_verde",
+   "mostrar_texto": false,
+   "referencia": null,
+   "destaque": "*Abre* a porta certa.",
+   "rodape": "A QUE NINGUÉM PODE FECHAR",
+   "idx": 19,
+   "wav": "work/r17/x.wav",
+   "inicio": 224.28,
+   "fim": 231.84,
+   "duracao": 7.56,
+   "palavras": [
+    {
+     "w": "Abre",
+     "ini": 224.28,
+     "fim": 224.76
+    },
+    {
+     "w": "a",
+     "ini": 224.76,
+     "fim": 224.88
+    },
+    {
+     "w": "porta",
+     "ini": 224.88,
+     "fim": 225.04
+    },
+    {
+     "w": "certa,",
+     "ini": 225.04,
+     "fim": 225.48
+    },
+    {
+     "w": "Pai,",
+     "ini": 225.64,
+     "fim": 225.78
+    },
+    {
+     "w": "aquela",
+     "ini": 226.9,
+     "fim": 227.1
+    },
+    {
+     "w": "que",
+     "ini": 227.1,
+     "fim": 227.34
+    },
+    {
+     "w": "ninguém",
+     "ini": 227.34,
+     "fim": 227.52
+    },
+    {
+     "w": "pode",
+     "ini": 227.52,
+     "fim": 227.84
+    },
+    {
+     "w": "fechar;",
+     "ini": 227.84,
+     "fim": 228.36
+    },
+    {
+     "w": "e",
+     "ini": 228.98,
+     "fim": 229.54
+    },
+    {
+     "w": "fecha",
+     "ini": 229.54,
+     "fim": 229.82
+    },
+    {
+     "w": "as",
+     "ini": 229.82,
+     "fim": 229.98
+    },
+    {
+     "w": "portas",
+     "ini": 229.98,
+     "fim": 230.44
+    },
+    {
+     "w": "que",
+     "ini": 230.44,
+     "fim": 230.68
+    },
+    {
+     "w": "iam",
+     "ini": 230.68,
+     "fim": 230.88
+    },
+    {
+     "w": "me",
+     "ini": 230.88,
+     "fim": 231.02
+    },
+    {
+     "w": "afastar",
+     "ini": 231.02,
+     "fim": 231.42
+    },
+    {
+     "w": "de",
+     "ini": 231.42,
+     "fim": 231.6
+    },
+    {
+     "w": "Ti.",
+     "ini": 231.6,
+     "fim": 231.84
+    }
+   ]
+  },
+  {
+   "bloco": "oracao",
+   "titulo_bloco": "Abre a porta, Senhor",
+   "frase": "Coloca o meu nome diante das pessoas certas, me dá favor nas entrevistas, e faz o meu currículo chegar à mesa de quem vai me contratar.",
+   "tag_visual": "lago_alpino",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 20,
+   "wav": "work/r17/x.wav",
+   "inicio": 231.84,
+   "fim": 243.76,
+   "duracao": 11.92,
+   "palavras": [
+    {
+     "w": "Coloca",
+     "ini": 231.84,
+     "fim": 233.66
+    },
+    {
+     "w": "o",
+     "ini": 233.66,
+     "fim": 233.8
+    },
+    {
+     "w": "meu",
+     "ini": 233.8,
+     "fim": 233.85
+    },
+    {
+     "w": "nome",
+     "ini": 233.84,
+     "fim": 234.08
+    },
+    {
+     "w": "diante",
+     "ini": 234.08,
+     "fim": 234.44
+    },
+    {
+     "w": "das",
+     "ini": 234.44,
+     "fim": 234.66
+    },
+    {
+     "w": "pessoas",
+     "ini": 234.66,
+     "fim": 235.02
+    },
+    {
+     "w": "certas,",
+     "ini": 235.02,
+     "fim": 235.64
+    },
+    {
+     "w": "me",
+     "ini": 236.48,
+     "fim": 236.66
+    },
+    {
+     "w": "dá",
+     "ini": 236.66,
+     "fim": 236.76
+    },
+    {
+     "w": "favor",
+     "ini": 236.76,
+     "fim": 237.1
+    },
+    {
+     "w": "nas",
+     "ini": 237.1,
+     "fim": 237.3
+    },
+    {
+     "w": "entrevistas,",
+     "ini": 237.3,
+     "fim": 237.9
+    },
+    {
+     "w": "e",
+     "ini": 237.9,
+     "fim": 239.04
+    },
+    {
+     "w": "faz",
+     "ini": 239.04,
+     "fim": 239.22
+    },
+    {
+     "w": "o",
+     "ini": 239.22,
+     "fim": 239.4
+    },
+    {
+     "w": "meu",
+     "ini": 239.4,
+     "fim": 239.48
+    },
+    {
+     "w": "currículo",
+     "ini": 239.48,
+     "fim": 239.96
+    },
+    {
+     "w": "chegar",
+     "ini": 239.96,
+     "fim": 240.24
+    },
+    {
+     "w": "à",
+     "ini": 240.24,
+     "fim": 240.46
+    },
+    {
+     "w": "mesa",
+     "ini": 240.46,
+     "fim": 240.72
+    },
+    {
+     "w": "de",
+     "ini": 240.72,
+     "fim": 240.92
+    },
+    {
+     "w": "quem",
+     "ini": 240.92,
+     "fim": 241.08
+    },
+    {
+     "w": "vai",
+     "ini": 241.08,
+     "fim": 241.3
+    },
+    {
+     "w": "me",
+     "ini": 241.3,
+     "fim": 241.42
+    },
+    {
+     "w": "contratar.",
+     "ini": 241.42,
+     "fim": 243.76
+    }
+   ]
+  },
+  {
+   "bloco": "oracao",
+   "titulo_bloco": "Abre a porta, Senhor",
+   "frase": "Me dá sabedoria para falar, calma para esperar, e humildade para aprender o que for preciso.",
+   "tag_visual": "trigo",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 21,
+   "wav": "work/r17/x.wav",
+   "inicio": 243.76,
+   "fim": 251.22,
+   "duracao": 7.46,
+   "palavras": [
+    {
+     "w": "Me",
+     "ini": 243.76,
+     "fim": 244.54
+    },
+    {
+     "w": "dá",
+     "ini": 244.54,
+     "fim": 244.66
+    },
+    {
+     "w": "sabedoria",
+     "ini": 244.66,
+     "fim": 245.24
+    },
+    {
+     "w": "para",
+     "ini": 245.24,
+     "fim": 245.48
+    },
+    {
+     "w": "falar,",
+     "ini": 245.48,
+     "fim": 245.82
+    },
+    {
+     "w": "calma",
+     "ini": 246.94,
+     "fim": 247.38
+    },
+    {
+     "w": "para",
+     "ini": 247.38,
+     "fim": 247.58
+    },
+    {
+     "w": "esperar,",
+     "ini": 247.58,
+     "fim": 248.6
+    },
+    {
+     "w": "e",
+     "ini": 248.6,
+     "fim": 249.3
+    },
+    {
+     "w": "humildade",
+     "ini": 249.3,
+     "fim": 249.8
+    },
+    {
+     "w": "para",
+     "ini": 249.8,
+     "fim": 250.04
+    },
+    {
+     "w": "aprender",
+     "ini": 250.04,
+     "fim": 250.36
+    },
+    {
+     "w": "o",
+     "ini": 250.36,
+     "fim": 250.56
+    },
+    {
+     "w": "que",
+     "ini": 250.56,
+     "fim": 250.61
+    },
+    {
+     "w": "for",
+     "ini": 250.6,
+     "fim": 250.8
+    },
+    {
+     "w": "preciso.",
+     "ini": 250.8,
+     "fim": 251.22
+    }
+   ]
+  },
+  {
+   "bloco": "oracao",
+   "titulo_bloco": "Abre a porta, Senhor",
+   "frase": "E enquanto a porta não abre, sustenta a minha casa: que não falte o pão, nem o gás, nem a paz.",
+   "tag_visual": "cachoeira",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 22,
+   "wav": "work/r17/x.wav",
+   "inicio": 251.22,
+   "fim": 261.6,
+   "duracao": 10.38,
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 251.22,
+     "fim": 252.78
+    },
+    {
+     "w": "enquanto",
+     "ini": 252.78,
+     "fim": 253.22
+    },
+    {
+     "w": "a",
+     "ini": 253.22,
+     "fim": 253.48
+    },
+    {
+     "w": "porta",
+     "ini": 253.48,
+     "fim": 253.74
+    },
+    {
+     "w": "não",
+     "ini": 253.74,
+     "fim": 253.96
+    },
+    {
+     "w": "abre,",
+     "ini": 253.96,
+     "fim": 254.3
+    },
+    {
+     "w": "sustenta",
+     "ini": 255.36,
+     "fim": 255.88
+    },
+    {
+     "w": "a",
+     "ini": 255.88,
+     "fim": 256.12
+    },
+    {
+     "w": "minha",
+     "ini": 256.12,
+     "fim": 256.17
+    },
+    {
+     "w": "casa:",
+     "ini": 256.14,
+     "fim": 256.54
+    },
+    {
+     "w": "que",
+     "ini": 257.86,
+     "fim": 258.04
+    },
+    {
+     "w": "não",
+     "ini": 258.04,
+     "fim": 258.14
+    },
+    {
+     "w": "falte",
+     "ini": 258.14,
+     "fim": 258.5
+    },
+    {
+     "w": "o",
+     "ini": 258.5,
+     "fim": 258.62
+    },
+    {
+     "w": "pão,",
+     "ini": 258.62,
+     "fim": 258.88
+    },
+    {
+     "w": "nem",
+     "ini": 259.62,
+     "fim": 259.88
+    },
+    {
+     "w": "o",
+     "ini": 259.88,
+     "fim": 260.0
+    },
+    {
+     "w": "gás,",
+     "ini": 260.0,
+     "fim": 260.24
+    },
+    {
+     "w": "nem",
+     "ini": 261.1,
+     "fim": 261.24
+    },
+    {
+     "w": "a",
+     "ini": 261.24,
+     "fim": 261.36
+    },
+    {
+     "w": "paz.",
+     "ini": 261.36,
+     "fim": 261.6
+    }
+   ]
+  },
+  {
+   "bloco": "dignidade",
+   "titulo_bloco": "O meu valor está em Ti",
+   "frase": "Senhor, tira de mim a vergonha e a sensação de que eu não sirvo; o meu valor não vem do emprego, vem de Ti.",
+   "tag_visual": "dolomitas",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 23,
+   "wav": "work/r17/x.wav",
+   "inicio": 263.98,
+   "fim": 272.98,
+   "duracao": 9.0,
+   "palavras": [
+    {
+     "w": "Senhor,",
+     "ini": 263.98,
+     "fim": 264.48
+    },
+    {
+     "w": "tira",
+     "ini": 265.72,
+     "fim": 265.92
+    },
+    {
+     "w": "de",
+     "ini": 265.92,
+     "fim": 266.06
+    },
+    {
+     "w": "mim",
+     "ini": 266.06,
+     "fim": 266.22
+    },
+    {
+     "w": "a",
+     "ini": 266.22,
+     "fim": 266.36
+    },
+    {
+     "w": "vergonha",
+     "ini": 266.36,
+     "fim": 266.92
+    },
+    {
+     "w": "e",
+     "ini": 266.92,
+     "fim": 267.08
+    },
+    {
+     "w": "a",
+     "ini": 267.08,
+     "fim": 267.14
+    },
+    {
+     "w": "sensação",
+     "ini": 267.14,
+     "fim": 267.72
+    },
+    {
+     "w": "de",
+     "ini": 267.72,
+     "fim": 267.86
+    },
+    {
+     "w": "que",
+     "ini": 267.86,
+     "fim": 267.98
+    },
+    {
+     "w": "eu",
+     "ini": 267.98,
+     "fim": 268.04
+    },
+    {
+     "w": "não",
+     "ini": 268.04,
+     "fim": 268.14
+    },
+    {
+     "w": "sirvo;",
+     "ini": 268.14,
+     "fim": 269.536
+    },
+    {
+     "w": "o",
+     "ini": 269.536,
+     "fim": 270.06
+    },
+    {
+     "w": "meu",
+     "ini": 270.06,
+     "fim": 270.28
+    },
+    {
+     "w": "valor",
+     "ini": 270.28,
+     "fim": 270.58
+    },
+    {
+     "w": "não",
+     "ini": 270.58,
+     "fim": 270.72
+    },
+    {
+     "w": "vem",
+     "ini": 270.72,
+     "fim": 270.92
+    },
+    {
+     "w": "do",
+     "ini": 270.92,
+     "fim": 271.297
+    },
+    {
+     "w": "emprego,",
+     "ini": 271.297,
+     "fim": 272.24
+    },
+    {
+     "w": "vem",
+     "ini": 272.24,
+     "fim": 272.5
+    },
+    {
+     "w": "de",
+     "ini": 272.5,
+     "fim": 272.6
+    },
+    {
+     "w": "Ti.",
+     "ini": 272.6,
+     "fim": 272.98
+    }
+   ]
+  },
+  {
+   "bloco": "dignidade",
+   "titulo_bloco": "O meu valor está em Ti",
+   "frase": "Restaura a minha confiança, renova a minha disposição, e me livra da amargura contra quem me fechou a porta.",
+   "tag_visual": "nascer_sol",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 24,
+   "wav": "work/r17/x.wav",
+   "inicio": 273.62,
+   "fim": 282.42,
+   "duracao": 8.8,
+   "palavras": [
+    {
+     "w": "Restaura",
+     "ini": 273.62,
+     "fim": 275.22
+    },
+    {
+     "w": "a",
+     "ini": 275.22,
+     "fim": 275.42
+    },
+    {
+     "w": "minha",
+     "ini": 275.42,
+     "fim": 275.47
+    },
+    {
+     "w": "confiança,",
+     "ini": 275.42,
+     "fim": 276.18
+    },
+    {
+     "w": "renova",
+     "ini": 276.96,
+     "fim": 277.32
+    },
+    {
+     "w": "a",
+     "ini": 277.32,
+     "fim": 277.62
+    },
+    {
+     "w": "minha",
+     "ini": 277.62,
+     "fim": 277.67
+    },
+    {
+     "w": "disposição,",
+     "ini": 277.64,
+     "fim": 278.54
+    },
+    {
+     "w": "e",
+     "ini": 278.54,
+     "fim": 279.76
+    },
+    {
+     "w": "me",
+     "ini": 279.76,
+     "fim": 279.9
+    },
+    {
+     "w": "livra",
+     "ini": 279.9,
+     "fim": 280.2
+    },
+    {
+     "w": "da",
+     "ini": 280.2,
+     "fim": 280.34
+    },
+    {
+     "w": "amargura",
+     "ini": 280.34,
+     "fim": 280.92
+    },
+    {
+     "w": "contra",
+     "ini": 280.92,
+     "fim": 281.16
+    },
+    {
+     "w": "quem",
+     "ini": 281.16,
+     "fim": 281.46
+    },
+    {
+     "w": "me",
+     "ini": 281.46,
+     "fim": 281.6
+    },
+    {
+     "w": "fechou",
+     "ini": 281.6,
+     "fim": 281.94
+    },
+    {
+     "w": "a",
+     "ini": 281.94,
+     "fim": 282.06
+    },
+    {
+     "w": "porta.",
+     "ini": 282.06,
+     "fim": 282.42
+    }
+   ]
+  },
+  {
+   "bloco": "dignidade",
+   "titulo_bloco": "O meu valor está em Ti",
+   "frase": "E quando o trabalho chegar, me ensina a trabalhar de coração, com honestidade e com alegria, como quem trabalha para Ti.",
+   "tag_visual": "alpes_verde",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 25,
+   "wav": "work/r17/x.wav",
+   "inicio": 283.78,
+   "fim": 293.08,
+   "duracao": 9.3,
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 283.78,
+     "fim": 284.36
+    },
+    {
+     "w": "quando",
+     "ini": 284.36,
+     "fim": 284.54
+    },
+    {
+     "w": "o",
+     "ini": 284.54,
+     "fim": 284.7
+    },
+    {
+     "w": "trabalho",
+     "ini": 284.7,
+     "fim": 284.92
+    },
+    {
+     "w": "chegar,",
+     "ini": 284.92,
+     "fim": 285.4
+    },
+    {
+     "w": "me",
+     "ini": 286.22,
+     "fim": 286.54
+    },
+    {
+     "w": "ensina",
+     "ini": 286.54,
+     "fim": 286.9
+    },
+    {
+     "w": "a",
+     "ini": 286.9,
+     "fim": 287.0
+    },
+    {
+     "w": "trabalhar",
+     "ini": 287.0,
+     "fim": 287.28
+    },
+    {
+     "w": "de",
+     "ini": 287.28,
+     "fim": 287.5
+    },
+    {
+     "w": "coração,",
+     "ini": 287.5,
+     "fim": 287.98
+    },
+    {
+     "w": "com",
+     "ini": 288.64,
+     "fim": 289.02
+    },
+    {
+     "w": "honestidade",
+     "ini": 289.02,
+     "fim": 289.58
+    },
+    {
+     "w": "e",
+     "ini": 289.58,
+     "fim": 289.88
+    },
+    {
+     "w": "com",
+     "ini": 289.88,
+     "fim": 289.93
+    },
+    {
+     "w": "alegria,",
+     "ini": 289.9,
+     "fim": 290.44
+    },
+    {
+     "w": "como",
+     "ini": 291.68,
+     "fim": 291.96
+    },
+    {
+     "w": "quem",
+     "ini": 291.96,
+     "fim": 292.14
+    },
+    {
+     "w": "trabalha",
+     "ini": 292.14,
+     "fim": 292.62
+    },
+    {
+     "w": "para",
+     "ini": 292.62,
+     "fim": 292.86
+    },
+    {
+     "w": "Ti.",
+     "ini": 292.86,
+     "fim": 293.08
+    }
+   ]
+  },
+  {
+   "bloco": "dignidade",
+   "titulo_bloco": "O meu valor está em Ti",
+   "frase": "Abençoa também quem trabalha num lugar difícil, com chefe injusto e salário que não dá; abre um caminho melhor para cada um deles.",
+   "tag_visual": "lago_alpino",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 26,
+   "wav": "work/r17/x.wav",
+   "inicio": 293.08,
+   "fim": 304.9,
+   "duracao": 11.82,
+   "palavras": [
+    {
+     "w": "Abençoa",
+     "ini": 293.08,
+     "fim": 295.28
+    },
+    {
+     "w": "também",
+     "ini": 295.28,
+     "fim": 295.66
+    },
+    {
+     "w": "quem",
+     "ini": 295.66,
+     "fim": 295.86
+    },
+    {
+     "w": "trabalha",
+     "ini": 295.86,
+     "fim": 296.34
+    },
+    {
+     "w": "num",
+     "ini": 296.34,
+     "fim": 296.44
+    },
+    {
+     "w": "lugar",
+     "ini": 296.44,
+     "fim": 296.68
+    },
+    {
+     "w": "difícil,",
+     "ini": 296.68,
+     "fim": 297.06
+    },
+    {
+     "w": "com",
+     "ini": 297.06,
+     "fim": 297.985
+    },
+    {
+     "w": "chefe",
+     "ini": 297.985,
+     "fim": 299.28
+    },
+    {
+     "w": "injusto",
+     "ini": 299.28,
+     "fim": 299.82
+    },
+    {
+     "w": "e",
+     "ini": 299.82,
+     "fim": 299.94
+    },
+    {
+     "w": "salário",
+     "ini": 299.94,
+     "fim": 300.32
+    },
+    {
+     "w": "que",
+     "ini": 300.32,
+     "fim": 300.5
+    },
+    {
+     "w": "não",
+     "ini": 300.5,
+     "fim": 300.66
+    },
+    {
+     "w": "dá;",
+     "ini": 300.66,
+     "fim": 300.86
+    },
+    {
+     "w": "abre",
+     "ini": 302.26,
+     "fim": 302.56
+    },
+    {
+     "w": "um",
+     "ini": 302.56,
+     "fim": 302.68
+    },
+    {
+     "w": "caminho",
+     "ini": 302.68,
+     "fim": 302.88
+    },
+    {
+     "w": "melhor",
+     "ini": 302.88,
+     "fim": 303.38
+    },
+    {
+     "w": "para",
+     "ini": 303.38,
+     "fim": 304.18
+    },
+    {
+     "w": "cada",
+     "ini": 304.18,
+     "fim": 304.42
+    },
+    {
+     "w": "um",
+     "ini": 304.42,
+     "fim": 304.62
+    },
+    {
+     "w": "deles.",
+     "ini": 304.62,
+     "fim": 304.9
+    }
+   ]
+  },
+  {
+   "bloco": "dignidade",
+   "titulo_bloco": "O meu valor está em Ti",
+   "frase": "Porque Tu és o Deus que abre portas, e eu creio que a minha porta já está sendo preparada.",
+   "tag_visual": "trigo",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 27,
+   "wav": "work/r17/x.wav",
+   "inicio": 306.06,
+   "fim": 313.06,
+   "duracao": 7.0,
+   "palavras": [
+    {
+     "w": "Porque",
+     "ini": 306.06,
+     "fim": 307.42
+    },
+    {
+     "w": "Tu",
+     "ini": 307.42,
+     "fim": 307.64
+    },
+    {
+     "w": "és",
+     "ini": 307.64,
+     "fim": 307.82
+    },
+    {
+     "w": "o",
+     "ini": 307.82,
+     "fim": 307.98
+    },
+    {
+     "w": "Deus",
+     "ini": 307.98,
+     "fim": 308.12
+    },
+    {
+     "w": "que",
+     "ini": 308.12,
+     "fim": 308.36
+    },
+    {
+     "w": "abre",
+     "ini": 308.36,
+     "fim": 308.48
+    },
+    {
+     "w": "portas,",
+     "ini": 308.48,
+     "fim": 309.14
+    },
+    {
+     "w": "e",
+     "ini": 310.22,
+     "fim": 310.48
+    },
+    {
+     "w": "eu",
+     "ini": 310.48,
+     "fim": 310.6
+    },
+    {
+     "w": "creio",
+     "ini": 310.6,
+     "fim": 310.98
+    },
+    {
+     "w": "que",
+     "ini": 310.98,
+     "fim": 311.1
+    },
+    {
+     "w": "a",
+     "ini": 311.1,
+     "fim": 311.18
+    },
+    {
+     "w": "minha",
+     "ini": 311.18,
+     "fim": 311.28
+    },
+    {
+     "w": "porta",
+     "ini": 311.28,
+     "fim": 311.68
+    },
+    {
+     "w": "já",
+     "ini": 311.68,
+     "fim": 311.94
+    },
+    {
+     "w": "está",
+     "ini": 311.94,
+     "fim": 312.12
+    },
+    {
+     "w": "sendo",
+     "ini": 312.12,
+     "fim": 312.4
+    },
+    {
+     "w": "preparada.",
+     "ini": 312.4,
+     "fim": 313.06
+    }
+   ]
+  },
+  {
+   "bloco": "porvoce",
+   "titulo_bloco": "Por quem está sem trabalho",
+   "frase": "Agora, Senhor, eu levanto em oração cada pessoa que está ouvindo e que está sem trabalho.",
+   "tag_visual": "cachoeira",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 28,
+   "wav": "work/r17/x.wav",
+   "inicio": 315.08,
+   "fim": 321.12,
+   "duracao": 6.04,
+   "palavras": [
+    {
+     "w": "Agora,",
+     "ini": 315.08,
+     "fim": 315.5
+    },
+    {
+     "w": "Senhor,",
+     "ini": 315.5,
+     "fim": 315.8
+    },
+    {
+     "w": "eu",
+     "ini": 316.92,
+     "fim": 317.06
+    },
+    {
+     "w": "levanto",
+     "ini": 317.06,
+     "fim": 317.42
+    },
+    {
+     "w": "em",
+     "ini": 317.42,
+     "fim": 317.5
+    },
+    {
+     "w": "oração",
+     "ini": 317.5,
+     "fim": 317.94
+    },
+    {
+     "w": "cada",
+     "ini": 317.94,
+     "fim": 318.74
+    },
+    {
+     "w": "pessoa",
+     "ini": 318.74,
+     "fim": 319.18
+    },
+    {
+     "w": "que",
+     "ini": 319.18,
+     "fim": 319.34
+    },
+    {
+     "w": "está",
+     "ini": 319.34,
+     "fim": 319.52
+    },
+    {
+     "w": "ouvindo",
+     "ini": 319.52,
+     "fim": 319.94
+    },
+    {
+     "w": "e",
+     "ini": 319.94,
+     "fim": 320.12
+    },
+    {
+     "w": "que",
+     "ini": 320.12,
+     "fim": 320.17
+    },
+    {
+     "w": "está",
+     "ini": 320.16,
+     "fim": 320.38
+    },
+    {
+     "w": "sem",
+     "ini": 320.38,
+     "fim": 320.6
+    },
+    {
+     "w": "trabalho.",
+     "ini": 320.6,
+     "fim": 321.12
+    }
+   ]
+  },
+  {
+   "bloco": "porvoce",
+   "titulo_bloco": "Por quem está sem trabalho",
+   "frase": "Tu conheces o pai de família que está há meses procurando emprego, a mãe que sustenta os filhos sozinha, o jovem que procura o primeiro emprego, e quem passou dos cinquenta anos e sente que o mercado fechou as portas.",
+   "tag_visual": "dolomitas",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 29,
+   "wav": "work/r17/x.wav",
+   "inicio": 322.22,
+   "fim": 337.2,
+   "duracao": 14.98,
+   "palavras": [
+    {
+     "w": "Tu",
+     "ini": 322.22,
+     "fim": 322.74
+    },
+    {
+     "w": "conheces",
+     "ini": 322.74,
+     "fim": 323.2
+    },
+    {
+     "w": "o",
+     "ini": 323.2,
+     "fim": 323.32
+    },
+    {
+     "w": "pai",
+     "ini": 323.32,
+     "fim": 323.5
+    },
+    {
+     "w": "de",
+     "ini": 323.5,
+     "fim": 323.62
+    },
+    {
+     "w": "família",
+     "ini": 323.62,
+     "fim": 323.98
+    },
+    {
+     "w": "que",
+     "ini": 323.98,
+     "fim": 324.24
+    },
+    {
+     "w": "está",
+     "ini": 324.24,
+     "fim": 324.42
+    },
+    {
+     "w": "há",
+     "ini": 324.42,
+     "fim": 324.602
+    },
+    {
+     "w": "meses",
+     "ini": 324.602,
+     "fim": 324.92
+    },
+    {
+     "w": "procurando",
+     "ini": 324.92,
+     "fim": 325.32
+    },
+    {
+     "w": "emprego,",
+     "ini": 325.32,
+     "fim": 326.42
+    },
+    {
+     "w": "a",
+     "ini": 326.5,
+     "fim": 327.1
+    },
+    {
+     "w": "mãe",
+     "ini": 327.1,
+     "fim": 327.28
+    },
+    {
+     "w": "que",
+     "ini": 327.28,
+     "fim": 327.48
+    },
+    {
+     "w": "sustenta",
+     "ini": 327.48,
+     "fim": 327.94
+    },
+    {
+     "w": "os",
+     "ini": 327.94,
+     "fim": 328.16
+    },
+    {
+     "w": "filhos",
+     "ini": 328.16,
+     "fim": 328.4
+    },
+    {
+     "w": "sozinha,",
+     "ini": 328.4,
+     "fim": 328.98
+    },
+    {
+     "w": "o",
+     "ini": 330.2,
+     "fim": 330.28
+    },
+    {
+     "w": "jovem",
+     "ini": 330.28,
+     "fim": 330.64
+    },
+    {
+     "w": "que",
+     "ini": 330.64,
+     "fim": 330.76
+    },
+    {
+     "w": "procura",
+     "ini": 330.76,
+     "fim": 331.16
+    },
+    {
+     "w": "o",
+     "ini": 331.16,
+     "fim": 331.24
+    },
+    {
+     "w": "primeiro",
+     "ini": 331.24,
+     "fim": 331.5
+    },
+    {
+     "w": "emprego,",
+     "ini": 331.5,
+     "fim": 332.12
+    },
+    {
+     "w": "e",
+     "ini": 333.06,
+     "fim": 333.38
+    },
+    {
+     "w": "quem",
+     "ini": 333.38,
+     "fim": 333.46
+    },
+    {
+     "w": "passou",
+     "ini": 333.46,
+     "fim": 333.74
+    },
+    {
+     "w": "dos",
+     "ini": 333.74,
+     "fim": 333.96
+    },
+    {
+     "w": "cinquenta",
+     "ini": 333.96,
+     "fim": 334.28
+    },
+    {
+     "w": "anos",
+     "ini": 334.28,
+     "fim": 334.68
+    },
+    {
+     "w": "e",
+     "ini": 334.68,
+     "fim": 335.0
+    },
+    {
+     "w": "sente",
+     "ini": 335.0,
+     "fim": 335.24
+    },
+    {
+     "w": "que",
+     "ini": 335.24,
+     "fim": 335.86
+    },
+    {
+     "w": "o",
+     "ini": 335.86,
+     "fim": 335.94
+    },
+    {
+     "w": "mercado",
+     "ini": 335.94,
+     "fim": 336.12
+    },
+    {
+     "w": "fechou",
+     "ini": 336.12,
+     "fim": 336.6
+    },
+    {
+     "w": "as",
+     "ini": 336.6,
+     "fim": 336.78
+    },
+    {
+     "w": "portas.",
+     "ini": 336.78,
+     "fim": 337.2
+    }
+   ]
+  },
+  {
+   "bloco": "porvoce",
+   "titulo_bloco": "Por quem está sem trabalho",
+   "frase": "Pai, abre portas de trabalho digno para cada um deles: portas de contratação, de recolocação, de concurso e de novos negócios.",
+   "tag_visual": "nascer_sol",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 30,
+   "wav": "work/r17/x.wav",
+   "inicio": 338.4,
+   "fim": 348.12,
+   "duracao": 9.72,
+   "palavras": [
+    {
+     "w": "Pai,",
+     "ini": 338.4,
+     "fim": 338.92
+    },
+    {
+     "w": "abre",
+     "ini": 339.72,
+     "fim": 339.9
+    },
+    {
+     "w": "portas",
+     "ini": 339.9,
+     "fim": 340.32
+    },
+    {
+     "w": "de",
+     "ini": 340.32,
+     "fim": 340.44
+    },
+    {
+     "w": "trabalho",
+     "ini": 340.44,
+     "fim": 340.72
+    },
+    {
+     "w": "digno",
+     "ini": 340.72,
+     "fim": 341.3
+    },
+    {
+     "w": "para",
+     "ini": 341.3,
+     "fim": 341.44
+    },
+    {
+     "w": "cada",
+     "ini": 341.44,
+     "fim": 341.62
+    },
+    {
+     "w": "um",
+     "ini": 341.62,
+     "fim": 341.84
+    },
+    {
+     "w": "deles:",
+     "ini": 341.84,
+     "fim": 342.08
+    },
+    {
+     "w": "portas",
+     "ini": 342.8,
+     "fim": 343.72
+    },
+    {
+     "w": "de",
+     "ini": 343.72,
+     "fim": 343.86
+    },
+    {
+     "w": "contratação,",
+     "ini": 343.86,
+     "fim": 344.58
+    },
+    {
+     "w": "de",
+     "ini": 344.72,
+     "fim": 344.78
+    },
+    {
+     "w": "recolocação,",
+     "ini": 344.78,
+     "fim": 345.56
+    },
+    {
+     "w": "de",
+     "ini": 345.56,
+     "fim": 345.78
+    },
+    {
+     "w": "concurso",
+     "ini": 345.78,
+     "fim": 346.58
+    },
+    {
+     "w": "e",
+     "ini": 346.58,
+     "fim": 347.22
+    },
+    {
+     "w": "de",
+     "ini": 347.22,
+     "fim": 347.32
+    },
+    {
+     "w": "novos",
+     "ini": 347.32,
+     "fim": 347.62
+    },
+    {
+     "w": "negócios.",
+     "ini": 347.62,
+     "fim": 348.12
+    }
+   ]
+  },
+  {
+   "bloco": "porvoce",
+   "titulo_bloco": "Por quem está sem trabalho",
+   "frase": "Abençoa também quem vende na rua, quem faz bico e quem trabalha por conta própria: multiplica o trabalho das mãos de cada um.",
+   "tag_visual": "alpes_verde",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 31,
+   "wav": "work/r17/x.wav",
+   "inicio": 348.12,
+   "fim": 363.76,
+   "duracao": 15.64,
+   "palavras": [
+    {
+     "w": "Abençoa",
+     "ini": 354.9,
+     "fim": 355.56
+    },
+    {
+     "w": "também",
+     "ini": 355.56,
+     "fim": 355.92
+    },
+    {
+     "w": "quem",
+     "ini": 355.92,
+     "fim": 356.08
+    },
+    {
+     "w": "vende",
+     "ini": 356.08,
+     "fim": 356.4
+    },
+    {
+     "w": "na",
+     "ini": 356.4,
+     "fim": 356.58
+    },
+    {
+     "w": "rua,",
+     "ini": 356.58,
+     "fim": 356.9
+    },
+    {
+     "w": "quem",
+     "ini": 357.48,
+     "fim": 357.88
+    },
+    {
+     "w": "faz",
+     "ini": 357.88,
+     "fim": 358.1
+    },
+    {
+     "w": "bico",
+     "ini": 358.1,
+     "fim": 358.58
+    },
+    {
+     "w": "e",
+     "ini": 358.58,
+     "fim": 358.7
+    },
+    {
+     "w": "quem",
+     "ini": 358.7,
+     "fim": 358.84
+    },
+    {
+     "w": "trabalha",
+     "ini": 358.84,
+     "fim": 359.44
+    },
+    {
+     "w": "por",
+     "ini": 359.44,
+     "fim": 359.66
+    },
+    {
+     "w": "conta",
+     "ini": 359.66,
+     "fim": 359.9
+    },
+    {
+     "w": "própria:",
+     "ini": 359.9,
+     "fim": 360.48
+    },
+    {
+     "w": "multiplica",
+     "ini": 361.1,
+     "fim": 361.98
+    },
+    {
+     "w": "o",
+     "ini": 361.98,
+     "fim": 362.08
+    },
+    {
+     "w": "trabalho",
+     "ini": 362.08,
+     "fim": 362.44
+    },
+    {
+     "w": "das",
+     "ini": 362.44,
+     "fim": 362.68
+    },
+    {
+     "w": "mãos",
+     "ini": 362.68,
+     "fim": 363.14
+    },
+    {
+     "w": "de",
+     "ini": 363.14,
+     "fim": 363.24
+    },
+    {
+     "w": "cada",
+     "ini": 363.24,
+     "fim": 363.48
+    },
+    {
+     "w": "um.",
+     "ini": 363.48,
+     "fim": 363.76
+    }
+   ]
+  },
+  {
+   "bloco": "porvoce",
+   "titulo_bloco": "Por quem está sem trabalho",
+   "frase": "E se alguém aqui está sem esperança, Senhor, levanta a cabeça dessa pessoa hoje, e lembra a ela que ninguém fecha a porta que Tu abres.",
+   "tag_visual": "lago_alpino",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 32,
+   "wav": "work/r17/x.wav",
+   "inicio": 365.42,
+   "fim": 375.94,
+   "duracao": 10.52,
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 365.36,
+     "fim": 365.72
+    },
+    {
+     "w": "se",
+     "ini": 365.72,
+     "fim": 365.78
+    },
+    {
+     "w": "alguém",
+     "ini": 365.78,
+     "fim": 366.08
+    },
+    {
+     "w": "aqui",
+     "ini": 366.08,
+     "fim": 366.34
+    },
+    {
+     "w": "está",
+     "ini": 366.34,
+     "fim": 366.68
+    },
+    {
+     "w": "sem",
+     "ini": 366.68,
+     "fim": 366.98
+    },
+    {
+     "w": "esperança,",
+     "ini": 366.98,
+     "fim": 367.64
+    },
+    {
+     "w": "Senhor,",
+     "ini": 367.8,
+     "fim": 368.06
+    },
+    {
+     "w": "levanta",
+     "ini": 368.98,
+     "fim": 369.4
+    },
+    {
+     "w": "a",
+     "ini": 369.4,
+     "fim": 369.5
+    },
+    {
+     "w": "cabeça",
+     "ini": 369.5,
+     "fim": 369.92
+    },
+    {
+     "w": "dessa",
+     "ini": 369.92,
+     "fim": 370.22
+    },
+    {
+     "w": "pessoa",
+     "ini": 370.22,
+     "fim": 370.76
+    },
+    {
+     "w": "hoje,",
+     "ini": 370.76,
+     "fim": 371.16
+    },
+    {
+     "w": "e",
+     "ini": 371.16,
+     "fim": 372.44
+    },
+    {
+     "w": "lembra",
+     "ini": 372.44,
+     "fim": 372.78
+    },
+    {
+     "w": "a",
+     "ini": 372.78,
+     "fim": 372.84
+    },
+    {
+     "w": "ela",
+     "ini": 372.84,
+     "fim": 373.14
+    },
+    {
+     "w": "que",
+     "ini": 373.14,
+     "fim": 373.82
+    },
+    {
+     "w": "ninguém",
+     "ini": 373.82,
+     "fim": 374.06
+    },
+    {
+     "w": "fecha",
+     "ini": 374.06,
+     "fim": 374.58
+    },
+    {
+     "w": "a",
+     "ini": 374.58,
+     "fim": 374.72
+    },
+    {
+     "w": "porta",
+     "ini": 374.72,
+     "fim": 375.06
+    },
+    {
+     "w": "que",
+     "ini": 375.06,
+     "fim": 375.28
+    },
+    {
+     "w": "Tu",
+     "ini": 375.28,
+     "fim": 375.46
+    },
+    {
+     "w": "abres.",
+     "ini": 375.46,
+     "fim": 376.02
+    }
+   ]
+  },
+  {
+   "bloco": "porvoce",
+   "titulo_bloco": "Por quem está sem trabalho",
+   "frase": "Em nome de Jesus, amém.",
+   "tag_visual": "trigo",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 33,
+   "wav": "work/r17/x.wav",
+   "inicio": 376.5,
+   "fim": 379.8,
+   "duracao": 3.3,
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 376.48,
+     "fim": 377.4
+    },
+    {
+     "w": "nome",
+     "ini": 377.4,
+     "fim": 377.6
+    },
+    {
+     "w": "de",
+     "ini": 377.6,
+     "fim": 377.82
+    },
+    {
+     "w": "Jesus,",
+     "ini": 377.82,
+     "fim": 378.12
+    },
+    {
+     "w": "amém.",
+     "ini": 379.48,
+     "fim": 379.84
+    }
+   ]
+  },
+  {
+   "bloco": "passo",
+   "titulo_bloco": "Uma palavra para você",
+   "frase": "Quero te deixar uma palavra para hoje: faça a sua parte como quem confia, e não como quem desespera.",
+   "tag_visual": "cachoeira",
+   "mostrar_texto": false,
+   "referencia": null,
+   "destaque": "Faça a sua *parte*.",
+   "rodape": "DEUS FAZ O RESTO",
+   "idx": 34,
+   "wav": "work/r17/x.wav",
+   "inicio": 382.32,
+   "fim": 390.86,
+   "duracao": 8.54,
+   "palavras": [
+    {
+     "w": "Quero",
+     "ini": 382.32,
+     "fim": 382.72
+    },
+    {
+     "w": "te",
+     "ini": 382.72,
+     "fim": 382.86
+    },
+    {
+     "w": "deixar",
+     "ini": 382.86,
+     "fim": 383.16
+    },
+    {
+     "w": "uma",
+     "ini": 383.16,
+     "fim": 383.38
+    },
+    {
+     "w": "palavra",
+     "ini": 383.38,
+     "fim": 383.84
+    },
+    {
+     "w": "para",
+     "ini": 383.84,
+     "fim": 384.12
+    },
+    {
+     "w": "hoje:",
+     "ini": 384.12,
+     "fim": 384.52
+    },
+    {
+     "w": "faça",
+     "ini": 385.52,
+     "fim": 386.1
+    },
+    {
+     "w": "a",
+     "ini": 386.1,
+     "fim": 386.15
+    },
+    {
+     "w": "sua",
+     "ini": 386.1,
+     "fim": 386.34
+    },
+    {
+     "w": "parte",
+     "ini": 386.34,
+     "fim": 386.8
+    },
+    {
+     "w": "como",
+     "ini": 386.8,
+     "fim": 387.06
+    },
+    {
+     "w": "quem",
+     "ini": 387.06,
+     "fim": 387.3
+    },
+    {
+     "w": "confia,",
+     "ini": 387.3,
+     "fim": 388.0
+    },
+    {
+     "w": "e",
+     "ini": 388.0,
+     "fim": 389.28
+    },
+    {
+     "w": "não",
+     "ini": 389.28,
+     "fim": 389.46
+    },
+    {
+     "w": "como",
+     "ini": 389.46,
+     "fim": 389.84
+    },
+    {
+     "w": "quem",
+     "ini": 389.84,
+     "fim": 390.1
+    },
+    {
+     "w": "desespera.",
+     "ini": 390.1,
+     "fim": 390.86
+    }
+   ]
+  },
+  {
+   "bloco": "passo",
+   "titulo_bloco": "Uma palavra para você",
+   "frase": "Amanhã, antes de mandar o próximo currículo, ore por ele; coloque a sua vida profissional nas mãos de Deus todos os dias.",
+   "tag_visual": "dolomitas",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 35,
+   "wav": "work/r17/x.wav",
+   "inicio": 392.52,
+   "fim": 402.82,
+   "duracao": 10.3,
+   "palavras": [
+    {
+     "w": "Amanhã,",
+     "ini": 392.52,
+     "fim": 393.2
+    },
+    {
+     "w": "antes",
+     "ini": 393.92,
+     "fim": 394.42
+    },
+    {
+     "w": "de",
+     "ini": 394.42,
+     "fim": 394.58
+    },
+    {
+     "w": "mandar",
+     "ini": 394.58,
+     "fim": 394.86
+    },
+    {
+     "w": "o",
+     "ini": 394.86,
+     "fim": 395.08
+    },
+    {
+     "w": "próximo",
+     "ini": 395.08,
+     "fim": 395.4
+    },
+    {
+     "w": "currículo,",
+     "ini": 395.4,
+     "fim": 396.16
+    },
+    {
+     "w": "ore",
+     "ini": 396.98,
+     "fim": 397.2
+    },
+    {
+     "w": "por",
+     "ini": 397.2,
+     "fim": 397.46
+    },
+    {
+     "w": "ele;",
+     "ini": 397.46,
+     "fim": 397.72
+    },
+    {
+     "w": "coloque",
+     "ini": 399.0,
+     "fim": 399.52
+    },
+    {
+     "w": "a",
+     "ini": 399.52,
+     "fim": 399.62
+    },
+    {
+     "w": "sua",
+     "ini": 399.62,
+     "fim": 399.76
+    },
+    {
+     "w": "vida",
+     "ini": 399.76,
+     "fim": 400.1
+    },
+    {
+     "w": "profissional",
+     "ini": 400.1,
+     "fim": 400.82
+    },
+    {
+     "w": "nas",
+     "ini": 400.82,
+     "fim": 401.1
+    },
+    {
+     "w": "mãos",
+     "ini": 401.1,
+     "fim": 401.42
+    },
+    {
+     "w": "de",
+     "ini": 401.42,
+     "fim": 401.58
+    },
+    {
+     "w": "Deus",
+     "ini": 401.58,
+     "fim": 401.8
+    },
+    {
+     "w": "todos",
+     "ini": 401.8,
+     "fim": 402.2
+    },
+    {
+     "w": "os",
+     "ini": 402.2,
+     "fim": 402.58
+    },
+    {
+     "w": "dias.",
+     "ini": 402.58,
+     "fim": 402.82
+    }
+   ]
+  },
+  {
+   "bloco": "passo",
+   "titulo_bloco": "Uma palavra para você",
+   "frase": "E agradeça pelo pouco que você tem hoje, porque Deus vê quem é fiel no pouco, e não se esquece de quem confia Nele.",
+   "tag_visual": "nascer_sol",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 36,
+   "wav": "work/r17/x.wav",
+   "inicio": 403.96,
+   "fim": 413.52,
+   "duracao": 9.56,
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 403.96,
+     "fim": 404.74
+    },
+    {
+     "w": "agradeça",
+     "ini": 404.74,
+     "fim": 405.26
+    },
+    {
+     "w": "pelo",
+     "ini": 405.26,
+     "fim": 405.5
+    },
+    {
+     "w": "pouco",
+     "ini": 405.5,
+     "fim": 405.86
+    },
+    {
+     "w": "que",
+     "ini": 405.86,
+     "fim": 406.08
+    },
+    {
+     "w": "você",
+     "ini": 406.08,
+     "fim": 406.32
+    },
+    {
+     "w": "tem",
+     "ini": 406.32,
+     "fim": 406.58
+    },
+    {
+     "w": "hoje,",
+     "ini": 406.58,
+     "fim": 406.92
+    },
+    {
+     "w": "porque",
+     "ini": 407.76,
+     "fim": 408.26
+    },
+    {
+     "w": "Deus",
+     "ini": 408.26,
+     "fim": 408.52
+    },
+    {
+     "w": "vê",
+     "ini": 408.52,
+     "fim": 408.78
+    },
+    {
+     "w": "quem",
+     "ini": 408.78,
+     "fim": 408.98
+    },
+    {
+     "w": "é",
+     "ini": 408.98,
+     "fim": 409.28
+    },
+    {
+     "w": "fiel",
+     "ini": 409.28,
+     "fim": 409.5
+    },
+    {
+     "w": "no",
+     "ini": 409.5,
+     "fim": 409.66
+    },
+    {
+     "w": "pouco,",
+     "ini": 409.66,
+     "fim": 410.12
+    },
+    {
+     "w": "e",
+     "ini": 411.18,
+     "fim": 411.5
+    },
+    {
+     "w": "não",
+     "ini": 411.5,
+     "fim": 411.64
+    },
+    {
+     "w": "se",
+     "ini": 411.64,
+     "fim": 411.8
+    },
+    {
+     "w": "esquece",
+     "ini": 411.8,
+     "fim": 412.32
+    },
+    {
+     "w": "de",
+     "ini": 412.32,
+     "fim": 412.46
+    },
+    {
+     "w": "quem",
+     "ini": 412.46,
+     "fim": 412.62
+    },
+    {
+     "w": "confia",
+     "ini": 412.62,
+     "fim": 413.12
+    },
+    {
+     "w": "Nele.",
+     "ini": 413.12,
+     "fim": 413.52
+    }
+   ]
+  },
+  {
+   "bloco": "final",
+   "titulo_bloco": "Fica com Deus",
+   "frase": "Se esta oração tocou o seu coração, se inscreva no canal e ative o sininho, e deixa o seu like, para que esta mensagem chegue a mais pessoas que estão procurando emprego.",
+   "tag_visual": "alpes_verde",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 37,
+   "wav": "work/r17/x.wav",
+   "inicio": 415.92,
+   "fim": 428.96,
+   "duracao": 13.04,
+   "palavras": [
+    {
+     "w": "Se",
+     "ini": 415.92,
+     "fim": 416.38
+    },
+    {
+     "w": "esta",
+     "ini": 416.38,
+     "fim": 416.52
+    },
+    {
+     "w": "oração",
+     "ini": 416.52,
+     "fim": 417.02
+    },
+    {
+     "w": "tocou",
+     "ini": 417.02,
+     "fim": 418.0
+    },
+    {
+     "w": "o",
+     "ini": 418.0,
+     "fim": 418.05
+    },
+    {
+     "w": "seu",
+     "ini": 418.0,
+     "fim": 418.18
+    },
+    {
+     "w": "coração,",
+     "ini": 418.18,
+     "fim": 418.72
+    },
+    {
+     "w": "se",
+     "ini": 419.68,
+     "fim": 419.8
+    },
+    {
+     "w": "inscreva",
+     "ini": 419.8,
+     "fim": 420.26
+    },
+    {
+     "w": "no",
+     "ini": 420.26,
+     "fim": 420.38
+    },
+    {
+     "w": "canal",
+     "ini": 420.38,
+     "fim": 420.78
+    },
+    {
+     "w": "e",
+     "ini": 420.78,
+     "fim": 421.04
+    },
+    {
+     "w": "ative",
+     "ini": 421.04,
+     "fim": 421.42
+    },
+    {
+     "w": "o",
+     "ini": 421.42,
+     "fim": 421.62
+    },
+    {
+     "w": "sininho,",
+     "ini": 421.62,
+     "fim": 422.04
+    },
+    {
+     "w": "e",
+     "ini": 422.98,
+     "fim": 423.32
+    },
+    {
+     "w": "deixa",
+     "ini": 423.32,
+     "fim": 423.58
+    },
+    {
+     "w": "o",
+     "ini": 423.58,
+     "fim": 423.68
+    },
+    {
+     "w": "seu",
+     "ini": 423.68,
+     "fim": 423.82
+    },
+    {
+     "w": "like,",
+     "ini": 423.82,
+     "fim": 424.24
+    },
+    {
+     "w": "para",
+     "ini": 424.24,
+     "fim": 425.58
+    },
+    {
+     "w": "que",
+     "ini": 425.58,
+     "fim": 425.72
+    },
+    {
+     "w": "esta",
+     "ini": 425.72,
+     "fim": 425.88
+    },
+    {
+     "w": "mensagem",
+     "ini": 425.88,
+     "fim": 426.38
+    },
+    {
+     "w": "chegue",
+     "ini": 426.38,
+     "fim": 426.8
+    },
+    {
+     "w": "a",
+     "ini": 426.8,
+     "fim": 426.88
+    },
+    {
+     "w": "mais",
+     "ini": 426.88,
+     "fim": 427.02
+    },
+    {
+     "w": "pessoas",
+     "ini": 427.02,
+     "fim": 427.46
+    },
+    {
+     "w": "que",
+     "ini": 427.46,
+     "fim": 427.68
+    },
+    {
+     "w": "estão",
+     "ini": 427.68,
+     "fim": 427.88
+    },
+    {
+     "w": "procurando",
+     "ini": 427.88,
+     "fim": 428.4
+    },
+    {
+     "w": "emprego.",
+     "ini": 428.4,
+     "fim": 428.96
+    }
+   ]
+  },
+  {
+   "bloco": "final",
+   "titulo_bloco": "Fica com Deus",
+   "frase": "E nos comentários, deixa a sua profissão e o seu pedido de oração; e compartilha este vídeo com alguém que está desempregado.",
+   "tag_visual": "lago_alpino",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 38,
+   "wav": "work/r17/x.wav",
+   "inicio": 429.91,
+   "fim": 440.76,
+   "duracao": 10.85,
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 429.91,
+     "fim": 430.36
+    },
+    {
+     "w": "nos",
+     "ini": 430.36,
+     "fim": 430.48
+    },
+    {
+     "w": "comentários,",
+     "ini": 430.48,
+     "fim": 431.06
+    },
+    {
+     "w": "deixa",
+     "ini": 431.76,
+     "fim": 432.3
+    },
+    {
+     "w": "a",
+     "ini": 432.3,
+     "fim": 432.35
+    },
+    {
+     "w": "sua",
+     "ini": 432.3,
+     "fim": 432.56
+    },
+    {
+     "w": "profissão",
+     "ini": 432.56,
+     "fim": 433.4
+    },
+    {
+     "w": "e",
+     "ini": 433.4,
+     "fim": 434.28
+    },
+    {
+     "w": "o",
+     "ini": 434.28,
+     "fim": 434.33
+    },
+    {
+     "w": "seu",
+     "ini": 434.28,
+     "fim": 434.46
+    },
+    {
+     "w": "pedido",
+     "ini": 434.46,
+     "fim": 434.86
+    },
+    {
+     "w": "de",
+     "ini": 434.86,
+     "fim": 435.02
+    },
+    {
+     "w": "oração;",
+     "ini": 435.02,
+     "fim": 435.48
+    },
+    {
+     "w": "e",
+     "ini": 436.24,
+     "fim": 437.02
+    },
+    {
+     "w": "compartilha",
+     "ini": 437.02,
+     "fim": 437.64
+    },
+    {
+     "w": "este",
+     "ini": 437.64,
+     "fim": 437.88
+    },
+    {
+     "w": "vídeo",
+     "ini": 437.88,
+     "fim": 438.26
+    },
+    {
+     "w": "com",
+     "ini": 438.26,
+     "fim": 438.56
+    },
+    {
+     "w": "alguém",
+     "ini": 438.56,
+     "fim": 438.86
+    },
+    {
+     "w": "que",
+     "ini": 438.86,
+     "fim": 439.66
+    },
+    {
+     "w": "está",
+     "ini": 439.66,
+     "fim": 439.92
+    },
+    {
+     "w": "desempregado.",
+     "ini": 439.92,
+     "fim": 440.76
+    }
+   ]
+  },
+  {
+   "bloco": "final",
+   "titulo_bloco": "Fica com Deus",
+   "frase": "Deus tem uma porta aberta para você. Até a próxima oração. Fica com Deus.",
+   "tag_visual": "trigo",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 39,
+   "wav": "work/r17/x.wav",
+   "inicio": 442.32,
+   "fim": 450.14,
+   "duracao": 7.82,
+   "palavras": [
+    {
+     "w": "Deus",
+     "ini": 442.32,
+     "fim": 442.88
+    },
+    {
+     "w": "tem",
+     "ini": 442.88,
+     "fim": 443.18
+    },
+    {
+     "w": "uma",
+     "ini": 443.18,
+     "fim": 443.36
+    },
+    {
+     "w": "porta",
+     "ini": 443.36,
+     "fim": 443.66
+    },
+    {
+     "w": "aberta",
+     "ini": 443.66,
+     "fim": 444.1
+    },
+    {
+     "w": "para",
+     "ini": 444.1,
+     "fim": 444.36
+    },
+    {
+     "w": "você.",
+     "ini": 444.36,
+     "fim": 444.82
+    },
+    {
+     "w": "Até",
+     "ini": 446.71,
+     "fim": 447.16
+    },
+    {
+     "w": "a",
+     "ini": 447.16,
+     "fim": 447.3
+    },
+    {
+     "w": "próxima",
+     "ini": 447.3,
+     "fim": 447.56
+    },
+    {
+     "w": "oração.",
+     "ini": 447.56,
+     "fim": 448.1
+    },
+    {
+     "w": "Fica",
+     "ini": 449.38,
+     "fim": 449.7
+    },
+    {
+     "w": "com",
+     "ini": 449.7,
+     "fim": 449.92
+    },
+    {
+     "w": "Deus.",
+     "ini": 449.92,
+     "fim": 450.14
+    }
+   ]
+  },
+  {
+   "bloco": "final",
+   "titulo_bloco": "Fica com Deus",
+   "frase": "Escreva amém nos comentários",
+   "tag_visual": "dolomitas",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 40,
+   "destaque": "Escreva *amém* nos comentários.",
+   "rodape": "DEIXE O SEU PEDIDO DE ORAÇÃO",
+   "so_destaque": true,
+   "wav": null,
+   "inicio": 459.56,
+   "fim": 467.06,
+   "duracao": 7.5,
+   "palavras": [
+    {
+     "w": "Escreva",
+     "ini": 459.56,
+     "fim": 460.16
+    },
+    {
+     "w": "amém",
+     "ini": 460.16,
+     "fim": 460.76
+    },
+    {
+     "w": "nos",
+     "ini": 460.76,
+     "fim": 461.36
+    },
+    {
+     "w": "comentários",
+     "ini": 461.36,
+     "fim": 461.96
+    }
+   ]
+  }
+ ]
+}

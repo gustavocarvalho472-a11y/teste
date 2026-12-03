@@ -1,0 +1,348 @@
+[
+ {
+  "bloco": "magoa",
+  "titulo_bloco": "O peso que a gente carrega",
+  "frase": "Tem feridas que não aparecem no corpo, mas doem todos os dias: uma traição, uma palavra que humilhou, uma injustiça, ou um abandono que ninguém consertou.",
+  "tag_visual": "alpes_verde",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "magoa",
+  "titulo_bloco": "O peso que a gente carrega",
+  "frase": "Talvez a pessoa que te feriu já seguiu a vida, e você ainda acorda e dorme pensando no que aconteceu.",
+  "tag_visual": "riacho",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "magoa",
+  "titulo_bloco": "O peso que a gente carrega",
+  "frase": "Ou talvez a mágoa seja dentro de casa: com o pai que não esteve presente, com a mãe que não soube amar, com um irmão, com o cônjuge, ou com um amigo que virou as costas.",
+  "tag_visual": "cachoeira",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "magoa",
+  "titulo_bloco": "O peso que a gente carrega",
+  "frase": "E às vezes a pessoa mais difícil de perdoar é você mesmo, pelos erros do passado que ainda te acusam.",
+  "tag_visual": "nascer_sol",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "magoa",
+  "titulo_bloco": "O peso que a gente carrega",
+  "frase": "A mágoa vai roubando o sono, a alegria e até a saúde; e quanto mais tempo a gente guarda, mais pesada ela fica.",
+  "tag_visual": "alpes_verde",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "magoa",
+  "titulo_bloco": "O peso que a gente carrega",
+  "frase": "Se é assim que você chegou aqui hoje, eu quero orar por você, porque Deus não quer que você carregue para sempre um peso que Ele mesmo pode tirar das suas costas.",
+  "tag_visual": "lago_alpino",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "palavra",
+  "titulo_bloco": "Assim como o Senhor perdoou",
+  "frase": "Ouça a Palavra do Senhor na carta de Paulo aos Colossenses, capítulo três, versículo treze.",
+  "tag_visual": "alpes_verde",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "palavra",
+  "titulo_bloco": "Assim como o Senhor perdoou",
+  "frase": "Suportem uns aos outros e perdoem as queixas que tiverem uns contra os outros; assim como o Senhor perdoou vocês, perdoem vocês também.",
+  "tag_visual": "riacho",
+  "mostrar_texto": true,
+  "referencia": "Colossenses 3:13",
+  "destaque": "Assim como o Senhor *perdoou*.",
+  "rodape": "PERDOEM TAMBÉM"
+ },
+ {
+  "bloco": "palavra",
+  "titulo_bloco": "Assim como o Senhor perdoou",
+  "frase": "E quando Pedro perguntou a Jesus se devia perdoar até sete vezes, Jesus respondeu: não até sete, mas até setenta vezes sete.",
+  "tag_visual": "cachoeira",
+  "mostrar_texto": true,
+  "referencia": "Mateus 18:21-22",
+  "destaque": "Setenta vezes *sete*.",
+  "rodape": "MATEUS 18:22"
+ },
+ {
+  "bloco": "palavra",
+  "titulo_bloco": "Assim como o Senhor perdoou",
+  "frase": "E João escreveu: se confessarmos os nossos pecados, Ele é fiel e justo para nos perdoar e nos limpar de toda injustiça.",
+  "tag_visual": "nascer_sol",
+  "mostrar_texto": true,
+  "referencia": "1 João 1:9"
+ },
+ {
+  "bloco": "perdao",
+  "titulo_bloco": "O que o perdão é e o que não é",
+  "frase": "Repara que Jesus não estava ensinando a contar até quatrocentos e noventa; Ele estava ensinando a parar de contar.",
+  "tag_visual": "lago_alpino",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "perdao",
+  "titulo_bloco": "O que o perdão é e o que não é",
+  "frase": "Perdoar não é dizer que o que aconteceu não doeu, nem que estava certo; é decidir não deixar aquela ferida mandar no resto da sua vida.",
+  "tag_visual": "campo_flores",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "perdao",
+  "titulo_bloco": "O que o perdão é e o que não é",
+  "frase": "Perdoar também não é obrigar você a voltar a conviver com quem te faz mal; você pode perdoar e, ao mesmo tempo, se proteger e colocar limites.",
+  "tag_visual": "alpes_verde",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "perdao",
+  "titulo_bloco": "O que o perdão é e o que não é",
+  "frase": "O perdão é como abrir a porta de uma prisão e descobrir que quem estava preso era você.",
+  "tag_visual": "riacho",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "perdao",
+  "titulo_bloco": "O que o perdão é e o que não é",
+  "frase": "Guardar rancor é como carregar uma pedra no bolso esperando acertar alguém; quem se cansa e se machuca é sempre quem carrega.",
+  "tag_visual": "cachoeira",
+  "mostrar_texto": false,
+  "referencia": null,
+  "destaque": "Quem estava preso era *você*.",
+  "rodape": "O PERDÃO LIBERTA"
+ },
+ {
+  "bloco": "cruz",
+  "titulo_bloco": "Perdoados para perdoar",
+  "frase": "E Paulo lembra de onde vem a força para perdoar: assim como o Senhor perdoou vocês; nós não damos aos outros nada que não tenhamos recebido primeiro de Deus.",
+  "tag_visual": "cachoeira",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "cruz",
+  "titulo_bloco": "Perdoados para perdoar",
+  "frase": "Jesus, pregado na cruz, olhou para quem estava machucando Ele e disse: Pai, perdoa, porque eles não sabem o que fazem.",
+  "tag_visual": "nascer_sol",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "cruz",
+  "titulo_bloco": "Perdoados para perdoar",
+  "frase": "Muitas vezes o perdão não é um sentimento que aparece; é uma decisão que a gente toma, e que precisa repetir até o coração acompanhar.",
+  "tag_visual": "lago_alpino",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "cruz",
+  "titulo_bloco": "Perdoados para perdoar",
+  "frase": "Vamos orar; e se você quer entregar uma mágoa a Deus hoje, escreve nos comentários: eu escolho perdoar; e deixa o seu pedido de oração.",
+  "tag_visual": "campo_flores",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "oracao",
+  "titulo_bloco": "Eu escolho perdoar",
+  "frase": "Senhor, Tu conheces cada ferida que eu carrego, até aquelas que eu nunca contei para ninguém.",
+  "tag_visual": "alpes_verde",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "oracao",
+  "titulo_bloco": "Eu escolho perdoar",
+  "frase": "Hoje eu trago diante de Ti o nome de quem me feriu, e eu escolho perdoar, mesmo que o meu coração ainda doa.",
+  "tag_visual": "riacho",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "oracao",
+  "titulo_bloco": "Eu escolho perdoar",
+  "frase": "Eu não consigo fazer isso sozinho, Pai; então eu Te peço: me dá a Tua força para soltar essa mágoa e entregar essa pessoa nas Tuas mãos.",
+  "tag_visual": "cachoeira",
+  "mostrar_texto": false,
+  "referencia": null,
+  "destaque": "Eu escolho *perdoar*.",
+  "rodape": "COM A TUA FORÇA"
+ },
+ {
+  "bloco": "oracao",
+  "titulo_bloco": "Eu escolho perdoar",
+  "frase": "Cura as lembranças que voltam à noite, as cenas que se repetem na minha cabeça, e as palavras que ainda ecoam dentro de mim.",
+  "tag_visual": "nascer_sol",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "oracao",
+  "titulo_bloco": "Eu escolho perdoar",
+  "frase": "Arranca do meu coração a raiz da amargura, antes que ela contamine a minha casa, a minha saúde e a minha fé.",
+  "tag_visual": "lago_alpino",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "oracao",
+  "titulo_bloco": "Eu escolho perdoar",
+  "frase": "E me dá sabedoria para saber quando reconstruir uma relação e quando apenas seguir em frente em paz.",
+  "tag_visual": "campo_flores",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "oracao",
+  "titulo_bloco": "Eu escolho perdoar",
+  "frase": "Abençoa a pessoa que me feriu, Senhor; eu não desejo o mal para ela, eu entrego a justiça nas Tuas mãos.",
+  "tag_visual": "alpes_verde",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "eu",
+  "titulo_bloco": "Perdoar a mim mesmo",
+  "frase": "Senhor, eu também preciso do Teu perdão; eu confesso os meus erros, as pessoas que eu feri, e as escolhas que me envergonham.",
+  "tag_visual": "alpes_verde",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "eu",
+  "titulo_bloco": "Perdoar a mim mesmo",
+  "frase": "Tu prometeste que, se eu confessar, Tu és fiel e justo para me perdoar e me limpar; então eu recebo o Teu perdão agora.",
+  "tag_visual": "riacho",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "eu",
+  "titulo_bloco": "Perdoar a mim mesmo",
+  "frase": "Me ensina a parar de me acusar por aquilo que Tu já perdoaste, e a viver como quem foi lavado e recomeçou.",
+  "tag_visual": "cachoeira",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "eu",
+  "titulo_bloco": "Perdoar a mim mesmo",
+  "frase": "E que, a partir de hoje, o meu coração seja leve, livre e cheio da Tua paz.",
+  "tag_visual": "nascer_sol",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "porvoce",
+  "titulo_bloco": "Por quem carrega mágoas",
+  "frase": "Agora, Senhor, eu levanto em oração cada pessoa que está ouvindo e que carrega uma mágoa.",
+  "tag_visual": "lago_alpino",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "porvoce",
+  "titulo_bloco": "Por quem carrega mágoas",
+  "frase": "Tu conheces quem foi traído, quem foi abandonado, quem cresceu sem amor, quem foi humilhado, e quem não fala mais com alguém da própria família.",
+  "tag_visual": "campo_flores",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "porvoce",
+  "titulo_bloco": "Por quem carrega mágoas",
+  "frase": "Pai, cura essas feridas uma por uma; restaura relações que podem ser restauradas, e dá paz onde a reconciliação ainda não é possível.",
+  "tag_visual": "alpes_verde",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "porvoce",
+  "titulo_bloco": "Por quem carrega mágoas",
+  "frase": "E pelos pais e filhos que não se falam há anos, Senhor, abre um caminho de reaproximação antes que seja tarde.",
+  "tag_visual": "lago_alpino",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "porvoce",
+  "titulo_bloco": "Por quem carrega mágoas",
+  "frase": "E se alguém aqui sofre violência ou abuso, Senhor, protege essa pessoa; e você, procure ajuda e proteção, porque perdoar não significa ficar em perigo.",
+  "tag_visual": "riacho",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "porvoce",
+  "titulo_bloco": "Por quem carrega mágoas",
+  "frase": "Em nome de Jesus, amém.",
+  "tag_visual": "cachoeira",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "passo",
+  "titulo_bloco": "Uma palavra para você",
+  "frase": "Quero te deixar um desafio para hoje: escreva num papel o nome de quem você precisa perdoar, ore por essa pessoa, e depois rasgue o papel como sinal de que você entregou a Deus.",
+  "tag_visual": "nascer_sol",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "passo",
+  "titulo_bloco": "Uma palavra para você",
+  "frase": "E se for seguro e possível, dê um passo de reconciliação: uma mensagem, uma ligação, um pedido de desculpa.",
+  "tag_visual": "campo_flores",
+  "mostrar_texto": false,
+  "referencia": null,
+  "destaque": "Entregue e *rasgue* o papel.",
+  "rodape": "O PERDÃO É UMA DECISÃO"
+ },
+ {
+  "bloco": "passo",
+  "titulo_bloco": "Uma palavra para você",
+  "frase": "E se a mágoa voltar amanhã, não desanime; perdoe de novo, quantas vezes for preciso, até o coração ficar livre.",
+  "tag_visual": "lago_alpino",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "final",
+  "titulo_bloco": "Fica com Deus",
+  "frase": "Se esta oração tocou o seu coração, se inscreva no canal e ative o sininho, e deixa o seu like, para que esta mensagem chegue a mais pessoas que precisam de cura interior.",
+  "tag_visual": "campo_flores",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "final",
+  "titulo_bloco": "Fica com Deus",
+  "frase": "E nos comentários, deixa o seu pedido de oração; e compartilha este vídeo com alguém que está carregando uma mágoa.",
+  "tag_visual": "alpes_verde",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "final",
+  "titulo_bloco": "Fica com Deus",
+  "frase": "Assim como o Senhor nos perdoou, nós também podemos perdoar. Até a próxima oração. Fica com Deus.",
+  "tag_visual": "riacho",
+  "mostrar_texto": false,
+  "referencia": null
+ }
+]

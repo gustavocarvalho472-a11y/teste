@@ -1,0 +1,340 @@
+[
+ {
+  "bloco": "insonia",
+  "titulo_bloco": "Quando o sono não vem",
+  "frase": "A casa fica em silêncio, a luz se apaga, mas a cabeça não desliga: as contas, as conversas, os problemas do trabalho e as preocupações com a família começam a girar sem parar.",
+  "tag_visual": "alpes_verde",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "insonia",
+  "titulo_bloco": "Quando o sono não vem",
+  "frase": "Você vira de um lado para o outro, olha o relógio, faz as contas de quantas horas ainda pode dormir, e o sono parece ficar cada vez mais longe.",
+  "tag_visual": "lago_alpino",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "insonia",
+  "titulo_bloco": "Quando o sono não vem",
+  "frase": "Talvez você já esteja assim há semanas, acordando cansado, com o corpo pesado e a mente ainda mais agitada.",
+  "tag_visual": "nuvens",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "insonia",
+  "titulo_bloco": "Quando o sono não vem",
+  "frase": "E à noite tudo parece maior: o medo, a saudade, a culpa e a sensação de que você está sozinho com tudo isso.",
+  "tag_visual": "lago_nevoa",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "insonia",
+  "titulo_bloco": "Quando o sono não vem",
+  "frase": "E quando finalmente o sono chega, já está quase na hora de levantar, e o dia começa pesado antes mesmo de começar.",
+  "tag_visual": "nascer_sol",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "insonia",
+  "titulo_bloco": "Quando o sono não vem",
+  "frase": "Se é assim que você chegou aqui hoje, eu quero orar por você agora, para que esta noite seja diferente, e você possa descansar no cuidado de Deus.",
+  "tag_visual": "campo_flores",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "palavra",
+  "titulo_bloco": "Em paz eu me deito",
+  "frase": "Ouça a Palavra do Senhor no livro de Salmos, capítulo quatro, versículo oito.",
+  "tag_visual": "alpes_verde",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "palavra",
+  "titulo_bloco": "Em paz eu me deito",
+  "frase": "Em paz eu me deito e logo pego no sono, porque só Tu, Senhor, me fazes viver em segurança.",
+  "tag_visual": "lago_alpino",
+  "mostrar_texto": true,
+  "referencia": "Salmo 4:8",
+  "destaque": "Em *paz* eu me deito.",
+  "rodape": "SÓ TU ME DÁS SEGURANÇA"
+ },
+ {
+  "bloco": "palavra",
+  "titulo_bloco": "Em paz eu me deito",
+  "frase": "E o sábio promete: quando você se deitar, não terá medo; você vai se deitar, e o seu sono será tranquilo.",
+  "tag_visual": "nuvens",
+  "mostrar_texto": true,
+  "referencia": "Provérbios 3:24",
+  "destaque": "O seu sono será *tranquilo*.",
+  "rodape": "PROVÉRBIOS 3:24"
+ },
+ {
+  "bloco": "palavra",
+  "titulo_bloco": "Em paz eu me deito",
+  "frase": "E Davi, fugindo do próprio filho, com o coração partido e cercado de inimigos, escreveu: eu me deito e durmo, e acordo de novo, porque o Senhor me sustenta.",
+  "tag_visual": "lago_nevoa",
+  "mostrar_texto": true,
+  "referencia": "Salmo 3:5"
+ },
+ {
+  "bloco": "davi",
+  "titulo_bloco": "Dormir no meio da tempestade",
+  "frase": "Repara que Davi não escreveu esse salmo num dia tranquilo; ele estava fugindo, traído e em perigo, e mesmo assim conseguiu dormir.",
+  "tag_visual": "campo_flores",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "davi",
+  "titulo_bloco": "Dormir no meio da tempestade",
+  "frase": "O segredo dele não era a ausência de problemas, era a presença de Deus; ele sabia que, enquanto dormia, o Senhor continuava acordado.",
+  "tag_visual": "riacho",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "davi",
+  "titulo_bloco": "Dormir no meio da tempestade",
+  "frase": "E Jesus dormiu no barco no meio da tempestade, não porque o mar estava calmo, mas porque Ele descansava no Pai.",
+  "tag_visual": "alpes_verde",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "davi",
+  "titulo_bloco": "Dormir no meio da tempestade",
+  "frase": "Dormir em paz é um ato de confiança: é dizer a Deus, eu fiz o que eu podia hoje, e agora eu entrego o resto nas Tuas mãos.",
+  "tag_visual": "lago_alpino",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "davi",
+  "titulo_bloco": "Dormir no meio da tempestade",
+  "frase": "Ele não te pede para ter tudo resolvido antes de deitar; Ele te convida a descansar enquanto Ele trabalha.",
+  "tag_visual": "nuvens",
+  "mostrar_texto": false,
+  "referencia": null,
+  "destaque": "Dormir é *confiar*.",
+  "rodape": "ELE CONTINUA ACORDADO"
+ },
+ {
+  "bloco": "entregar",
+  "titulo_bloco": "Entregar antes de deitar",
+  "frase": "Muita gente leva para a cama tudo o que não resolveu durante o dia, e tenta resolver de olhos fechados aquilo que só Deus pode resolver.",
+  "tag_visual": "nuvens",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "entregar",
+  "titulo_bloco": "Entregar antes de deitar",
+  "frase": "Por isso, antes de deitar, entregue: as contas, as pessoas, as decisões e o dia de amanhã; nenhuma preocupação vai ficar mais leve se você carregar a noite inteira.",
+  "tag_visual": "lago_nevoa",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "entregar",
+  "titulo_bloco": "Entregar antes de deitar",
+  "frase": "E cuide também do seu corpo: desligue o celular um pouco antes, diminua a luz, respire devagar; e se a insônia continuar por muito tempo, procure um médico, porque Deus também cuida de nós através deles.",
+  "tag_visual": "campo_flores",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "entregar",
+  "titulo_bloco": "Entregar antes de deitar",
+  "frase": "Vamos orar; e se você quer dormir em paz esta noite, escreve nos comentários: em paz eu me deito; e deixa o seu pedido de oração.",
+  "tag_visual": "riacho",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "oracao",
+  "titulo_bloco": "Acalma a minha mente",
+  "frase": "Senhor, eu chego ao fim deste dia cansado, e eu quero deitar a minha cabeça no Teu colo.",
+  "tag_visual": "alpes_verde",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "oracao",
+  "titulo_bloco": "Acalma a minha mente",
+  "frase": "Eu Te entrego tudo o que ficou por resolver: as contas, as conversas, as preocupações e as pessoas que eu amo.",
+  "tag_visual": "lago_alpino",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "oracao",
+  "titulo_bloco": "Acalma a minha mente",
+  "frase": "Acalma a minha mente, Pai; desliga os pensamentos que giram sem parar, e coloca no lugar deles a Tua paz.",
+  "tag_visual": "nuvens",
+  "mostrar_texto": false,
+  "referencia": null,
+  "destaque": "*Acalma* a minha mente.",
+  "rodape": "A TUA PAZ NO LUGAR DO MEDO"
+ },
+ {
+  "bloco": "oracao",
+  "titulo_bloco": "Acalma a minha mente",
+  "frase": "Relaxa o meu corpo, solta os meus ombros, desacelera o meu coração e me dá um sono profundo e tranquilo.",
+  "tag_visual": "lago_nevoa",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "oracao",
+  "titulo_bloco": "Acalma a minha mente",
+  "frase": "Guarda a minha casa esta noite; guarda as portas, as janelas e cada pessoa que está dormindo debaixo deste teto.",
+  "tag_visual": "campo_flores",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "oracao",
+  "titulo_bloco": "Acalma a minha mente",
+  "frase": "E se eu acordar no meio da noite, que o meu primeiro pensamento seja: o Senhor está aqui, e eu estou seguro.",
+  "tag_visual": "riacho",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "oracao",
+  "titulo_bloco": "Acalma a minha mente",
+  "frase": "Afasta de mim os pesadelos, os medos da madrugada e as lembranças que tiram a minha paz.",
+  "tag_visual": "alpes_verde",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "descanso",
+  "titulo_bloco": "Eu descanso em Ti",
+  "frase": "Senhor, eu perdoo quem me feriu hoje, e Te peço perdão pelos meus erros, para que nenhuma mágoa durma comigo.",
+  "tag_visual": "alpes_verde",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "descanso",
+  "titulo_bloco": "Eu descanso em Ti",
+  "frase": "Tira de mim o medo do amanhã; o dia de amanhã ainda não chegou, e quando ele chegar, Tu já vais estar lá.",
+  "tag_visual": "lago_alpino",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "descanso",
+  "titulo_bloco": "Eu descanso em Ti",
+  "frase": "Eu me deito em paz, Senhor, porque Tu continuas acordado, cuidando de mim e de quem eu amo.",
+  "tag_visual": "nuvens",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "descanso",
+  "titulo_bloco": "Eu descanso em Ti",
+  "frase": "E que amanhã eu acorde descansado, com o coração leve e com forças renovadas para viver o que Tu tens para mim.",
+  "tag_visual": "lago_nevoa",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "porvoce",
+  "titulo_bloco": "Por quem não consegue dormir",
+  "frase": "Agora, Senhor, eu levanto em oração cada pessoa que está ouvindo esta oração na cama, tentando dormir.",
+  "tag_visual": "campo_flores",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "porvoce",
+  "titulo_bloco": "Por quem não consegue dormir",
+  "frase": "Tu conheces quem trabalha de madrugada, quem cuida de um bebê ou de um doente, quem está com dor, e quem não dorme porque está com medo ou com saudade.",
+  "tag_visual": "riacho",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "porvoce",
+  "titulo_bloco": "Por quem não consegue dormir",
+  "frase": "Pai, derrama sobre cada um deles um sono tranquilo e reparador, e afasta todo pesadelo, toda ansiedade e todo pensamento ruim.",
+  "tag_visual": "alpes_verde",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "porvoce",
+  "titulo_bloco": "Por quem não consegue dormir",
+  "frase": "Cuida também das mães que acordam várias vezes à noite, dos idosos que dormem sozinhos, e de quem está num leito de hospital.",
+  "tag_visual": "lago_nevoa",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "porvoce",
+  "titulo_bloco": "Por quem não consegue dormir",
+  "frase": "E se alguém aqui está passando noites inteiras em claro, com pensamentos de desistir, Senhor, segura essa pessoa; e você, não fique sozinho: ligue para o CVV, no número cento e oitenta e oito.",
+  "tag_visual": "lago_alpino",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "porvoce",
+  "titulo_bloco": "Por quem não consegue dormir",
+  "frase": "Em nome de Jesus, amém.",
+  "tag_visual": "nuvens",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "passo",
+  "titulo_bloco": "Uma palavra para você",
+  "frase": "Quero te deixar uma palavra para esta noite: você não precisa resolver tudo hoje; o Deus que guarda você não dorme.",
+  "tag_visual": "lago_nevoa",
+  "mostrar_texto": false,
+  "referencia": null,
+  "destaque": "Você pode *descansar*.",
+  "rodape": "ELE NÃO DORME"
+ },
+ {
+  "bloco": "passo",
+  "titulo_bloco": "Uma palavra para você",
+  "frase": "Agora feche os olhos, respire fundo três vezes, e repita devagar: em paz eu me deito e logo pego no sono, porque só Tu, Senhor, me fazes viver em segurança.",
+  "tag_visual": "campo_flores",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "final",
+  "titulo_bloco": "Boa noite",
+  "frase": "Se esta oração tocou o seu coração, se inscreva no canal e ative o sininho, e deixa o seu like, para que esta mensagem chegue a mais pessoas que não conseguem dormir.",
+  "tag_visual": "riacho",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "final",
+  "titulo_bloco": "Boa noite",
+  "frase": "E nos comentários, deixa o seu pedido de oração; e compartilha este vídeo com alguém que está passando noites difíceis.",
+  "tag_visual": "alpes_verde",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "final",
+  "titulo_bloco": "Boa noite",
+  "frase": "Em paz eu me deito. Durma bem, e até a próxima oração. Fica com Deus.",
+  "tag_visual": "lago_alpino",
+  "mostrar_texto": false,
+  "referencia": null
+ }
+]

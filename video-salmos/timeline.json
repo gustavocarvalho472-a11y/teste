@@ -1,5872 +1,5747 @@
 {
- "duracao_total": 458.7,
+ "duracao_total": 515.47,
  "motor": "externo",
- "voz": "work/r11/x.wav",
+ "voz": "work/r12/x.wav",
  "frases": [
   {
-   "bloco": "medo",
-   "titulo_bloco": "Quando o medo bate à porta",
-   "frase": "Tem dias em que o medo chega antes de qualquer notícia: medo pela saúde de quem você ama, medo da violência lá fora, medo de um acidente na estrada, medo de perder o pouco que você conquistou com tanto esforço.",
-   "tag_visual": "dolomitas",
+   "bloco": "falta",
+   "titulo_bloco": "Quando parece que vai faltar",
+   "frase": "Tem horas em que a gente faz a conta e ela não fecha: falta dinheiro, falta tempo, falta força, falta alguém do lado, e o coração começa a viver com medo do que vai faltar amanhã.",
+   "tag_visual": "alpes_verde",
    "mostrar_texto": false,
    "referencia": null,
    "idx": 0,
-   "wav": "work/r11/x.wav",
-   "inicio": 2.84,
-   "fim": 20.44,
-   "duracao": 17.6,
+   "wav": "work/r12/x.wav",
+   "inicio": 4.1,
+   "fim": 20.4,
+   "duracao": 16.3,
    "palavras": [
     {
      "w": "Tem",
-     "ini": 2.84,
-     "fim": 3.44
+     "ini": 4.1,
+     "fim": 4.82
     },
     {
-     "w": "dias",
-     "ini": 3.44,
-     "fim": 3.82
-    },
-    {
-     "w": "em",
-     "ini": 3.82,
-     "fim": 4.04
-    },
-    {
-     "w": "que",
-     "ini": 4.04,
-     "fim": 4.12
-    },
-    {
-     "w": "o",
-     "ini": 4.12,
-     "fim": 4.24
-    },
-    {
-     "w": "medo",
-     "ini": 4.24,
-     "fim": 4.38
-    },
-    {
-     "w": "chega",
-     "ini": 4.38,
-     "fim": 4.88
-    },
-    {
-     "w": "antes",
-     "ini": 4.88,
-     "fim": 5.58
-    },
-    {
-     "w": "de",
-     "ini": 5.58,
-     "fim": 5.78
-    },
-    {
-     "w": "qualquer",
-     "ini": 5.78,
-     "fim": 6.02
-    },
-    {
-     "w": "notícia:",
-     "ini": 6.02,
-     "fim": 6.8
-    },
-    {
-     "w": "medo",
-     "ini": 7.74,
-     "fim": 8.34
-    },
-    {
-     "w": "pela",
-     "ini": 8.34,
-     "fim": 8.6
-    },
-    {
-     "w": "saúde",
-     "ini": 8.6,
-     "fim": 9.14
-    },
-    {
-     "w": "de",
-     "ini": 9.14,
-     "fim": 9.36
-    },
-    {
-     "w": "quem",
-     "ini": 9.36,
-     "fim": 9.56
-    },
-    {
-     "w": "você",
-     "ini": 9.56,
-     "fim": 9.88
-    },
-    {
-     "w": "ama,",
-     "ini": 9.88,
-     "fim": 10.24
-    },
-    {
-     "w": "medo",
-     "ini": 11.42,
-     "fim": 11.74
-    },
-    {
-     "w": "da",
-     "ini": 11.74,
-     "fim": 11.92
-    },
-    {
-     "w": "violência",
-     "ini": 11.92,
-     "fim": 12.48
-    },
-    {
-     "w": "lá",
-     "ini": 12.48,
-     "fim": 12.64
-    },
-    {
-     "w": "fora,",
-     "ini": 12.64,
-     "fim": 13.12
-    },
-    {
-     "w": "medo",
-     "ini": 13.9,
-     "fim": 14.22
-    },
-    {
-     "w": "de",
-     "ini": 14.22,
-     "fim": 14.38
-    },
-    {
-     "w": "um",
-     "ini": 14.38,
-     "fim": 14.5
-    },
-    {
-     "w": "acidente",
-     "ini": 14.5,
-     "fim": 14.94
-    },
-    {
-     "w": "na",
-     "ini": 14.94,
-     "fim": 15.22
-    },
-    {
-     "w": "estrada,",
-     "ini": 15.22,
-     "fim": 15.76
-    },
-    {
-     "w": "medo",
-     "ini": 16.68,
-     "fim": 16.96
-    },
-    {
-     "w": "de",
-     "ini": 16.96,
-     "fim": 17.12
-    },
-    {
-     "w": "perder",
-     "ini": 17.12,
-     "fim": 17.42
-    },
-    {
-     "w": "o",
-     "ini": 17.42,
-     "fim": 17.56
-    },
-    {
-     "w": "pouco",
-     "ini": 17.56,
-     "fim": 18.04
-    },
-    {
-     "w": "que",
-     "ini": 18.04,
-     "fim": 18.26
-    },
-    {
-     "w": "você",
-     "ini": 18.26,
-     "fim": 18.54
-    },
-    {
-     "w": "conquistou",
-     "ini": 18.54,
-     "fim": 19.22
-    },
-    {
-     "w": "com",
-     "ini": 19.22,
-     "fim": 19.44
-    },
-    {
-     "w": "tanto",
-     "ini": 19.44,
-     "fim": 19.76
-    },
-    {
-     "w": "esforço.",
-     "ini": 19.76,
-     "fim": 20.44
-    }
-   ]
-  },
-  {
-   "bloco": "medo",
-   "titulo_bloco": "Quando o medo bate à porta",
-   "frase": "E à noite, quando a casa fica em silêncio, esse medo parece crescer, e você se pega imaginando o pior e vigiando cada barulho.",
-   "tag_visual": "rochedo",
-   "mostrar_texto": false,
-   "referencia": null,
-   "idx": 1,
-   "wav": "work/r11/x.wav",
-   "inicio": 22.12,
-   "fim": 32.26,
-   "duracao": 10.14,
-   "palavras": [
-    {
-     "w": "E",
-     "ini": 22.12,
-     "fim": 22.32
-    },
-    {
-     "w": "à",
-     "ini": 22.32,
-     "fim": 22.44
-    },
-    {
-     "w": "noite,",
-     "ini": 22.44,
-     "fim": 22.68
-    },
-    {
-     "w": "quando",
-     "ini": 23.72,
-     "fim": 23.96
-    },
-    {
-     "w": "a",
-     "ini": 23.96,
-     "fim": 24.06
-    },
-    {
-     "w": "casa",
-     "ini": 24.06,
-     "fim": 24.34
-    },
-    {
-     "w": "fica",
-     "ini": 24.34,
-     "fim": 24.6
+     "w": "horas",
+     "ini": 4.82,
+     "fim": 5.16
     },
     {
      "w": "em",
-     "ini": 24.6,
-     "fim": 24.76
-    },
-    {
-     "w": "silêncio,",
-     "ini": 24.76,
-     "fim": 25.36
-    },
-    {
-     "w": "esse",
-     "ini": 26.1,
-     "fim": 26.3
-    },
-    {
-     "w": "medo",
-     "ini": 26.3,
-     "fim": 26.6
-    },
-    {
-     "w": "parece",
-     "ini": 26.6,
-     "fim": 26.98
-    },
-    {
-     "w": "crescer,",
-     "ini": 26.98,
-     "fim": 27.62
-    },
-    {
-     "w": "e",
-     "ini": 27.62,
-     "fim": 27.67
-    },
-    {
-     "w": "você",
-     "ini": 27.62,
-     "fim": 28.92
-    },
-    {
-     "w": "se",
-     "ini": 28.92,
-     "fim": 29.1
-    },
-    {
-     "w": "pega",
-     "ini": 29.1,
-     "fim": 29.38
-    },
-    {
-     "w": "imaginando",
-     "ini": 29.38,
-     "fim": 30.08
-    },
-    {
-     "w": "o",
-     "ini": 30.08,
-     "fim": 30.13
-    },
-    {
-     "w": "pior",
-     "ini": 30.08,
-     "fim": 30.44
-    },
-    {
-     "w": "e",
-     "ini": 30.44,
-     "fim": 30.82
-    },
-    {
-     "w": "vigiando",
-     "ini": 30.82,
-     "fim": 31.42
-    },
-    {
-     "w": "cada",
-     "ini": 31.42,
-     "fim": 31.7
-    },
-    {
-     "w": "barulho.",
-     "ini": 31.7,
-     "fim": 32.26
-    }
-   ]
-  },
-  {
-   "bloco": "medo",
-   "titulo_bloco": "Quando o medo bate à porta",
-   "frase": "Se é assim que você chegou aqui hoje, eu quero orar por você e pela sua casa, e lembrar que existe um lugar onde a sua família pode se esconder.",
-   "tag_visual": "picos_neve",
-   "mostrar_texto": false,
-   "referencia": null,
-   "idx": 2,
-   "wav": "work/r11/x.wav",
-   "inicio": 33.8,
-   "fim": 43.64,
-   "duracao": 9.84,
-   "palavras": [
-    {
-     "w": "Se",
-     "ini": 33.8,
-     "fim": 34.12
-    },
-    {
-     "w": "é",
-     "ini": 34.12,
-     "fim": 34.24
-    },
-    {
-     "w": "assim",
-     "ini": 34.24,
-     "fim": 34.44
+     "ini": 5.16,
+     "fim": 5.4
     },
     {
      "w": "que",
-     "ini": 34.44,
-     "fim": 34.6
-    },
-    {
-     "w": "você",
-     "ini": 34.6,
-     "fim": 34.84
-    },
-    {
-     "w": "chegou",
-     "ini": 34.84,
-     "fim": 35.24
-    },
-    {
-     "w": "aqui",
-     "ini": 35.24,
-     "fim": 35.5
-    },
-    {
-     "w": "hoje,",
-     "ini": 35.5,
-     "fim": 35.88
-    },
-    {
-     "w": "eu",
-     "ini": 36.52,
-     "fim": 36.62
-    },
-    {
-     "w": "quero",
-     "ini": 36.62,
-     "fim": 36.8
-    },
-    {
-     "w": "orar",
-     "ini": 36.8,
-     "fim": 37.14
-    },
-    {
-     "w": "por",
-     "ini": 37.14,
-     "fim": 37.34
-    },
-    {
-     "w": "você",
-     "ini": 37.34,
-     "fim": 37.8
-    },
-    {
-     "w": "e",
-     "ini": 37.8,
-     "fim": 37.98
-    },
-    {
-     "w": "pela",
-     "ini": 37.98,
-     "fim": 38.14
-    },
-    {
-     "w": "sua",
-     "ini": 38.14,
-     "fim": 38.32
-    },
-    {
-     "w": "casa,",
-     "ini": 38.32,
-     "fim": 38.78
-    },
-    {
-     "w": "e",
-     "ini": 39.48,
-     "fim": 40.12
-    },
-    {
-     "w": "lembrar",
-     "ini": 40.12,
-     "fim": 40.44
-    },
-    {
-     "w": "que",
-     "ini": 40.44,
-     "fim": 40.64
-    },
-    {
-     "w": "existe",
-     "ini": 40.64,
-     "fim": 40.98
-    },
-    {
-     "w": "um",
-     "ini": 40.98,
-     "fim": 41.12
-    },
-    {
-     "w": "lugar",
-     "ini": 41.12,
-     "fim": 41.48
-    },
-    {
-     "w": "onde",
-     "ini": 41.48,
-     "fim": 41.78
+     "ini": 5.4,
+     "fim": 5.48
     },
     {
      "w": "a",
-     "ini": 41.78,
-     "fim": 41.88
-    },
-    {
-     "w": "sua",
-     "ini": 41.88,
-     "fim": 42.04
-    },
-    {
-     "w": "família",
-     "ini": 42.04,
-     "fim": 42.56
-    },
-    {
-     "w": "pode",
-     "ini": 42.56,
-     "fim": 42.96
-    },
-    {
-     "w": "se",
-     "ini": 42.96,
-     "fim": 43.2
-    },
-    {
-     "w": "esconder.",
-     "ini": 43.2,
-     "fim": 43.64
-    }
-   ]
-  },
-  {
-   "bloco": "medo",
-   "titulo_bloco": "Quando o medo bate à porta",
-   "frase": "Esse lugar não é um endereço; é uma pessoa, e o nome Dele é o Senhor.",
-   "tag_visual": "montanha",
-   "mostrar_texto": false,
-   "referencia": null,
-   "idx": 3,
-   "wav": "work/r11/x.wav",
-   "inicio": 45.34,
-   "fim": 50.72,
-   "duracao": 5.38,
-   "palavras": [
-    {
-     "w": "Esse",
-     "ini": 45.34,
-     "fim": 45.58
-    },
-    {
-     "w": "lugar",
-     "ini": 45.58,
-     "fim": 45.9
-    },
-    {
-     "w": "não",
-     "ini": 45.9,
-     "fim": 46.08
-    },
-    {
-     "w": "é",
-     "ini": 46.08,
-     "fim": 46.24
-    },
-    {
-     "w": "um",
-     "ini": 46.24,
-     "fim": 46.32
-    },
-    {
-     "w": "endereço;",
-     "ini": 46.32,
-     "fim": 46.9
-    },
-    {
-     "w": "é",
-     "ini": 47.52,
-     "fim": 47.9
-    },
-    {
-     "w": "uma",
-     "ini": 47.9,
-     "fim": 48.02
-    },
-    {
-     "w": "pessoa,",
-     "ini": 48.02,
-     "fim": 48.54
-    },
-    {
-     "w": "e",
-     "ini": 48.54,
-     "fim": 49.6
-    },
-    {
-     "w": "o",
-     "ini": 49.6,
-     "fim": 49.68
-    },
-    {
-     "w": "nome",
-     "ini": 49.68,
-     "fim": 49.86
-    },
-    {
-     "w": "Dele",
-     "ini": 49.86,
-     "fim": 50.2
-    },
-    {
-     "w": "é",
-     "ini": 50.2,
-     "fim": 50.36
-    },
-    {
-     "w": "o",
-     "ini": 50.36,
-     "fim": 50.46
-    },
-    {
-     "w": "Senhor.",
-     "ini": 50.46,
-     "fim": 50.72
-    }
-   ]
-  },
-  {
-   "bloco": "palavra",
-   "titulo_bloco": "O abrigo do Altíssimo",
-   "frase": "Ouça a Palavra do Senhor no Salmo noventa e um.",
-   "tag_visual": "dolomitas",
-   "mostrar_texto": false,
-   "referencia": null,
-   "idx": 4,
-   "wav": "work/r11/x.wav",
-   "inicio": 52.7,
-   "fim": 56.68,
-   "duracao": 3.98,
-   "palavras": [
-    {
-     "w": "Ouça",
-     "ini": 52.7,
-     "fim": 53.34
-    },
-    {
-     "w": "a",
-     "ini": 53.34,
-     "fim": 53.5
-    },
-    {
-     "w": "Palavra",
-     "ini": 53.5,
-     "fim": 53.76
-    },
-    {
-     "w": "do",
-     "ini": 53.76,
-     "fim": 53.98
-    },
-    {
-     "w": "Senhor",
-     "ini": 53.98,
-     "fim": 54.3
-    },
-    {
-     "w": "no",
-     "ini": 54.3,
-     "fim": 54.6
-    },
-    {
-     "w": "Salmo",
-     "ini": 54.6,
-     "fim": 55.02
-    },
-    {
-     "w": "noventa",
-     "ini": 55.02,
-     "fim": 55.899
-    },
-    {
-     "w": "e",
-     "ini": 55.899,
-     "fim": 56.192
-    },
-    {
-     "w": "um.",
-     "ini": 56.192,
-     "fim": 56.68
-    }
-   ]
-  },
-  {
-   "bloco": "palavra",
-   "titulo_bloco": "O abrigo do Altíssimo",
-   "frase": "Quem mora no abrigo do Deus Altíssimo descansa debaixo da sombra do Todo-Poderoso; por isso eu digo ao Senhor: Tu és o meu refúgio e a minha fortaleza, o meu Deus, em quem eu confio.",
-   "tag_visual": "rocha",
-   "mostrar_texto": true,
-   "referencia": "Salmo 91:1-2",
-   "destaque": "Tu és a minha *fortaleza*.",
-   "rodape": "O ABRIGO DO ALTÍSSIMO",
-   "idx": 5,
-   "wav": "work/r11/x.wav",
-   "inicio": 56.68,
-   "fim": 70.7,
-   "duracao": 14.02,
-   "palavras": [
-    {
-     "w": "Quem",
-     "ini": 56.68,
-     "fim": 57.06
-    },
-    {
-     "w": "mora",
-     "ini": 57.06,
-     "fim": 57.44
-    },
-    {
-     "w": "no",
-     "ini": 57.44,
-     "fim": 57.54
-    },
-    {
-     "w": "abrigo",
-     "ini": 57.54,
-     "fim": 58.02
-    },
-    {
-     "w": "do",
-     "ini": 58.02,
-     "fim": 58.16
-    },
-    {
-     "w": "Deus",
-     "ini": 58.16,
-     "fim": 58.34
-    },
-    {
-     "w": "Altíssimo",
-     "ini": 58.34,
-     "fim": 59.06
-    },
-    {
-     "w": "descansa",
-     "ini": 59.06,
-     "fim": 59.68
-    },
-    {
-     "w": "debaixo",
-     "ini": 59.68,
-     "fim": 60.18
-    },
-    {
-     "w": "da",
-     "ini": 60.18,
-     "fim": 60.32
-    },
-    {
-     "w": "sombra",
-     "ini": 60.32,
-     "fim": 60.86
-    },
-    {
-     "w": "do",
-     "ini": 60.86,
-     "fim": 61.02
-    },
-    {
-     "w": "Todo-Poderoso;",
-     "ini": 61.02,
-     "fim": 63.36
-    },
-    {
-     "w": "por",
-     "ini": 63.36,
-     "fim": 63.74
-    },
-    {
-     "w": "isso",
-     "ini": 63.74,
-     "fim": 63.9
-    },
-    {
-     "w": "eu",
-     "ini": 63.9,
-     "fim": 64.08
-    },
-    {
-     "w": "digo",
-     "ini": 64.08,
-     "fim": 64.2
-    },
-    {
-     "w": "ao",
-     "ini": 64.2,
-     "fim": 64.42
-    },
-    {
-     "w": "Senhor:",
-     "ini": 64.42,
-     "fim": 64.58
-    },
-    {
-     "w": "Tu",
-     "ini": 65.84,
-     "fim": 66.0
-    },
-    {
-     "w": "és",
-     "ini": 66.0,
-     "fim": 66.18
-    },
-    {
-     "w": "o",
-     "ini": 66.18,
-     "fim": 66.32
-    },
-    {
-     "w": "meu",
-     "ini": 66.32,
-     "fim": 66.42
-    },
-    {
-     "w": "refúgio",
-     "ini": 66.42,
-     "fim": 67.14
-    },
-    {
-     "w": "e",
-     "ini": 67.14,
-     "fim": 67.24
-    },
-    {
-     "w": "a",
-     "ini": 67.24,
-     "fim": 67.34
-    },
-    {
-     "w": "minha",
-     "ini": 67.34,
-     "fim": 67.44
-    },
-    {
-     "w": "fortaleza,",
-     "ini": 67.44,
-     "fim": 67.7
-    },
-    {
-     "w": "o",
-     "ini": 69.02,
-     "fim": 69.08
-    },
-    {
-     "w": "meu",
-     "ini": 69.08,
-     "fim": 69.18
-    },
-    {
-     "w": "Deus,",
-     "ini": 69.18,
-     "fim": 69.5
-    },
-    {
-     "w": "em",
-     "ini": 69.5,
-     "fim": 69.92
-    },
-    {
-     "w": "quem",
-     "ini": 69.92,
-     "fim": 70.08
-    },
-    {
-     "w": "eu",
-     "ini": 70.08,
-     "fim": 70.22
-    },
-    {
-     "w": "confio.",
-     "ini": 70.22,
-     "fim": 70.7
-    }
-   ]
-  },
-  {
-   "bloco": "palavra",
-   "titulo_bloco": "O abrigo do Altíssimo",
-   "frase": "Ele vai te cobrir com as suas penas, e debaixo das suas asas você vai encontrar proteção; a fidelidade Dele é o seu escudo e a sua muralha.",
-   "tag_visual": "aguia_voo",
-   "mostrar_texto": true,
-   "referencia": "Salmo 91:4",
-   "destaque": "Debaixo das suas *asas*.",
-   "rodape": "A FIDELIDADE É ESCUDO",
-   "idx": 6,
-   "wav": "work/r11/x.wav",
-   "inicio": 72.36,
-   "fim": 83.04,
-   "duracao": 10.68,
-   "palavras": [
-    {
-     "w": "Ele",
-     "ini": 72.36,
-     "fim": 72.52
-    },
-    {
-     "w": "vai",
-     "ini": 72.52,
-     "fim": 72.7
-    },
-    {
-     "w": "te",
-     "ini": 72.7,
-     "fim": 72.82
-    },
-    {
-     "w": "cobrir",
-     "ini": 72.82,
-     "fim": 73.2
-    },
-    {
-     "w": "com",
-     "ini": 73.2,
-     "fim": 73.3
-    },
-    {
-     "w": "as",
-     "ini": 73.3,
-     "fim": 73.4
-    },
-    {
-     "w": "suas",
-     "ini": 73.4,
-     "fim": 73.54
-    },
-    {
-     "w": "penas,",
-     "ini": 73.54,
-     "fim": 74.18
-    },
-    {
-     "w": "e",
-     "ini": 74.66,
-     "fim": 75.04
-    },
-    {
-     "w": "debaixo",
-     "ini": 75.04,
-     "fim": 75.42
-    },
-    {
-     "w": "das",
-     "ini": 75.42,
-     "fim": 75.56
-    },
-    {
-     "w": "suas",
-     "ini": 75.56,
-     "fim": 75.76
-    },
-    {
-     "w": "asas",
-     "ini": 75.76,
-     "fim": 76.22
-    },
-    {
-     "w": "você",
-     "ini": 76.22,
-     "fim": 76.5
-    },
-    {
-     "w": "vai",
-     "ini": 76.5,
-     "fim": 76.68
-    },
-    {
-     "w": "encontrar",
-     "ini": 76.68,
-     "fim": 77.06
-    },
-    {
-     "w": "proteção;",
-     "ini": 77.06,
-     "fim": 77.78
-    },
-    {
-     "w": "a",
-     "ini": 78.6,
-     "fim": 78.98
-    },
-    {
-     "w": "fidelidade",
-     "ini": 78.98,
-     "fim": 79.36
-    },
-    {
-     "w": "Dele",
-     "ini": 79.36,
-     "fim": 79.72
-    },
-    {
-     "w": "é",
-     "ini": 79.72,
-     "fim": 79.82
-    },
-    {
-     "w": "o",
-     "ini": 79.82,
-     "fim": 79.88
-    },
-    {
-     "w": "seu",
-     "ini": 79.88,
-     "fim": 80.06
-    },
-    {
-     "w": "escudo",
-     "ini": 80.06,
-     "fim": 80.64
-    },
-    {
-     "w": "e",
-     "ini": 80.64,
-     "fim": 80.78
-    },
-    {
-     "w": "a",
-     "ini": 80.78,
-     "fim": 80.86
-    },
-    {
-     "w": "sua",
-     "ini": 80.86,
-     "fim": 81.02
-    },
-    {
-     "w": "muralha.",
-     "ini": 81.02,
-     "fim": 83.04
-    }
-   ]
-  },
-  {
-   "bloco": "palavra",
-   "titulo_bloco": "O abrigo do Altíssimo",
-   "frase": "Você não vai precisar temer o pavor que chega de noite, nem a flecha que voa de dia, nem a doença que anda no escuro, nem a destruição que ataca ao meio-dia.",
-   "tag_visual": "vale_nevoa",
-   "mostrar_texto": true,
-   "referencia": "Salmo 91:5-6",
-   "idx": 7,
-   "wav": "work/r11/x.wav",
-   "inicio": 83.04,
-   "fim": 94.98,
-   "duracao": 11.94,
-   "palavras": [
-    {
-     "w": "Você",
-     "ini": 83.04,
-     "fim": 83.56
-    },
-    {
-     "w": "não",
-     "ini": 83.56,
-     "fim": 83.74
-    },
-    {
-     "w": "vai",
-     "ini": 83.74,
-     "fim": 83.86
-    },
-    {
-     "w": "precisar",
-     "ini": 83.86,
-     "fim": 84.34
-    },
-    {
-     "w": "temer",
-     "ini": 84.34,
-     "fim": 84.74
-    },
-    {
-     "w": "o",
-     "ini": 84.74,
-     "fim": 84.82
-    },
-    {
-     "w": "pavor",
-     "ini": 84.82,
-     "fim": 85.16
-    },
-    {
-     "w": "que",
-     "ini": 85.16,
-     "fim": 85.42
-    },
-    {
-     "w": "chega",
-     "ini": 85.42,
-     "fim": 85.68
-    },
-    {
-     "w": "de",
-     "ini": 85.68,
-     "fim": 85.86
-    },
-    {
-     "w": "noite,",
-     "ini": 85.86,
-     "fim": 86.22
-    },
-    {
-     "w": "nem",
-     "ini": 86.52,
-     "fim": 87.06
-    },
-    {
-     "w": "a",
-     "ini": 87.06,
-     "fim": 87.16
-    },
-    {
-     "w": "flecha",
-     "ini": 87.16,
-     "fim": 87.68
-    },
-    {
-     "w": "que",
-     "ini": 87.68,
-     "fim": 87.84
-    },
-    {
-     "w": "voa",
-     "ini": 87.84,
-     "fim": 88.1
-    },
-    {
-     "w": "de",
-     "ini": 88.1,
-     "fim": 88.2
-    },
-    {
-     "w": "dia,",
-     "ini": 88.2,
-     "fim": 88.54
-    },
-    {
-     "w": "nem",
-     "ini": 89.02,
-     "fim": 89.46
-    },
-    {
-     "w": "a",
-     "ini": 89.46,
-     "fim": 89.54
-    },
-    {
-     "w": "doença",
-     "ini": 89.54,
-     "fim": 90.0
-    },
-    {
-     "w": "que",
-     "ini": 90.0,
-     "fim": 90.16
-    },
-    {
-     "w": "anda",
-     "ini": 90.16,
-     "fim": 90.32
-    },
-    {
-     "w": "no",
-     "ini": 90.32,
-     "fim": 90.48
-    },
-    {
-     "w": "escuro,",
-     "ini": 90.48,
-     "fim": 90.98
-    },
-    {
-     "w": "nem",
-     "ini": 91.48,
-     "fim": 91.74
-    },
-    {
-     "w": "a",
-     "ini": 91.74,
-     "fim": 91.8
-    },
-    {
-     "w": "destruição",
-     "ini": 91.8,
-     "fim": 92.36
-    },
-    {
-     "w": "que",
-     "ini": 92.36,
-     "fim": 92.6
-    },
-    {
-     "w": "ataca",
-     "ini": 92.6,
-     "fim": 93.04
-    },
-    {
-     "w": "ao",
-     "ini": 93.04,
-     "fim": 93.22
-    },
-    {
-     "w": "meio-dia.",
-     "ini": 93.22,
-     "fim": 94.98
-    }
-   ]
-  },
-  {
-   "bloco": "palavra",
-   "titulo_bloco": "O abrigo do Altíssimo",
-   "frase": "E Ele vai mandar os seus anjos cuidarem de você, para te guardar em cada caminho por onde você andar.",
-   "tag_visual": "picos_neve",
-   "mostrar_texto": true,
-   "referencia": "Salmo 91:11",
-   "idx": 8,
-   "wav": "work/r11/x.wav",
-   "inicio": 94.98,
-   "fim": 101.46,
-   "duracao": 6.48,
-   "palavras": [
-    {
-     "w": "E",
-     "ini": 94.98,
-     "fim": 95.22
-    },
-    {
-     "w": "Ele",
-     "ini": 95.22,
-     "fim": 95.34
-    },
-    {
-     "w": "vai",
-     "ini": 95.34,
-     "fim": 95.46
-    },
-    {
-     "w": "mandar",
-     "ini": 95.46,
-     "fim": 95.72
-    },
-    {
-     "w": "os",
-     "ini": 95.72,
-     "fim": 95.9
-    },
-    {
-     "w": "seus",
-     "ini": 95.9,
-     "fim": 96.0
-    },
-    {
-     "w": "anjos",
-     "ini": 96.0,
-     "fim": 96.44
-    },
-    {
-     "w": "cuidarem",
-     "ini": 96.44,
-     "fim": 96.98
-    },
-    {
-     "w": "de",
-     "ini": 96.98,
-     "fim": 97.14
-    },
-    {
-     "w": "você,",
-     "ini": 97.14,
-     "fim": 97.54
-    },
-    {
-     "w": "para",
-     "ini": 98.32,
-     "fim": 98.84
-    },
-    {
-     "w": "te",
-     "ini": 98.84,
-     "fim": 99.0
-    },
-    {
-     "w": "guardar",
-     "ini": 99.0,
-     "fim": 99.42
-    },
-    {
-     "w": "em",
-     "ini": 99.42,
-     "fim": 99.62
-    },
-    {
-     "w": "cada",
-     "ini": 99.62,
-     "fim": 99.84
-    },
-    {
-     "w": "caminho",
-     "ini": 99.84,
-     "fim": 100.32
-    },
-    {
-     "w": "por",
-     "ini": 100.32,
-     "fim": 100.64
-    },
-    {
-     "w": "onde",
-     "ini": 100.64,
-     "fim": 100.82
-    },
-    {
-     "w": "você",
-     "ini": 100.82,
-     "fim": 101.16
-    },
-    {
-     "w": "andar.",
-     "ini": 101.16,
-     "fim": 101.46
-    }
-   ]
-  },
-  {
-   "bloco": "abrigo",
-   "titulo_bloco": "Morar, e não só visitar",
-   "frase": "Repara numa palavra desse salmo: ele não fala de quem visita o abrigo de vez em quando, ele fala de quem mora lá.",
-   "tag_visual": "rochedo",
-   "mostrar_texto": false,
-   "referencia": null,
-   "idx": 9,
-   "wav": "work/r11/x.wav",
-   "inicio": 103.26,
-   "fim": 110.96,
-   "duracao": 7.7,
-   "palavras": [
-    {
-     "w": "Repara",
-     "ini": 103.26,
-     "fim": 103.78
-    },
-    {
-     "w": "numa",
-     "ini": 103.78,
-     "fim": 103.96
-    },
-    {
-     "w": "palavra",
-     "ini": 103.96,
-     "fim": 104.44
-    },
-    {
-     "w": "desse",
-     "ini": 104.44,
-     "fim": 104.72
-    },
-    {
-     "w": "salmo:",
-     "ini": 104.72,
-     "fim": 105.3
-    },
-    {
-     "w": "ele",
-     "ini": 106.1,
-     "fim": 106.36
-    },
-    {
-     "w": "não",
-     "ini": 106.36,
-     "fim": 106.54
-    },
-    {
-     "w": "fala",
-     "ini": 106.54,
-     "fim": 106.84
-    },
-    {
-     "w": "de",
-     "ini": 106.84,
-     "fim": 107.06
-    },
-    {
-     "w": "quem",
-     "ini": 107.06,
-     "fim": 107.16
-    },
-    {
-     "w": "visita",
-     "ini": 107.16,
-     "fim": 107.66
-    },
-    {
-     "w": "o",
-     "ini": 107.66,
-     "fim": 107.76
-    },
-    {
-     "w": "abrigo",
-     "ini": 107.76,
-     "fim": 108.14
-    },
-    {
-     "w": "de",
-     "ini": 108.14,
-     "fim": 108.24
-    },
-    {
-     "w": "vez",
-     "ini": 108.24,
-     "fim": 108.44
-    },
-    {
-     "w": "em",
-     "ini": 108.44,
-     "fim": 108.64
-    },
-    {
-     "w": "quando,",
-     "ini": 108.64,
-     "fim": 108.96
-    },
-    {
-     "w": "ele",
-     "ini": 108.96,
-     "fim": 109.8
-    },
-    {
-     "w": "fala",
-     "ini": 109.8,
-     "fim": 110.06
-    },
-    {
-     "w": "de",
-     "ini": 110.06,
-     "fim": 110.28
-    },
-    {
-     "w": "quem",
-     "ini": 110.28,
-     "fim": 110.44
-    },
-    {
-     "w": "mora",
-     "ini": 110.44,
-     "fim": 110.76
-    },
-    {
-     "w": "lá.",
-     "ini": 110.76,
-     "fim": 110.96
-    }
-   ]
-  },
-  {
-   "bloco": "abrigo",
-   "titulo_bloco": "Morar, e não só visitar",
-   "frase": "Muita gente corre para Deus só quando o perigo aparece, e depois vai embora; mas a promessa é para quem faz da presença de Deus a sua casa, todos os dias.",
-   "tag_visual": "montanha",
-   "mostrar_texto": false,
-   "referencia": null,
-   "destaque": "Quem *mora* no abrigo.",
-   "rodape": "NÃO SÓ QUEM VISITA",
-   "idx": 10,
-   "wav": "work/r11/x.wav",
-   "inicio": 112.42,
-   "fim": 122.7,
-   "duracao": 10.28,
-   "palavras": [
-    {
-     "w": "Muita",
-     "ini": 112.42,
-     "fim": 112.86
+     "ini": 5.48,
+     "fim": 5.6
     },
     {
      "w": "gente",
-     "ini": 112.86,
-     "fim": 113.08
-    },
-    {
-     "w": "corre",
-     "ini": 113.08,
-     "fim": 113.5
-    },
-    {
-     "w": "para",
-     "ini": 113.5,
-     "fim": 113.74
-    },
-    {
-     "w": "Deus",
-     "ini": 113.74,
-     "fim": 114.06
-    },
-    {
-     "w": "só",
-     "ini": 114.06,
-     "fim": 114.38
-    },
-    {
-     "w": "quando",
-     "ini": 114.38,
-     "fim": 114.6
-    },
-    {
-     "w": "o",
-     "ini": 114.6,
-     "fim": 114.74
-    },
-    {
-     "w": "perigo",
-     "ini": 114.74,
-     "fim": 115.0
-    },
-    {
-     "w": "aparece,",
-     "ini": 115.0,
-     "fim": 115.38
-    },
-    {
-     "w": "e",
-     "ini": 115.96,
-     "fim": 116.26
-    },
-    {
-     "w": "depois",
-     "ini": 116.26,
-     "fim": 116.58
-    },
-    {
-     "w": "vai",
-     "ini": 116.58,
-     "fim": 116.76
-    },
-    {
-     "w": "embora;",
-     "ini": 116.76,
-     "fim": 117.12
-    },
-    {
-     "w": "mas",
-     "ini": 118.06,
-     "fim": 118.32
-    },
-    {
-     "w": "a",
-     "ini": 118.32,
-     "fim": 118.46
-    },
-    {
-     "w": "promessa",
-     "ini": 118.46,
-     "fim": 118.88
-    },
-    {
-     "w": "é",
-     "ini": 118.88,
-     "fim": 119.06
-    },
-    {
-     "w": "para",
-     "ini": 119.06,
-     "fim": 119.14
-    },
-    {
-     "w": "quem",
-     "ini": 119.14,
-     "fim": 119.3
+     "ini": 5.6,
+     "fim": 5.76
     },
     {
      "w": "faz",
-     "ini": 119.3,
-     "fim": 119.64
-    },
-    {
-     "w": "da",
-     "ini": 119.64,
-     "fim": 119.8
-    },
-    {
-     "w": "presença",
-     "ini": 119.8,
-     "fim": 120.28
-    },
-    {
-     "w": "de",
-     "ini": 120.28,
-     "fim": 120.46
-    },
-    {
-     "w": "Deus",
-     "ini": 120.46,
-     "fim": 120.7
+     "ini": 5.76,
+     "fim": 6.08
     },
     {
      "w": "a",
-     "ini": 120.7,
-     "fim": 120.88
+     "ini": 6.08,
+     "fim": 6.26
     },
     {
-     "w": "sua",
-     "ini": 120.88,
-     "fim": 121.04
+     "w": "conta",
+     "ini": 6.26,
+     "fim": 6.72
     },
     {
-     "w": "casa,",
-     "ini": 121.04,
-     "fim": 121.46
+     "w": "e",
+     "ini": 7.26,
+     "fim": 8.06
     },
     {
-     "w": "todos",
-     "ini": 121.46,
-     "fim": 122.12
+     "w": "ela",
+     "ini": 8.06,
+     "fim": 8.2
     },
     {
-     "w": "os",
-     "ini": 122.12,
-     "fim": 122.48
+     "w": "não",
+     "ini": 8.2,
+     "fim": 8.4
     },
     {
-     "w": "dias.",
-     "ini": 122.48,
-     "fim": 122.7
-    }
-   ]
-  },
-  {
-   "bloco": "abrigo",
-   "titulo_bloco": "Morar, e não só visitar",
-   "frase": "E a imagem que o salmista usa é a de uma ave cobrindo os filhotes com as asas: quando vem a tempestade, eles não precisam ser fortes, eles só precisam ficar perto.",
-   "tag_visual": "dolomitas",
-   "mostrar_texto": false,
-   "referencia": null,
-   "idx": 11,
-   "wav": "work/r11/x.wav",
-   "inicio": 123.68,
-   "fim": 136.04,
-   "duracao": 12.36,
-   "palavras": [
-    {
-     "w": "E",
-     "ini": 123.68,
-     "fim": 124.08
+     "w": "fecha:",
+     "ini": 8.4,
+     "fim": 9.0
     },
     {
-     "w": "a",
-     "ini": 124.08,
-     "fim": 124.14
+     "w": "falta",
+     "ini": 9.72,
+     "fim": 10.18
     },
     {
-     "w": "imagem",
-     "ini": 124.14,
-     "fim": 124.42
+     "w": "dinheiro,",
+     "ini": 10.18,
+     "fim": 10.74
     },
     {
-     "w": "que",
-     "ini": 124.42,
-     "fim": 124.62
+     "w": "falta",
+     "ini": 11.22,
+     "fim": 11.74
+    },
+    {
+     "w": "tempo,",
+     "ini": 11.74,
+     "fim": 12.24
+    },
+    {
+     "w": "falta",
+     "ini": 12.6,
+     "fim": 12.82
+    },
+    {
+     "w": "força,",
+     "ini": 12.82,
+     "fim": 13.38
+    },
+    {
+     "w": "falta",
+     "ini": 14.0,
+     "fim": 14.4
+    },
+    {
+     "w": "alguém",
+     "ini": 14.4,
+     "fim": 14.7
+    },
+    {
+     "w": "do",
+     "ini": 14.7,
+     "fim": 14.88
+    },
+    {
+     "w": "lado,",
+     "ini": 14.88,
+     "fim": 15.2
+    },
+    {
+     "w": "e",
+     "ini": 16.3,
+     "fim": 16.76
     },
     {
      "w": "o",
-     "ini": 124.62,
-     "fim": 124.76
-    },
-    {
-     "w": "salmista",
-     "ini": 124.76,
-     "fim": 125.18
-    },
-    {
-     "w": "usa",
-     "ini": 125.18,
-     "fim": 125.58
-    },
-    {
-     "w": "é",
-     "ini": 125.58,
-     "fim": 126.44
-    },
-    {
-     "w": "a",
-     "ini": 126.44,
-     "fim": 126.54
-    },
-    {
-     "w": "de",
-     "ini": 126.54,
-     "fim": 126.59
-    },
-    {
-     "w": "uma",
-     "ini": 126.56,
-     "fim": 126.76
-    },
-    {
-     "w": "ave",
-     "ini": 126.76,
-     "fim": 127.06
-    },
-    {
-     "w": "cobrindo",
-     "ini": 127.06,
-     "fim": 127.52
-    },
-    {
-     "w": "os",
-     "ini": 127.52,
-     "fim": 127.7
-    },
-    {
-     "w": "filhotes",
-     "ini": 127.7,
-     "fim": 128.2
-    },
-    {
-     "w": "com",
-     "ini": 128.2,
-     "fim": 128.36
-    },
-    {
-     "w": "as",
-     "ini": 128.36,
-     "fim": 128.52
-    },
-    {
-     "w": "asas:",
-     "ini": 128.52,
-     "fim": 128.82
-    },
-    {
-     "w": "quando",
-     "ini": 129.68,
-     "fim": 130.26
-    },
-    {
-     "w": "vem",
-     "ini": 130.26,
-     "fim": 130.5
-    },
-    {
-     "w": "a",
-     "ini": 130.5,
-     "fim": 130.62
-    },
-    {
-     "w": "tempestade,",
-     "ini": 130.62,
-     "fim": 131.26
-    },
-    {
-     "w": "eles",
-     "ini": 131.74,
-     "fim": 132.38
-    },
-    {
-     "w": "não",
-     "ini": 132.38,
-     "fim": 132.54
-    },
-    {
-     "w": "precisam",
-     "ini": 132.54,
-     "fim": 132.98
-    },
-    {
-     "w": "ser",
-     "ini": 132.98,
-     "fim": 133.16
-    },
-    {
-     "w": "fortes,",
-     "ini": 133.16,
-     "fim": 133.82
-    },
-    {
-     "w": "eles",
-     "ini": 134.62,
-     "fim": 134.72
-    },
-    {
-     "w": "só",
-     "ini": 134.72,
-     "fim": 134.92
-    },
-    {
-     "w": "precisam",
-     "ini": 134.92,
-     "fim": 135.4
-    },
-    {
-     "w": "ficar",
-     "ini": 135.4,
-     "fim": 135.6
-    },
-    {
-     "w": "perto.",
-     "ini": 135.6,
-     "fim": 136.04
-    }
-   ]
-  },
-  {
-   "bloco": "fortaleza",
-   "titulo_bloco": "Refúgio no meio da batalha",
-   "frase": "Esse salmo não promete uma vida sem flechas; ele diz que você não precisa ter medo delas. O perigo pode até existir lá fora, mas ele não manda no seu coração quando você está escondido em Deus.",
-   "tag_visual": "rocha",
-   "mostrar_texto": false,
-   "referencia": null,
-   "idx": 12,
-   "wav": "work/r11/x.wav",
-   "inicio": 137.54,
-   "fim": 151.4,
-   "duracao": 13.86,
-   "palavras": [
-    {
-     "w": "Esse",
-     "ini": 137.54,
-     "fim": 138.18
-    },
-    {
-     "w": "salmo",
-     "ini": 138.18,
-     "fim": 138.68
-    },
-    {
-     "w": "não",
-     "ini": 138.68,
-     "fim": 138.8
-    },
-    {
-     "w": "promete",
-     "ini": 138.8,
-     "fim": 139.28
-    },
-    {
-     "w": "uma",
-     "ini": 139.28,
-     "fim": 139.4
-    },
-    {
-     "w": "vida",
-     "ini": 139.4,
-     "fim": 139.68
-    },
-    {
-     "w": "sem",
-     "ini": 139.68,
-     "fim": 139.92
-    },
-    {
-     "w": "flechas;",
-     "ini": 139.92,
-     "fim": 140.46
-    },
-    {
-     "w": "ele",
-     "ini": 141.14,
-     "fim": 141.52
-    },
-    {
-     "w": "diz",
-     "ini": 141.52,
-     "fim": 141.7
-    },
-    {
-     "w": "que",
-     "ini": 141.7,
-     "fim": 141.84
-    },
-    {
-     "w": "você",
-     "ini": 141.84,
-     "fim": 142.08
-    },
-    {
-     "w": "não",
-     "ini": 142.08,
-     "fim": 142.22
-    },
-    {
-     "w": "precisa",
-     "ini": 142.22,
-     "fim": 142.6
-    },
-    {
-     "w": "ter",
-     "ini": 142.6,
-     "fim": 142.86
-    },
-    {
-     "w": "medo",
-     "ini": 142.86,
-     "fim": 143.12
-    },
-    {
-     "w": "delas.",
-     "ini": 143.12,
-     "fim": 143.6
-    },
-    {
-     "w": "O",
-     "ini": 144.2,
-     "fim": 144.46
-    },
-    {
-     "w": "perigo",
-     "ini": 144.46,
-     "fim": 144.8
-    },
-    {
-     "w": "pode",
-     "ini": 144.8,
-     "fim": 145.14
-    },
-    {
-     "w": "até",
-     "ini": 145.14,
-     "fim": 145.38
-    },
-    {
-     "w": "existir",
-     "ini": 145.38,
-     "fim": 145.698
-    },
-    {
-     "w": "lá",
-     "ini": 145.698,
-     "fim": 145.84
-    },
-    {
-     "w": "fora,",
-     "ini": 145.84,
-     "fim": 146.28
-    },
-    {
-     "w": "mas",
-     "ini": 147.36,
-     "fim": 147.66
-    },
-    {
-     "w": "ele",
-     "ini": 147.66,
-     "fim": 147.82
-    },
-    {
-     "w": "não",
-     "ini": 147.82,
-     "fim": 147.96
-    },
-    {
-     "w": "manda",
-     "ini": 147.96,
-     "fim": 148.3
-    },
-    {
-     "w": "no",
-     "ini": 148.3,
-     "fim": 148.4
-    },
-    {
-     "w": "seu",
-     "ini": 148.4,
-     "fim": 148.54
+     "ini": 16.76,
+     "fim": 16.84
     },
     {
      "w": "coração",
-     "ini": 148.54,
-     "fim": 149.02
+     "ini": 16.84,
+     "fim": 17.2
     },
     {
-     "w": "quando",
-     "ini": 149.02,
-     "fim": 149.96
+     "w": "começa",
+     "ini": 17.2,
+     "fim": 17.74
     },
     {
-     "w": "você",
-     "ini": 149.96,
-     "fim": 150.3
+     "w": "a",
+     "ini": 17.74,
+     "fim": 17.98
     },
     {
-     "w": "está",
-     "ini": 150.3,
-     "fim": 150.56
+     "w": "viver",
+     "ini": 17.98,
+     "fim": 18.18
     },
     {
-     "w": "escondido",
-     "ini": 150.56,
-     "fim": 151.04
+     "w": "com",
+     "ini": 18.18,
+     "fim": 18.5
     },
     {
-     "w": "em",
-     "ini": 151.04,
-     "fim": 151.24
+     "w": "medo",
+     "ini": 18.5,
+     "fim": 18.86
     },
     {
-     "w": "Deus.",
-     "ini": 151.24,
-     "fim": 151.4
+     "w": "do",
+     "ini": 18.86,
+     "fim": 19.1
+    },
+    {
+     "w": "que",
+     "ini": 19.1,
+     "fim": 19.24
+    },
+    {
+     "w": "vai",
+     "ini": 19.24,
+     "fim": 19.44
+    },
+    {
+     "w": "faltar",
+     "ini": 19.44,
+     "fim": 19.9
+    },
+    {
+     "w": "amanhã.",
+     "ini": 19.9,
+     "fim": 20.4
     }
    ]
   },
   {
-   "bloco": "fortaleza",
-   "titulo_bloco": "Refúgio no meio da batalha",
-   "frase": "Davi conhecia isso de perto: ele foi perseguido, dormiu em cavernas e fugiu pelo deserto, e foi lá, no meio das rochas, que ele aprendeu a chamar Deus de rocha e de fortaleza.",
+   "bloco": "falta",
+   "titulo_bloco": "Quando parece que vai faltar",
+   "frase": "E esse medo vai roubando o sono, a alegria e até a fé, porque a gente passa a olhar mais para o que falta do que para quem cuida da gente.",
+   "tag_visual": "prado",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 1,
+   "wav": "work/r12/x.wav",
+   "inicio": 22.46,
+   "fim": 33.52,
+   "duracao": 11.06,
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 22.46,
+     "fim": 23.1
+    },
+    {
+     "w": "esse",
+     "ini": 23.1,
+     "fim": 23.3
+    },
+    {
+     "w": "medo",
+     "ini": 23.3,
+     "fim": 23.6
+    },
+    {
+     "w": "vai",
+     "ini": 23.6,
+     "fim": 23.8
+    },
+    {
+     "w": "roubando",
+     "ini": 23.8,
+     "fim": 24.24
+    },
+    {
+     "w": "o",
+     "ini": 24.24,
+     "fim": 24.29
+    },
+    {
+     "w": "sono,",
+     "ini": 24.24,
+     "fim": 24.76
+    },
+    {
+     "w": "a",
+     "ini": 24.76,
+     "fim": 25.6
+    },
+    {
+     "w": "alegria",
+     "ini": 25.6,
+     "fim": 26.22
+    },
+    {
+     "w": "e",
+     "ini": 26.22,
+     "fim": 26.88
+    },
+    {
+     "w": "até",
+     "ini": 26.88,
+     "fim": 27.16
+    },
+    {
+     "w": "a",
+     "ini": 27.16,
+     "fim": 27.4
+    },
+    {
+     "w": "fé,",
+     "ini": 27.4,
+     "fim": 27.54
+    },
+    {
+     "w": "porque",
+     "ini": 27.88,
+     "fim": 29.46
+    },
+    {
+     "w": "a",
+     "ini": 29.46,
+     "fim": 29.58
+    },
+    {
+     "w": "gente",
+     "ini": 29.58,
+     "fim": 29.72
+    },
+    {
+     "w": "passa",
+     "ini": 29.72,
+     "fim": 30.06
+    },
+    {
+     "w": "a",
+     "ini": 30.06,
+     "fim": 30.26
+    },
+    {
+     "w": "olhar",
+     "ini": 30.26,
+     "fim": 30.42
+    },
+    {
+     "w": "mais",
+     "ini": 30.42,
+     "fim": 30.9
+    },
+    {
+     "w": "para",
+     "ini": 30.9,
+     "fim": 31.14
+    },
+    {
+     "w": "o",
+     "ini": 31.14,
+     "fim": 31.28
+    },
+    {
+     "w": "que",
+     "ini": 31.28,
+     "fim": 31.34
+    },
+    {
+     "w": "falta",
+     "ini": 31.34,
+     "fim": 31.7
+    },
+    {
+     "w": "do",
+     "ini": 31.7,
+     "fim": 31.96
+    },
+    {
+     "w": "que",
+     "ini": 31.96,
+     "fim": 32.1
+    },
+    {
+     "w": "para",
+     "ini": 32.1,
+     "fim": 32.32
+    },
+    {
+     "w": "quem",
+     "ini": 32.32,
+     "fim": 32.54
+    },
+    {
+     "w": "cuida",
+     "ini": 32.54,
+     "fim": 32.98
+    },
+    {
+     "w": "da",
+     "ini": 32.98,
+     "fim": 33.16
+    },
+    {
+     "w": "gente.",
+     "ini": 33.16,
+     "fim": 33.52
+    }
+   ]
+  },
+  {
+   "bloco": "falta",
+   "titulo_bloco": "Quando parece que vai faltar",
+   "frase": "Talvez você esteja cansado de carregar essa conta na cabeça o dia inteiro, e precisando de alguém que diga: calma, você não está sozinho no campo.",
+   "tag_visual": "rio",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 2,
+   "wav": "work/r12/x.wav",
+   "inicio": 35.5,
+   "fim": 48.26,
+   "duracao": 12.76,
+   "palavras": [
+    {
+     "w": "Talvez",
+     "ini": 35.5,
+     "fim": 36.14
+    },
+    {
+     "w": "você",
+     "ini": 36.14,
+     "fim": 36.42
+    },
+    {
+     "w": "esteja",
+     "ini": 36.42,
+     "fim": 36.86
+    },
+    {
+     "w": "cansado",
+     "ini": 36.86,
+     "fim": 37.52
+    },
+    {
+     "w": "de",
+     "ini": 37.52,
+     "fim": 37.7
+    },
+    {
+     "w": "carregar",
+     "ini": 37.7,
+     "fim": 38.1
+    },
+    {
+     "w": "essa",
+     "ini": 38.1,
+     "fim": 38.38
+    },
+    {
+     "w": "conta",
+     "ini": 38.38,
+     "fim": 38.82
+    },
+    {
+     "w": "na",
+     "ini": 38.82,
+     "fim": 38.98
+    },
+    {
+     "w": "cabeça",
+     "ini": 38.98,
+     "fim": 39.42
+    },
+    {
+     "w": "o",
+     "ini": 39.42,
+     "fim": 39.68
+    },
+    {
+     "w": "dia",
+     "ini": 39.68,
+     "fim": 39.8
+    },
+    {
+     "w": "inteiro,",
+     "ini": 39.8,
+     "fim": 40.34
+    },
+    {
+     "w": "e",
+     "ini": 41.06,
+     "fim": 41.98
+    },
+    {
+     "w": "precisando",
+     "ini": 41.98,
+     "fim": 42.54
+    },
+    {
+     "w": "de",
+     "ini": 42.54,
+     "fim": 42.64
+    },
+    {
+     "w": "alguém",
+     "ini": 42.64,
+     "fim": 42.9
+    },
+    {
+     "w": "que",
+     "ini": 42.9,
+     "fim": 43.12
+    },
+    {
+     "w": "diga:",
+     "ini": 43.12,
+     "fim": 43.52
+    },
+    {
+     "w": "calma,",
+     "ini": 44.34,
+     "fim": 44.82
+    },
+    {
+     "w": "você",
+     "ini": 46.1,
+     "fim": 46.7
+    },
+    {
+     "w": "não",
+     "ini": 46.7,
+     "fim": 46.88
+    },
+    {
+     "w": "está",
+     "ini": 46.88,
+     "fim": 47.12
+    },
+    {
+     "w": "sozinho",
+     "ini": 47.12,
+     "fim": 47.64
+    },
+    {
+     "w": "no",
+     "ini": 47.64,
+     "fim": 47.82
+    },
+    {
+     "w": "campo.",
+     "ini": 47.82,
+     "fim": 48.26
+    }
+   ]
+  },
+  {
+   "bloco": "falta",
+   "titulo_bloco": "Quando parece que vai faltar",
+   "frase": "Se você está vivendo uma fase assim, eu quero orar por você hoje com uma das palavras mais conhecidas da Bíblia, e talvez uma das mais esquecidas na hora do aperto.",
+   "tag_visual": "lago_alpino",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 3,
+   "wav": "work/r12/x.wav",
+   "inicio": 50.9,
+   "fim": 65.88,
+   "duracao": 14.98,
+   "palavras": [
+    {
+     "w": "Se",
+     "ini": 50.9,
+     "fim": 51.3
+    },
+    {
+     "w": "você",
+     "ini": 51.3,
+     "fim": 51.5
+    },
+    {
+     "w": "está",
+     "ini": 51.5,
+     "fim": 51.74
+    },
+    {
+     "w": "vivendo",
+     "ini": 51.74,
+     "fim": 52.18
+    },
+    {
+     "w": "uma",
+     "ini": 52.18,
+     "fim": 52.34
+    },
+    {
+     "w": "fase",
+     "ini": 52.34,
+     "fim": 52.74
+    },
+    {
+     "w": "assim,",
+     "ini": 52.74,
+     "fim": 53.16
+    },
+    {
+     "w": "eu",
+     "ini": 54.0,
+     "fim": 54.74
+    },
+    {
+     "w": "quero",
+     "ini": 54.74,
+     "fim": 54.9
+    },
+    {
+     "w": "orar",
+     "ini": 54.9,
+     "fim": 55.24
+    },
+    {
+     "w": "por",
+     "ini": 55.24,
+     "fim": 55.44
+    },
+    {
+     "w": "você",
+     "ini": 55.44,
+     "fim": 55.84
+    },
+    {
+     "w": "hoje",
+     "ini": 55.84,
+     "fim": 56.26
+    },
+    {
+     "w": "com",
+     "ini": 56.26,
+     "fim": 56.31
+    },
+    {
+     "w": "uma",
+     "ini": 56.26,
+     "fim": 56.88
+    },
+    {
+     "w": "das",
+     "ini": 56.88,
+     "fim": 57.06
+    },
+    {
+     "w": "palavras",
+     "ini": 57.06,
+     "fim": 57.56
+    },
+    {
+     "w": "mais",
+     "ini": 57.56,
+     "fim": 58.04
+    },
+    {
+     "w": "conhecidas",
+     "ini": 58.04,
+     "fim": 58.74
+    },
+    {
+     "w": "da",
+     "ini": 58.74,
+     "fim": 58.98
+    },
+    {
+     "w": "Bíblia,",
+     "ini": 58.98,
+     "fim": 59.48
+    },
+    {
+     "w": "e",
+     "ini": 60.58,
+     "fim": 61.08
+    },
+    {
+     "w": "talvez",
+     "ini": 61.08,
+     "fim": 61.44
+    },
+    {
+     "w": "uma",
+     "ini": 61.44,
+     "fim": 61.76
+    },
+    {
+     "w": "das",
+     "ini": 61.76,
+     "fim": 61.92
+    },
+    {
+     "w": "mais",
+     "ini": 61.92,
+     "fim": 62.16
+    },
+    {
+     "w": "esquecidas",
+     "ini": 62.16,
+     "fim": 62.94
+    },
+    {
+     "w": "na",
+     "ini": 62.94,
+     "fim": 63.16
+    },
+    {
+     "w": "hora",
+     "ini": 63.16,
+     "fim": 63.34
+    },
+    {
+     "w": "do",
+     "ini": 63.34,
+     "fim": 63.5
+    },
+    {
+     "w": "aperto.",
+     "ini": 63.5,
+     "fim": 65.88
+    }
+   ]
+  },
+  {
+   "bloco": "falta",
+   "titulo_bloco": "Quando parece que vai faltar",
+   "frase": "Uma palavra que começa com uma frase pequena e enorme ao mesmo tempo: o Senhor é o meu pastor.",
+   "tag_visual": "riacho",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 4,
+   "wav": "work/r12/x.wav",
+   "inicio": 65.88,
+   "fim": 75.24,
+   "duracao": 9.36,
+   "palavras": [
+    {
+     "w": "Uma",
+     "ini": 65.88,
+     "fim": 66.42
+    },
+    {
+     "w": "palavra",
+     "ini": 66.42,
+     "fim": 66.78
+    },
+    {
+     "w": "que",
+     "ini": 66.78,
+     "fim": 66.98
+    },
+    {
+     "w": "começa",
+     "ini": 66.98,
+     "fim": 67.4
+    },
+    {
+     "w": "com",
+     "ini": 67.4,
+     "fim": 67.64
+    },
+    {
+     "w": "uma",
+     "ini": 67.64,
+     "fim": 67.78
+    },
+    {
+     "w": "frase",
+     "ini": 67.78,
+     "fim": 68.12
+    },
+    {
+     "w": "pequena",
+     "ini": 68.12,
+     "fim": 68.76
+    },
+    {
+     "w": "e",
+     "ini": 68.76,
+     "fim": 68.88
+    },
+    {
+     "w": "enorme",
+     "ini": 68.88,
+     "fim": 69.28
+    },
+    {
+     "w": "ao",
+     "ini": 69.28,
+     "fim": 69.46
+    },
+    {
+     "w": "mesmo",
+     "ini": 69.46,
+     "fim": 69.66
+    },
+    {
+     "w": "tempo:",
+     "ini": 69.66,
+     "fim": 70.14
+    },
+    {
+     "w": "o",
+     "ini": 72.18,
+     "fim": 72.78
+    },
+    {
+     "w": "Senhor",
+     "ini": 72.78,
+     "fim": 73.16
+    },
+    {
+     "w": "é",
+     "ini": 73.16,
+     "fim": 74.64
+    },
+    {
+     "w": "o",
+     "ini": 74.64,
+     "fim": 74.7
+    },
+    {
+     "w": "meu",
+     "ini": 74.7,
+     "fim": 74.84
+    },
+    {
+     "w": "pastor.",
+     "ini": 74.84,
+     "fim": 75.24
+    }
+   ]
+  },
+  {
+   "bloco": "palavra",
+   "titulo_bloco": "O Senhor é o meu pastor",
+   "frase": "Ouça a Palavra do Senhor no Salmo vinte e três.",
+   "tag_visual": "alpes_verde",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 5,
+   "wav": "work/r12/x.wav",
+   "inicio": 77.72,
+   "fim": 80.82,
+   "duracao": 3.1,
+   "palavras": [
+    {
+     "w": "Ouça",
+     "ini": 77.72,
+     "fim": 78.32
+    },
+    {
+     "w": "a",
+     "ini": 78.32,
+     "fim": 78.5
+    },
+    {
+     "w": "Palavra",
+     "ini": 78.5,
+     "fim": 78.7
+    },
+    {
+     "w": "do",
+     "ini": 78.7,
+     "fim": 78.96
+    },
+    {
+     "w": "Senhor",
+     "ini": 78.96,
+     "fim": 79.3
+    },
+    {
+     "w": "no",
+     "ini": 79.3,
+     "fim": 79.64
+    },
+    {
+     "w": "Salmo",
+     "ini": 79.64,
+     "fim": 80.14
+    },
+    {
+     "w": "vinte",
+     "ini": 80.14,
+     "fim": 80.4
+    },
+    {
+     "w": "e",
+     "ini": 80.4,
+     "fim": 80.52
+    },
+    {
+     "w": "três.",
+     "ini": 80.52,
+     "fim": 80.82
+    }
+   ]
+  },
+  {
+   "bloco": "palavra",
+   "titulo_bloco": "O Senhor é o meu pastor",
+   "frase": "O Senhor é o meu pastor, e nada vai me faltar; Ele me faz descansar em campos verdes, me leva para perto de águas tranquilas, e restaura a minha alma.",
+   "tag_visual": "prado",
+   "mostrar_texto": true,
+   "referencia": "Salmo 23:1-3",
+   "destaque": "Nada vai me *faltar*.",
+   "rodape": "O SENHOR É O MEU PASTOR",
+   "idx": 6,
+   "wav": "work/r12/x.wav",
+   "inicio": 82.42,
+   "fim": 95.98,
+   "duracao": 13.56,
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 82.42,
+     "fim": 82.84
+    },
+    {
+     "w": "Senhor",
+     "ini": 82.84,
+     "fim": 83.1
+    },
+    {
+     "w": "é",
+     "ini": 83.1,
+     "fim": 83.24
+    },
+    {
+     "w": "o",
+     "ini": 83.24,
+     "fim": 83.29
+    },
+    {
+     "w": "meu",
+     "ini": 83.28,
+     "fim": 83.4
+    },
+    {
+     "w": "pastor,",
+     "ini": 83.4,
+     "fim": 83.86
+    },
+    {
+     "w": "e",
+     "ini": 84.82,
+     "fim": 84.88
+    },
+    {
+     "w": "nada",
+     "ini": 84.88,
+     "fim": 85.18
+    },
+    {
+     "w": "vai",
+     "ini": 85.18,
+     "fim": 85.42
+    },
+    {
+     "w": "me",
+     "ini": 85.42,
+     "fim": 85.56
+    },
+    {
+     "w": "faltar;",
+     "ini": 85.56,
+     "fim": 87.76
+    },
+    {
+     "w": "Ele",
+     "ini": 87.76,
+     "fim": 88.1
+    },
+    {
+     "w": "me",
+     "ini": 88.1,
+     "fim": 88.24
+    },
+    {
+     "w": "faz",
+     "ini": 88.24,
+     "fim": 88.5
+    },
+    {
+     "w": "descansar",
+     "ini": 88.5,
+     "fim": 89.18
+    },
+    {
+     "w": "em",
+     "ini": 89.18,
+     "fim": 89.38
+    },
+    {
+     "w": "campos",
+     "ini": 89.38,
+     "fim": 89.76
+    },
+    {
+     "w": "verdes,",
+     "ini": 89.76,
+     "fim": 90.42
+    },
+    {
+     "w": "me",
+     "ini": 90.96,
+     "fim": 91.48
+    },
+    {
+     "w": "leva",
+     "ini": 91.48,
+     "fim": 91.72
+    },
+    {
+     "w": "para",
+     "ini": 91.72,
+     "fim": 91.98
+    },
+    {
+     "w": "perto",
+     "ini": 91.98,
+     "fim": 92.4
+    },
+    {
+     "w": "de",
+     "ini": 92.4,
+     "fim": 92.64
+    },
+    {
+     "w": "águas",
+     "ini": 92.64,
+     "fim": 92.94
+    },
+    {
+     "w": "tranquilas,",
+     "ini": 92.94,
+     "fim": 94.22
+    },
+    {
+     "w": "e",
+     "ini": 94.22,
+     "fim": 94.78
+    },
+    {
+     "w": "restaura",
+     "ini": 94.78,
+     "fim": 95.34
+    },
+    {
+     "w": "a",
+     "ini": 95.34,
+     "fim": 95.58
+    },
+    {
+     "w": "minha",
+     "ini": 95.58,
+     "fim": 95.68
+    },
+    {
+     "w": "alma.",
+     "ini": 95.68,
+     "fim": 95.98
+    }
+   ]
+  },
+  {
+   "bloco": "palavra",
+   "titulo_bloco": "O Senhor é o meu pastor",
+   "frase": "Mesmo que eu atravesse o vale mais escuro, eu não vou ter medo de mal nenhum, porque Tu estás comigo; o Teu cajado e a Tua vara me dão segurança.",
+   "tag_visual": "vale_nevoa",
+   "mostrar_texto": true,
+   "referencia": "Salmo 23:4",
+   "destaque": "*Tu* estás comigo.",
+   "rodape": "O VALE NÃO É O FIM",
+   "idx": 7,
+   "wav": "work/r12/x.wav",
+   "inicio": 97.64,
+   "fim": 109.1,
+   "duracao": 11.46,
+   "palavras": [
+    {
+     "w": "Mesmo",
+     "ini": 97.64,
+     "fim": 98.2
+    },
+    {
+     "w": "que",
+     "ini": 98.2,
+     "fim": 98.34
+    },
+    {
+     "w": "eu",
+     "ini": 98.34,
+     "fim": 98.42
+    },
+    {
+     "w": "atravesse",
+     "ini": 98.42,
+     "fim": 99.0
+    },
+    {
+     "w": "o",
+     "ini": 99.0,
+     "fim": 99.16
+    },
+    {
+     "w": "vale",
+     "ini": 99.16,
+     "fim": 99.38
+    },
+    {
+     "w": "mais",
+     "ini": 99.38,
+     "fim": 99.64
+    },
+    {
+     "w": "escuro,",
+     "ini": 99.64,
+     "fim": 100.22
+    },
+    {
+     "w": "eu",
+     "ini": 100.8,
+     "fim": 101.52
+    },
+    {
+     "w": "não",
+     "ini": 101.52,
+     "fim": 101.62
+    },
+    {
+     "w": "vou",
+     "ini": 101.62,
+     "fim": 101.8
+    },
+    {
+     "w": "ter",
+     "ini": 101.8,
+     "fim": 101.9
+    },
+    {
+     "w": "medo",
+     "ini": 101.9,
+     "fim": 102.2
+    },
+    {
+     "w": "de",
+     "ini": 102.2,
+     "fim": 102.38
+    },
+    {
+     "w": "mal",
+     "ini": 102.38,
+     "fim": 102.56
+    },
+    {
+     "w": "nenhum,",
+     "ini": 102.56,
+     "fim": 102.84
+    },
+    {
+     "w": "porque",
+     "ini": 103.68,
+     "fim": 104.16
+    },
+    {
+     "w": "Tu",
+     "ini": 104.16,
+     "fim": 104.32
+    },
+    {
+     "w": "estás",
+     "ini": 104.32,
+     "fim": 104.58
+    },
+    {
+     "w": "comigo;",
+     "ini": 104.58,
+     "fim": 105.04
+    },
+    {
+     "w": "o",
+     "ini": 106.6,
+     "fim": 106.72
+    },
+    {
+     "w": "Teu",
+     "ini": 106.72,
+     "fim": 106.82
+    },
+    {
+     "w": "cajado",
+     "ini": 106.82,
+     "fim": 107.56
+    },
+    {
+     "w": "e",
+     "ini": 107.56,
+     "fim": 107.72
+    },
+    {
+     "w": "a",
+     "ini": 107.72,
+     "fim": 107.77
+    },
+    {
+     "w": "Tua",
+     "ini": 107.72,
+     "fim": 107.9
+    },
+    {
+     "w": "vara",
+     "ini": 107.9,
+     "fim": 108.26
+    },
+    {
+     "w": "me",
+     "ini": 108.26,
+     "fim": 108.54
+    },
+    {
+     "w": "dão",
+     "ini": 108.54,
+     "fim": 108.66
+    },
+    {
+     "w": "segurança.",
+     "ini": 108.66,
+     "fim": 109.1
+    }
+   ]
+  },
+  {
+   "bloco": "palavra",
+   "titulo_bloco": "O Senhor é o meu pastor",
+   "frase": "Tu preparas uma mesa para mim bem diante de quem me afronta, derramas óleo sobre a minha cabeça, e o meu copo transborda; a Tua bondade e o Teu amor vão me acompanhar todos os dias da minha vida.",
+   "tag_visual": "lago_alpino",
+   "mostrar_texto": true,
+   "referencia": "Salmo 23:5-6",
+   "idx": 8,
+   "wav": "work/r12/x.wav",
+   "inicio": 110.92,
+   "fim": 130.02,
+   "duracao": 19.1,
+   "palavras": [
+    {
+     "w": "Tu",
+     "ini": 110.92,
+     "fim": 111.48
+    },
+    {
+     "w": "preparas",
+     "ini": 111.48,
+     "fim": 112.04
+    },
+    {
+     "w": "uma",
+     "ini": 112.04,
+     "fim": 112.22
+    },
+    {
+     "w": "mesa",
+     "ini": 112.22,
+     "fim": 112.56
+    },
+    {
+     "w": "para",
+     "ini": 112.56,
+     "fim": 112.82
+    },
+    {
+     "w": "mim",
+     "ini": 112.82,
+     "fim": 113.08
+    },
+    {
+     "w": "bem",
+     "ini": 113.08,
+     "fim": 113.618
+    },
+    {
+     "w": "diante",
+     "ini": 113.618,
+     "fim": 114.48
+    },
+    {
+     "w": "de",
+     "ini": 114.48,
+     "fim": 114.7
+    },
+    {
+     "w": "quem",
+     "ini": 114.7,
+     "fim": 115.197
+    },
+    {
+     "w": "me",
+     "ini": 115.197,
+     "fim": 115.528
+    },
+    {
+     "w": "afronta,",
+     "ini": 115.528,
+     "fim": 116.356
+    },
+    {
+     "w": "derramas",
+     "ini": 116.356,
+     "fim": 117.183
+    },
+    {
+     "w": "óleo",
+     "ini": 117.183,
+     "fim": 117.68
+    },
+    {
+     "w": "sobre",
+     "ini": 117.68,
+     "fim": 118.02
+    },
+    {
+     "w": "a",
+     "ini": 118.02,
+     "fim": 118.12
+    },
+    {
+     "w": "minha",
+     "ini": 118.12,
+     "fim": 118.26
+    },
+    {
+     "w": "cabeça,",
+     "ini": 118.26,
+     "fim": 118.84
+    },
+    {
+     "w": "e",
+     "ini": 118.84,
+     "fim": 119.94
+    },
+    {
+     "w": "o",
+     "ini": 119.94,
+     "fim": 120.02
+    },
+    {
+     "w": "meu",
+     "ini": 120.02,
+     "fim": 120.1
+    },
+    {
+     "w": "copo",
+     "ini": 120.1,
+     "fim": 120.42
+    },
+    {
+     "w": "transborda;",
+     "ini": 120.42,
+     "fim": 121.74
+    },
+    {
+     "w": "a",
+     "ini": 122.4,
+     "fim": 122.96
+    },
+    {
+     "w": "Tua",
+     "ini": 122.96,
+     "fim": 123.14
+    },
+    {
+     "w": "bondade",
+     "ini": 123.14,
+     "fim": 123.8
+    },
+    {
+     "w": "e",
+     "ini": 123.8,
+     "fim": 124.78
+    },
+    {
+     "w": "o",
+     "ini": 124.78,
+     "fim": 124.9
+    },
+    {
+     "w": "Teu",
+     "ini": 124.9,
+     "fim": 125.0
+    },
+    {
+     "w": "amor",
+     "ini": 125.0,
+     "fim": 125.46
+    },
+    {
+     "w": "vão",
+     "ini": 125.46,
+     "fim": 126.86
+    },
+    {
+     "w": "me",
+     "ini": 126.86,
+     "fim": 126.98
+    },
+    {
+     "w": "acompanhar",
+     "ini": 126.98,
+     "fim": 127.54
+    },
+    {
+     "w": "todos",
+     "ini": 127.54,
+     "fim": 128.6
+    },
+    {
+     "w": "os",
+     "ini": 128.6,
+     "fim": 128.96
+    },
+    {
+     "w": "dias",
+     "ini": 128.96,
+     "fim": 129.22
+    },
+    {
+     "w": "da",
+     "ini": 129.22,
+     "fim": 129.5
+    },
+    {
+     "w": "minha",
+     "ini": 129.5,
+     "fim": 129.66
+    },
+    {
+     "w": "vida.",
+     "ini": 129.66,
+     "fim": 130.02
+    }
+   ]
+  },
+  {
+   "bloco": "pastor",
+   "titulo_bloco": "Ovelha vive de presença",
+   "frase": "Repara que Davi não diz: nada vai me faltar porque eu tenho muito; ele diz: nada vai me faltar porque eu tenho um pastor.",
+   "tag_visual": "rio",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 9,
+   "wav": "work/r12/x.wav",
+   "inicio": 132.52,
+   "fim": 141.82,
+   "duracao": 9.3,
+   "palavras": [
+    {
+     "w": "Repara",
+     "ini": 132.52,
+     "fim": 133.08
+    },
+    {
+     "w": "que",
+     "ini": 133.08,
+     "fim": 133.22
+    },
+    {
+     "w": "Davi",
+     "ini": 133.22,
+     "fim": 133.56
+    },
+    {
+     "w": "não",
+     "ini": 133.56,
+     "fim": 133.68
+    },
+    {
+     "w": "diz:",
+     "ini": 133.68,
+     "fim": 134.06
+    },
+    {
+     "w": "nada",
+     "ini": 135.1,
+     "fim": 135.38
+    },
+    {
+     "w": "vai",
+     "ini": 135.38,
+     "fim": 135.62
+    },
+    {
+     "w": "me",
+     "ini": 135.62,
+     "fim": 135.74
+    },
+    {
+     "w": "faltar",
+     "ini": 135.74,
+     "fim": 136.12
+    },
+    {
+     "w": "porque",
+     "ini": 136.12,
+     "fim": 136.44
+    },
+    {
+     "w": "eu",
+     "ini": 136.44,
+     "fim": 136.58
+    },
+    {
+     "w": "tenho",
+     "ini": 136.58,
+     "fim": 136.72
+    },
+    {
+     "w": "muito;",
+     "ini": 136.72,
+     "fim": 137.14
+    },
+    {
+     "w": "ele",
+     "ini": 138.32,
+     "fim": 138.46
+    },
+    {
+     "w": "diz:",
+     "ini": 138.46,
+     "fim": 138.78
+    },
+    {
+     "w": "nada",
+     "ini": 139.5,
+     "fim": 139.82
+    },
+    {
+     "w": "vai",
+     "ini": 139.82,
+     "fim": 140.1
+    },
+    {
+     "w": "me",
+     "ini": 140.1,
+     "fim": 140.22
+    },
+    {
+     "w": "faltar",
+     "ini": 140.22,
+     "fim": 140.66
+    },
+    {
+     "w": "porque",
+     "ini": 140.66,
+     "fim": 141.02
+    },
+    {
+     "w": "eu",
+     "ini": 141.02,
+     "fim": 141.22
+    },
+    {
+     "w": "tenho",
+     "ini": 141.22,
+     "fim": 141.38
+    },
+    {
+     "w": "um",
+     "ini": 141.38,
+     "fim": 141.54
+    },
+    {
+     "w": "pastor.",
+     "ini": 141.54,
+     "fim": 141.82
+    }
+   ]
+  },
+  {
+   "bloco": "pastor",
+   "titulo_bloco": "Ovelha vive de presença",
+   "frase": "Ovelha não vive de estoque, ela vive de presença: ela não sabe onde está o pasto de amanhã, mas sabe quem conhece o caminho.",
+   "tag_visual": "prado",
+   "mostrar_texto": false,
+   "referencia": null,
+   "destaque": "Ovelha vive de *presença*.",
+   "rodape": "NÃO DE ESTOQUE",
+   "idx": 10,
+   "wav": "work/r12/x.wav",
+   "inicio": 141.82,
+   "fim": 153.64,
+   "duracao": 11.82,
+   "palavras": [
+    {
+     "w": "Ovelha",
+     "ini": 141.82,
+     "fim": 144.28
+    },
+    {
+     "w": "não",
+     "ini": 144.28,
+     "fim": 144.46
+    },
+    {
+     "w": "vive",
+     "ini": 144.46,
+     "fim": 144.7
+    },
+    {
+     "w": "de",
+     "ini": 144.7,
+     "fim": 144.9
+    },
+    {
+     "w": "estoque,",
+     "ini": 144.9,
+     "fim": 145.46
+    },
+    {
+     "w": "ela",
+     "ini": 145.88,
+     "fim": 146.16
+    },
+    {
+     "w": "vive",
+     "ini": 146.16,
+     "fim": 146.4
+    },
+    {
+     "w": "de",
+     "ini": 146.4,
+     "fim": 146.6
+    },
+    {
+     "w": "presença:",
+     "ini": 146.6,
+     "fim": 147.26
+    },
+    {
+     "w": "ela",
+     "ini": 148.18,
+     "fim": 148.7
+    },
+    {
+     "w": "não",
+     "ini": 148.7,
+     "fim": 148.88
+    },
+    {
+     "w": "sabe",
+     "ini": 148.88,
+     "fim": 149.26
+    },
+    {
+     "w": "onde",
+     "ini": 149.26,
+     "fim": 149.44
+    },
+    {
+     "w": "está",
+     "ini": 149.44,
+     "fim": 149.7
+    },
+    {
+     "w": "o",
+     "ini": 149.7,
+     "fim": 149.88
+    },
+    {
+     "w": "pasto",
+     "ini": 149.88,
+     "fim": 150.26
+    },
+    {
+     "w": "de",
+     "ini": 150.26,
+     "fim": 150.36
+    },
+    {
+     "w": "amanhã,",
+     "ini": 150.36,
+     "fim": 151.9
+    },
+    {
+     "w": "mas",
+     "ini": 151.9,
+     "fim": 152.42
+    },
+    {
+     "w": "sabe",
+     "ini": 152.42,
+     "fim": 152.7
+    },
+    {
+     "w": "quem",
+     "ini": 152.7,
+     "fim": 152.88
+    },
+    {
+     "w": "conhece",
+     "ini": 152.88,
+     "fim": 153.34
+    },
+    {
+     "w": "o",
+     "ini": 153.34,
+     "fim": 153.46
+    },
+    {
+     "w": "caminho.",
+     "ini": 153.46,
+     "fim": 153.64
+    }
+   ]
+  },
+  {
+   "bloco": "pastor",
+   "titulo_bloco": "Ovelha vive de presença",
+   "frase": "E um bom pastor conhece o rebanho: ele sabe qual ovelha está mancando, qual está com medo e qual se afastou; e Jesus disse: eu sou o bom pastor, eu conheço as minhas ovelhas, e elas me conhecem.",
+   "tag_visual": "riacho",
+   "mostrar_texto": true,
+   "referencia": "João 10:14",
+   "idx": 11,
+   "wav": "work/r12/x.wav",
+   "inicio": 155.08,
+   "fim": 172.14,
+   "duracao": 17.06,
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 155.08,
+     "fim": 155.32
+    },
+    {
+     "w": "um",
+     "ini": 155.32,
+     "fim": 155.42
+    },
+    {
+     "w": "bom",
+     "ini": 155.42,
+     "fim": 155.58
+    },
+    {
+     "w": "pastor",
+     "ini": 155.58,
+     "fim": 155.9
+    },
+    {
+     "w": "conhece",
+     "ini": 155.9,
+     "fim": 156.52
+    },
+    {
+     "w": "o",
+     "ini": 156.52,
+     "fim": 156.64
+    },
+    {
+     "w": "rebanho:",
+     "ini": 156.64,
+     "fim": 157.58
+    },
+    {
+     "w": "ele",
+     "ini": 158.5,
+     "fim": 158.68
+    },
+    {
+     "w": "sabe",
+     "ini": 158.68,
+     "fim": 159.0
+    },
+    {
+     "w": "qual",
+     "ini": 159.0,
+     "fim": 159.24
+    },
+    {
+     "w": "ovelha",
+     "ini": 159.24,
+     "fim": 159.48
+    },
+    {
+     "w": "está",
+     "ini": 159.48,
+     "fim": 159.72
+    },
+    {
+     "w": "mancando,",
+     "ini": 159.72,
+     "fim": 160.32
+    },
+    {
+     "w": "qual",
+     "ini": 160.78,
+     "fim": 161.28
+    },
+    {
+     "w": "está",
+     "ini": 161.28,
+     "fim": 161.48
+    },
+    {
+     "w": "com",
+     "ini": 161.48,
+     "fim": 161.72
+    },
+    {
+     "w": "medo",
+     "ini": 161.72,
+     "fim": 161.98
+    },
+    {
+     "w": "e",
+     "ini": 161.98,
+     "fim": 162.12
+    },
+    {
+     "w": "qual",
+     "ini": 162.12,
+     "fim": 162.32
+    },
+    {
+     "w": "se",
+     "ini": 162.32,
+     "fim": 162.52
+    },
+    {
+     "w": "afastou;",
+     "ini": 162.52,
+     "fim": 163.04
+    },
+    {
+     "w": "e",
+     "ini": 163.04,
+     "fim": 164.52
+    },
+    {
+     "w": "Jesus",
+     "ini": 164.52,
+     "fim": 164.84
+    },
+    {
+     "w": "disse:",
+     "ini": 164.84,
+     "fim": 165.32
+    },
+    {
+     "w": "eu",
+     "ini": 166.22,
+     "fim": 166.36
+    },
+    {
+     "w": "sou",
+     "ini": 166.36,
+     "fim": 166.64
+    },
+    {
+     "w": "o",
+     "ini": 166.64,
+     "fim": 166.86
+    },
+    {
+     "w": "bom",
+     "ini": 166.86,
+     "fim": 166.94
+    },
+    {
+     "w": "pastor,",
+     "ini": 166.94,
+     "fim": 167.28
+    },
+    {
+     "w": "eu",
+     "ini": 168.8,
+     "fim": 168.88
+    },
+    {
+     "w": "conheço",
+     "ini": 168.88,
+     "fim": 169.28
+    },
+    {
+     "w": "as",
+     "ini": 169.28,
+     "fim": 169.44
+    },
+    {
+     "w": "minhas",
+     "ini": 169.44,
+     "fim": 169.66
+    },
+    {
+     "w": "ovelhas,",
+     "ini": 169.66,
+     "fim": 170.2
+    },
+    {
+     "w": "e",
+     "ini": 170.94,
+     "fim": 171.2
+    },
+    {
+     "w": "elas",
+     "ini": 171.2,
+     "fim": 171.36
+    },
+    {
+     "w": "me",
+     "ini": 171.36,
+     "fim": 171.56
+    },
+    {
+     "w": "conhecem.",
+     "ini": 171.56,
+     "fim": 172.14
+    }
+   ]
+  },
+  {
+   "bloco": "pastor",
+   "titulo_bloco": "Ovelha vive de presença",
+   "frase": "E Davi sabia disso porque ele mesmo foi pastor: ele passou noites no campo protegendo as ovelhas do leão e do urso, e entendeu que Deus cuidava dele do mesmo jeito.",
+   "tag_visual": "campo_flores",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 12,
+   "wav": "work/r12/x.wav",
+   "inicio": 173.4,
+   "fim": 185.24,
+   "duracao": 11.84,
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 173.4,
+     "fim": 173.96
+    },
+    {
+     "w": "Davi",
+     "ini": 173.96,
+     "fim": 174.22
+    },
+    {
+     "w": "sabia",
+     "ini": 174.22,
+     "fim": 174.44
+    },
+    {
+     "w": "disso",
+     "ini": 174.44,
+     "fim": 174.86
+    },
+    {
+     "w": "porque",
+     "ini": 174.86,
+     "fim": 175.14
+    },
+    {
+     "w": "ele",
+     "ini": 175.14,
+     "fim": 175.36
+    },
+    {
+     "w": "mesmo",
+     "ini": 175.36,
+     "fim": 175.64
+    },
+    {
+     "w": "foi",
+     "ini": 175.64,
+     "fim": 175.88
+    },
+    {
+     "w": "pastor:",
+     "ini": 175.88,
+     "fim": 176.24
+    },
+    {
+     "w": "ele",
+     "ini": 177.7,
+     "fim": 178.12
+    },
+    {
+     "w": "passou",
+     "ini": 178.12,
+     "fim": 178.46
+    },
+    {
+     "w": "noites",
+     "ini": 178.46,
+     "fim": 178.98
+    },
+    {
+     "w": "no",
+     "ini": 178.98,
+     "fim": 179.14
+    },
+    {
+     "w": "campo",
+     "ini": 179.14,
+     "fim": 179.46
+    },
+    {
+     "w": "protegendo",
+     "ini": 179.46,
+     "fim": 180.1
+    },
+    {
+     "w": "as",
+     "ini": 180.1,
+     "fim": 180.3
+    },
+    {
+     "w": "ovelhas",
+     "ini": 180.3,
+     "fim": 180.7
+    },
+    {
+     "w": "do",
+     "ini": 180.7,
+     "fim": 180.88
+    },
+    {
+     "w": "leão",
+     "ini": 180.88,
+     "fim": 181.22
+    },
+    {
+     "w": "e",
+     "ini": 181.22,
+     "fim": 181.38
+    },
+    {
+     "w": "do",
+     "ini": 181.38,
+     "fim": 181.54
+    },
+    {
+     "w": "urso,",
+     "ini": 181.54,
+     "fim": 182.436
+    },
+    {
+     "w": "e",
+     "ini": 182.436,
+     "fim": 182.82
+    },
+    {
+     "w": "entendeu",
+     "ini": 182.82,
+     "fim": 183.32
+    },
+    {
+     "w": "que",
+     "ini": 183.32,
+     "fim": 183.54
+    },
+    {
+     "w": "Deus",
+     "ini": 183.54,
+     "fim": 183.74
+    },
+    {
+     "w": "cuidava",
+     "ini": 183.74,
+     "fim": 184.18
+    },
+    {
+     "w": "dele",
+     "ini": 184.18,
+     "fim": 184.52
+    },
+    {
+     "w": "do",
+     "ini": 184.52,
+     "fim": 184.7
+    },
+    {
+     "w": "mesmo",
+     "ini": 184.7,
+     "fim": 184.92
+    },
+    {
+     "w": "jeito.",
+     "ini": 184.92,
+     "fim": 185.24
+    }
+   ]
+  },
+  {
+   "bloco": "vale",
+   "titulo_bloco": "O vale é passagem",
+   "frase": "Depois o salmo fala do vale escuro; o pastor não promete que a ovelha nunca vai passar por ele, mas promete que ela não vai passar sozinha.",
    "tag_visual": "vale_nevoa",
    "mostrar_texto": false,
    "referencia": null,
    "idx": 13,
-   "wav": "work/r11/x.wav",
-   "inicio": 151.4,
-   "fim": 166.6,
-   "duracao": 15.2,
+   "wav": "work/r12/x.wav",
+   "inicio": 187.42,
+   "fim": 197.32,
+   "duracao": 9.9,
    "palavras": [
     {
-     "w": "Davi",
-     "ini": 151.4,
-     "fim": 153.3
-    },
-    {
-     "w": "conhecia",
-     "ini": 153.3,
-     "fim": 153.8
-    },
-    {
-     "w": "isso",
-     "ini": 153.8,
-     "fim": 154.16
-    },
-    {
-     "w": "de",
-     "ini": 154.16,
-     "fim": 154.3
-    },
-    {
-     "w": "perto:",
-     "ini": 154.3,
-     "fim": 154.58
-    },
-    {
-     "w": "ele",
-     "ini": 155.42,
-     "fim": 155.52
-    },
-    {
-     "w": "foi",
-     "ini": 155.52,
-     "fim": 155.7
-    },
-    {
-     "w": "perseguido,",
-     "ini": 155.7,
-     "fim": 156.34
-    },
-    {
-     "w": "dormiu",
-     "ini": 156.92,
-     "fim": 157.34
-    },
-    {
-     "w": "em",
-     "ini": 157.34,
-     "fim": 157.48
-    },
-    {
-     "w": "cavernas",
-     "ini": 157.48,
-     "fim": 158.08
-    },
-    {
-     "w": "e",
-     "ini": 158.08,
-     "fim": 158.22
-    },
-    {
-     "w": "fugiu",
-     "ini": 158.22,
-     "fim": 158.54
-    },
-    {
-     "w": "pelo",
-     "ini": 158.54,
-     "fim": 158.76
-    },
-    {
-     "w": "deserto,",
-     "ini": 158.76,
-     "fim": 159.42
-    },
-    {
-     "w": "e",
-     "ini": 160.12,
-     "fim": 160.34
-    },
-    {
-     "w": "foi",
-     "ini": 160.34,
-     "fim": 160.48
-    },
-    {
-     "w": "lá,",
-     "ini": 160.48,
-     "fim": 160.76
-    },
-    {
-     "w": "no",
-     "ini": 160.76,
-     "fim": 161.66
-    },
-    {
-     "w": "meio",
-     "ini": 161.66,
-     "fim": 161.84
-    },
-    {
-     "w": "das",
-     "ini": 161.84,
-     "fim": 162.04
-    },
-    {
-     "w": "rochas,",
-     "ini": 162.04,
-     "fim": 162.54
-    },
-    {
-     "w": "que",
-     "ini": 162.54,
-     "fim": 163.42
-    },
-    {
-     "w": "ele",
-     "ini": 163.42,
-     "fim": 163.52
-    },
-    {
-     "w": "aprendeu",
-     "ini": 163.52,
-     "fim": 163.94
-    },
-    {
-     "w": "a",
-     "ini": 163.94,
-     "fim": 164.08
-    },
-    {
-     "w": "chamar",
-     "ini": 164.08,
-     "fim": 164.4
-    },
-    {
-     "w": "Deus",
-     "ini": 164.4,
-     "fim": 164.98
-    },
-    {
-     "w": "de",
-     "ini": 164.98,
-     "fim": 165.22
-    },
-    {
-     "w": "rocha",
-     "ini": 165.22,
-     "fim": 165.64
-    },
-    {
-     "w": "e",
-     "ini": 165.64,
-     "fim": 165.8
-    },
-    {
-     "w": "de",
-     "ini": 165.8,
-     "fim": 165.94
-    },
-    {
-     "w": "fortaleza.",
-     "ini": 165.94,
-     "fim": 166.6
-    }
-   ]
-  },
-  {
-   "bloco": "fortaleza",
-   "titulo_bloco": "Refúgio no meio da batalha",
-   "frase": "E o salmo termina com o próprio Deus falando: porque ele me ama, eu vou livrá-lo; quando ele me chamar, eu vou responder, e na hora da angústia eu vou estar com ele.",
-   "tag_visual": "montanha",
-   "mostrar_texto": true,
-   "referencia": "Salmo 91:14-15",
-   "destaque": "Eu vou estar com *ele*.",
-   "rodape": "NA HORA DA ANGÚSTIA",
-   "idx": 14,
-   "wav": "work/r11/x.wav",
-   "inicio": 167.78,
-   "fim": 180.6,
-   "duracao": 12.82,
-   "palavras": [
-    {
-     "w": "E",
-     "ini": 167.78,
-     "fim": 168.32
+     "w": "Depois",
+     "ini": 187.42,
+     "fim": 187.98
     },
     {
      "w": "o",
-     "ini": 168.32,
-     "fim": 168.4
+     "ini": 187.98,
+     "fim": 188.22
     },
     {
      "w": "salmo",
-     "ini": 168.4,
-     "fim": 168.7
-    },
-    {
-     "w": "termina",
-     "ini": 168.7,
-     "fim": 169.18
-    },
-    {
-     "w": "com",
-     "ini": 169.18,
-     "fim": 169.34
-    },
-    {
-     "w": "o",
-     "ini": 169.34,
-     "fim": 169.5
-    },
-    {
-     "w": "próprio",
-     "ini": 169.5,
-     "fim": 169.74
-    },
-    {
-     "w": "Deus",
-     "ini": 169.74,
-     "fim": 169.96
-    },
-    {
-     "w": "falando:",
-     "ini": 169.96,
-     "fim": 170.34
-    },
-    {
-     "w": "porque",
-     "ini": 171.7,
-     "fim": 172.18
-    },
-    {
-     "w": "ele",
-     "ini": 172.18,
-     "fim": 172.32
-    },
-    {
-     "w": "me",
-     "ini": 172.32,
-     "fim": 172.5
-    },
-    {
-     "w": "ama,",
-     "ini": 172.5,
-     "fim": 172.74
-    },
-    {
-     "w": "eu",
-     "ini": 173.54,
-     "fim": 173.6
-    },
-    {
-     "w": "vou",
-     "ini": 173.6,
-     "fim": 173.74
-    },
-    {
-     "w": "livrá-lo;",
-     "ini": 173.74,
-     "fim": 175.0
-    },
-    {
-     "w": "quando",
-     "ini": 175.0,
-     "fim": 175.28
-    },
-    {
-     "w": "ele",
-     "ini": 175.28,
-     "fim": 175.42
-    },
-    {
-     "w": "me",
-     "ini": 175.42,
-     "fim": 175.56
-    },
-    {
-     "w": "chamar,",
-     "ini": 175.56,
-     "fim": 176.64
-    },
-    {
-     "w": "eu",
-     "ini": 176.64,
-     "fim": 176.78
-    },
-    {
-     "w": "vou",
-     "ini": 176.78,
-     "fim": 176.92
-    },
-    {
-     "w": "responder,",
-     "ini": 176.92,
-     "fim": 177.32
-    },
-    {
-     "w": "e",
-     "ini": 178.42,
-     "fim": 178.76
-    },
-    {
-     "w": "na",
-     "ini": 178.76,
-     "fim": 178.84
-    },
-    {
-     "w": "hora",
-     "ini": 178.84,
-     "fim": 179.1
-    },
-    {
-     "w": "da",
-     "ini": 179.1,
-     "fim": 179.2
-    },
-    {
-     "w": "angústia",
-     "ini": 179.2,
-     "fim": 179.7
-    },
-    {
-     "w": "eu",
-     "ini": 179.82,
-     "fim": 179.87
-    },
-    {
-     "w": "vou",
-     "ini": 179.82,
-     "fim": 179.92
-    },
-    {
-     "w": "estar",
-     "ini": 179.92,
-     "fim": 180.16
-    },
-    {
-     "w": "com",
-     "ini": 180.16,
-     "fim": 180.38
-    },
-    {
-     "w": "ele.",
-     "ini": 180.38,
-     "fim": 180.6
-    }
-   ]
-  },
-  {
-   "bloco": "fortaleza",
-   "titulo_bloco": "Refúgio no meio da batalha",
-   "frase": "Vamos orar; e se você quer colocar a sua família debaixo dessa proteção, escreve nos comentários: a minha casa está debaixo das asas do Senhor; e deixa o seu pedido de oração com o seu nome.",
-   "tag_visual": "picos_neve",
-   "mostrar_texto": false,
-   "referencia": null,
-   "idx": 15,
-   "wav": "work/r11/x.wav",
-   "inicio": 181.98,
-   "fim": 200.16,
-   "duracao": 18.18,
-   "palavras": [
-    {
-     "w": "Vamos",
-     "ini": 181.98,
-     "fim": 182.38
-    },
-    {
-     "w": "orar;",
-     "ini": 182.38,
-     "fim": 182.78
-    },
-    {
-     "w": "e",
-     "ini": 183.72,
-     "fim": 184.12
-    },
-    {
-     "w": "se",
-     "ini": 184.12,
-     "fim": 184.18
-    },
-    {
-     "w": "você",
-     "ini": 184.18,
-     "fim": 184.42
-    },
-    {
-     "w": "quer",
-     "ini": 184.42,
-     "fim": 184.64
-    },
-    {
-     "w": "colocar",
-     "ini": 184.64,
-     "fim": 185.02
-    },
-    {
-     "w": "a",
-     "ini": 185.02,
-     "fim": 185.22
-    },
-    {
-     "w": "sua",
-     "ini": 185.22,
-     "fim": 185.36
-    },
-    {
-     "w": "família",
-     "ini": 185.36,
-     "fim": 185.82
-    },
-    {
-     "w": "debaixo",
-     "ini": 185.82,
-     "fim": 186.36
-    },
-    {
-     "w": "dessa",
-     "ini": 186.36,
-     "fim": 186.62
-    },
-    {
-     "w": "proteção,",
-     "ini": 186.62,
-     "fim": 187.22
-    },
-    {
-     "w": "escreve",
      "ini": 188.22,
-     "fim": 188.7
+     "fim": 188.56
     },
     {
-     "w": "nos",
-     "ini": 188.7,
-     "fim": 188.86
-    },
-    {
-     "w": "comentários:",
-     "ini": 188.86,
-     "fim": 189.44
-    },
-    {
-     "w": "a",
-     "ini": 190.48,
-     "fim": 190.58
-    },
-    {
-     "w": "minha",
-     "ini": 190.58,
-     "fim": 190.72
-    },
-    {
-     "w": "casa",
-     "ini": 190.72,
-     "fim": 191.18
-    },
-    {
-     "w": "está",
-     "ini": 191.18,
-     "fim": 192.3
-    },
-    {
-     "w": "debaixo",
-     "ini": 192.3,
-     "fim": 192.8
-    },
-    {
-     "w": "das",
-     "ini": 192.8,
-     "fim": 192.98
-    },
-    {
-     "w": "asas",
-     "ini": 192.98,
-     "fim": 193.42
+     "w": "fala",
+     "ini": 188.56,
+     "fim": 188.8
     },
     {
      "w": "do",
-     "ini": 193.42,
-     "fim": 193.56
+     "ini": 188.8,
+     "fim": 188.98
     },
     {
-     "w": "Senhor;",
-     "ini": 193.56,
-     "fim": 193.82
+     "w": "vale",
+     "ini": 188.98,
+     "fim": 189.18
     },
     {
-     "w": "e",
+     "w": "escuro;",
+     "ini": 189.18,
+     "fim": 189.62
+    },
+    {
+     "w": "o",
+     "ini": 190.8,
+     "fim": 191.12
+    },
+    {
+     "w": "pastor",
+     "ini": 191.12,
+     "fim": 191.36
+    },
+    {
+     "w": "não",
+     "ini": 191.36,
+     "fim": 191.58
+    },
+    {
+     "w": "promete",
+     "ini": 191.58,
+     "fim": 192.14
+    },
+    {
+     "w": "que",
+     "ini": 192.14,
+     "fim": 192.26
+    },
+    {
+     "w": "a",
+     "ini": 192.26,
+     "fim": 192.32
+    },
+    {
+     "w": "ovelha",
+     "ini": 192.32,
+     "fim": 192.66
+    },
+    {
+     "w": "nunca",
+     "ini": 192.66,
+     "fim": 192.94
+    },
+    {
+     "w": "vai",
+     "ini": 192.94,
+     "fim": 193.22
+    },
+    {
+     "w": "passar",
+     "ini": 193.22,
+     "fim": 193.5
+    },
+    {
+     "w": "por",
+     "ini": 193.5,
+     "fim": 193.8
+    },
+    {
+     "w": "ele,",
+     "ini": 193.8,
+     "fim": 194.04
+    },
+    {
+     "w": "mas",
      "ini": 194.76,
      "fim": 195.32
     },
     {
-     "w": "deixa",
+     "w": "promete",
      "ini": 195.32,
-     "fim": 195.8
-    },
-    {
-     "w": "o",
-     "ini": 195.8,
-     "fim": 196.32
-    },
-    {
-     "w": "seu",
-     "ini": 196.32,
-     "fim": 197.2
-    },
-    {
-     "w": "pedido",
-     "ini": 197.2,
-     "fim": 197.66
-    },
-    {
-     "w": "de",
-     "ini": 197.66,
-     "fim": 197.82
-    },
-    {
-     "w": "oração",
-     "ini": 197.82,
-     "fim": 198.26
-    },
-    {
-     "w": "com",
-     "ini": 198.26,
-     "fim": 199.62
-    },
-    {
-     "w": "o",
-     "ini": 199.62,
-     "fim": 199.67
-    },
-    {
-     "w": "seu",
-     "ini": 199.62,
-     "fim": 199.82
-    },
-    {
-     "w": "nome.",
-     "ini": 199.82,
-     "fim": 200.16
-    }
-   ]
-  },
-  {
-   "bloco": "escondo",
-   "titulo_bloco": "Eu me escondo em Ti",
-   "frase": "Senhor meu Deus, hoje eu escolho morar no Teu abrigo; eu não quero Te procurar só na hora do aperto, eu quero fazer da Tua presença a minha casa.",
-   "tag_visual": "rochedo",
-   "mostrar_texto": false,
-   "referencia": null,
-   "idx": 16,
-   "wav": "work/r11/x.wav",
-   "inicio": 202.3,
-   "fim": 212.58,
-   "duracao": 10.28,
-   "palavras": [
-    {
-     "w": "Senhor",
-     "ini": 202.3,
-     "fim": 202.86
-    },
-    {
-     "w": "meu",
-     "ini": 202.86,
-     "fim": 203.1
-    },
-    {
-     "w": "Deus,",
-     "ini": 203.1,
-     "fim": 203.36
-    },
-    {
-     "w": "hoje",
-     "ini": 204.4,
-     "fim": 204.66
-    },
-    {
-     "w": "eu",
-     "ini": 204.66,
-     "fim": 204.74
-    },
-    {
-     "w": "escolho",
-     "ini": 204.74,
-     "fim": 205.12
-    },
-    {
-     "w": "morar",
-     "ini": 205.12,
-     "fim": 205.46
-    },
-    {
-     "w": "no",
-     "ini": 205.46,
-     "fim": 205.6
-    },
-    {
-     "w": "Teu",
-     "ini": 205.6,
-     "fim": 205.78
-    },
-    {
-     "w": "abrigo;",
-     "ini": 205.78,
-     "fim": 206.26
-    },
-    {
-     "w": "eu",
-     "ini": 207.22,
-     "fim": 207.42
-    },
-    {
-     "w": "não",
-     "ini": 207.42,
-     "fim": 207.52
-    },
-    {
-     "w": "quero",
-     "ini": 207.52,
-     "fim": 207.72
-    },
-    {
-     "w": "Te",
-     "ini": 207.72,
-     "fim": 207.9
-    },
-    {
-     "w": "procurar",
-     "ini": 207.9,
-     "fim": 208.32
-    },
-    {
-     "w": "só",
-     "ini": 208.32,
-     "fim": 208.62
-    },
-    {
-     "w": "na",
-     "ini": 208.62,
-     "fim": 208.78
-    },
-    {
-     "w": "hora",
-     "ini": 208.78,
-     "fim": 208.94
-    },
-    {
-     "w": "do",
-     "ini": 208.94,
-     "fim": 209.1
-    },
-    {
-     "w": "aperto,",
-     "ini": 209.1,
-     "fim": 210.26
-    },
-    {
-     "w": "eu",
-     "ini": 210.26,
-     "fim": 210.46
-    },
-    {
-     "w": "quero",
-     "ini": 210.46,
-     "fim": 210.66
-    },
-    {
-     "w": "fazer",
-     "ini": 210.66,
-     "fim": 211.0
-    },
-    {
-     "w": "da",
-     "ini": 211.0,
-     "fim": 211.18
-    },
-    {
-     "w": "Tua",
-     "ini": 211.18,
-     "fim": 211.34
-    },
-    {
-     "w": "presença",
-     "ini": 211.34,
-     "fim": 211.92
-    },
-    {
-     "w": "a",
-     "ini": 211.92,
-     "fim": 211.97
-    },
-    {
-     "w": "minha",
-     "ini": 211.92,
-     "fim": 212.16
-    },
-    {
-     "w": "casa.",
-     "ini": 212.16,
-     "fim": 212.58
-    }
-   ]
-  },
-  {
-   "bloco": "escondo",
-   "titulo_bloco": "Eu me escondo em Ti",
-   "frase": "Tu és o meu refúgio e a minha fortaleza, o meu Deus, em quem eu confio; e eu declaro isso agora sobre a minha vida, sobre o meu corpo, sobre a minha mente e sobre tudo o que é meu.",
-   "tag_visual": "montanha",
-   "mostrar_texto": false,
-   "referencia": null,
-   "idx": 17,
-   "wav": "work/r11/x.wav",
-   "inicio": 214.24,
-   "fim": 226.14,
-   "duracao": 11.9,
-   "palavras": [
-    {
-     "w": "Tu",
-     "ini": 214.24,
-     "fim": 214.46
-    },
-    {
-     "w": "és",
-     "ini": 214.46,
-     "fim": 214.6
-    },
-    {
-     "w": "o",
-     "ini": 214.6,
-     "fim": 214.65
-    },
-    {
-     "w": "meu",
-     "ini": 214.6,
-     "fim": 214.8
-    },
-    {
-     "w": "refúgio",
-     "ini": 214.8,
-     "fim": 215.44
-    },
-    {
-     "w": "e",
-     "ini": 215.44,
-     "fim": 215.56
-    },
-    {
-     "w": "a",
-     "ini": 215.56,
-     "fim": 215.62
-    },
-    {
-     "w": "minha",
-     "ini": 215.62,
-     "fim": 215.74
-    },
-    {
-     "w": "fortaleza,",
-     "ini": 215.74,
-     "fim": 216.48
-    },
-    {
-     "w": "o",
-     "ini": 217.28,
-     "fim": 217.36
-    },
-    {
-     "w": "meu",
-     "ini": 217.36,
-     "fim": 217.46
-    },
-    {
-     "w": "Deus,",
-     "ini": 217.46,
-     "fim": 217.76
-    },
-    {
-     "w": "em",
-     "ini": 217.76,
-     "fim": 218.08
-    },
-    {
-     "w": "quem",
-     "ini": 218.08,
-     "fim": 218.16
-    },
-    {
-     "w": "eu",
-     "ini": 218.16,
-     "fim": 218.36
-    },
-    {
-     "w": "confio;",
-     "ini": 218.36,
-     "fim": 218.78
-    },
-    {
-     "w": "e",
-     "ini": 219.84,
-     "fim": 220.02
-    },
-    {
-     "w": "eu",
-     "ini": 220.02,
-     "fim": 220.08
-    },
-    {
-     "w": "declaro",
-     "ini": 220.08,
-     "fim": 220.54
-    },
-    {
-     "w": "isso",
-     "ini": 220.54,
-     "fim": 220.76
-    },
-    {
-     "w": "agora",
-     "ini": 220.76,
-     "fim": 221.06
-    },
-    {
-     "w": "sobre",
-     "ini": 221.06,
-     "fim": 221.38
-    },
-    {
-     "w": "a",
-     "ini": 221.38,
-     "fim": 221.5
-    },
-    {
-     "w": "minha",
-     "ini": 221.5,
-     "fim": 221.62
-    },
-    {
-     "w": "vida,",
-     "ini": 221.62,
-     "fim": 221.98
-    },
-    {
-     "w": "sobre",
-     "ini": 221.98,
-     "fim": 222.82
-    },
-    {
-     "w": "o",
-     "ini": 222.82,
-     "fim": 222.94
-    },
-    {
-     "w": "meu",
-     "ini": 222.94,
-     "fim": 222.99
-    },
-    {
-     "w": "corpo,",
-     "ini": 222.98,
-     "fim": 223.46
-    },
-    {
-     "w": "sobre",
-     "ini": 223.62,
-     "fim": 223.82
-    },
-    {
-     "w": "a",
-     "ini": 223.82,
-     "fim": 223.94
-    },
-    {
-     "w": "minha",
-     "ini": 223.94,
-     "fim": 224.02
-    },
-    {
-     "w": "mente",
-     "ini": 224.02,
-     "fim": 224.5
-    },
-    {
-     "w": "e",
-     "ini": 224.5,
-     "fim": 224.66
-    },
-    {
-     "w": "sobre",
-     "ini": 224.66,
-     "fim": 225.28
-    },
-    {
-     "w": "tudo",
-     "ini": 225.28,
-     "fim": 225.64
-    },
-    {
-     "w": "o",
-     "ini": 225.64,
-     "fim": 225.69
+     "fim": 195.84
     },
     {
      "w": "que",
-     "ini": 225.64,
-     "fim": 225.86
-    },
-    {
-     "w": "é",
-     "ini": 225.86,
-     "fim": 225.98
-    },
-    {
-     "w": "meu.",
-     "ini": 225.98,
-     "fim": 226.14
-    }
-   ]
-  },
-  {
-   "bloco": "escondo",
-   "titulo_bloco": "Eu me escondo em Ti",
-   "frase": "Pai, cobre a minha casa com as Tuas asas; guarda a porta de entrada e a porta de saída, guarda o meu sono e guarda os meus caminhos.",
-   "tag_visual": "dolomitas",
-   "mostrar_texto": false,
-   "referencia": null,
-   "idx": 18,
-   "wav": "work/r11/x.wav",
-   "inicio": 227.68,
-   "fim": 236.82,
-   "duracao": 9.14,
-   "palavras": [
-    {
-     "w": "Pai,",
-     "ini": 227.68,
-     "fim": 228.16
-    },
-    {
-     "w": "cobre",
-     "ini": 228.9,
-     "fim": 229.2
-    },
-    {
-     "w": "a",
-     "ini": 229.2,
-     "fim": 229.32
-    },
-    {
-     "w": "minha",
-     "ini": 229.32,
-     "fim": 229.4
-    },
-    {
-     "w": "casa",
-     "ini": 229.4,
-     "fim": 229.76
-    },
-    {
-     "w": "com",
-     "ini": 229.76,
-     "fim": 229.94
-    },
-    {
-     "w": "as",
-     "ini": 229.94,
-     "fim": 230.08
-    },
-    {
-     "w": "Tuas",
-     "ini": 230.08,
-     "fim": 230.32
-    },
-    {
-     "w": "asas;",
-     "ini": 230.32,
-     "fim": 230.7
-    },
-    {
-     "w": "guarda",
-     "ini": 231.46,
-     "fim": 231.94
-    },
-    {
-     "w": "a",
-     "ini": 231.94,
-     "fim": 232.0
-    },
-    {
-     "w": "porta",
-     "ini": 232.0,
-     "fim": 232.32
-    },
-    {
-     "w": "de",
-     "ini": 232.32,
-     "fim": 232.54
-    },
-    {
-     "w": "entrada",
-     "ini": 232.54,
-     "fim": 232.94
-    },
-    {
-     "w": "e",
-     "ini": 232.94,
-     "fim": 233.18
-    },
-    {
-     "w": "a",
-     "ini": 233.18,
-     "fim": 233.24
-    },
-    {
-     "w": "porta",
-     "ini": 233.24,
-     "fim": 233.56
-    },
-    {
-     "w": "de",
-     "ini": 233.56,
-     "fim": 233.8
-    },
-    {
-     "w": "saída,",
-     "ini": 233.8,
-     "fim": 234.2
-    },
-    {
-     "w": "guarda",
-     "ini": 234.9,
-     "fim": 235.16
-    },
-    {
-     "w": "o",
-     "ini": 235.16,
-     "fim": 235.28
-    },
-    {
-     "w": "meu",
-     "ini": 235.28,
-     "fim": 235.33
-    },
-    {
-     "w": "sono",
-     "ini": 235.3,
-     "fim": 235.66
-    },
-    {
-     "w": "e",
-     "ini": 235.66,
-     "fim": 235.86
-    },
-    {
-     "w": "guarda",
-     "ini": 235.86,
-     "fim": 236.2
-    },
-    {
-     "w": "os",
-     "ini": 236.2,
-     "fim": 236.3
-    },
-    {
-     "w": "meus",
-     "ini": 236.3,
-     "fim": 236.42
-    },
-    {
-     "w": "caminhos.",
-     "ini": 236.42,
-     "fim": 236.82
-    }
-   ]
-  },
-  {
-   "bloco": "escondo",
-   "titulo_bloco": "Eu me escondo em Ti",
-   "frase": "Livra a minha família de todo mal: de acidentes, de violência, de doenças e de toda armadilha que eu nem consigo ver.",
-   "tag_visual": "rocha",
-   "mostrar_texto": false,
-   "referencia": null,
-   "destaque": "Guarda a minha *casa*.",
-   "rodape": "DEBAIXO DAS TUAS ASAS",
-   "idx": 19,
-   "wav": "work/r11/x.wav",
-   "inicio": 238.12,
-   "fim": 245.28,
-   "duracao": 7.16,
-   "palavras": [
-    {
-     "w": "Livra",
-     "ini": 238.12,
-     "fim": 238.5
-    },
-    {
-     "w": "a",
-     "ini": 238.5,
-     "fim": 238.64
-    },
-    {
-     "w": "minha",
-     "ini": 238.64,
-     "fim": 238.69
-    },
-    {
-     "w": "família",
-     "ini": 238.66,
-     "fim": 239.06
-    },
-    {
-     "w": "de",
-     "ini": 239.06,
-     "fim": 239.24
-    },
-    {
-     "w": "todo",
-     "ini": 239.24,
-     "fim": 239.42
-    },
-    {
-     "w": "mal:",
-     "ini": 239.42,
-     "fim": 239.66
-    },
-    {
-     "w": "de",
-     "ini": 240.5,
-     "fim": 240.66
-    },
-    {
-     "w": "acidentes,",
-     "ini": 240.66,
-     "fim": 241.32
-    },
-    {
-     "w": "de",
-     "ini": 241.48,
-     "fim": 241.53
-    },
-    {
-     "w": "violência,",
-     "ini": 241.52,
-     "fim": 242.12
-    },
-    {
-     "w": "de",
-     "ini": 242.32,
-     "fim": 242.37
-    },
-    {
-     "w": "doenças",
-     "ini": 242.34,
-     "fim": 242.92
-    },
-    {
-     "w": "e",
-     "ini": 242.92,
-     "fim": 243.12
-    },
-    {
-     "w": "de",
-     "ini": 243.12,
-     "fim": 243.26
-    },
-    {
-     "w": "toda",
-     "ini": 243.26,
-     "fim": 243.56
-    },
-    {
-     "w": "armadilha",
-     "ini": 243.56,
-     "fim": 244.2
-    },
-    {
-     "w": "que",
-     "ini": 244.2,
-     "fim": 244.34
-    },
-    {
-     "w": "eu",
-     "ini": 244.34,
-     "fim": 244.46
-    },
-    {
-     "w": "nem",
-     "ini": 244.46,
-     "fim": 244.58
-    },
-    {
-     "w": "consigo",
-     "ini": 244.58,
-     "fim": 244.92
-    },
-    {
-     "w": "ver.",
-     "ini": 244.92,
-     "fim": 245.28
-    }
-   ]
-  },
-  {
-   "bloco": "semmedo",
-   "titulo_bloco": "Tira o medo de mim",
-   "frase": "E tira de mim esse medo que tem me roubado a paz: o medo da notícia ruim, o medo do futuro, o medo do que pode acontecer com quem eu amo.",
-   "tag_visual": "vale_nevoa",
-   "mostrar_texto": false,
-   "referencia": null,
-   "idx": 20,
-   "wav": "work/r11/x.wav",
-   "inicio": 246.88,
-   "fim": 256.16,
-   "duracao": 9.28,
-   "palavras": [
-    {
-     "w": "E",
-     "ini": 246.88,
-     "fim": 247.02
-    },
-    {
-     "w": "tira",
-     "ini": 247.02,
-     "fim": 247.26
-    },
-    {
-     "w": "de",
-     "ini": 247.26,
-     "fim": 247.4
-    },
-    {
-     "w": "mim",
-     "ini": 247.4,
-     "fim": 247.58
-    },
-    {
-     "w": "esse",
-     "ini": 247.58,
-     "fim": 247.86
-    },
-    {
-     "w": "medo",
-     "ini": 247.86,
-     "fim": 248.14
-    },
-    {
-     "w": "que",
-     "ini": 248.14,
-     "fim": 248.32
-    },
-    {
-     "w": "tem",
-     "ini": 248.32,
-     "fim": 248.52
-    },
-    {
-     "w": "me",
-     "ini": 248.52,
-     "fim": 248.64
-    },
-    {
-     "w": "roubado",
-     "ini": 248.64,
-     "fim": 249.06
-    },
-    {
-     "w": "a",
-     "ini": 249.06,
-     "fim": 249.18
-    },
-    {
-     "w": "paz:",
-     "ini": 249.18,
-     "fim": 249.44
-    },
-    {
-     "w": "o",
-     "ini": 250.1,
-     "fim": 250.56
-    },
-    {
-     "w": "medo",
-     "ini": 250.56,
-     "fim": 250.74
-    },
-    {
-     "w": "da",
-     "ini": 250.74,
-     "fim": 250.92
-    },
-    {
-     "w": "notícia",
-     "ini": 250.92,
-     "fim": 251.3
-    },
-    {
-     "w": "ruim,",
-     "ini": 251.3,
-     "fim": 251.6
-    },
-    {
-     "w": "o",
-     "ini": 252.24,
-     "fim": 252.4
-    },
-    {
-     "w": "medo",
-     "ini": 252.4,
-     "fim": 252.62
-    },
-    {
-     "w": "do",
-     "ini": 252.62,
-     "fim": 252.76
-    },
-    {
-     "w": "futuro,",
-     "ini": 252.76,
-     "fim": 253.18
-    },
-    {
-     "w": "o",
-     "ini": 253.9,
-     "fim": 254.04
-    },
-    {
-     "w": "medo",
-     "ini": 254.04,
-     "fim": 254.28
-    },
-    {
-     "w": "do",
-     "ini": 254.28,
-     "fim": 254.42
-    },
-    {
-     "w": "que",
-     "ini": 254.42,
-     "fim": 254.52
-    },
-    {
-     "w": "pode",
-     "ini": 254.52,
-     "fim": 254.82
-    },
-    {
-     "w": "acontecer",
-     "ini": 254.82,
-     "fim": 255.38
-    },
-    {
-     "w": "com",
-     "ini": 255.38,
-     "fim": 255.62
-    },
-    {
-     "w": "quem",
-     "ini": 255.62,
-     "fim": 255.84
-    },
-    {
-     "w": "eu",
-     "ini": 255.84,
-     "fim": 255.98
-    },
-    {
-     "w": "amo.",
-     "ini": 255.98,
-     "fim": 256.16
-    }
-   ]
-  },
-  {
-   "bloco": "semmedo",
-   "titulo_bloco": "Tira o medo de mim",
-   "frase": "Que a Tua fidelidade seja o meu escudo, e que eu possa deitar e dormir sabendo que Tu não dormes, e que nada chega até mim sem passar primeiro por Ti.",
-   "tag_visual": "picos_neve",
-   "mostrar_texto": false,
-   "referencia": null,
-   "idx": 21,
-   "wav": "work/r11/x.wav",
-   "inicio": 257.58,
-   "fim": 267.72,
-   "duracao": 10.14,
-   "palavras": [
-    {
-     "w": "Que",
-     "ini": 257.58,
-     "fim": 257.8
-    },
-    {
-     "w": "a",
-     "ini": 257.8,
-     "fim": 257.9
-    },
-    {
-     "w": "Tua",
-     "ini": 257.9,
-     "fim": 258.06
-    },
-    {
-     "w": "fidelidade",
-     "ini": 258.06,
-     "fim": 258.7
-    },
-    {
-     "w": "seja",
-     "ini": 258.7,
-     "fim": 258.98
-    },
-    {
-     "w": "o",
-     "ini": 258.98,
-     "fim": 259.14
-    },
-    {
-     "w": "meu",
-     "ini": 259.14,
-     "fim": 259.22
-    },
-    {
-     "w": "escudo,",
-     "ini": 259.22,
-     "fim": 259.7
-    },
-    {
-     "w": "e",
-     "ini": 259.7,
-     "fim": 260.36
-    },
-    {
-     "w": "que",
-     "ini": 260.36,
-     "fim": 260.82
-    },
-    {
-     "w": "eu",
-     "ini": 260.82,
-     "fim": 260.96
-    },
-    {
-     "w": "possa",
-     "ini": 260.96,
-     "fim": 261.14
-    },
-    {
-     "w": "deitar",
-     "ini": 261.14,
-     "fim": 261.6
-    },
-    {
-     "w": "e",
-     "ini": 261.6,
-     "fim": 261.72
-    },
-    {
-     "w": "dormir",
-     "ini": 261.72,
-     "fim": 261.98
-    },
-    {
-     "w": "sabendo",
-     "ini": 261.98,
-     "fim": 262.54
-    },
-    {
-     "w": "que",
-     "ini": 262.54,
-     "fim": 262.72
-    },
-    {
-     "w": "Tu",
-     "ini": 262.72,
-     "fim": 262.86
-    },
-    {
-     "w": "não",
-     "ini": 262.86,
-     "fim": 262.98
-    },
-    {
-     "w": "dormes,",
-     "ini": 262.98,
-     "fim": 263.88
-    },
-    {
-     "w": "e",
-     "ini": 263.88,
-     "fim": 264.34
-    },
-    {
-     "w": "que",
-     "ini": 264.34,
-     "fim": 264.46
-    },
-    {
-     "w": "nada",
-     "ini": 264.46,
-     "fim": 264.66
-    },
-    {
-     "w": "chega",
-     "ini": 264.66,
-     "fim": 265.06
-    },
-    {
-     "w": "até",
-     "ini": 265.06,
-     "fim": 265.34
-    },
-    {
-     "w": "mim",
-     "ini": 265.34,
-     "fim": 265.58
-    },
-    {
-     "w": "sem",
-     "ini": 265.58,
-     "fim": 266.48
-    },
-    {
-     "w": "passar",
-     "ini": 266.48,
-     "fim": 266.82
-    },
-    {
-     "w": "primeiro",
-     "ini": 266.82,
-     "fim": 267.26
-    },
-    {
-     "w": "por",
-     "ini": 267.26,
-     "fim": 267.52
-    },
-    {
-     "w": "Ti.",
-     "ini": 267.52,
-     "fim": 267.72
-    }
-   ]
-  },
-  {
-   "bloco": "semmedo",
-   "titulo_bloco": "Tira o medo de mim",
-   "frase": "Manda os Teus anjos acamparem ao redor da minha casa, Senhor, e que eu ande pela rua, pelo trabalho e pela estrada com a certeza de que eu não estou desprotegido.",
-   "tag_visual": "rochedo",
-   "mostrar_texto": false,
-   "referencia": null,
-   "idx": 22,
-   "wav": "work/r11/x.wav",
-   "inicio": 267.72,
-   "fim": 279.92,
-   "duracao": 12.2,
-   "palavras": [
-    {
-     "w": "Manda",
-     "ini": 267.72,
-     "fim": 269.64
-    },
-    {
-     "w": "os",
-     "ini": 269.64,
-     "fim": 269.8
-    },
-    {
-     "w": "Teus",
-     "ini": 269.8,
-     "fim": 269.94
-    },
-    {
-     "w": "anjos",
-     "ini": 269.94,
-     "fim": 270.32
-    },
-    {
-     "w": "acamparem",
-     "ini": 270.32,
-     "fim": 270.94
-    },
-    {
-     "w": "ao",
-     "ini": 270.94,
-     "fim": 271.1
-    },
-    {
-     "w": "redor",
-     "ini": 271.1,
-     "fim": 271.36
-    },
-    {
-     "w": "da",
-     "ini": 271.36,
-     "fim": 271.52
-    },
-    {
-     "w": "minha",
-     "ini": 271.52,
-     "fim": 271.66
-    },
-    {
-     "w": "casa,",
-     "ini": 271.66,
-     "fim": 272.04
-    },
-    {
-     "w": "Senhor,",
-     "ini": 272.2,
-     "fim": 272.3
-    },
-    {
-     "w": "e",
-     "ini": 273.28,
-     "fim": 273.42
-    },
-    {
-     "w": "que",
-     "ini": 273.42,
-     "fim": 273.54
-    },
-    {
-     "w": "eu",
-     "ini": 273.54,
-     "fim": 273.64
-    },
-    {
-     "w": "ande",
-     "ini": 273.64,
-     "fim": 273.88
-    },
-    {
-     "w": "pela",
-     "ini": 273.88,
-     "fim": 274.04
-    },
-    {
-     "w": "rua,",
-     "ini": 274.04,
-     "fim": 274.4
-    },
-    {
-     "w": "pelo",
-     "ini": 274.78,
-     "fim": 275.22
-    },
-    {
-     "w": "trabalho",
-     "ini": 275.22,
-     "fim": 275.64
-    },
-    {
-     "w": "e",
-     "ini": 275.64,
-     "fim": 275.9
-    },
-    {
-     "w": "pela",
-     "ini": 275.9,
-     "fim": 276.08
-    },
-    {
-     "w": "estrada",
-     "ini": 276.08,
-     "fim": 276.52
-    },
-    {
-     "w": "com",
-     "ini": 276.52,
-     "fim": 276.72
-    },
-    {
-     "w": "a",
-     "ini": 276.72,
-     "fim": 276.77
-    },
-    {
-     "w": "certeza",
-     "ini": 276.72,
-     "fim": 277.12
-    },
-    {
-     "w": "de",
-     "ini": 277.12,
-     "fim": 277.44
-    },
-    {
-     "w": "que",
-     "ini": 277.44,
-     "fim": 277.56
-    },
-    {
-     "w": "eu",
-     "ini": 277.56,
-     "fim": 277.66
-    },
-    {
-     "w": "não",
-     "ini": 277.66,
-     "fim": 277.71
-    },
-    {
-     "w": "estou",
-     "ini": 277.7,
-     "fim": 278.0
-    },
-    {
-     "w": "desprotegido.",
-     "ini": 278.0,
-     "fim": 279.92
-    }
-   ]
-  },
-  {
-   "bloco": "semmedo",
-   "titulo_bloco": "Tira o medo de mim",
-   "frase": "Guarda também a minha mente, Senhor, dos pensamentos de pavor que chegam de madrugada, e das notícias ruins que entram pela tela e enchem a minha casa de medo.",
-   "tag_visual": "vale_nevoa",
-   "mostrar_texto": false,
-   "referencia": null,
-   "idx": 23,
-   "wav": "work/r11/x.wav",
-   "inicio": 279.92,
-   "fim": 290.14,
-   "duracao": 10.22,
-   "palavras": [
-    {
-     "w": "Guarda",
-     "ini": 279.92,
-     "fim": 280.48
-    },
-    {
-     "w": "também",
-     "ini": 280.48,
-     "fim": 280.78
-    },
-    {
-     "w": "a",
-     "ini": 280.78,
-     "fim": 280.86
-    },
-    {
-     "w": "minha",
-     "ini": 280.86,
-     "fim": 280.98
-    },
-    {
-     "w": "mente,",
-     "ini": 280.98,
-     "fim": 281.28
-    },
-    {
-     "w": "Senhor,",
-     "ini": 281.64,
-     "fim": 281.69
-    },
-    {
-     "w": "dos",
-     "ini": 281.64,
-     "fim": 282.062
-    },
-    {
-     "w": "pensamentos",
-     "ini": 282.062,
-     "fim": 283.16
-    },
-    {
-     "w": "de",
-     "ini": 283.16,
-     "fim": 283.36
-    },
-    {
-     "w": "pavor",
-     "ini": 283.36,
-     "fim": 283.8
-    },
-    {
-     "w": "que",
-     "ini": 283.8,
-     "fim": 284.04
-    },
-    {
-     "w": "chegam",
-     "ini": 284.04,
-     "fim": 284.28
-    },
-    {
-     "w": "de",
-     "ini": 284.28,
-     "fim": 284.46
-    },
-    {
-     "w": "madrugada,",
-     "ini": 284.46,
-     "fim": 284.98
-    },
-    {
-     "w": "e",
-     "ini": 285.52,
-     "fim": 285.92
-    },
-    {
-     "w": "das",
-     "ini": 285.92,
-     "fim": 286.04
-    },
-    {
-     "w": "notícias",
-     "ini": 286.04,
-     "fim": 286.52
-    },
-    {
-     "w": "ruins",
-     "ini": 286.52,
-     "fim": 286.88
-    },
-    {
-     "w": "que",
-     "ini": 286.88,
-     "fim": 287.18
-    },
-    {
-     "w": "entram",
-     "ini": 287.18,
-     "fim": 287.42
-    },
-    {
-     "w": "pela",
-     "ini": 287.42,
-     "fim": 287.62
-    },
-    {
-     "w": "tela",
-     "ini": 287.62,
-     "fim": 288.08
-    },
-    {
-     "w": "e",
-     "ini": 288.08,
-     "fim": 288.8
-    },
-    {
-     "w": "enchem",
-     "ini": 288.8,
-     "fim": 289.08
-    },
-    {
-     "w": "a",
-     "ini": 289.08,
-     "fim": 289.26
-    },
-    {
-     "w": "minha",
-     "ini": 289.26,
-     "fim": 289.34
-    },
-    {
-     "w": "casa",
-     "ini": 289.34,
-     "fim": 289.68
-    },
-    {
-     "w": "de",
-     "ini": 289.68,
-     "fim": 289.86
-    },
-    {
-     "w": "medo.",
-     "ini": 289.86,
-     "fim": 290.14
-    }
-   ]
-  },
-  {
-   "bloco": "semmedo",
-   "titulo_bloco": "Tira o medo de mim",
-   "frase": "E quando a flecha vier, que ela não encontre um coração desesperado, mas encontre um coração escondido em Ti.",
-   "tag_visual": "montanha",
-   "mostrar_texto": false,
-   "referencia": null,
-   "idx": 24,
-   "wav": "work/r11/x.wav",
-   "inicio": 291.44,
-   "fim": 299.7,
-   "duracao": 8.26,
-   "palavras": [
-    {
-     "w": "E",
-     "ini": 291.44,
-     "fim": 291.56
-    },
-    {
-     "w": "quando",
-     "ini": 291.56,
-     "fim": 291.74
-    },
-    {
-     "w": "a",
-     "ini": 291.74,
-     "fim": 291.96
-    },
-    {
-     "w": "flecha",
-     "ini": 291.96,
-     "fim": 292.18
-    },
-    {
-     "w": "vier,",
-     "ini": 292.18,
-     "fim": 292.46
-    },
-    {
-     "w": "que",
-     "ini": 293.1,
-     "fim": 293.3
+     "ini": 195.84,
+     "fim": 195.96
     },
     {
      "w": "ela",
-     "ini": 293.3,
-     "fim": 293.4
+     "ini": 195.96,
+     "fim": 196.08
     },
     {
      "w": "não",
-     "ini": 293.4,
-     "fim": 293.54
+     "ini": 196.08,
+     "fim": 196.24
     },
     {
-     "w": "encontre",
-     "ini": 293.54,
-     "fim": 293.94
+     "w": "vai",
+     "ini": 196.24,
+     "fim": 196.38
     },
     {
-     "w": "um",
-     "ini": 293.94,
-     "fim": 294.18
+     "w": "passar",
+     "ini": 196.38,
+     "fim": 196.68
     },
     {
-     "w": "coração",
-     "ini": 294.18,
-     "fim": 294.4
-    },
-    {
-     "w": "desesperado,",
-     "ini": 294.4,
-     "fim": 295.24
-    },
-    {
-     "w": "mas",
-     "ini": 295.92,
-     "fim": 296.0
-    },
-    {
-     "w": "encontre",
-     "ini": 296.0,
-     "fim": 296.32
-    },
-    {
-     "w": "um",
-     "ini": 296.32,
-     "fim": 296.94
-    },
-    {
-     "w": "coração",
-     "ini": 296.94,
-     "fim": 296.99
-    },
-    {
-     "w": "escondido",
-     "ini": 296.94,
-     "fim": 297.46
-    },
-    {
-     "w": "em",
-     "ini": 297.46,
-     "fim": 297.66
-    },
-    {
-     "w": "Ti.",
-     "ini": 297.66,
-     "fim": 299.7
+     "w": "sozinha.",
+     "ini": 196.68,
+     "fim": 197.32
     }
    ]
   },
   {
-   "bloco": "porvoce",
-   "titulo_bloco": "Proteção sobre cada casa",
-   "frase": "Agora, Senhor, eu levanto em oração cada pessoa que está ouvindo, e a casa de cada uma delas.",
-   "tag_visual": "dolomitas",
+   "bloco": "vale",
+   "titulo_bloco": "O vale é passagem",
+   "frase": "E repara na palavra atravessar: o vale é passagem, não é endereço; você está atravessando, e do outro lado tem mesa posta e copo transbordando.",
+   "tag_visual": "lago_alpino",
    "mostrar_texto": false,
    "referencia": null,
-   "idx": 25,
-   "wav": "work/r11/x.wav",
-   "inicio": 299.7,
-   "fim": 306.34,
-   "duracao": 6.64,
-   "palavras": [
-    {
-     "w": "Agora,",
-     "ini": 299.7,
-     "fim": 300.18
-    },
-    {
-     "w": "Senhor,",
-     "ini": 300.36,
-     "fim": 300.52
-    },
-    {
-     "w": "eu",
-     "ini": 301.6,
-     "fim": 301.7
-    },
-    {
-     "w": "levanto",
-     "ini": 301.7,
-     "fim": 302.1
-    },
-    {
-     "w": "em",
-     "ini": 302.1,
-     "fim": 302.16
-    },
-    {
-     "w": "oração",
-     "ini": 302.16,
-     "fim": 302.54
-    },
-    {
-     "w": "cada",
-     "ini": 302.54,
-     "fim": 302.84
-    },
-    {
-     "w": "pessoa",
-     "ini": 302.84,
-     "fim": 303.26
-    },
-    {
-     "w": "que",
-     "ini": 303.26,
-     "fim": 303.44
-    },
-    {
-     "w": "está",
-     "ini": 303.44,
-     "fim": 303.6
-    },
-    {
-     "w": "ouvindo,",
-     "ini": 303.6,
-     "fim": 303.98
-    },
-    {
-     "w": "e",
-     "ini": 303.98,
-     "fim": 304.92
-    },
-    {
-     "w": "a",
-     "ini": 304.92,
-     "fim": 305.0
-    },
-    {
-     "w": "casa",
-     "ini": 305.0,
-     "fim": 305.26
-    },
-    {
-     "w": "de",
-     "ini": 305.26,
-     "fim": 305.44
-    },
-    {
-     "w": "cada",
-     "ini": 305.44,
-     "fim": 305.64
-    },
-    {
-     "w": "uma",
-     "ini": 305.64,
-     "fim": 305.88
-    },
-    {
-     "w": "delas.",
-     "ini": 305.88,
-     "fim": 306.34
-    }
-   ]
-  },
-  {
-   "bloco": "porvoce",
-   "titulo_bloco": "Proteção sobre cada casa",
-   "frase": "Tu conheces quem está com medo de sair de casa, quem tem um filho na rua até tarde, quem trabalha à noite, e quem está vivendo um perigo que não pode contar para ninguém.",
-   "tag_visual": "rocha",
-   "mostrar_texto": false,
-   "referencia": null,
-   "idx": 26,
-   "wav": "work/r11/x.wav",
-   "inicio": 307.04,
-   "fim": 317.64,
-   "duracao": 10.6,
-   "palavras": [
-    {
-     "w": "Tu",
-     "ini": 307.04,
-     "fim": 307.56
-    },
-    {
-     "w": "conheces",
-     "ini": 307.56,
-     "fim": 308.0
-    },
-    {
-     "w": "quem",
-     "ini": 308.0,
-     "fim": 308.18
-    },
-    {
-     "w": "está",
-     "ini": 308.18,
-     "fim": 308.38
-    },
-    {
-     "w": "com",
-     "ini": 308.38,
-     "fim": 308.58
-    },
-    {
-     "w": "medo",
-     "ini": 308.58,
-     "fim": 308.78
-    },
-    {
-     "w": "de",
-     "ini": 308.78,
-     "fim": 309.04
-    },
-    {
-     "w": "sair",
-     "ini": 309.04,
-     "fim": 309.16
-    },
-    {
-     "w": "de",
-     "ini": 309.16,
-     "fim": 309.34
-    },
-    {
-     "w": "casa,",
-     "ini": 309.34,
-     "fim": 309.62
-    },
-    {
-     "w": "quem",
-     "ini": 310.54,
-     "fim": 310.66
-    },
-    {
-     "w": "tem",
-     "ini": 310.66,
-     "fim": 310.9
-    },
-    {
-     "w": "um",
-     "ini": 310.9,
-     "fim": 311.18
-    },
-    {
-     "w": "filho",
-     "ini": 311.18,
-     "fim": 311.32
-    },
-    {
-     "w": "na",
-     "ini": 311.32,
-     "fim": 311.54
-    },
-    {
-     "w": "rua",
-     "ini": 311.54,
-     "fim": 311.76
-    },
-    {
-     "w": "até",
-     "ini": 311.76,
-     "fim": 311.9
-    },
-    {
-     "w": "tarde,",
-     "ini": 311.9,
-     "fim": 312.32
-    },
-    {
-     "w": "quem",
-     "ini": 313.16,
-     "fim": 313.34
-    },
-    {
-     "w": "trabalha",
-     "ini": 313.34,
-     "fim": 313.76
-    },
-    {
-     "w": "à",
-     "ini": 313.76,
-     "fim": 313.9
-    },
-    {
-     "w": "noite,",
-     "ini": 313.9,
-     "fim": 314.08
-    },
-    {
-     "w": "e",
-     "ini": 314.8,
-     "fim": 315.06
-    },
-    {
-     "w": "quem",
-     "ini": 315.06,
-     "fim": 315.18
-    },
-    {
-     "w": "está",
-     "ini": 315.18,
-     "fim": 315.36
-    },
-    {
-     "w": "vivendo",
-     "ini": 315.36,
-     "fim": 315.72
-    },
-    {
-     "w": "um",
-     "ini": 315.72,
-     "fim": 315.86
-    },
-    {
-     "w": "perigo",
-     "ini": 315.86,
-     "fim": 316.16
-    },
-    {
-     "w": "que",
-     "ini": 316.16,
-     "fim": 316.36
-    },
-    {
-     "w": "não",
-     "ini": 316.36,
-     "fim": 316.5
-    },
-    {
-     "w": "pode",
-     "ini": 316.5,
-     "fim": 316.8
-    },
-    {
-     "w": "contar",
-     "ini": 316.8,
-     "fim": 317.14
-    },
-    {
-     "w": "para",
-     "ini": 317.14,
-     "fim": 317.38
-    },
-    {
-     "w": "ninguém.",
-     "ini": 317.38,
-     "fim": 317.64
-    }
-   ]
-  },
-  {
-   "bloco": "porvoce",
-   "titulo_bloco": "Proteção sobre cada casa",
-   "frase": "Pai, coloca cada uma dessas famílias debaixo das Tuas asas; guarda as crianças, os idosos, os doentes e os que estão longe de casa.",
-   "tag_visual": "picos_neve",
-   "mostrar_texto": false,
-   "referencia": null,
-   "idx": 27,
-   "wav": "work/r11/x.wav",
-   "inicio": 318.82,
-   "fim": 328.26,
-   "duracao": 9.44,
-   "palavras": [
-    {
-     "w": "Pai,",
-     "ini": 318.82,
-     "fim": 319.34
-    },
-    {
-     "w": "coloca",
-     "ini": 320.08,
-     "fim": 320.4
-    },
-    {
-     "w": "cada",
-     "ini": 320.4,
-     "fim": 320.76
-    },
-    {
-     "w": "uma",
-     "ini": 320.76,
-     "fim": 321.02
-    },
-    {
-     "w": "dessas",
-     "ini": 321.02,
-     "fim": 321.32
-    },
-    {
-     "w": "famílias",
-     "ini": 321.32,
-     "fim": 321.92
-    },
-    {
-     "w": "debaixo",
-     "ini": 321.92,
-     "fim": 322.28
-    },
-    {
-     "w": "das",
-     "ini": 322.28,
-     "fim": 322.48
-    },
-    {
-     "w": "Tuas",
-     "ini": 322.48,
-     "fim": 322.74
-    },
-    {
-     "w": "asas;",
-     "ini": 322.74,
-     "fim": 323.58
-    },
-    {
-     "w": "guarda",
-     "ini": 323.94,
-     "fim": 324.3
-    },
-    {
-     "w": "as",
-     "ini": 324.3,
-     "fim": 324.42
-    },
-    {
-     "w": "crianças,",
-     "ini": 324.42,
-     "fim": 324.74
-    },
-    {
-     "w": "os",
-     "ini": 324.74,
-     "fim": 324.951
-    },
-    {
-     "w": "idosos,",
-     "ini": 324.951,
-     "fim": 325.425
-    },
-    {
-     "w": "os",
-     "ini": 325.425,
-     "fim": 325.636
-    },
-    {
-     "w": "doentes",
-     "ini": 325.636,
-     "fim": 326.111
-    },
-    {
-     "w": "e",
-     "ini": 326.111,
-     "fim": 326.269
-    },
-    {
-     "w": "os",
-     "ini": 326.269,
-     "fim": 326.48
-    },
-    {
-     "w": "que",
-     "ini": 326.48,
-     "fim": 327.28
-    },
-    {
-     "w": "estão",
-     "ini": 327.28,
-     "fim": 327.5
-    },
-    {
-     "w": "longe",
-     "ini": 327.5,
-     "fim": 327.78
-    },
-    {
-     "w": "de",
-     "ini": 327.78,
-     "fim": 327.94
-    },
-    {
-     "w": "casa.",
-     "ini": 327.94,
-     "fim": 328.26
-    }
-   ]
-  },
-  {
-   "bloco": "porvoce",
-   "titulo_bloco": "Proteção sobre cada casa",
-   "frase": "Livra do mal os que vão pegar a estrada amanhã cedo, os que trabalham em lugares perigosos, e os que estão enfrentando uma batalha que ninguém vê.",
-   "tag_visual": "vale_nevoa",
-   "mostrar_texto": false,
-   "referencia": null,
-   "idx": 28,
-   "wav": "work/r11/x.wav",
-   "inicio": 329.7,
-   "fim": 339.28,
-   "duracao": 9.58,
-   "palavras": [
-    {
-     "w": "Livra",
-     "ini": 329.7,
-     "fim": 329.94
-    },
-    {
-     "w": "do",
-     "ini": 329.94,
-     "fim": 330.1
-    },
-    {
-     "w": "mal",
-     "ini": 330.1,
-     "fim": 330.3
-    },
-    {
-     "w": "os",
-     "ini": 330.3,
-     "fim": 330.96
-    },
-    {
-     "w": "que",
-     "ini": 330.96,
-     "fim": 331.02
-    },
-    {
-     "w": "vão",
-     "ini": 331.02,
-     "fim": 331.18
-    },
-    {
-     "w": "pegar",
-     "ini": 331.18,
-     "fim": 331.4
-    },
-    {
-     "w": "a",
-     "ini": 331.4,
-     "fim": 331.58
-    },
-    {
-     "w": "estrada",
-     "ini": 331.58,
-     "fim": 331.88
-    },
-    {
-     "w": "amanhã",
-     "ini": 331.88,
-     "fim": 332.531
-    },
-    {
-     "w": "cedo,",
-     "ini": 332.531,
-     "fim": 333.1
-    },
-    {
-     "w": "os",
-     "ini": 333.1,
-     "fim": 333.62
-    },
-    {
-     "w": "que",
-     "ini": 333.62,
-     "fim": 333.7
-    },
-    {
-     "w": "trabalham",
-     "ini": 333.7,
-     "fim": 334.14
-    },
-    {
-     "w": "em",
-     "ini": 334.14,
-     "fim": 334.343
-    },
-    {
-     "w": "lugares",
-     "ini": 334.343,
-     "fim": 334.799
-    },
-    {
-     "w": "perigosos,",
-     "ini": 334.799,
-     "fim": 335.408
-    },
-    {
-     "w": "e",
-     "ini": 335.408,
-     "fim": 335.56
-    },
-    {
-     "w": "os",
-     "ini": 335.56,
-     "fim": 336.08
-    },
-    {
-     "w": "que",
-     "ini": 336.08,
-     "fim": 336.13
-    },
-    {
-     "w": "estão",
-     "ini": 336.12,
-     "fim": 336.4
-    },
-    {
-     "w": "enfrentando",
-     "ini": 336.4,
-     "fim": 336.84
-    },
-    {
-     "w": "uma",
-     "ini": 336.84,
-     "fim": 337.04
-    },
-    {
-     "w": "batalha",
-     "ini": 337.04,
-     "fim": 337.44
-    },
-    {
-     "w": "que",
-     "ini": 337.44,
-     "fim": 337.58
-    },
-    {
-     "w": "ninguém",
-     "ini": 337.58,
-     "fim": 337.8
-    },
-    {
-     "w": "vê.",
-     "ini": 337.8,
-     "fim": 339.28
-    }
-   ]
-  },
-  {
-   "bloco": "porvoce",
-   "titulo_bloco": "Proteção sobre cada casa",
-   "frase": "Eu oro também pelos que estão internados num hospital, pelos que moram em lugares perigosos e por quem tem medo dentro da própria casa; Pai, sê o refúgio dessas pessoas e abre portas de livramento.",
-   "tag_visual": "dolomitas",
-   "mostrar_texto": false,
-   "referencia": null,
-   "idx": 29,
-   "wav": "work/r11/x.wav",
-   "inicio": 339.28,
-   "fim": 353.92,
-   "duracao": 14.64,
-   "palavras": [
-    {
-     "w": "Eu",
-     "ini": 339.28,
-     "fim": 339.8
-    },
-    {
-     "w": "oro",
-     "ini": 339.8,
-     "fim": 340.046
-    },
-    {
-     "w": "também",
-     "ini": 340.046,
-     "fim": 340.44
-    },
-    {
-     "w": "pelos",
-     "ini": 340.44,
-     "fim": 341.08
-    },
-    {
-     "w": "que",
-     "ini": 341.08,
-     "fim": 341.2
-    },
-    {
-     "w": "estão",
-     "ini": 341.2,
-     "fim": 341.44
-    },
-    {
-     "w": "internados",
-     "ini": 341.44,
-     "fim": 341.864
-    },
-    {
-     "w": "num",
-     "ini": 341.864,
-     "fim": 342.04
-    },
-    {
-     "w": "hospital,",
-     "ini": 342.04,
-     "fim": 342.4
-    },
-    {
-     "w": "pelos",
-     "ini": 342.4,
-     "fim": 343.58
-    },
-    {
-     "w": "que",
-     "ini": 343.58,
-     "fim": 343.72
-    },
-    {
-     "w": "moram",
-     "ini": 343.72,
-     "fim": 343.98
-    },
-    {
-     "w": "em",
-     "ini": 343.98,
-     "fim": 344.107
-    },
-    {
-     "w": "lugares",
-     "ini": 344.107,
-     "fim": 344.392
-    },
-    {
-     "w": "perigosos",
-     "ini": 344.392,
-     "fim": 344.74
-    },
-    {
-     "w": "e",
-     "ini": 344.74,
-     "fim": 345.16
-    },
-    {
-     "w": "por",
-     "ini": 345.16,
-     "fim": 345.541
-    },
-    {
-     "w": "quem",
-     "ini": 345.541,
-     "fim": 345.999
-    },
-    {
-     "w": "tem",
-     "ini": 345.999,
-     "fim": 346.38
-    },
-    {
-     "w": "medo",
-     "ini": 346.38,
-     "fim": 346.66
-    },
-    {
-     "w": "dentro",
-     "ini": 346.66,
-     "fim": 346.88
-    },
-    {
-     "w": "da",
-     "ini": 346.88,
-     "fim": 347.14
-    },
-    {
-     "w": "própria",
-     "ini": 347.14,
-     "fim": 347.42
-    },
-    {
-     "w": "casa;",
-     "ini": 347.42,
-     "fim": 347.8
-    },
-    {
-     "w": "Pai,",
-     "ini": 348.86,
-     "fim": 349.34
-    },
-    {
-     "w": "sê",
-     "ini": 349.34,
-     "fim": 349.98
-    },
-    {
-     "w": "o",
-     "ini": 349.98,
-     "fim": 350.46
-    },
-    {
-     "w": "refúgio",
-     "ini": 350.46,
-     "fim": 350.96
-    },
-    {
-     "w": "dessas",
-     "ini": 350.96,
-     "fim": 351.18
-    },
-    {
-     "w": "pessoas",
-     "ini": 351.18,
-     "fim": 351.78
-    },
-    {
-     "w": "e",
-     "ini": 352.44,
-     "fim": 352.7
-    },
-    {
-     "w": "abre",
-     "ini": 352.7,
-     "fim": 352.84
-    },
-    {
-     "w": "portas",
-     "ini": 352.84,
-     "fim": 353.24
-    },
-    {
-     "w": "de",
-     "ini": 353.24,
-     "fim": 353.52
-    },
-    {
-     "w": "livramento.",
-     "ini": 353.52,
-     "fim": 353.92
-    }
-   ]
-  },
-  {
-   "bloco": "porvoce",
-   "titulo_bloco": "Proteção sobre cada casa",
-   "frase": "E onde houver medo, coloca paz; onde houver ameaça, coloca o Teu livramento; e onde houver um coração cansado de vigiar, ensina esse coração a descansar em Ti.",
-   "tag_visual": "rochedo",
-   "mostrar_texto": false,
-   "referencia": null,
-   "idx": 30,
-   "wav": "work/r11/x.wav",
-   "inicio": 355.28,
-   "fim": 369.837,
-   "duracao": 14.557,
+   "idx": 14,
+   "wav": "work/r12/x.wav",
+   "inicio": 198.56,
+   "fim": 212.46,
+   "duracao": 13.9,
    "palavras": [
     {
      "w": "E",
-     "ini": 355.28,
-     "fim": 355.38
+     "ini": 198.56,
+     "fim": 199.12
     },
     {
-     "w": "onde",
-     "ini": 355.38,
-     "fim": 355.52
+     "w": "repara",
+     "ini": 199.12,
+     "fim": 199.48
     },
     {
-     "w": "houver",
-     "ini": 355.52,
-     "fim": 355.92
-    },
-    {
-     "w": "medo,",
-     "ini": 355.92,
-     "fim": 356.12
-    },
-    {
-     "w": "coloca",
-     "ini": 357.14,
-     "fim": 357.34
-    },
-    {
-     "w": "paz;",
-     "ini": 357.34,
-     "fim": 358.64
-    },
-    {
-     "w": "onde",
-     "ini": 358.64,
-     "fim": 358.98
-    },
-    {
-     "w": "houver",
-     "ini": 358.98,
-     "fim": 359.573
-    },
-    {
-     "w": "ameaça,",
-     "ini": 359.573,
-     "fim": 360.24
-    },
-    {
-     "w": "coloca",
-     "ini": 360.24,
-     "fim": 360.68
-    },
-    {
-     "w": "o",
-     "ini": 360.68,
-     "fim": 360.73
-    },
-    {
-     "w": "Teu",
-     "ini": 360.68,
-     "fim": 361.0
-    },
-    {
-     "w": "livramento;",
-     "ini": 361.0,
-     "fim": 361.5
-    },
-    {
-     "w": "e",
-     "ini": 362.44,
-     "fim": 362.9
-    },
-    {
-     "w": "onde",
-     "ini": 362.9,
-     "fim": 363.04
-    },
-    {
-     "w": "houver",
-     "ini": 363.04,
-     "fim": 363.3
-    },
-    {
-     "w": "um",
-     "ini": 363.3,
-     "fim": 363.44
-    },
-    {
-     "w": "coração",
-     "ini": 363.44,
-     "fim": 363.7
-    },
-    {
-     "w": "cansado",
-     "ini": 363.7,
-     "fim": 364.32
-    },
-    {
-     "w": "de",
-     "ini": 364.32,
-     "fim": 364.58
-    },
-    {
-     "w": "vigiar,",
-     "ini": 364.58,
-     "fim": 365.66
-    },
-    {
-     "w": "ensina",
-     "ini": 365.66,
-     "fim": 366.22
-    },
-    {
-     "w": "esse",
-     "ini": 366.22,
-     "fim": 366.46
-    },
-    {
-     "w": "coração",
-     "ini": 366.46,
-     "fim": 366.82
-    },
-    {
-     "w": "a",
-     "ini": 366.82,
-     "fim": 367.213
-    },
-    {
-     "w": "descansar",
-     "ini": 367.213,
-     "fim": 368.656
-    },
-    {
-     "w": "em",
-     "ini": 368.656,
-     "fim": 369.181
-    },
-    {
-     "w": "Ti.",
-     "ini": 369.181,
-     "fim": 369.837
-    }
-   ]
-  },
-  {
-   "bloco": "porvoce",
-   "titulo_bloco": "Proteção sobre cada casa",
-   "frase": "Em nome de Jesus, amém.",
-   "tag_visual": "montanha",
-   "mostrar_texto": false,
-   "referencia": null,
-   "idx": 31,
-   "wav": "work/r11/x.wav",
-   "inicio": 369.837,
-   "fim": 373.64,
-   "duracao": 3.803,
-   "palavras": [
-    {
-     "w": "Em",
-     "ini": 369.837,
-     "fim": 370.361
-    },
-    {
-     "w": "nome",
-     "ini": 370.361,
-     "fim": 371.148
-    },
-    {
-     "w": "de",
-     "ini": 371.148,
-     "fim": 371.673
-    },
-    {
-     "w": "Jesus,",
-     "ini": 371.673,
-     "fim": 372.722
-    },
-    {
-     "w": "amém.",
-     "ini": 372.722,
-     "fim": 373.64
-    }
-   ]
-  },
-  {
-   "bloco": "passo",
-   "titulo_bloco": "Uma palavra para você",
-   "frase": "Quero te deixar uma palavra para hoje: proteção não é só sobre o que Deus afasta de você, é sobre onde você escolhe morar.",
-   "tag_visual": "dolomitas",
-   "mostrar_texto": false,
-   "referencia": null,
-   "destaque": "Escolha *morar* em Deus.",
-   "rodape": "REFÚGIO E FORTALEZA",
-   "idx": 32,
-   "wav": "work/r11/x.wav",
-   "inicio": 373.64,
-   "fim": 382.32,
-   "duracao": 8.68,
-   "palavras": [
-    {
-     "w": "Quero",
-     "ini": 373.64,
-     "fim": 374.06
-    },
-    {
-     "w": "te",
-     "ini": 374.06,
-     "fim": 374.22
-    },
-    {
-     "w": "deixar",
-     "ini": 374.22,
-     "fim": 374.48
-    },
-    {
-     "w": "uma",
-     "ini": 374.48,
-     "fim": 374.74
+     "w": "na",
+     "ini": 199.48,
+     "fim": 199.64
     },
     {
      "w": "palavra",
-     "ini": 374.74,
-     "fim": 375.12
+     "ini": 199.64,
+     "fim": 200.04
     },
     {
-     "w": "para",
-     "ini": 375.12,
-     "fim": 375.42
+     "w": "atravessar:",
+     "ini": 200.04,
+     "fim": 200.74
     },
     {
-     "w": "hoje:",
-     "ini": 375.42,
-     "fim": 375.7
+     "w": "o",
+     "ini": 200.74,
+     "fim": 202.1
     },
     {
-     "w": "proteção",
-     "ini": 376.88,
-     "fim": 377.34
+     "w": "vale",
+     "ini": 202.1,
+     "fim": 202.66
+    },
+    {
+     "w": "é",
+     "ini": 202.66,
+     "fim": 202.78
+    },
+    {
+     "w": "passagem,",
+     "ini": 202.78,
+     "fim": 203.76
     },
     {
      "w": "não",
-     "ini": 377.34,
-     "fim": 377.6
+     "ini": 203.98,
+     "fim": 204.16
     },
     {
      "w": "é",
-     "ini": 377.6,
-     "fim": 377.74
+     "ini": 204.16,
+     "fim": 204.64
     },
     {
-     "w": "só",
-     "ini": 377.74,
-     "fim": 378.0
-    },
-    {
-     "w": "sobre",
-     "ini": 378.0,
-     "fim": 378.26
-    },
-    {
-     "w": "o",
-     "ini": 378.26,
-     "fim": 378.31
-    },
-    {
-     "w": "que",
-     "ini": 378.28,
-     "fim": 378.44
-    },
-    {
-     "w": "Deus",
-     "ini": 378.44,
-     "fim": 378.64
-    },
-    {
-     "w": "afasta",
-     "ini": 378.64,
-     "fim": 379.0
-    },
-    {
-     "w": "de",
-     "ini": 379.0,
-     "fim": 379.26
-    },
-    {
-     "w": "você,",
-     "ini": 379.26,
-     "fim": 379.54
-    },
-    {
-     "w": "é",
-     "ini": 380.48,
-     "fim": 380.84
-    },
-    {
-     "w": "sobre",
-     "ini": 380.84,
-     "fim": 381.02
-    },
-    {
-     "w": "onde",
-     "ini": 381.02,
-     "fim": 381.26
+     "w": "endereço;",
+     "ini": 204.64,
+     "fim": 206.4
     },
     {
      "w": "você",
-     "ini": 381.26,
-     "fim": 381.62
-    },
-    {
-     "w": "escolhe",
-     "ini": 381.62,
-     "fim": 381.98
-    },
-    {
-     "w": "morar.",
-     "ini": 381.98,
-     "fim": 382.32
-    }
-   ]
-  },
-  {
-   "bloco": "passo",
-   "titulo_bloco": "Uma palavra para você",
-   "frase": "E toda vez que o medo bater na sua porta, responda com as palavras de Davi: Tu és o meu refúgio e a minha fortaleza, o meu Deus, em quem eu confio.",
-   "tag_visual": "rocha",
-   "mostrar_texto": false,
-   "referencia": null,
-   "idx": 33,
-   "wav": "work/r11/x.wav",
-   "inicio": 384.1,
-   "fim": 394.95,
-   "duracao": 10.85,
-   "palavras": [
-    {
-     "w": "E",
-     "ini": 384.1,
-     "fim": 384.2
-    },
-    {
-     "w": "toda",
-     "ini": 384.2,
-     "fim": 384.34
-    },
-    {
-     "w": "vez",
-     "ini": 384.34,
-     "fim": 384.62
-    },
-    {
-     "w": "que",
-     "ini": 384.62,
-     "fim": 384.82
-    },
-    {
-     "w": "o",
-     "ini": 384.82,
-     "fim": 384.87
-    },
-    {
-     "w": "medo",
-     "ini": 384.82,
-     "fim": 385.02
-    },
-    {
-     "w": "bater",
-     "ini": 385.02,
-     "fim": 385.34
-    },
-    {
-     "w": "na",
-     "ini": 385.34,
-     "fim": 385.52
-    },
-    {
-     "w": "sua",
-     "ini": 385.52,
-     "fim": 385.68
-    },
-    {
-     "w": "porta,",
-     "ini": 385.68,
-     "fim": 386.12
-    },
-    {
-     "w": "responda",
-     "ini": 386.12,
-     "fim": 387.34
-    },
-    {
-     "w": "com",
-     "ini": 387.34,
-     "fim": 387.46
-    },
-    {
-     "w": "as",
-     "ini": 387.46,
-     "fim": 387.58
-    },
-    {
-     "w": "palavras",
-     "ini": 387.58,
-     "fim": 387.9
-    },
-    {
-     "w": "de",
-     "ini": 387.9,
-     "fim": 388.3
-    },
-    {
-     "w": "Davi:",
-     "ini": 388.3,
-     "fim": 389.38
-    },
-    {
-     "w": "Tu",
-     "ini": 389.38,
-     "fim": 389.94
-    },
-    {
-     "w": "és",
-     "ini": 389.94,
-     "fim": 390.12
-    },
-    {
-     "w": "o",
-     "ini": 390.12,
-     "fim": 390.25
-    },
-    {
-     "w": "meu",
-     "ini": 390.25,
-     "fim": 390.468
-    },
-    {
-     "w": "refúgio",
-     "ini": 390.468,
-     "fim": 390.859
-    },
-    {
-     "w": "e",
-     "ini": 390.859,
-     "fim": 390.99
-    },
-    {
-     "w": "a",
-     "ini": 390.99,
-     "fim": 391.12
-    },
-    {
-     "w": "minha",
-     "ini": 391.12,
-     "fim": 391.24
-    },
-    {
-     "w": "fortaleza,",
-     "ini": 391.24,
-     "fim": 391.88
-    },
-    {
-     "w": "o",
-     "ini": 391.88,
-     "fim": 392.9
-    },
-    {
-     "w": "meu",
-     "ini": 392.9,
-     "fim": 393.28
-    },
-    {
-     "w": "Deus,",
-     "ini": 393.28,
-     "fim": 393.54
-    },
-    {
-     "w": "em",
-     "ini": 393.54,
-     "fim": 394.76
-    },
-    {
-     "w": "quem",
-     "ini": 394.76,
-     "fim": 394.9
-    },
-    {
-     "w": "eu",
-     "ini": 394.9,
-     "fim": 394.95
-    },
-    {
-     "w": "confio.",
-     "ini": 394.9,
-     "fim": 394.95
-    }
-   ]
-  },
-  {
-   "bloco": "passo",
-   "titulo_bloco": "Uma palavra para você",
-   "frase": "Leia o Salmo noventa e um em voz alta com a sua família esta semana, e lembre que o mesmo Deus que guardou Davi nas cavernas está guardando você agora.",
-   "tag_visual": "picos_neve",
-   "mostrar_texto": false,
-   "referencia": null,
-   "idx": 34,
-   "wav": "work/r11/x.wav",
-   "inicio": 394.9,
-   "fim": 408.18,
-   "duracao": 13.28,
-   "palavras": [
-    {
-     "w": "Leia",
-     "ini": 394.9,
-     "fim": 394.95
-    },
-    {
-     "w": "o",
-     "ini": 394.9,
-     "fim": 395.04
-    },
-    {
-     "w": "Salmo",
-     "ini": 398.16,
-     "fim": 398.56
-    },
-    {
-     "w": "noventa",
-     "ini": 398.56,
-     "fim": 399.16
-    },
-    {
-     "w": "e",
-     "ini": 399.16,
-     "fim": 399.48
-    },
-    {
-     "w": "um",
-     "ini": 399.48,
-     "fim": 399.64
-    },
-    {
-     "w": "em",
-     "ini": 399.64,
-     "fim": 399.78
-    },
-    {
-     "w": "voz",
-     "ini": 399.78,
-     "fim": 399.9
-    },
-    {
-     "w": "alta",
-     "ini": 399.9,
-     "fim": 400.24
-    },
-    {
-     "w": "com",
-     "ini": 400.24,
-     "fim": 400.42
-    },
-    {
-     "w": "a",
-     "ini": 400.42,
-     "fim": 400.52
-    },
-    {
-     "w": "sua",
-     "ini": 400.52,
-     "fim": 400.66
-    },
-    {
-     "w": "família",
-     "ini": 400.66,
-     "fim": 401.06
-    },
-    {
-     "w": "esta",
-     "ini": 401.06,
-     "fim": 401.3
-    },
-    {
-     "w": "semana,",
-     "ini": 401.3,
-     "fim": 401.64
-    },
-    {
-     "w": "e",
-     "ini": 402.62,
-     "fim": 403.08
-    },
-    {
-     "w": "lembre",
-     "ini": 403.08,
-     "fim": 403.32
-    },
-    {
-     "w": "que",
-     "ini": 403.32,
-     "fim": 403.44
-    },
-    {
-     "w": "o",
-     "ini": 403.44,
-     "fim": 403.52
-    },
-    {
-     "w": "mesmo",
-     "ini": 403.52,
-     "fim": 403.66
-    },
-    {
-     "w": "Deus",
-     "ini": 403.66,
-     "fim": 403.96
-    },
-    {
-     "w": "que",
-     "ini": 403.96,
-     "fim": 404.16
-    },
-    {
-     "w": "guardou",
-     "ini": 404.16,
-     "fim": 404.48
-    },
-    {
-     "w": "Davi",
-     "ini": 404.48,
-     "fim": 404.74
-    },
-    {
-     "w": "nas",
-     "ini": 404.74,
-     "fim": 405.02
-    },
-    {
-     "w": "cavernas",
-     "ini": 405.02,
-     "fim": 405.44
+     "ini": 206.4,
+     "fim": 206.58
     },
     {
      "w": "está",
-     "ini": 405.44,
-     "fim": 405.7
+     "ini": 206.58,
+     "fim": 206.88
     },
     {
-     "w": "guardando",
-     "ini": 405.7,
-     "fim": 406.2
+     "w": "atravessando,",
+     "ini": 206.88,
+     "fim": 207.64
     },
     {
-     "w": "você",
-     "ini": 406.2,
-     "fim": 407.049
+     "w": "e",
+     "ini": 208.34,
+     "fim": 208.7
     },
     {
-     "w": "agora.",
-     "ini": 407.049,
-     "fim": 408.18
+     "w": "do",
+     "ini": 208.7,
+     "fim": 208.8
+    },
+    {
+     "w": "outro",
+     "ini": 208.8,
+     "fim": 209.0
+    },
+    {
+     "w": "lado",
+     "ini": 209.0,
+     "fim": 209.28
+    },
+    {
+     "w": "tem",
+     "ini": 209.28,
+     "fim": 209.5
+    },
+    {
+     "w": "mesa",
+     "ini": 209.5,
+     "fim": 209.832
+    },
+    {
+     "w": "posta",
+     "ini": 209.832,
+     "fim": 210.22
+    },
+    {
+     "w": "e",
+     "ini": 210.22,
+     "fim": 210.4
+    },
+    {
+     "w": "copo",
+     "ini": 210.4,
+     "fim": 210.962
+    },
+    {
+     "w": "transbordando.",
+     "ini": 210.962,
+     "fim": 212.46
     }
    ]
   },
   {
-   "bloco": "final",
-   "titulo_bloco": "Fica com Deus",
-   "frase": "Se esta oração trouxe paz para o seu coração, se inscreva no canal e ative o sininho, e deixa o seu like, para que esta mensagem chegue a mais famílias que precisam de proteção.",
-   "tag_visual": "rocha",
+   "bloco": "vale",
+   "titulo_bloco": "O vale é passagem",
+   "frase": "E a mesa posta diante de quem te afronta mostra uma coisa linda: Deus não espera o problema ir embora para te abençoar; Ele te serve bem no meio da luta.",
+   "tag_visual": "campo_flores",
    "mostrar_texto": false,
    "referencia": null,
-   "idx": 35,
-   "wav": "work/r11/x.wav",
-   "inicio": 408.18,
-   "fim": 419.86,
-   "duracao": 11.68,
+   "destaque": "Uma mesa no meio da *luta*.",
+   "rodape": "O MEU COPO TRANSBORDA",
+   "idx": 15,
+   "wav": "work/r12/x.wav",
+   "inicio": 212.46,
+   "fim": 223.34,
+   "duracao": 10.88,
    "palavras": [
     {
-     "w": "Se",
-     "ini": 408.18,
-     "fim": 408.74
+     "w": "E",
+     "ini": 212.46,
+     "fim": 212.98
     },
     {
-     "w": "esta",
-     "ini": 408.74,
-     "fim": 409.014
+     "w": "a",
+     "ini": 212.98,
+     "fim": 213.06
     },
     {
-     "w": "oração",
-     "ini": 409.014,
-     "fim": 409.38
+     "w": "mesa",
+     "ini": 213.06,
+     "fim": 213.237
     },
     {
-     "w": "trouxe",
-     "ini": 409.38,
-     "fim": 409.7
+     "w": "posta",
+     "ini": 213.237,
+     "fim": 213.444
     },
     {
-     "w": "paz",
-     "ini": 409.7,
-     "fim": 410.04
+     "w": "diante",
+     "ini": 213.444,
+     "fim": 213.68
     },
     {
-     "w": "para",
-     "ini": 410.04,
-     "fim": 410.213
+     "w": "de",
+     "ini": 213.68,
+     "fim": 213.94
+    },
+    {
+     "w": "quem",
+     "ini": 213.94,
+     "fim": 214.264
+    },
+    {
+     "w": "te",
+     "ini": 214.264,
+     "fim": 214.48
+    },
+    {
+     "w": "afronta",
+     "ini": 214.48,
+     "fim": 215.06
+    },
+    {
+     "w": "mostra",
+     "ini": 215.06,
+     "fim": 215.38
+    },
+    {
+     "w": "uma",
+     "ini": 215.38,
+     "fim": 215.56
+    },
+    {
+     "w": "coisa",
+     "ini": 215.56,
+     "fim": 215.82
+    },
+    {
+     "w": "linda:",
+     "ini": 215.82,
+     "fim": 216.2
+    },
+    {
+     "w": "Deus",
+     "ini": 217.26,
+     "fim": 217.64
+    },
+    {
+     "w": "não",
+     "ini": 217.64,
+     "fim": 217.82
+    },
+    {
+     "w": "espera",
+     "ini": 217.82,
+     "fim": 218.1
     },
     {
      "w": "o",
-     "ini": 410.213,
-     "fim": 410.3
+     "ini": 218.1,
+     "fim": 218.32
     },
     {
-     "w": "seu",
-     "ini": 410.3,
-     "fim": 410.5
+     "w": "problema",
+     "ini": 218.32,
+     "fim": 218.6
     },
     {
-     "w": "coração,",
-     "ini": 410.5,
-     "fim": 410.9
+     "w": "ir",
+     "ini": 218.6,
+     "fim": 218.65
     },
     {
-     "w": "se",
-     "ini": 411.8,
-     "fim": 411.9
+     "w": "embora",
+     "ini": 218.6,
+     "fim": 219.14
     },
     {
-     "w": "inscreva",
-     "ini": 411.9,
-     "fim": 412.24
+     "w": "para",
+     "ini": 219.14,
+     "fim": 219.4
+    },
+    {
+     "w": "te",
+     "ini": 219.4,
+     "fim": 219.58
+    },
+    {
+     "w": "abençoar;",
+     "ini": 219.58,
+     "fim": 220.1
+    },
+    {
+     "w": "Ele",
+     "ini": 221.46,
+     "fim": 221.8
+    },
+    {
+     "w": "te",
+     "ini": 221.8,
+     "fim": 221.94
+    },
+    {
+     "w": "serve",
+     "ini": 221.94,
+     "fim": 222.26
+    },
+    {
+     "w": "bem",
+     "ini": 222.26,
+     "fim": 222.56
     },
     {
      "w": "no",
-     "ini": 412.24,
-     "fim": 412.36
+     "ini": 222.56,
+     "fim": 222.74
     },
     {
-     "w": "canal",
-     "ini": 412.36,
-     "fim": 412.66
+     "w": "meio",
+     "ini": 222.74,
+     "fim": 222.86
     },
     {
-     "w": "e",
-     "ini": 412.66,
-     "fim": 412.86
+     "w": "da",
+     "ini": 222.86,
+     "fim": 223.02
     },
     {
-     "w": "ative",
-     "ini": 412.86,
-     "fim": 413.12
-    },
-    {
-     "w": "o",
-     "ini": 413.12,
-     "fim": 413.32
-    },
-    {
-     "w": "sininho,",
-     "ini": 413.32,
-     "fim": 413.62
-    },
-    {
-     "w": "e",
-     "ini": 413.62,
-     "fim": 413.971
-    },
-    {
-     "w": "deixa",
-     "ini": 413.971,
-     "fim": 414.789
-    },
-    {
-     "w": "o",
-     "ini": 414.789,
-     "fim": 415.14
-    },
-    {
-     "w": "seu",
-     "ini": 415.14,
-     "fim": 415.38
-    },
-    {
-     "w": "like,",
-     "ini": 415.38,
-     "fim": 415.66
-    },
-    {
-     "w": "para",
-     "ini": 416.28,
-     "fim": 416.88
-    },
-    {
-     "w": "que",
-     "ini": 416.88,
-     "fim": 416.98
-    },
-    {
-     "w": "esta",
-     "ini": 416.98,
-     "fim": 417.12
-    },
-    {
-     "w": "mensagem",
-     "ini": 417.12,
-     "fim": 417.62
-    },
-    {
-     "w": "chegue",
-     "ini": 417.62,
-     "fim": 418.0
-    },
-    {
-     "w": "a",
-     "ini": 418.0,
-     "fim": 418.08
-    },
-    {
-     "w": "mais",
-     "ini": 418.08,
-     "fim": 418.22
-    },
-    {
-     "w": "famílias",
-     "ini": 418.22,
-     "fim": 418.7
-    },
-    {
-     "w": "que",
-     "ini": 418.7,
-     "fim": 418.86
-    },
-    {
-     "w": "precisam",
-     "ini": 418.86,
-     "fim": 419.3
-    },
-    {
-     "w": "de",
-     "ini": 419.3,
-     "fim": 419.42
-    },
-    {
-     "w": "proteção.",
-     "ini": 419.42,
-     "fim": 419.86
+     "w": "luta.",
+     "ini": 223.02,
+     "fim": 223.34
     }
    ]
   },
   {
-   "bloco": "final",
-   "titulo_bloco": "Fica com Deus",
-   "frase": "E nos comentários, deixa o seu nome e o nome de quem você quer colocar debaixo dessa proteção; e compartilha este vídeo com alguém que está com medo hoje.",
-   "tag_visual": "montanha",
+   "bloco": "vale",
+   "titulo_bloco": "O vale é passagem",
+   "frase": "Vamos orar; e se você crê que o Senhor é o seu pastor, escreve nos comentários: nada vai me faltar; e deixa o seu pedido de oração com o seu nome.",
+   "tag_visual": "alpes_verde",
    "mostrar_texto": false,
    "referencia": null,
-   "idx": 36,
-   "wav": "work/r11/x.wav",
-   "inicio": 420.7,
-   "fim": 432.9,
-   "duracao": 12.2,
+   "idx": 16,
+   "wav": "work/r12/x.wav",
+   "inicio": 224.16,
+   "fim": 236.94,
+   "duracao": 12.78,
    "palavras": [
     {
-     "w": "E",
-     "ini": 420.7,
-     "fim": 420.98
+     "w": "Vamos",
+     "ini": 224.16,
+     "fim": 224.76
     },
     {
-     "w": "nos",
-     "ini": 420.98,
-     "fim": 421.1
-    },
-    {
-     "w": "comentários,",
-     "ini": 421.1,
-     "fim": 421.5
-    },
-    {
-     "w": "deixa",
-     "ini": 421.5,
-     "fim": 422.634
-    },
-    {
-     "w": "o",
-     "ini": 422.634,
-     "fim": 423.12
-    },
-    {
-     "w": "seu",
-     "ini": 423.12,
-     "fim": 423.34
-    },
-    {
-     "w": "nome",
-     "ini": 423.34,
-     "fim": 423.68
+     "w": "orar;",
+     "ini": 224.76,
+     "fim": 225.36
     },
     {
      "w": "e",
-     "ini": 423.68,
-     "fim": 424.66
+     "ini": 225.36,
+     "fim": 226.34
     },
     {
-     "w": "o",
-     "ini": 424.66,
-     "fim": 424.78
-    },
-    {
-     "w": "nome",
-     "ini": 424.78,
-     "fim": 424.96
-    },
-    {
-     "w": "de",
-     "ini": 424.96,
-     "fim": 425.18
-    },
-    {
-     "w": "quem",
-     "ini": 425.18,
-     "fim": 425.28
+     "w": "se",
+     "ini": 226.34,
+     "fim": 226.78
     },
     {
      "w": "você",
-     "ini": 425.28,
-     "fim": 425.52
+     "ini": 226.78,
+     "fim": 227.02
     },
     {
-     "w": "quer",
-     "ini": 425.52,
-     "fim": 425.76
-    },
-    {
-     "w": "colocar",
-     "ini": 425.76,
-     "fim": 426.1
-    },
-    {
-     "w": "debaixo",
-     "ini": 426.1,
-     "fim": 426.56
-    },
-    {
-     "w": "dessa",
-     "ini": 426.56,
-     "fim": 426.76
-    },
-    {
-     "w": "proteção;",
-     "ini": 426.76,
-     "fim": 427.3
-    },
-    {
-     "w": "e",
-     "ini": 428.44,
-     "fim": 428.76
-    },
-    {
-     "w": "compartilha",
-     "ini": 428.76,
-     "fim": 429.36
-    },
-    {
-     "w": "este",
-     "ini": 429.36,
-     "fim": 429.6
-    },
-    {
-     "w": "vídeo",
-     "ini": 429.6,
-     "fim": 429.86
-    },
-    {
-     "w": "com",
-     "ini": 429.86,
-     "fim": 430.14
-    },
-    {
-     "w": "alguém",
-     "ini": 430.14,
-     "fim": 430.4
+     "w": "crê",
+     "ini": 227.02,
+     "fim": 227.3
     },
     {
      "w": "que",
-     "ini": 430.4,
-     "fim": 430.831
+     "ini": 227.3,
+     "fim": 227.5
     },
     {
-     "w": "está",
-     "ini": 430.831,
-     "fim": 431.348
+     "w": "o",
+     "ini": 227.5,
+     "fim": 227.571
+    },
+    {
+     "w": "Senhor",
+     "ini": 227.571,
+     "fim": 227.759
+    },
+    {
+     "w": "é",
+     "ini": 227.759,
+     "fim": 227.829
+    },
+    {
+     "w": "o",
+     "ini": 227.829,
+     "fim": 227.9
+    },
+    {
+     "w": "seu",
+     "ini": 227.9,
+     "fim": 228.18
+    },
+    {
+     "w": "pastor,",
+     "ini": 228.18,
+     "fim": 228.52
+    },
+    {
+     "w": "escreve",
+     "ini": 229.56,
+     "fim": 230.16
+    },
+    {
+     "w": "nos",
+     "ini": 230.16,
+     "fim": 230.36
+    },
+    {
+     "w": "comentários:",
+     "ini": 230.36,
+     "fim": 230.86
+    },
+    {
+     "w": "nada",
+     "ini": 232.0,
+     "fim": 232.28
+    },
+    {
+     "w": "vai",
+     "ini": 232.28,
+     "fim": 232.5
+    },
+    {
+     "w": "me",
+     "ini": 232.5,
+     "fim": 232.66
+    },
+    {
+     "w": "faltar;",
+     "ini": 232.66,
+     "fim": 234.56
+    },
+    {
+     "w": "e",
+     "ini": 234.56,
+     "fim": 234.86
+    },
+    {
+     "w": "deixa",
+     "ini": 234.86,
+     "fim": 235.1
+    },
+    {
+     "w": "o",
+     "ini": 235.1,
+     "fim": 235.24
+    },
+    {
+     "w": "seu",
+     "ini": 235.24,
+     "fim": 235.32
+    },
+    {
+     "w": "pedido",
+     "ini": 235.32,
+     "fim": 235.68
+    },
+    {
+     "w": "de",
+     "ini": 235.68,
+     "fim": 235.82
+    },
+    {
+     "w": "oração",
+     "ini": 235.82,
+     "fim": 236.22
     },
     {
      "w": "com",
-     "ini": 431.348,
-     "fim": 431.779
+     "ini": 236.22,
+     "fim": 236.54
+    },
+    {
+     "w": "o",
+     "ini": 236.54,
+     "fim": 236.59
+    },
+    {
+     "w": "seu",
+     "ini": 236.58,
+     "fim": 236.66
+    },
+    {
+     "w": "nome.",
+     "ini": 236.66,
+     "fim": 236.94
+    }
+   ]
+  },
+  {
+   "bloco": "oracao",
+   "titulo_bloco": "Sê o meu pastor",
+   "frase": "Senhor, hoje eu Te reconheço como o meu pastor; eu não quero mais viver como ovelha perdida, tentando achar sozinha o pasto e a água, e me assustando com cada sombra.",
+   "tag_visual": "riacho",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 17,
+   "wav": "work/r12/x.wav",
+   "inicio": 239.04,
+   "fim": 252.6,
+   "duracao": 13.56,
+   "palavras": [
+    {
+     "w": "Senhor,",
+     "ini": 239.04,
+     "fim": 239.64
+    },
+    {
+     "w": "hoje",
+     "ini": 240.72,
+     "fim": 240.94
+    },
+    {
+     "w": "eu",
+     "ini": 240.94,
+     "fim": 241.02
+    },
+    {
+     "w": "Te",
+     "ini": 241.02,
+     "fim": 241.14
+    },
+    {
+     "w": "reconheço",
+     "ini": 241.14,
+     "fim": 241.74
+    },
+    {
+     "w": "como",
+     "ini": 241.74,
+     "fim": 241.96
+    },
+    {
+     "w": "o",
+     "ini": 241.96,
+     "fim": 242.01
+    },
+    {
+     "w": "meu",
+     "ini": 241.96,
+     "fim": 242.16
+    },
+    {
+     "w": "pastor;",
+     "ini": 242.16,
+     "fim": 242.56
+    },
+    {
+     "w": "eu",
+     "ini": 243.98,
+     "fim": 244.36
+    },
+    {
+     "w": "não",
+     "ini": 244.36,
+     "fim": 244.46
+    },
+    {
+     "w": "quero",
+     "ini": 244.46,
+     "fim": 244.62
+    },
+    {
+     "w": "mais",
+     "ini": 244.62,
+     "fim": 244.86
+    },
+    {
+     "w": "viver",
+     "ini": 244.86,
+     "fim": 245.14
+    },
+    {
+     "w": "como",
+     "ini": 245.14,
+     "fim": 245.4
+    },
+    {
+     "w": "ovelha",
+     "ini": 245.52,
+     "fim": 245.74
+    },
+    {
+     "w": "perdida,",
+     "ini": 245.74,
+     "fim": 246.32
+    },
+    {
+     "w": "tentando",
+     "ini": 247.12,
+     "fim": 247.72
+    },
+    {
+     "w": "achar",
+     "ini": 247.72,
+     "fim": 248.04
+    },
+    {
+     "w": "sozinha",
+     "ini": 248.04,
+     "fim": 248.721
+    },
+    {
+     "w": "o",
+     "ini": 248.721,
+     "fim": 248.948
+    },
+    {
+     "w": "pasto",
+     "ini": 248.948,
+     "fim": 249.477
+    },
+    {
+     "w": "e",
+     "ini": 249.477,
+     "fim": 249.704
+    },
+    {
+     "w": "a",
+     "ini": 249.704,
+     "fim": 249.931
+    },
+    {
+     "w": "água,",
+     "ini": 249.931,
+     "fim": 250.46
+    },
+    {
+     "w": "e",
+     "ini": 250.46,
+     "fim": 251.02
+    },
+    {
+     "w": "me",
+     "ini": 251.02,
+     "fim": 251.1
+    },
+    {
+     "w": "assustando",
+     "ini": 251.1,
+     "fim": 251.64
+    },
+    {
+     "w": "com",
+     "ini": 251.64,
+     "fim": 251.86
+    },
+    {
+     "w": "cada",
+     "ini": 251.86,
+     "fim": 252.06
+    },
+    {
+     "w": "sombra.",
+     "ini": 252.06,
+     "fim": 252.6
+    }
+   ]
+  },
+  {
+   "bloco": "oracao",
+   "titulo_bloco": "Sê o meu pastor",
+   "frase": "Eu Te entrego as minhas contas, as minhas necessidades e o medo de que vai faltar; eu escolho acreditar que contigo nada vai me faltar do que eu realmente preciso.",
+   "tag_visual": "prado",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 18,
+   "wav": "work/r12/x.wav",
+   "inicio": 253.74,
+   "fim": 268.2,
+   "duracao": 14.46,
+   "palavras": [
+    {
+     "w": "Eu",
+     "ini": 253.74,
+     "fim": 254.3
+    },
+    {
+     "w": "Te",
+     "ini": 254.3,
+     "fim": 254.42
+    },
+    {
+     "w": "entrego",
+     "ini": 254.42,
+     "fim": 254.84
+    },
+    {
+     "w": "as",
+     "ini": 254.84,
+     "fim": 254.94
+    },
+    {
+     "w": "minhas",
+     "ini": 254.94,
+     "fim": 255.28
+    },
+    {
+     "w": "contas,",
+     "ini": 255.28,
+     "fim": 255.56
+    },
+    {
+     "w": "as",
+     "ini": 256.36,
+     "fim": 256.64
+    },
+    {
+     "w": "minhas",
+     "ini": 256.64,
+     "fim": 256.86
+    },
+    {
+     "w": "necessidades",
+     "ini": 256.86,
+     "fim": 257.54
+    },
+    {
+     "w": "e",
+     "ini": 258.6,
+     "fim": 258.65
+    },
+    {
+     "w": "o",
+     "ini": 258.64,
+     "fim": 258.71
     },
     {
      "w": "medo",
-     "ini": 431.779,
-     "fim": 432.297
+     "ini": 258.71,
+     "fim": 258.85
+    },
+    {
+     "w": "de",
+     "ini": 258.85,
+     "fim": 258.943
+    },
+    {
+     "w": "que",
+     "ini": 258.943,
+     "fim": 259.06
+    },
+    {
+     "w": "vai",
+     "ini": 259.06,
+     "fim": 259.36
+    },
+    {
+     "w": "faltar;",
+     "ini": 259.36,
+     "fim": 261.2
+    },
+    {
+     "w": "eu",
+     "ini": 261.2,
+     "fim": 261.28
+    },
+    {
+     "w": "escolho",
+     "ini": 261.28,
+     "fim": 261.66
+    },
+    {
+     "w": "acreditar",
+     "ini": 261.66,
+     "fim": 262.061
+    },
+    {
+     "w": "que",
+     "ini": 262.061,
+     "fim": 262.244
+    },
+    {
+     "w": "contigo",
+     "ini": 262.244,
+     "fim": 262.572
+    },
+    {
+     "w": "nada",
+     "ini": 262.572,
+     "fim": 262.791
+    },
+    {
+     "w": "vai",
+     "ini": 262.791,
+     "fim": 262.974
+    },
+    {
+     "w": "me",
+     "ini": 262.974,
+     "fim": 263.12
+    },
+    {
+     "w": "faltar",
+     "ini": 263.12,
+     "fim": 263.412
+    },
+    {
+     "w": "do",
+     "ini": 263.412,
+     "fim": 263.558
+    },
+    {
+     "w": "que",
+     "ini": 263.558,
+     "fim": 263.74
+    },
+    {
+     "w": "eu",
+     "ini": 263.74,
+     "fim": 263.92
+    },
+    {
+     "w": "realmente",
+     "ini": 264.96,
+     "fim": 265.44
+    },
+    {
+     "w": "preciso.",
+     "ini": 265.44,
+     "fim": 268.2
+    }
+   ]
+  },
+  {
+   "bloco": "oracao",
+   "titulo_bloco": "Sê o meu pastor",
+   "frase": "Eu não quero mais correr atrás das coisas como se tudo dependesse de mim; eu quero aprender a confiar, a descansar e a seguir a Tua voz.",
+   "tag_visual": "rio",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 19,
+   "wav": "work/r12/x.wav",
+   "inicio": 268.2,
+   "fim": 281.324,
+   "duracao": 13.124,
+   "palavras": [
+    {
+     "w": "Eu",
+     "ini": 268.2,
+     "fim": 268.76
+    },
+    {
+     "w": "não",
+     "ini": 268.76,
+     "fim": 268.88
+    },
+    {
+     "w": "quero",
+     "ini": 268.88,
+     "fim": 269.02
+    },
+    {
+     "w": "mais",
+     "ini": 269.02,
+     "fim": 269.24
+    },
+    {
+     "w": "correr",
+     "ini": 269.24,
+     "fim": 269.52
+    },
+    {
+     "w": "atrás",
+     "ini": 269.52,
+     "fim": 269.86
+    },
+    {
+     "w": "das",
+     "ini": 269.86,
+     "fim": 270.12
+    },
+    {
+     "w": "coisas",
+     "ini": 270.12,
+     "fim": 270.46
+    },
+    {
+     "w": "como",
+     "ini": 271.52,
+     "fim": 271.76
+    },
+    {
+     "w": "se",
+     "ini": 271.76,
+     "fim": 271.92
+    },
+    {
+     "w": "tudo",
+     "ini": 271.92,
+     "fim": 272.18
+    },
+    {
+     "w": "dependesse",
+     "ini": 272.18,
+     "fim": 272.86
+    },
+    {
+     "w": "de",
+     "ini": 272.86,
+     "fim": 272.94
+    },
+    {
+     "w": "mim;",
+     "ini": 272.94,
+     "fim": 273.38
+    },
+    {
+     "w": "eu",
+     "ini": 275.1,
+     "fim": 275.38
+    },
+    {
+     "w": "quero",
+     "ini": 275.38,
+     "fim": 275.52
+    },
+    {
+     "w": "aprender",
+     "ini": 275.52,
+     "fim": 275.86
+    },
+    {
+     "w": "a",
+     "ini": 275.86,
+     "fim": 276.14
+    },
+    {
+     "w": "confiar,",
+     "ini": 276.14,
+     "fim": 276.54
+    },
+    {
+     "w": "a",
+     "ini": 277.4,
+     "fim": 277.45
+    },
+    {
+     "w": "descansar",
+     "ini": 277.44,
+     "fim": 279.5
+    },
+    {
+     "w": "e",
+     "ini": 279.5,
+     "fim": 279.6
+    },
+    {
+     "w": "a",
+     "ini": 279.6,
+     "fim": 279.65
+    },
+    {
+     "w": "seguir",
+     "ini": 279.64,
+     "fim": 279.86
+    },
+    {
+     "w": "a",
+     "ini": 279.86,
+     "fim": 280.14
+    },
+    {
+     "w": "Tua",
+     "ini": 280.14,
+     "fim": 280.678
+    },
+    {
+     "w": "voz.",
+     "ini": 280.678,
+     "fim": 281.324
+    }
+   ]
+  },
+  {
+   "bloco": "oracao",
+   "titulo_bloco": "Sê o meu pastor",
+   "frase": "Me faz descansar, Pai: desacelera a minha mente, acalma o meu coração, e me leva para perto das águas tranquilas da Tua presença.",
+   "tag_visual": "lago_alpino",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 20,
+   "wav": "work/r12/x.wav",
+   "inicio": 281.324,
+   "fim": 293.28,
+   "duracao": 11.956,
+   "palavras": [
+    {
+     "w": "Me",
+     "ini": 281.324,
+     "fim": 281.754
+    },
+    {
+     "w": "faz",
+     "ini": 281.754,
+     "fim": 282.292
+    },
+    {
+     "w": "descansar,",
+     "ini": 282.292,
+     "fim": 283.583
+    },
+    {
+     "w": "Pai:",
+     "ini": 283.583,
+     "fim": 284.229
+    },
+    {
+     "w": "desacelera",
+     "ini": 284.229,
+     "fim": 285.52
+    },
+    {
+     "w": "a",
+     "ini": 285.52,
+     "fim": 285.66
+    },
+    {
+     "w": "minha",
+     "ini": 285.66,
+     "fim": 285.78
+    },
+    {
+     "w": "mente,",
+     "ini": 285.78,
+     "fim": 286.08
+    },
+    {
+     "w": "acalma",
+     "ini": 286.08,
+     "fim": 286.449
+    },
+    {
+     "w": "o",
+     "ini": 286.449,
+     "fim": 286.588
+    },
+    {
+     "w": "meu",
+     "ini": 286.588,
+     "fim": 286.818
+    },
+    {
+     "w": "coração,",
+     "ini": 286.818,
+     "fim": 287.28
+    },
+    {
+     "w": "e",
+     "ini": 287.28,
+     "fim": 287.38
+    },
+    {
+     "w": "me",
+     "ini": 287.38,
+     "fim": 290.42
+    },
+    {
+     "w": "leva",
+     "ini": 290.42,
+     "fim": 290.64
+    },
+    {
+     "w": "para",
+     "ini": 290.64,
+     "fim": 290.929
+    },
+    {
+     "w": "perto",
+     "ini": 290.929,
+     "fim": 291.265
+    },
+    {
+     "w": "das",
+     "ini": 291.265,
+     "fim": 291.506
+    },
+    {
+     "w": "águas",
+     "ini": 291.506,
+     "fim": 291.843
+    },
+    {
+     "w": "tranquilas",
+     "ini": 291.843,
+     "fim": 292.42
+    },
+    {
+     "w": "da",
+     "ini": 292.42,
+     "fim": 292.66
+    },
+    {
+     "w": "Tua",
+     "ini": 292.66,
+     "fim": 292.84
+    },
+    {
+     "w": "presença.",
+     "ini": 292.84,
+     "fim": 293.28
+    }
+   ]
+  },
+  {
+   "bloco": "oracao",
+   "titulo_bloco": "Sê o meu pastor",
+   "frase": "Restaura a minha alma, que anda cansada e machucada; junta os pedaços que ficaram pelo caminho e me devolve a alegria de viver.",
+   "tag_visual": "alpes_verde",
+   "mostrar_texto": false,
+   "referencia": null,
+   "destaque": "*Restaura* a minha alma.",
+   "rodape": "ÁGUAS TRANQUILAS",
+   "idx": 21,
+   "wav": "work/r12/x.wav",
+   "inicio": 293.28,
+   "fim": 310.25,
+   "duracao": 16.97,
+   "palavras": [
+    {
+     "w": "Restaura",
+     "ini": 293.28,
+     "fim": 295.418
+    },
+    {
+     "w": "a",
+     "ini": 295.418,
+     "fim": 296.06
+    },
+    {
+     "w": "minha",
+     "ini": 296.06,
+     "fim": 296.26
+    },
+    {
+     "w": "alma,",
+     "ini": 296.26,
+     "fim": 296.58
+    },
+    {
+     "w": "que",
+     "ini": 296.58,
+     "fim": 296.93
+    },
+    {
+     "w": "anda",
+     "ini": 296.93,
+     "fim": 297.35
+    },
+    {
+     "w": "cansada",
+     "ini": 297.35,
+     "fim": 297.98
+    },
+    {
+     "w": "e",
+     "ini": 297.98,
+     "fim": 298.24
+    },
+    {
+     "w": "machucada;",
+     "ini": 298.24,
+     "fim": 299.962
+    },
+    {
+     "w": "junta",
+     "ini": 299.962,
+     "fim": 300.966
+    },
+    {
+     "w": "os",
+     "ini": 300.966,
+     "fim": 301.54
+    },
+    {
+     "w": "pedaços",
+     "ini": 301.54,
+     "fim": 302.04
+    },
+    {
+     "w": "que",
+     "ini": 302.04,
+     "fim": 302.26
+    },
+    {
+     "w": "ficaram",
+     "ini": 302.26,
+     "fim": 302.644
+    },
+    {
+     "w": "pelo",
+     "ini": 302.644,
+     "fim": 302.9
+    },
+    {
+     "w": "caminho",
+     "ini": 302.9,
+     "fim": 303.14
+    },
+    {
+     "w": "e",
+     "ini": 304.22,
+     "fim": 304.38
+    },
+    {
+     "w": "me",
+     "ini": 304.38,
+     "fim": 304.602
+    },
+    {
+     "w": "devolve",
+     "ini": 304.602,
+     "fim": 305.1
+    },
+    {
+     "w": "a",
+     "ini": 305.1,
+     "fim": 305.44
+    },
+    {
+     "w": "alegria",
+     "ini": 305.44,
+     "fim": 310.02
+    },
+    {
+     "w": "de",
+     "ini": 310.02,
+     "fim": 310.2
+    },
+    {
+     "w": "viver.",
+     "ini": 310.2,
+     "fim": 310.25
+    }
+   ]
+  },
+  {
+   "bloco": "valeescuro",
+   "titulo_bloco": "No meio do vale",
+   "frase": "E se eu estiver atravessando um vale escuro agora, Senhor, segura a minha mão; que eu ouça o som do Teu cajado do meu lado e saiba que eu não estou sozinho.",
+   "tag_visual": "vale_nevoa",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 22,
+   "wav": "work/r12/x.wav",
+   "inicio": 310.2,
+   "fim": 321.99,
+   "duracao": 11.79,
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 310.2,
+     "fim": 310.25
+    },
+    {
+     "w": "se",
+     "ini": 310.2,
+     "fim": 310.25
+    },
+    {
+     "w": "eu",
+     "ini": 310.2,
+     "fim": 310.25
+    },
+    {
+     "w": "estiver",
+     "ini": 310.2,
+     "fim": 310.25
+    },
+    {
+     "w": "atravessando",
+     "ini": 310.2,
+     "fim": 310.25
+    },
+    {
+     "w": "um",
+     "ini": 310.2,
+     "fim": 310.36
+    },
+    {
+     "w": "vale",
+     "ini": 310.36,
+     "fim": 310.698
+    },
+    {
+     "w": "escuro",
+     "ini": 310.698,
+     "fim": 311.15
+    },
+    {
+     "w": "agora,",
+     "ini": 311.15,
+     "fim": 311.601
+    },
+    {
+     "w": "Senhor,",
+     "ini": 311.601,
+     "fim": 312.109
+    },
+    {
+     "w": "segura",
+     "ini": 312.109,
+     "fim": 312.56
+    },
+    {
+     "w": "a",
+     "ini": 312.56,
+     "fim": 312.8
+    },
+    {
+     "w": "minha",
+     "ini": 312.8,
+     "fim": 312.85
+    },
+    {
+     "w": "mão;",
+     "ini": 312.8,
+     "fim": 313.02
+    },
+    {
+     "w": "que",
+     "ini": 314.3,
+     "fim": 314.7
+    },
+    {
+     "w": "eu",
+     "ini": 314.7,
+     "fim": 314.82
+    },
+    {
+     "w": "ouça",
+     "ini": 314.82,
+     "fim": 315.04
+    },
+    {
+     "w": "o",
+     "ini": 315.04,
+     "fim": 315.24
+    },
+    {
+     "w": "som",
+     "ini": 315.24,
+     "fim": 315.38
+    },
+    {
+     "w": "do",
+     "ini": 315.38,
+     "fim": 315.5
+    },
+    {
+     "w": "Teu",
+     "ini": 315.5,
+     "fim": 315.66
+    },
+    {
+     "w": "cajado",
+     "ini": 315.66,
+     "fim": 316.14
+    },
+    {
+     "w": "do",
+     "ini": 316.14,
+     "fim": 316.19
+    },
+    {
+     "w": "meu",
+     "ini": 316.14,
+     "fim": 316.36
+    },
+    {
+     "w": "lado",
+     "ini": 316.36,
+     "fim": 316.64
+    },
+    {
+     "w": "e",
+     "ini": 317.84,
+     "fim": 318.16
+    },
+    {
+     "w": "saiba",
+     "ini": 318.16,
+     "fim": 318.42
+    },
+    {
+     "w": "que",
+     "ini": 321.7,
+     "fim": 321.94
+    },
+    {
+     "w": "eu",
+     "ini": 321.94,
+     "fim": 321.99
+    },
+    {
+     "w": "não",
+     "ini": 321.94,
+     "fim": 321.99
+    },
+    {
+     "w": "estou",
+     "ini": 321.94,
+     "fim": 321.99
+    },
+    {
+     "w": "sozinho.",
+     "ini": 321.94,
+     "fim": 321.99
+    }
+   ]
+  },
+  {
+   "bloco": "valeescuro",
+   "titulo_bloco": "No meio do vale",
+   "frase": "Guia os meus passos pelos caminhos certos, e quando eu quiser me afastar de Ti, me traz de volta com amor.",
+   "tag_visual": "rio",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 23,
+   "wav": "work/r12/x.wav",
+   "inicio": 321.94,
+   "fim": 329.26,
+   "duracao": 7.32,
+   "palavras": [
+    {
+     "w": "Guia",
+     "ini": 321.94,
+     "fim": 321.99
+    },
+    {
+     "w": "os",
+     "ini": 321.94,
+     "fim": 322.04
+    },
+    {
+     "w": "meus",
+     "ini": 322.04,
+     "fim": 322.18
+    },
+    {
+     "w": "passos",
+     "ini": 322.18,
+     "fim": 322.7
+    },
+    {
+     "w": "pelos",
+     "ini": 322.7,
+     "fim": 323.282
+    },
+    {
+     "w": "caminhos",
+     "ini": 323.282,
+     "fim": 324.112
+    },
+    {
+     "w": "certos,",
+     "ini": 324.112,
+     "fim": 324.86
+    },
+    {
+     "w": "e",
+     "ini": 324.86,
+     "fim": 325.12
+    },
+    {
+     "w": "quando",
+     "ini": 325.12,
+     "fim": 325.28
+    },
+    {
+     "w": "eu",
+     "ini": 325.28,
+     "fim": 325.33
+    },
+    {
+     "w": "quiser",
+     "ini": 325.28,
+     "fim": 325.66
+    },
+    {
+     "w": "me",
+     "ini": 325.66,
+     "fim": 325.84
+    },
+    {
+     "w": "afastar",
+     "ini": 325.84,
+     "fim": 326.24
+    },
+    {
+     "w": "de",
+     "ini": 326.24,
+     "fim": 326.4
+    },
+    {
+     "w": "Ti,",
+     "ini": 326.4,
+     "fim": 328.12
+    },
+    {
+     "w": "me",
+     "ini": 328.12,
+     "fim": 328.36
+    },
+    {
+     "w": "traz",
+     "ini": 328.36,
+     "fim": 328.5
+    },
+    {
+     "w": "de",
+     "ini": 328.5,
+     "fim": 328.7
+    },
+    {
+     "w": "volta",
+     "ini": 328.7,
+     "fim": 328.92
+    },
+    {
+     "w": "com",
+     "ini": 328.92,
+     "fim": 329.08
+    },
+    {
+     "w": "amor.",
+     "ini": 329.08,
+     "fim": 329.26
+    }
+   ]
+  },
+  {
+   "bloco": "valeescuro",
+   "titulo_bloco": "No meio do vale",
+   "frase": "Prepara uma mesa para mim, Pai, mesmo no meio das dificuldades; que eu prove da Tua provisão no trabalho, em casa e na minha saúde.",
+   "tag_visual": "campo_flores",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 24,
+   "wav": "work/r12/x.wav",
+   "inicio": 331.3,
+   "fim": 339.8,
+   "duracao": 8.5,
+   "palavras": [
+    {
+     "w": "Prepara",
+     "ini": 331.3,
+     "fim": 331.78
+    },
+    {
+     "w": "uma",
+     "ini": 331.78,
+     "fim": 331.98
+    },
+    {
+     "w": "mesa",
+     "ini": 331.98,
+     "fim": 332.28
+    },
+    {
+     "w": "para",
+     "ini": 332.28,
+     "fim": 332.54
+    },
+    {
+     "w": "mim,",
+     "ini": 332.54,
+     "fim": 332.7
+    },
+    {
+     "w": "Pai,",
+     "ini": 332.88,
+     "fim": 333.0
+    },
+    {
+     "w": "mesmo",
+     "ini": 333.82,
+     "fim": 334.42
+    },
+    {
+     "w": "no",
+     "ini": 334.42,
+     "fim": 334.58
+    },
+    {
+     "w": "meio",
+     "ini": 334.58,
+     "fim": 334.64
+    },
+    {
+     "w": "das",
+     "ini": 334.64,
+     "fim": 334.84
+    },
+    {
+     "w": "dificuldades;",
+     "ini": 334.84,
+     "fim": 335.14
+    },
+    {
+     "w": "que",
+     "ini": 336.22,
+     "fim": 336.82
+    },
+    {
+     "w": "eu",
+     "ini": 336.82,
+     "fim": 336.9
+    },
+    {
+     "w": "prove",
+     "ini": 336.9,
+     "fim": 337.18
+    },
+    {
+     "w": "da",
+     "ini": 337.18,
+     "fim": 337.36
+    },
+    {
+     "w": "Tua",
+     "ini": 337.36,
+     "fim": 337.52
+    },
+    {
+     "w": "provisão",
+     "ini": 337.52,
+     "fim": 337.98
+    },
+    {
+     "w": "no",
+     "ini": 337.98,
+     "fim": 338.12
+    },
+    {
+     "w": "trabalho,",
+     "ini": 338.12,
+     "fim": 338.44
+    },
+    {
+     "w": "em",
+     "ini": 338.44,
+     "fim": 338.76
+    },
+    {
+     "w": "casa",
+     "ini": 338.76,
+     "fim": 339.04
+    },
+    {
+     "w": "e",
+     "ini": 339.04,
+     "fim": 339.22
+    },
+    {
+     "w": "na",
+     "ini": 339.22,
+     "fim": 339.32
+    },
+    {
+     "w": "minha",
+     "ini": 339.32,
+     "fim": 339.48
+    },
+    {
+     "w": "saúde.",
+     "ini": 339.48,
+     "fim": 339.8
+    }
+   ]
+  },
+  {
+   "bloco": "valeescuro",
+   "titulo_bloco": "No meio do vale",
+   "frase": "E que a Tua bondade e o Teu amor me sigam todos os dias, até o último dia da minha vida.",
+   "tag_visual": "riacho",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 25,
+   "wav": "work/r12/x.wav",
+   "inicio": 341.26,
+   "fim": 348.16,
+   "duracao": 6.9,
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 341.26,
+     "fim": 341.86
+    },
+    {
+     "w": "que",
+     "ini": 341.86,
+     "fim": 341.94
+    },
+    {
+     "w": "a",
+     "ini": 341.94,
+     "fim": 342.02
+    },
+    {
+     "w": "Tua",
+     "ini": 342.02,
+     "fim": 342.18
+    },
+    {
+     "w": "bondade",
+     "ini": 342.18,
+     "fim": 342.72
+    },
+    {
+     "w": "e",
+     "ini": 342.72,
+     "fim": 343.52
+    },
+    {
+     "w": "o",
+     "ini": 343.52,
+     "fim": 343.58
+    },
+    {
+     "w": "Teu",
+     "ini": 343.58,
+     "fim": 343.66
+    },
+    {
+     "w": "amor",
+     "ini": 343.66,
+     "fim": 343.96
+    },
+    {
+     "w": "me",
+     "ini": 343.96,
+     "fim": 344.18
+    },
+    {
+     "w": "sigam",
+     "ini": 344.18,
+     "fim": 344.48
+    },
+    {
+     "w": "todos",
+     "ini": 344.48,
+     "fim": 344.74
+    },
+    {
+     "w": "os",
+     "ini": 344.74,
+     "fim": 345.04
+    },
+    {
+     "w": "dias,",
+     "ini": 345.04,
+     "fim": 345.26
+    },
+    {
+     "w": "até",
+     "ini": 346.52,
+     "fim": 346.86
+    },
+    {
+     "w": "o",
+     "ini": 346.86,
+     "fim": 347.04
+    },
+    {
+     "w": "último",
+     "ini": 347.04,
+     "fim": 347.28
+    },
+    {
+     "w": "dia",
+     "ini": 347.28,
+     "fim": 347.56
+    },
+    {
+     "w": "da",
+     "ini": 347.56,
+     "fim": 347.7
+    },
+    {
+     "w": "minha",
+     "ini": 347.7,
+     "fim": 347.84
+    },
+    {
+     "w": "vida.",
+     "ini": 347.84,
+     "fim": 348.16
+    }
+   ]
+  },
+  {
+   "bloco": "porvoce",
+   "titulo_bloco": "O pastor de cada um",
+   "frase": "Agora, Senhor, eu levanto em oração cada pessoa que está ouvindo; Tu conheces cada ovelha pelo nome, e sabes exatamente onde cada uma está.",
+   "tag_visual": "prado",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 26,
+   "wav": "work/r12/x.wav",
+   "inicio": 350.12,
+   "fim": 360.22,
+   "duracao": 10.1,
+   "palavras": [
+    {
+     "w": "Agora,",
+     "ini": 350.12,
+     "fim": 350.6
+    },
+    {
+     "w": "Senhor,",
+     "ini": 350.6,
+     "fim": 350.9
+    },
+    {
+     "w": "eu",
+     "ini": 351.8,
+     "fim": 351.92
+    },
+    {
+     "w": "levanto",
+     "ini": 351.92,
+     "fim": 352.3
+    },
+    {
+     "w": "em",
+     "ini": 352.3,
+     "fim": 352.38
+    },
+    {
+     "w": "oração",
+     "ini": 352.38,
+     "fim": 352.76
+    },
+    {
+     "w": "cada",
+     "ini": 352.76,
+     "fim": 353.1
+    },
+    {
+     "w": "pessoa",
+     "ini": 353.1,
+     "fim": 353.52
+    },
+    {
+     "w": "que",
+     "ini": 353.52,
+     "fim": 353.68
+    },
+    {
+     "w": "está",
+     "ini": 353.68,
+     "fim": 353.82
+    },
+    {
+     "w": "ouvindo;",
+     "ini": 353.82,
+     "fim": 354.22
+    },
+    {
+     "w": "Tu",
+     "ini": 355.46,
+     "fim": 355.72
+    },
+    {
+     "w": "conheces",
+     "ini": 355.72,
+     "fim": 356.16
+    },
+    {
+     "w": "cada",
+     "ini": 356.16,
+     "fim": 356.36
+    },
+    {
+     "w": "ovelha",
+     "ini": 356.36,
+     "fim": 356.76
+    },
+    {
+     "w": "pelo",
+     "ini": 356.76,
+     "fim": 356.96
+    },
+    {
+     "w": "nome,",
+     "ini": 356.96,
+     "fim": 358.06
+    },
+    {
+     "w": "e",
+     "ini": 358.06,
+     "fim": 358.36
+    },
+    {
+     "w": "sabes",
+     "ini": 358.36,
+     "fim": 358.56
+    },
+    {
+     "w": "exatamente",
+     "ini": 358.56,
+     "fim": 359.08
+    },
+    {
+     "w": "onde",
+     "ini": 359.08,
+     "fim": 359.52
+    },
+    {
+     "w": "cada",
+     "ini": 359.52,
+     "fim": 359.78
+    },
+    {
+     "w": "uma",
+     "ini": 359.78,
+     "fim": 359.92
+    },
+    {
+     "w": "está.",
+     "ini": 359.92,
+     "fim": 360.22
+    }
+   ]
+  },
+  {
+   "bloco": "porvoce",
+   "titulo_bloco": "O pastor de cada um",
+   "frase": "Tu sabes quem está com medo de que falte o alimento, quem está com o aluguel atrasado, quem está sozinho num hospital, e quem se afastou de Ti e não sabe como voltar.",
+   "tag_visual": "lago_alpino",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 27,
+   "wav": "work/r12/x.wav",
+   "inicio": 361.64,
+   "fim": 375.82,
+   "duracao": 14.18,
+   "palavras": [
+    {
+     "w": "Tu",
+     "ini": 361.64,
+     "fim": 362.2
+    },
+    {
+     "w": "sabes",
+     "ini": 362.2,
+     "fim": 362.46
+    },
+    {
+     "w": "quem",
+     "ini": 362.46,
+     "fim": 362.64
+    },
+    {
+     "w": "está",
+     "ini": 362.64,
+     "fim": 362.82
+    },
+    {
+     "w": "com",
+     "ini": 362.82,
+     "fim": 362.96
+    },
+    {
+     "w": "medo",
+     "ini": 362.96,
+     "fim": 363.2
+    },
+    {
+     "w": "de",
+     "ini": 363.2,
+     "fim": 363.36
+    },
+    {
+     "w": "que",
+     "ini": 363.36,
+     "fim": 363.46
+    },
+    {
+     "w": "falte",
+     "ini": 363.46,
+     "fim": 363.82
+    },
+    {
+     "w": "o",
+     "ini": 363.82,
+     "fim": 363.92
+    },
+    {
+     "w": "alimento,",
+     "ini": 363.92,
+     "fim": 364.24
+    },
+    {
+     "w": "quem",
+     "ini": 365.28,
+     "fim": 365.64
+    },
+    {
+     "w": "está",
+     "ini": 365.64,
+     "fim": 365.88
+    },
+    {
+     "w": "com",
+     "ini": 365.88,
+     "fim": 366.06
+    },
+    {
+     "w": "o",
+     "ini": 366.06,
+     "fim": 366.14
+    },
+    {
+     "w": "aluguel",
+     "ini": 366.14,
+     "fim": 366.42
+    },
+    {
+     "w": "atrasado,",
+     "ini": 366.42,
+     "fim": 367.12
+    },
+    {
+     "w": "quem",
+     "ini": 368.02,
+     "fim": 368.3
+    },
+    {
+     "w": "está",
+     "ini": 368.3,
+     "fim": 368.5
+    },
+    {
+     "w": "sozinho",
+     "ini": 368.5,
+     "fim": 368.98
+    },
+    {
+     "w": "num",
+     "ini": 368.98,
+     "fim": 369.2
+    },
+    {
+     "w": "hospital,",
+     "ini": 369.2,
+     "fim": 369.52
+    },
+    {
+     "w": "e",
+     "ini": 370.64,
+     "fim": 371.16
+    },
+    {
+     "w": "quem",
+     "ini": 371.16,
+     "fim": 371.26
+    },
+    {
+     "w": "se",
+     "ini": 371.26,
+     "fim": 371.4
+    },
+    {
+     "w": "afastou",
+     "ini": 371.4,
+     "fim": 371.8
+    },
+    {
+     "w": "de",
+     "ini": 371.8,
+     "fim": 371.94
+    },
+    {
+     "w": "Ti",
+     "ini": 371.94,
+     "fim": 372.2
+    },
+    {
+     "w": "e",
+     "ini": 373.0,
+     "fim": 373.42
+    },
+    {
+     "w": "não",
+     "ini": 373.42,
+     "fim": 373.52
+    },
+    {
+     "w": "sabe",
+     "ini": 373.52,
+     "fim": 373.8
+    },
+    {
+     "w": "como",
+     "ini": 373.8,
+     "fim": 374.06
+    },
+    {
+     "w": "voltar.",
+     "ini": 374.06,
+     "fim": 375.82
+    }
+   ]
+  },
+  {
+   "bloco": "porvoce",
+   "titulo_bloco": "O pastor de cada um",
+   "frase": "Pai, vai atrás de cada uma dessas ovelhas; supre o que está faltando, cura o que está ferido, e traz de volta quem se perdeu.",
+   "tag_visual": "alpes_verde",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 28,
+   "wav": "work/r12/x.wav",
+   "inicio": 375.82,
+   "fim": 386.8,
+   "duracao": 10.98,
+   "palavras": [
+    {
+     "w": "Pai,",
+     "ini": 375.82,
+     "fim": 376.24
+    },
+    {
+     "w": "vai",
+     "ini": 377.74,
+     "fim": 378.02
+    },
+    {
+     "w": "atrás",
+     "ini": 378.02,
+     "fim": 378.24
+    },
+    {
+     "w": "de",
+     "ini": 378.24,
+     "fim": 378.46
+    },
+    {
+     "w": "cada",
+     "ini": 378.46,
+     "fim": 378.58
+    },
+    {
+     "w": "uma",
+     "ini": 378.58,
+     "fim": 378.84
+    },
+    {
+     "w": "dessas",
+     "ini": 378.84,
+     "fim": 379.12
+    },
+    {
+     "w": "ovelhas;",
+     "ini": 379.12,
+     "fim": 380.27
+    },
+    {
+     "w": "supre",
+     "ini": 380.27,
+     "fim": 381.075
+    },
+    {
+     "w": "o",
+     "ini": 381.075,
+     "fim": 381.42
+    },
+    {
+     "w": "que",
+     "ini": 381.42,
+     "fim": 381.47
+    },
+    {
+     "w": "está",
+     "ini": 381.42,
+     "fim": 381.6
+    },
+    {
+     "w": "faltando,",
+     "ini": 381.6,
+     "fim": 382.16
+    },
+    {
+     "w": "cura",
+     "ini": 382.72,
+     "fim": 383.28
+    },
+    {
+     "w": "o",
+     "ini": 383.28,
+     "fim": 383.36
+    },
+    {
+     "w": "que",
+     "ini": 383.36,
+     "fim": 383.41
+    },
+    {
+     "w": "está",
+     "ini": 383.4,
+     "fim": 383.58
+    },
+    {
+     "w": "ferido,",
+     "ini": 383.58,
+     "fim": 384.02
+    },
+    {
+     "w": "e",
+     "ini": 385.14,
+     "fim": 385.48
+    },
+    {
+     "w": "traz",
+     "ini": 385.48,
+     "fim": 385.6
+    },
+    {
+     "w": "de",
+     "ini": 385.6,
+     "fim": 385.76
+    },
+    {
+     "w": "volta",
+     "ini": 385.76,
+     "fim": 385.94
+    },
+    {
+     "w": "quem",
+     "ini": 385.94,
+     "fim": 386.22
+    },
+    {
+     "w": "se",
+     "ini": 386.22,
+     "fim": 386.38
+    },
+    {
+     "w": "perdeu.",
+     "ini": 386.38,
+     "fim": 386.8
+    }
+   ]
+  },
+  {
+   "bloco": "porvoce",
+   "titulo_bloco": "O pastor de cada um",
+   "frase": "Para quem está no vale, sê a luz; para quem está cansado, sê o descanso; e para quem está com fome de esperança, prepara uma mesa farta.",
+   "tag_visual": "vale_nevoa",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 29,
+   "wav": "work/r12/x.wav",
+   "inicio": 386.8,
+   "fim": 401.74,
+   "duracao": 14.94,
+   "palavras": [
+    {
+     "w": "Para",
+     "ini": 386.8,
+     "fim": 389.52
+    },
+    {
+     "w": "quem",
+     "ini": 389.52,
+     "fim": 389.7
+    },
+    {
+     "w": "está",
+     "ini": 389.7,
+     "fim": 389.88
+    },
+    {
+     "w": "no",
+     "ini": 389.88,
+     "fim": 390.06
+    },
+    {
+     "w": "vale,",
+     "ini": 390.06,
+     "fim": 390.77
+    },
+    {
+     "w": "sê",
+     "ini": 390.77,
+     "fim": 391.176
+    },
+    {
+     "w": "a",
+     "ini": 391.176,
+     "fim": 391.48
+    },
+    {
+     "w": "luz;",
+     "ini": 391.48,
+     "fim": 391.62
+    },
+    {
+     "w": "para",
+     "ini": 391.62,
+     "fim": 393.44
+    },
+    {
+     "w": "quem",
+     "ini": 393.44,
+     "fim": 393.58
+    },
+    {
+     "w": "está",
+     "ini": 393.58,
+     "fim": 393.76
+    },
+    {
+     "w": "cansado,",
+     "ini": 393.76,
+     "fim": 394.06
+    },
+    {
+     "w": "sê",
+     "ini": 394.06,
+     "fim": 394.894
+    },
+    {
+     "w": "o",
+     "ini": 394.894,
+     "fim": 395.52
+    },
+    {
+     "w": "descanso;",
+     "ini": 395.52,
+     "fim": 396.1
+    },
+    {
+     "w": "e",
+     "ini": 396.1,
+     "fim": 396.58
+    },
+    {
+     "w": "para",
+     "ini": 396.58,
+     "fim": 397.54
+    },
+    {
+     "w": "quem",
+     "ini": 397.54,
+     "fim": 397.7
+    },
+    {
+     "w": "está",
+     "ini": 397.7,
+     "fim": 397.86
+    },
+    {
+     "w": "com",
+     "ini": 397.86,
+     "fim": 398.18
+    },
+    {
+     "w": "fome",
+     "ini": 398.18,
+     "fim": 398.4
+    },
+    {
+     "w": "de",
+     "ini": 398.4,
+     "fim": 398.6
+    },
+    {
+     "w": "esperança,",
+     "ini": 398.6,
+     "fim": 399.14
+    },
+    {
+     "w": "prepara",
+     "ini": 400.3,
+     "fim": 400.84
+    },
+    {
+     "w": "uma",
+     "ini": 400.84,
+     "fim": 401.08
+    },
+    {
+     "w": "mesa",
+     "ini": 401.08,
+     "fim": 401.26
+    },
+    {
+     "w": "farta.",
+     "ini": 401.26,
+     "fim": 401.74
+    }
+   ]
+  },
+  {
+   "bloco": "porvoce",
+   "titulo_bloco": "O pastor de cada um",
+   "frase": "Eu oro também pelas mães que deixam de comer para os filhos comerem, e pelos pais que saem cedo de casa sem saber se vão conseguir trazer o sustento; Senhor, sê o pastor dessas famílias.",
+   "tag_visual": "riacho",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 30,
+   "wav": "work/r12/x.wav",
+   "inicio": 402.94,
+   "fim": 417.04,
+   "duracao": 14.1,
+   "palavras": [
+    {
+     "w": "Eu",
+     "ini": 402.94,
+     "fim": 403.32
+    },
+    {
+     "w": "oro",
+     "ini": 403.32,
+     "fim": 403.551
+    },
+    {
+     "w": "também",
+     "ini": 403.551,
+     "fim": 403.92
+    },
+    {
+     "w": "pelas",
+     "ini": 403.92,
+     "fim": 404.3
+    },
+    {
+     "w": "mães",
+     "ini": 404.3,
+     "fim": 404.66
+    },
+    {
+     "w": "que",
+     "ini": 404.66,
+     "fim": 404.76
+    },
+    {
+     "w": "deixam",
+     "ini": 404.76,
+     "fim": 405.06
+    },
+    {
+     "w": "de",
+     "ini": 405.06,
+     "fim": 405.16
+    },
+    {
+     "w": "comer",
+     "ini": 405.16,
+     "fim": 405.312
+    },
+    {
+     "w": "para",
+     "ini": 405.312,
+     "fim": 405.442
+    },
+    {
+     "w": "os",
+     "ini": 405.442,
+     "fim": 405.529
+    },
+    {
+     "w": "filhos",
+     "ini": 405.529,
+     "fim": 405.703
+    },
+    {
+     "w": "comerem,",
+     "ini": 405.703,
+     "fim": 405.92
+    },
+    {
+     "w": "e",
+     "ini": 405.92,
+     "fim": 406.14
+    },
+    {
+     "w": "pelos",
+     "ini": 406.14,
+     "fim": 407.82
+    },
+    {
+     "w": "pais",
+     "ini": 407.82,
+     "fim": 408.12
+    },
+    {
+     "w": "que",
+     "ini": 408.12,
+     "fim": 408.32
+    },
+    {
+     "w": "saem",
+     "ini": 408.32,
+     "fim": 408.6
+    },
+    {
+     "w": "cedo",
+     "ini": 408.6,
+     "fim": 408.9
+    },
+    {
+     "w": "de",
+     "ini": 408.9,
+     "fim": 409.02
+    },
+    {
+     "w": "casa",
+     "ini": 409.02,
+     "fim": 409.34
+    },
+    {
+     "w": "sem",
+     "ini": 409.34,
+     "fim": 410.048
+    },
+    {
+     "w": "saber",
+     "ini": 410.048,
+     "fim": 411.04
+    },
+    {
+     "w": "se",
+     "ini": 411.04,
+     "fim": 411.26
+    },
+    {
+     "w": "vão",
+     "ini": 411.26,
+     "fim": 411.46
+    },
+    {
+     "w": "conseguir",
+     "ini": 411.46,
+     "fim": 411.84
+    },
+    {
+     "w": "trazer",
+     "ini": 411.84,
+     "fim": 412.18
+    },
+    {
+     "w": "o",
+     "ini": 412.18,
+     "fim": 412.38
+    },
+    {
+     "w": "sustento;",
+     "ini": 412.38,
+     "fim": 412.82
+    },
+    {
+     "w": "Senhor,",
+     "ini": 412.82,
+     "fim": 414.508
+    },
+    {
+     "w": "sê",
+     "ini": 414.508,
+     "fim": 415.258
+    },
+    {
+     "w": "o",
+     "ini": 415.258,
+     "fim": 415.82
+    },
+    {
+     "w": "pastor",
+     "ini": 415.82,
+     "fim": 416.08
+    },
+    {
+     "w": "dessas",
+     "ini": 416.08,
+     "fim": 416.36
+    },
+    {
+     "w": "famílias.",
+     "ini": 416.36,
+     "fim": 417.04
+    }
+   ]
+  },
+  {
+   "bloco": "porvoce",
+   "titulo_bloco": "O pastor de cada um",
+   "frase": "Que cada pessoa aqui termine esta oração dizendo com o coração: o Senhor é o meu pastor, e nada vai me faltar.",
+   "tag_visual": "rio",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 31,
+   "wav": "work/r12/x.wav",
+   "inicio": 417.62,
+   "fim": 427.567,
+   "duracao": 9.947,
+   "palavras": [
+    {
+     "w": "Que",
+     "ini": 417.62,
+     "fim": 418.18
+    },
+    {
+     "w": "cada",
+     "ini": 418.18,
+     "fim": 418.36
+    },
+    {
+     "w": "pessoa",
+     "ini": 418.36,
+     "fim": 418.76
+    },
+    {
+     "w": "aqui",
+     "ini": 418.76,
+     "fim": 419.004
+    },
+    {
+     "w": "termine",
+     "ini": 419.004,
+     "fim": 419.37
+    },
+    {
+     "w": "esta",
+     "ini": 419.37,
+     "fim": 419.614
+    },
+    {
+     "w": "oração",
+     "ini": 419.614,
+     "fim": 419.94
+    },
+    {
+     "w": "dizendo",
+     "ini": 419.94,
+     "fim": 420.34
+    },
+    {
+     "w": "com",
+     "ini": 420.34,
+     "fim": 420.7
+    },
+    {
+     "w": "o",
+     "ini": 420.7,
+     "fim": 420.75
+    },
+    {
+     "w": "coração:",
+     "ini": 420.72,
+     "fim": 421.1
+    },
+    {
+     "w": "o",
+     "ini": 422.62,
+     "fim": 422.76
+    },
+    {
+     "w": "Senhor",
+     "ini": 422.76,
+     "fim": 422.98
+    },
+    {
+     "w": "é",
+     "ini": 422.98,
+     "fim": 423.22
+    },
+    {
+     "w": "o",
+     "ini": 423.22,
+     "fim": 423.27
+    },
+    {
+     "w": "meu",
+     "ini": 423.24,
+     "fim": 423.34
+    },
+    {
+     "w": "pastor,",
+     "ini": 423.34,
+     "fim": 423.64
+    },
+    {
+     "w": "e",
+     "ini": 425.1,
+     "fim": 425.64
+    },
+    {
+     "w": "nada",
+     "ini": 425.64,
+     "fim": 425.84
+    },
+    {
+     "w": "vai",
+     "ini": 425.84,
+     "fim": 426.02
+    },
+    {
+     "w": "me",
+     "ini": 426.02,
+     "fim": 426.16
+    },
+    {
+     "w": "faltar.",
+     "ini": 426.16,
+     "fim": 427.567
+    }
+   ]
+  },
+  {
+   "bloco": "porvoce",
+   "titulo_bloco": "O pastor de cada um",
+   "frase": "Em nome de Jesus, amém.",
+   "tag_visual": "campo_flores",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 32,
+   "wav": "work/r12/x.wav",
+   "inicio": 427.567,
+   "fim": 432.1,
+   "duracao": 4.533,
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 427.567,
+     "fim": 428.192
+    },
+    {
+     "w": "nome",
+     "ini": 428.192,
+     "fim": 429.13
+    },
+    {
+     "w": "de",
+     "ini": 429.13,
+     "fim": 429.755
+    },
+    {
+     "w": "Jesus,",
+     "ini": 429.755,
+     "fim": 431.006
+    },
+    {
+     "w": "amém.",
+     "ini": 431.006,
+     "fim": 432.1
+    }
+   ]
+  },
+  {
+   "bloco": "passo",
+   "titulo_bloco": "Uma palavra para você",
+   "frase": "Quero te deixar uma palavra para hoje: você não precisa enxergar o pasto de amanhã; você só precisa seguir o Pastor de hoje.",
+   "tag_visual": "riacho",
+   "mostrar_texto": false,
+   "referencia": null,
+   "destaque": "Siga o *Pastor* de hoje.",
+   "rodape": "O AMANHÃ ESTÁ COM ELE",
+   "idx": 33,
+   "wav": "work/r12/x.wav",
+   "inicio": 432.1,
+   "fim": 442.14,
+   "duracao": 10.04,
+   "palavras": [
+    {
+     "w": "Quero",
+     "ini": 432.1,
+     "fim": 432.66
+    },
+    {
+     "w": "te",
+     "ini": 432.66,
+     "fim": 432.78
+    },
+    {
+     "w": "deixar",
+     "ini": 432.78,
+     "fim": 433.1
+    },
+    {
+     "w": "uma",
+     "ini": 433.1,
+     "fim": 433.32
+    },
+    {
+     "w": "palavra",
+     "ini": 433.32,
+     "fim": 433.66
+    },
+    {
+     "w": "para",
+     "ini": 433.66,
+     "fim": 433.92
+    },
+    {
+     "w": "hoje:",
+     "ini": 433.92,
+     "fim": 434.24
+    },
+    {
+     "w": "você",
+     "ini": 435.6,
+     "fim": 435.96
+    },
+    {
+     "w": "não",
+     "ini": 435.96,
+     "fim": 436.1
+    },
+    {
+     "w": "precisa",
+     "ini": 436.1,
+     "fim": 436.36
+    },
+    {
+     "w": "enxergar",
+     "ini": 436.36,
+     "fim": 436.92
+    },
+    {
+     "w": "o",
+     "ini": 436.92,
+     "fim": 437.14
+    },
+    {
+     "w": "pasto",
+     "ini": 437.14,
+     "fim": 437.44
+    },
+    {
+     "w": "de",
+     "ini": 437.44,
+     "fim": 437.54
+    },
+    {
+     "w": "amanhã;",
+     "ini": 437.54,
+     "fim": 437.88
+    },
+    {
+     "w": "você",
+     "ini": 439.78,
+     "fim": 440.32
+    },
+    {
+     "w": "só",
+     "ini": 440.32,
+     "fim": 440.52
+    },
+    {
+     "w": "precisa",
+     "ini": 440.52,
+     "fim": 440.86
+    },
+    {
+     "w": "seguir",
+     "ini": 440.86,
+     "fim": 441.18
+    },
+    {
+     "w": "o",
+     "ini": 441.18,
+     "fim": 441.38
+    },
+    {
+     "w": "Pastor",
+     "ini": 441.38,
+     "fim": 441.62
+    },
+    {
+     "w": "de",
+     "ini": 441.62,
+     "fim": 441.86
     },
     {
      "w": "hoje.",
-     "ini": 432.297,
-     "fim": 432.9
+     "ini": 441.86,
+     "fim": 442.14
+    }
+   ]
+  },
+  {
+   "bloco": "passo",
+   "titulo_bloco": "Uma palavra para você",
+   "frase": "E se o medo de faltar voltar, lembre: quem cuida das ovelhas no campo não vai se esquecer de você.",
+   "tag_visual": "lago_alpino",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 34,
+   "wav": "work/r12/x.wav",
+   "inicio": 443.46,
+   "fim": 450.14,
+   "duracao": 6.68,
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 443.46,
+     "fim": 443.98
+    },
+    {
+     "w": "se",
+     "ini": 443.98,
+     "fim": 444.08
+    },
+    {
+     "w": "o",
+     "ini": 444.08,
+     "fim": 444.18
+    },
+    {
+     "w": "medo",
+     "ini": 444.18,
+     "fim": 444.32
+    },
+    {
+     "w": "de",
+     "ini": 444.32,
+     "fim": 444.48
+    },
+    {
+     "w": "faltar",
+     "ini": 444.48,
+     "fim": 444.86
+    },
+    {
+     "w": "voltar,",
+     "ini": 444.86,
+     "fim": 445.12
+    },
+    {
+     "w": "lembre:",
+     "ini": 445.76,
+     "fim": 446.26
+    },
+    {
+     "w": "quem",
+     "ini": 446.26,
+     "fim": 446.758
+    },
+    {
+     "w": "cuida",
+     "ini": 446.758,
+     "fim": 447.34
+    },
+    {
+     "w": "das",
+     "ini": 447.34,
+     "fim": 447.58
+    },
+    {
+     "w": "ovelhas",
+     "ini": 447.58,
+     "fim": 447.86
+    },
+    {
+     "w": "no",
+     "ini": 447.86,
+     "fim": 448.08
+    },
+    {
+     "w": "campo",
+     "ini": 448.08,
+     "fim": 448.38
+    },
+    {
+     "w": "não",
+     "ini": 448.88,
+     "fim": 449.2
+    },
+    {
+     "w": "vai",
+     "ini": 449.2,
+     "fim": 449.34
+    },
+    {
+     "w": "se",
+     "ini": 449.34,
+     "fim": 449.52
+    },
+    {
+     "w": "esquecer",
+     "ini": 449.52,
+     "fim": 449.806
+    },
+    {
+     "w": "de",
+     "ini": 449.806,
+     "fim": 449.92
+    },
+    {
+     "w": "você.",
+     "ini": 449.92,
+     "fim": 450.14
+    }
+   ]
+  },
+  {
+   "bloco": "passo",
+   "titulo_bloco": "Uma palavra para você",
+   "frase": "Repita esse salmo antes de dormir esta semana, devagar, frase por frase, e deixe Deus acalmar o seu coração.",
+   "tag_visual": "prado",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 35,
+   "wav": "work/r12/x.wav",
+   "inicio": 452.92,
+   "fim": 462.08,
+   "duracao": 9.16,
+   "palavras": [
+    {
+     "w": "Repita",
+     "ini": 452.92,
+     "fim": 453.44
+    },
+    {
+     "w": "esse",
+     "ini": 453.44,
+     "fim": 453.68
+    },
+    {
+     "w": "salmo",
+     "ini": 453.68,
+     "fim": 454.04
+    },
+    {
+     "w": "antes",
+     "ini": 454.04,
+     "fim": 454.28
+    },
+    {
+     "w": "de",
+     "ini": 454.28,
+     "fim": 454.46
+    },
+    {
+     "w": "dormir",
+     "ini": 454.46,
+     "fim": 454.7
+    },
+    {
+     "w": "esta",
+     "ini": 454.7,
+     "fim": 454.96
+    },
+    {
+     "w": "semana,",
+     "ini": 454.96,
+     "fim": 455.34
+    },
+    {
+     "w": "devagar,",
+     "ini": 456.42,
+     "fim": 456.94
+    },
+    {
+     "w": "frase",
+     "ini": 457.96,
+     "fim": 458.38
+    },
+    {
+     "w": "por",
+     "ini": 458.38,
+     "fim": 458.58
+    },
+    {
+     "w": "frase,",
+     "ini": 458.58,
+     "fim": 459.0
+    },
+    {
+     "w": "e",
+     "ini": 460.08,
+     "fim": 460.48
+    },
+    {
+     "w": "deixe",
+     "ini": 460.48,
+     "fim": 460.68
+    },
+    {
+     "w": "Deus",
+     "ini": 460.68,
+     "fim": 460.94
+    },
+    {
+     "w": "acalmar",
+     "ini": 460.94,
+     "fim": 461.38
+    },
+    {
+     "w": "o",
+     "ini": 461.38,
+     "fim": 461.56
+    },
+    {
+     "w": "seu",
+     "ini": 461.56,
+     "fim": 461.68
+    },
+    {
+     "w": "coração.",
+     "ini": 461.68,
+     "fim": 462.08
     }
    ]
   },
   {
    "bloco": "final",
    "titulo_bloco": "Fica com Deus",
-   "frase": "O Senhor é o seu refúgio e a sua fortaleza. Até a próxima oração. Fica com Deus.",
-   "tag_visual": "vale_nevoa",
+   "frase": "Se esta oração tocou o seu coração, se inscreva no canal e ative o sininho, e deixa o seu like, para que esta mensagem chegue a mais pessoas que estão com medo de que vai faltar.",
+   "tag_visual": "alpes_verde",
    "mostrar_texto": false,
    "referencia": null,
-   "idx": 37,
-   "wav": "work/r11/x.wav",
-   "inicio": 432.9,
-   "fim": 444.08,
-   "duracao": 11.18,
+   "idx": 36,
+   "wav": "work/r12/x.wav",
+   "inicio": 464.46,
+   "fim": 478.08,
+   "duracao": 13.62,
    "palavras": [
     {
-     "w": "O",
-     "ini": 432.9,
-     "fim": 433.32
+     "w": "Se",
+     "ini": 464.46,
+     "fim": 464.98
     },
     {
-     "w": "Senhor",
-     "ini": 433.32,
-     "fim": 433.52
+     "w": "esta",
+     "ini": 464.98,
+     "fim": 465.22
     },
     {
-     "w": "é",
-     "ini": 436.7,
-     "fim": 436.96
+     "w": "oração",
+     "ini": 465.22,
+     "fim": 465.54
+    },
+    {
+     "w": "tocou",
+     "ini": 465.54,
+     "fim": 466.0
     },
     {
      "w": "o",
-     "ini": 436.96,
-     "fim": 437.01
+     "ini": 466.0,
+     "fim": 466.14
     },
     {
      "w": "seu",
-     "ini": 436.96,
-     "fim": 437.01
+     "ini": 466.14,
+     "fim": 466.22
     },
     {
-     "w": "refúgio",
-     "ini": 436.96,
-     "fim": 437.01
+     "w": "coração,",
+     "ini": 466.22,
+     "fim": 466.66
+    },
+    {
+     "w": "se",
+     "ini": 467.42,
+     "fim": 467.82
+    },
+    {
+     "w": "inscreva",
+     "ini": 467.82,
+     "fim": 468.18
+    },
+    {
+     "w": "no",
+     "ini": 468.18,
+     "fim": 468.3
+    },
+    {
+     "w": "canal",
+     "ini": 468.3,
+     "fim": 468.62
     },
     {
      "w": "e",
-     "ini": 436.96,
-     "fim": 437.01
+     "ini": 468.62,
+     "fim": 468.82
+    },
+    {
+     "w": "ative",
+     "ini": 468.82,
+     "fim": 469.1
+    },
+    {
+     "w": "o",
+     "ini": 469.1,
+     "fim": 469.24
+    },
+    {
+     "w": "sininho,",
+     "ini": 469.24,
+     "fim": 469.62
+    },
+    {
+     "w": "e",
+     "ini": 470.34,
+     "fim": 470.82
+    },
+    {
+     "w": "deixa",
+     "ini": 470.82,
+     "fim": 471.06
+    },
+    {
+     "w": "o",
+     "ini": 471.06,
+     "fim": 471.12
+    },
+    {
+     "w": "seu",
+     "ini": 471.12,
+     "fim": 471.22
+    },
+    {
+     "w": "like,",
+     "ini": 471.22,
+     "fim": 471.54
+    },
+    {
+     "w": "para",
+     "ini": 472.72,
+     "fim": 473.2
+    },
+    {
+     "w": "que",
+     "ini": 473.2,
+     "fim": 473.32
+    },
+    {
+     "w": "esta",
+     "ini": 473.32,
+     "fim": 473.46
+    },
+    {
+     "w": "mensagem",
+     "ini": 473.46,
+     "fim": 473.98
+    },
+    {
+     "w": "chegue",
+     "ini": 473.98,
+     "fim": 474.34
     },
     {
      "w": "a",
-     "ini": 436.96,
-     "fim": 437.01
+     "ini": 474.34,
+     "fim": 474.42
     },
     {
-     "w": "sua",
-     "ini": 436.96,
-     "fim": 437.1
+     "w": "mais",
+     "ini": 474.42,
+     "fim": 474.56
     },
     {
-     "w": "fortaleza.",
-     "ini": 437.1,
-     "fim": 437.68
+     "w": "pessoas",
+     "ini": 474.56,
+     "fim": 475.0
     },
     {
-     "w": "Até",
-     "ini": 440.1,
-     "fim": 440.6
+     "w": "que",
+     "ini": 475.0,
+     "fim": 475.22
     },
     {
-     "w": "a",
-     "ini": 440.6,
-     "fim": 440.76
-    },
-    {
-     "w": "próxima",
-     "ini": 440.76,
-     "fim": 440.98
-    },
-    {
-     "w": "oração.",
-     "ini": 440.98,
-     "fim": 442.78
-    },
-    {
-     "w": "Fica",
-     "ini": 442.78,
-     "fim": 443.72
+     "w": "estão",
+     "ini": 475.22,
+     "fim": 475.4
     },
     {
      "w": "com",
-     "ini": 443.72,
-     "fim": 443.88
+     "ini": 475.4,
+     "fim": 475.58
+    },
+    {
+     "w": "medo",
+     "ini": 475.58,
+     "fim": 475.78
+    },
+    {
+     "w": "de",
+     "ini": 475.78,
+     "fim": 475.94
+    },
+    {
+     "w": "que",
+     "ini": 475.94,
+     "fim": 476.04
+    },
+    {
+     "w": "vai",
+     "ini": 476.04,
+     "fim": 476.18
+    },
+    {
+     "w": "faltar.",
+     "ini": 476.18,
+     "fim": 478.08
+    }
+   ]
+  },
+  {
+   "bloco": "final",
+   "titulo_bloco": "Fica com Deus",
+   "frase": "E nos comentários, deixa o seu nome e o seu pedido de oração; e compartilha este vídeo com alguém que precisa lembrar que tem um Pastor.",
+   "tag_visual": "lago_alpino",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 37,
+   "wav": "work/r12/x.wav",
+   "inicio": 478.08,
+   "fim": 487.74,
+   "duracao": 9.66,
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 478.08,
+     "fim": 478.42
+    },
+    {
+     "w": "nos",
+     "ini": 478.42,
+     "fim": 478.5
+    },
+    {
+     "w": "comentários,",
+     "ini": 478.5,
+     "fim": 479.02
+    },
+    {
+     "w": "deixa",
+     "ini": 479.02,
+     "fim": 480.54
+    },
+    {
+     "w": "o",
+     "ini": 480.54,
+     "fim": 480.66
+    },
+    {
+     "w": "seu",
+     "ini": 480.66,
+     "fim": 480.78
+    },
+    {
+     "w": "nome",
+     "ini": 480.78,
+     "fim": 481.08
+    },
+    {
+     "w": "e",
+     "ini": 481.84,
+     "fim": 482.14
+    },
+    {
+     "w": "o",
+     "ini": 482.14,
+     "fim": 482.22
+    },
+    {
+     "w": "seu",
+     "ini": 482.22,
+     "fim": 482.28
+    },
+    {
+     "w": "pedido",
+     "ini": 482.28,
+     "fim": 482.64
+    },
+    {
+     "w": "de",
+     "ini": 482.64,
+     "fim": 482.78
+    },
+    {
+     "w": "oração;",
+     "ini": 482.78,
+     "fim": 483.1
+    },
+    {
+     "w": "e",
+     "ini": 484.48,
+     "fim": 484.62
+    },
+    {
+     "w": "compartilha",
+     "ini": 484.62,
+     "fim": 485.16
+    },
+    {
+     "w": "este",
+     "ini": 485.16,
+     "fim": 485.38
+    },
+    {
+     "w": "vídeo",
+     "ini": 485.38,
+     "fim": 485.74
+    },
+    {
+     "w": "com",
+     "ini": 485.74,
+     "fim": 485.98
+    },
+    {
+     "w": "alguém",
+     "ini": 485.98,
+     "fim": 486.22
+    },
+    {
+     "w": "que",
+     "ini": 486.22,
+     "fim": 486.4
+    },
+    {
+     "w": "precisa",
+     "ini": 486.4,
+     "fim": 486.7
+    },
+    {
+     "w": "lembrar",
+     "ini": 486.7,
+     "fim": 487.1
+    },
+    {
+     "w": "que",
+     "ini": 487.1,
+     "fim": 487.32
+    },
+    {
+     "w": "tem",
+     "ini": 487.32,
+     "fim": 487.44
+    },
+    {
+     "w": "um",
+     "ini": 487.44,
+     "fim": 487.56
+    },
+    {
+     "w": "Pastor.",
+     "ini": 487.56,
+     "fim": 487.74
+    }
+   ]
+  },
+  {
+   "bloco": "final",
+   "titulo_bloco": "Fica com Deus",
+   "frase": "O Senhor é o seu pastor, e nada vai te faltar. Até a próxima oração. Fica com Deus.",
+   "tag_visual": "riacho",
+   "mostrar_texto": false,
+   "referencia": null,
+   "idx": 38,
+   "wav": "work/r12/x.wav",
+   "inicio": 489.88,
+   "fim": 498.66,
+   "duracao": 8.78,
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 489.88,
+     "fim": 490.18
+    },
+    {
+     "w": "Senhor",
+     "ini": 490.18,
+     "fim": 490.36
+    },
+    {
+     "w": "é",
+     "ini": 490.36,
+     "fim": 490.58
+    },
+    {
+     "w": "o",
+     "ini": 490.58,
+     "fim": 490.64
+    },
+    {
+     "w": "seu",
+     "ini": 490.64,
+     "fim": 490.76
+    },
+    {
+     "w": "pastor,",
+     "ini": 490.76,
+     "fim": 491.12
+    },
+    {
+     "w": "e",
+     "ini": 492.7,
+     "fim": 493.0
+    },
+    {
+     "w": "nada",
+     "ini": 493.0,
+     "fim": 493.16
+    },
+    {
+     "w": "vai",
+     "ini": 493.16,
+     "fim": 493.36
+    },
+    {
+     "w": "te",
+     "ini": 493.36,
+     "fim": 493.48
+    },
+    {
+     "w": "faltar.",
+     "ini": 493.48,
+     "fim": 495.6
+    },
+    {
+     "w": "Até",
+     "ini": 495.6,
+     "fim": 495.9
+    },
+    {
+     "w": "a",
+     "ini": 495.9,
+     "fim": 496.04
+    },
+    {
+     "w": "próxima",
+     "ini": 496.04,
+     "fim": 496.3
+    },
+    {
+     "w": "oração.",
+     "ini": 496.3,
+     "fim": 496.72
+    },
+    {
+     "w": "Fica",
+     "ini": 496.72,
+     "fim": 498.32
+    },
+    {
+     "w": "com",
+     "ini": 498.32,
+     "fim": 498.52
     },
     {
      "w": "Deus.",
-     "ini": 443.88,
-     "fim": 444.08
+     "ini": 498.52,
+     "fim": 498.66
     }
    ]
   },
@@ -5874,37 +5749,37 @@
    "bloco": "final",
    "titulo_bloco": "Fica com Deus",
    "frase": "Escreva amém nos comentários",
-   "tag_visual": "dolomitas",
+   "tag_visual": "alpes_verde",
    "mostrar_texto": false,
    "referencia": null,
-   "idx": 38,
+   "idx": 39,
    "destaque": "Escreva *amém* nos comentários.",
    "rodape": "DEIXE O SEU PEDIDO DE ORAÇÃO",
    "so_destaque": true,
    "wav": null,
-   "inicio": 450.2,
-   "fim": 457.7,
+   "inicio": 506.97,
+   "fim": 514.47,
    "duracao": 7.5,
    "palavras": [
     {
      "w": "Escreva",
-     "ini": 450.2,
-     "fim": 450.8
+     "ini": 506.97,
+     "fim": 507.57
     },
     {
      "w": "amém",
-     "ini": 450.8,
-     "fim": 451.4
+     "ini": 507.57,
+     "fim": 508.17
     },
     {
      "w": "nos",
-     "ini": 451.4,
-     "fim": 452.0
+     "ini": 508.17,
+     "fim": 508.77
     },
     {
      "w": "comentários",
-     "ini": 452.0,
-     "fim": 452.6
+     "ini": 508.77,
+     "fim": 509.37
     }
    ]
   }

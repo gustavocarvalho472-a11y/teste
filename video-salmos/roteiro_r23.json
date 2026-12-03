@@ -1,0 +1,348 @@
+[
+ {
+  "bloco": "socorro",
+  "titulo_bloco": "De onde vem o socorro",
+  "frase": "Tem horas em que a gente olha para todos os lados procurando ajuda, e não encontra: o dinheiro não dá, as pessoas não entendem, e as forças acabaram.",
+  "tag_visual": "dolomitas",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "socorro",
+  "titulo_bloco": "De onde vem o socorro",
+  "frase": "Talvez você esteja passando por um problema que parece uma montanha na sua frente, grande demais para atravessar sozinho.",
+  "tag_visual": "picos_neve",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "socorro",
+  "titulo_bloco": "De onde vem o socorro",
+  "frase": "Ou talvez você saia de casa todos os dias com o coração apertado, pensando no trânsito, na violência, na estrada, e em quem você ama e que também está fora de casa.",
+  "tag_visual": "lago_alpino",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "socorro",
+  "titulo_bloco": "De onde vem o socorro",
+  "frase": "E no fundo da alma surge a pergunta que o salmista também fez um dia: de onde vai vir a minha ajuda?",
+  "tag_visual": "montanha",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "socorro",
+  "titulo_bloco": "De onde vem o socorro",
+  "frase": "Você já bateu em tantas portas, já pediu a tantas pessoas, e a resposta foi sempre a mesma: não dá, não posso, não tenho.",
+  "tag_visual": "picos_neve",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "socorro",
+  "titulo_bloco": "De onde vem o socorro",
+  "frase": "Se é assim que você chegou aqui hoje, eu quero orar por você com o Salmo cento e vinte e um, porque o seu socorro tem nome, e Ele não dorme.",
+  "tag_visual": "alpes_verde",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "palavra",
+  "titulo_bloco": "Levanto os meus olhos",
+  "frase": "Ouça a Palavra do Senhor no livro de Salmos, capítulo cento e vinte e um.",
+  "tag_visual": "dolomitas",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "palavra",
+  "titulo_bloco": "Levanto os meus olhos",
+  "frase": "Eu levanto os meus olhos para os montes: de onde vem o meu socorro? O meu socorro vem do Senhor, que fez o céu e a terra.",
+  "tag_visual": "picos_neve",
+  "mostrar_texto": true,
+  "referencia": "Salmo 121:1-2",
+  "destaque": "O meu socorro vem do *Senhor*.",
+  "rodape": "QUE FEZ O CÉU E A TERRA"
+ },
+ {
+  "bloco": "palavra",
+  "titulo_bloco": "Levanto os meus olhos",
+  "frase": "Ele não vai deixar os seus pés tropeçarem; aquele que guarda você não cochila; aquele que guarda o Seu povo nunca dorme.",
+  "tag_visual": "lago_alpino",
+  "mostrar_texto": true,
+  "referencia": "Salmo 121:3-4",
+  "destaque": "Ele *não* dorme.",
+  "rodape": "AQUELE QUE TE GUARDA"
+ },
+ {
+  "bloco": "palavra",
+  "titulo_bloco": "Levanto os meus olhos",
+  "frase": "O Senhor vai proteger você de todo mal, Ele vai guardar a sua vida; o Senhor vai guardar a sua saída e a sua chegada, desde agora e para sempre.",
+  "tag_visual": "aguia_voo",
+  "mostrar_texto": true,
+  "referencia": "Salmo 121:7-8"
+ },
+ {
+  "bloco": "montes",
+  "titulo_bloco": "Olhar para cima",
+  "frase": "Esse salmo era cantado pelos peregrinos que subiam para Jerusalém; o caminho era longo, cheio de perigos, de sol forte de dia e de frio à noite.",
+  "tag_visual": "montanha",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "montes",
+  "titulo_bloco": "Olhar para cima",
+  "frase": "E quando eles olhavam para os montes, sabiam que ali podia ter ladrões escondidos; mas eles levantavam os olhos ainda mais alto, para o Deus que fez os montes.",
+  "tag_visual": "alpes_verde",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "montes",
+  "titulo_bloco": "Olhar para cima",
+  "frase": "Às vezes a gente olha para o problema e só vê a montanha; o salmo nos ensina a olhar além da montanha, para Aquele que é maior do que ela.",
+  "tag_visual": "dolomitas",
+  "mostrar_texto": false,
+  "referencia": null,
+  "destaque": "Olhe além da *montanha*.",
+  "rodape": "PARA QUEM FEZ OS MONTES"
+ },
+ {
+  "bloco": "montes",
+  "titulo_bloco": "Olhar para cima",
+  "frase": "O socorro não vem do chefe, do banco, nem da sorte; vem do Senhor que fez o céu e a terra, e para quem nada é impossível.",
+  "tag_visual": "picos_neve",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "guarda",
+  "titulo_bloco": "Ele não dorme",
+  "frase": "E repara na promessa: aquele que te guarda não dorme; enquanto você dorme, Ele vigia; enquanto você trabalha, Ele cuida; enquanto você viaja, Ele vai junto.",
+  "tag_visual": "lago_alpino",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "guarda",
+  "titulo_bloco": "Ele não dorme",
+  "frase": "Ele guarda a sua saída e a sua chegada: quando você sai de casa de manhã e quando você volta à noite, Ele está no caminho.",
+  "tag_visual": "aguia_voo",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "guarda",
+  "titulo_bloco": "Ele não dorme",
+  "frase": "Isso não quer dizer que nunca vamos enfrentar dificuldades, mas que nunca vamos enfrentar nenhuma delas sozinhos.",
+  "tag_visual": "montanha",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "guarda",
+  "titulo_bloco": "Ele não dorme",
+  "frase": "E Ele é chamado de a sua sombra: tão perto que vai aonde você vai, sem nunca sair do seu lado.",
+  "tag_visual": "dolomitas",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "guarda",
+  "titulo_bloco": "Ele não dorme",
+  "frase": "Vamos orar; e se você precisa de socorro hoje, escreve nos comentários: o meu socorro vem do Senhor; e deixa o seu pedido de oração.",
+  "tag_visual": "alpes_verde",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "oracao",
+  "titulo_bloco": "O meu socorro vem de Ti",
+  "frase": "Senhor, eu levanto os meus olhos para Ti; eu já olhei para todos os lados, e agora eu olho para cima.",
+  "tag_visual": "dolomitas",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "oracao",
+  "titulo_bloco": "O meu socorro vem de Ti",
+  "frase": "Tu conheces a montanha que está na minha frente; eu não consigo atravessá-la sozinho, mas eu sei que Tu fizeste os montes.",
+  "tag_visual": "picos_neve",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "oracao",
+  "titulo_bloco": "O meu socorro vem de Ti",
+  "frase": "Vem em meu socorro, Pai; abre um caminho onde não há caminho, e manda ajuda de onde eu nem imagino.",
+  "tag_visual": "lago_alpino",
+  "mostrar_texto": false,
+  "referencia": null,
+  "destaque": "Vem em meu *socorro*.",
+  "rodape": "ABRE UM CAMINHO"
+ },
+ {
+  "bloco": "oracao",
+  "titulo_bloco": "O meu socorro vem de Ti",
+  "frase": "Guarda os meus pés para que eu não tropece; guarda a minha mente para que eu não desista; e guarda o meu coração para que eu não endureça.",
+  "tag_visual": "montanha",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "oracao",
+  "titulo_bloco": "O meu socorro vem de Ti",
+  "frase": "Sê a minha sombra no calor do dia e a minha proteção no frio da noite.",
+  "tag_visual": "aguia_voo",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "oracao",
+  "titulo_bloco": "O meu socorro vem de Ti",
+  "frase": "E me livra de todo mal: de acidentes, de assaltos, de doenças, de más companhias e de toda armadilha preparada contra mim.",
+  "tag_visual": "alpes_verde",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "oracao",
+  "titulo_bloco": "O meu socorro vem de Ti",
+  "frase": "E quando o medo do amanhã tentar me paralisar, me lembra que a minha ajuda não depende das pessoas, mas de Ti.",
+  "tag_visual": "lago_alpino",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "saida",
+  "titulo_bloco": "Guarda a minha saída e a minha chegada",
+  "frase": "Senhor, guarda a minha saída e a minha chegada; quando eu sair de casa amanhã, vai na minha frente; e quando eu voltar, que eu encontre a minha casa em paz.",
+  "tag_visual": "dolomitas",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "saida",
+  "titulo_bloco": "Guarda a minha saída e a minha chegada",
+  "frase": "Guarda também quem eu amo: os meus filhos na escola, a minha família no trabalho, e quem está viajando pelas estradas.",
+  "tag_visual": "picos_neve",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "saida",
+  "titulo_bloco": "Guarda a minha saída e a minha chegada",
+  "frase": "E nas noites em que eu não conseguir dormir de preocupação, me lembra que Tu não dormes, e que eu posso descansar.",
+  "tag_visual": "lago_alpino",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "saida",
+  "titulo_bloco": "Guarda a minha saída e a minha chegada",
+  "frase": "O meu socorro vem de Ti, Senhor, que fizeste o céu e a terra; desde agora e para sempre.",
+  "tag_visual": "montanha",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "porvoce",
+  "titulo_bloco": "Por quem precisa de socorro",
+  "frase": "Agora, Senhor, eu levanto em oração cada pessoa que está ouvindo e que precisa de socorro hoje.",
+  "tag_visual": "aguia_voo",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "porvoce",
+  "titulo_bloco": "Por quem precisa de socorro",
+  "frase": "Tu conheces quem está sem saída, quem está endividado, quem está doente, quem está sozinho, e quem está enfrentando uma batalha que ninguém vê.",
+  "tag_visual": "alpes_verde",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "porvoce",
+  "titulo_bloco": "Por quem precisa de socorro",
+  "frase": "Pai, envia o Teu socorro para cada um deles; abre portas, toca corações, e coloca pessoas certas no caminho de quem precisa.",
+  "tag_visual": "dolomitas",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "porvoce",
+  "titulo_bloco": "Por quem precisa de socorro",
+  "frase": "Guarda os motoristas, os que trabalham de madrugada, os que andam pelas ruas perigosas, e os que estão longe de casa.",
+  "tag_visual": "picos_neve",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "porvoce",
+  "titulo_bloco": "Por quem precisa de socorro",
+  "frase": "E pelos que estão viajando hoje, pelas estradas, pelos céus e pelos mares, Senhor, guarda a saída e a chegada de cada um.",
+  "tag_visual": "montanha",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "porvoce",
+  "titulo_bloco": "Por quem precisa de socorro",
+  "frase": "Em nome de Jesus, amém.",
+  "tag_visual": "lago_alpino",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "passo",
+  "titulo_bloco": "Uma palavra para você",
+  "frase": "Quero te deixar uma palavra para hoje: antes de olhar para o problema, levante os olhos.",
+  "tag_visual": "montanha",
+  "mostrar_texto": false,
+  "referencia": null,
+  "destaque": "Levante os *olhos*.",
+  "rodape": "O SOCORRO VEM DO ALTO"
+ },
+ {
+  "bloco": "passo",
+  "titulo_bloco": "Uma palavra para você",
+  "frase": "Amanhã, antes de sair de casa, diga em voz baixa: o Senhor guarda a minha saída e a minha chegada; e saia em paz.",
+  "tag_visual": "aguia_voo",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "passo",
+  "titulo_bloco": "Uma palavra para você",
+  "frase": "E lembre: você pode até cansar, mas Aquele que te guarda não cochila e não dorme.",
+  "tag_visual": "alpes_verde",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "final",
+  "titulo_bloco": "Fica com Deus",
+  "frase": "Se esta oração tocou o seu coração, se inscreva no canal e ative o sininho, e deixa o seu like, para que esta mensagem chegue a mais pessoas que precisam de socorro.",
+  "tag_visual": "dolomitas",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "final",
+  "titulo_bloco": "Fica com Deus",
+  "frase": "E nos comentários, deixa o seu pedido de oração; e compartilha este vídeo com alguém que está passando por uma montanha difícil.",
+  "tag_visual": "picos_neve",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "final",
+  "titulo_bloco": "Fica com Deus",
+  "frase": "O seu socorro vem do Senhor. Até a próxima oração. Fica com Deus.",
+  "tag_visual": "lago_alpino",
+  "mostrar_texto": false,
+  "referencia": null
+ }
+]

@@ -1,0 +1,314 @@
+[
+ {
+  "bloco": "casamento",
+  "titulo_bloco": "Quando o amor esfria",
+  "frase": "Tem casamentos que não acabam de uma vez; eles vão esfriando devagar, entre uma conta atrasada, uma palavra dura e uma conversa que nunca acontece.",
+  "tag_visual": "dolomitas",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "casamento",
+  "titulo_bloco": "Quando o amor esfria",
+  "frase": "Talvez hoje vocês morem na mesma casa, durmam na mesma cama, mas vivam como dois estranhos, cada um no seu canto, cada um com a sua mágoa.",
+  "tag_visual": "lago_alpino",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "casamento",
+  "titulo_bloco": "Quando o amor esfria",
+  "frase": "Ou talvez as brigas tenham ficado frequentes demais, e qualquer assunto vira discussão: o dinheiro, os filhos, a família, o celular.",
+  "tag_visual": "campo_flores",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "casamento",
+  "titulo_bloco": "Quando o amor esfria",
+  "frase": "E você se pergunta se ainda existe jeito, se o amor do começo ainda está ali em algum lugar, ou se já é tarde demais.",
+  "tag_visual": "nascer_sol",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "casamento",
+  "titulo_bloco": "Quando o amor esfria",
+  "frase": "Se é assim que você chegou aqui hoje, eu quero orar por você e pelo seu casamento, porque Deus é especialista em restaurar aquilo que parece perdido.",
+  "tag_visual": "cachoeira",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "palavra",
+  "titulo_bloco": "O cordão de três dobras",
+  "frase": "Ouça a Palavra do Senhor no livro de Eclesiastes, capítulo quatro, versículo doze.",
+  "tag_visual": "dolomitas",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "palavra",
+  "titulo_bloco": "O cordão de três dobras",
+  "frase": "Um homem sozinho pode ser vencido, mas dois conseguem resistir; e o cordão de três dobras não se rompe com facilidade.",
+  "tag_visual": "lago_alpino",
+  "mostrar_texto": true,
+  "referencia": "Eclesiastes 4:12",
+  "destaque": "O cordão de *três* dobras.",
+  "rodape": "NÃO SE ROMPE COM FACILIDADE"
+ },
+ {
+  "bloco": "palavra",
+  "titulo_bloco": "O cordão de três dobras",
+  "frase": "E Paulo descreve o amor: o amor é paciente, o amor é bondoso; não se irrita facilmente, não guarda rancor; tudo sofre, tudo crê, tudo espera e tudo suporta.",
+  "tag_visual": "campo_flores",
+  "mostrar_texto": true,
+  "referencia": "1 Coríntios 13:4-7",
+  "destaque": "O amor é *paciente*.",
+  "rodape": "TUDO ESPERA, TUDO SUPORTA"
+ },
+ {
+  "bloco": "palavra",
+  "titulo_bloco": "O cordão de três dobras",
+  "frase": "E ele aconselha os casais: se vocês ficarem irados, não pequem; não deixem o sol se pôr sobre a sua raiva.",
+  "tag_visual": "nascer_sol",
+  "mostrar_texto": true,
+  "referencia": "Efésios 4:26"
+ },
+ {
+  "bloco": "cordao",
+  "titulo_bloco": "Deus no meio dos dois",
+  "frase": "Repara que o sábio fala de dois, mas o cordão tem três dobras; quando Deus está no meio do casal, Ele é a terceira dobra que segura quando as outras duas estão fracas.",
+  "tag_visual": "riacho",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "cordao",
+  "titulo_bloco": "Deus no meio dos dois",
+  "frase": "Um casamento não se sustenta só com sentimento, porque sentimento vai e vem; ele se sustenta com aliança, com decisão e com a presença de Deus.",
+  "tag_visual": "cachoeira",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "cordao",
+  "titulo_bloco": "Deus no meio dos dois",
+  "frase": "E o amor que Paulo descreve não é o amor de filme; é o amor de todo dia, que escolhe ter paciência, que escolhe perdoar, e que escolhe ficar.",
+  "tag_visual": "dolomitas",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "cordao",
+  "titulo_bloco": "Deus no meio dos dois",
+  "frase": "Não deixar o sol se pôr sobre a raiva é não deixar a mágoa dormir com vocês; é resolver hoje o que, se ficar para amanhã, vai virar muro.",
+  "tag_visual": "lago_alpino",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "cuidado",
+  "titulo_bloco": "O que salva um casamento",
+  "frase": "Às vezes o que falta não é amor, é cuidado: um bom dia sincero, um elogio, um obrigado, um pedido de desculpa sem orgulho.",
+  "tag_visual": "campo_flores",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "cuidado",
+  "titulo_bloco": "O que salva um casamento",
+  "frase": "E nenhum casamento é restaurado com um tentando mudar o outro; ele começa a mudar quando cada um pede a Deus que mude primeiro o próprio coração.",
+  "tag_visual": "nascer_sol",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "cuidado",
+  "titulo_bloco": "O que salva um casamento",
+  "frase": "Mas se no seu casamento existe violência, agressão ou ameaça, isso não é falta de oração: procure ajuda e proteção, ligue para o número cento e oitenta; Deus não quer você em perigo.",
+  "tag_visual": "riacho",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "cuidado",
+  "titulo_bloco": "O que salva um casamento",
+  "frase": "Vamos orar; e se você quer entregar o seu casamento a Deus, escreve nos comentários: o nosso cordão tem três dobras; e deixa o seu nome e o nome de quem você ama.",
+  "tag_visual": "cachoeira",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "oracao",
+  "titulo_bloco": "Restaura o nosso casamento",
+  "frase": "Senhor, eu Te entrego o meu casamento; Tu estavas lá no dia em que nós dissemos sim, e eu Te peço que entre de novo na nossa história.",
+  "tag_visual": "dolomitas",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "oracao",
+  "titulo_bloco": "Restaura o nosso casamento",
+  "frase": "Onde o amor esfriou, acende de novo a chama; onde existe mágoa, traz perdão; e onde existe silêncio, abre o caminho para uma conversa sincera.",
+  "tag_visual": "lago_alpino",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "oracao",
+  "titulo_bloco": "Restaura o nosso casamento",
+  "frase": "Seja a terceira dobra do nosso cordão, Pai; segura o nosso casamento quando nós estivermos fracos e cansados.",
+  "tag_visual": "campo_flores",
+  "mostrar_texto": false,
+  "referencia": null,
+  "destaque": "Seja a *terceira* dobra.",
+  "rodape": "SEGURA O NOSSO CASAMENTO"
+ },
+ {
+  "bloco": "oracao",
+  "titulo_bloco": "Restaura o nosso casamento",
+  "frase": "Tira do meio de nós o orgulho, a comparação e a vontade de ganhar a discussão; e ensina a gente a perder a briga para ganhar o casamento.",
+  "tag_visual": "nascer_sol",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "oracao",
+  "titulo_bloco": "Restaura o nosso casamento",
+  "frase": "Protege a nossa casa de toda traição, de toda mentira e de toda influência que quer separar o que Tu uniste.",
+  "tag_visual": "cachoeira",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "oracao",
+  "titulo_bloco": "Restaura o nosso casamento",
+  "frase": "E abençoa as nossas finanças, para que o dinheiro não seja motivo de briga, mas de parceria.",
+  "tag_visual": "riacho",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "mudar",
+  "titulo_bloco": "Começa por mim",
+  "frase": "Senhor, começa por mim; me ensina a amar com paciência, a falar com carinho e a ouvir antes de responder.",
+  "tag_visual": "dolomitas",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "mudar",
+  "titulo_bloco": "Começa por mim",
+  "frase": "Me dá olhos para enxergar o que existe de bom na pessoa que está do meu lado, e não só os defeitos.",
+  "tag_visual": "lago_alpino",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "mudar",
+  "titulo_bloco": "Começa por mim",
+  "frase": "Cura as feridas que nós causamos um no outro, as palavras duras, as ausências e as promessas quebradas.",
+  "tag_visual": "campo_flores",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "mudar",
+  "titulo_bloco": "Começa por mim",
+  "frase": "E faz o nosso casamento ser um lugar de paz, de amizade e de oração, onde os nossos filhos vejam o Teu amor de perto.",
+  "tag_visual": "nascer_sol",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "porvoce",
+  "titulo_bloco": "Por cada casal",
+  "frase": "Agora, Senhor, eu levanto em oração cada casal que está ouvindo esta oração.",
+  "tag_visual": "cachoeira",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "porvoce",
+  "titulo_bloco": "Por cada casal",
+  "frase": "Tu conheces os casamentos que estão por um fio, os que foram feridos por uma traição, os que estão cansados pela rotina, e os que estão separados pela distância.",
+  "tag_visual": "riacho",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "porvoce",
+  "titulo_bloco": "Por cada casal",
+  "frase": "Pai, restaura cada um deles; reconstrói a confiança, devolve o carinho, e faz nascer de novo a amizade que foi se perdendo.",
+  "tag_visual": "dolomitas",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "porvoce",
+  "titulo_bloco": "Por cada casal",
+  "frase": "Abençoa também os que estão noivos e os recém-casados, para que construam o casamento sobre a rocha desde o começo.",
+  "tag_visual": "lago_alpino",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "porvoce",
+  "titulo_bloco": "Por cada casal",
+  "frase": "E sustenta quem está sofrendo sozinho, esperando o cônjuge voltar para Deus e para casa; dá paciência, sabedoria e esperança.",
+  "tag_visual": "campo_flores",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "porvoce",
+  "titulo_bloco": "Por cada casal",
+  "frase": "Em nome de Jesus, amém.",
+  "tag_visual": "nascer_sol",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "passo",
+  "titulo_bloco": "Uma palavra para você",
+  "frase": "Quero te deixar um desafio para hoje: faça um gesto de carinho sem esperar nada em troca; um abraço, um bilhete, um elogio ou uma oração pela pessoa que você ama.",
+  "tag_visual": "cachoeira",
+  "mostrar_texto": false,
+  "referencia": null,
+  "destaque": "Um gesto de *carinho*.",
+  "rodape": "HOJE, SEM ESPERAR NADA"
+ },
+ {
+  "bloco": "passo",
+  "titulo_bloco": "Uma palavra para você",
+  "frase": "E antes de dormir, não deixe o sol se pôr sobre a raiva; peça perdão ou perdoe, mesmo que seja difícil.",
+  "tag_visual": "riacho",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "final",
+  "titulo_bloco": "Fica com Deus",
+  "frase": "Se esta oração tocou o seu coração, se inscreva no canal e ative o sininho, e deixa o seu like, para que esta mensagem chegue a mais casais que precisam de restauração.",
+  "tag_visual": "dolomitas",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "final",
+  "titulo_bloco": "Fica com Deus",
+  "frase": "E nos comentários, deixa o seu nome e o nome de quem você ama, que eu vou orar pelo casamento de vocês; e compartilha este vídeo com o seu cônjuge.",
+  "tag_visual": "lago_alpino",
+  "mostrar_texto": false,
+  "referencia": null
+ },
+ {
+  "bloco": "final",
+  "titulo_bloco": "Fica com Deus",
+  "frase": "O cordão de três dobras não se rompe com facilidade. Até a próxima oração. Fica com Deus.",
+  "tag_visual": "campo_flores",
+  "mostrar_texto": false,
+  "referencia": null
+ }
+]

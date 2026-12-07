@@ -72,6 +72,7 @@ def make_shot(it, frames, pool):
         sh["face0"] = sh["face1"] = f if (f and f[2] >= 0.12 and not any(k in sh["src"] for k in NOFACE)) else None
         return camera.plan(sh, len(USED))
     n = it["name"]; m = pmeta(n); _rot[0] += 1
+    if m["kind"] == "print": m = {**m, "kind": "full"}   # owner, Dec 2026: no framed prints, every photo full-bleed
     if m["kind"] == "full":
         sh = {"kind": "photo", "src": f"{PHD}/p/{n}.jpg", "frames": frames, "face0": m["face"], "face1": m["face"], "grade": "color", "shot": "photo", "amp": 0.08}
         return camera.plan(sh, _rot[0])
@@ -84,8 +85,9 @@ def make_shot(it, frames, pool):
         x = take(pool, "panel")
         if x and x["name"] != n and x["name"] not in [y["name"] for y in more]: more.append(x)
     names = [n] + [x["name"] for x in more]; k = len(names)
-    if k == 1:   # nothing to pair with: print it on paper (never the same photo twice side by side)
-        return plate_shot("print", frames, photo=f"p/{n}", caption="", pos=obj_pos(n, 1112, 690, 0.4), rot=[-1.2, 1.0, -0.6][_rot[0] % 3], amp=0.06)
+    if k == 1:   # nothing to pair with: full-bleed, framed on the face
+        sh = {"kind": "photo", "src": f"{PHD}/p/{n}.jpg", "frames": frames, "face0": m["face"], "face1": m["face"], "grade": "color", "shot": "photo", "amp": 0.08}
+        return camera.plan(sh, _rot[0])
     w = (1920 - 10 * (k - 1)) / k
     photos = [{"photo": f"p/{x}", "pos": obj_pos(x, w, 1080)} for x in names]
     return plate_shot("duo" if k == 2 else "trio", frames, photos=photos, amp=0.04)   # all panels at once: a half-black frame reads as an error
@@ -156,7 +158,7 @@ SEQ = [
  L("c00", F(.34, "va1", ("bigquote", dict(text="I genuinely", rest=" believe yes."), 0.25, None)),
       F(.30, "@wg_close14", ("bigquote", dict(text="I genuinely believe", rest=" yes."), 0.0, None), cut=12),
       F(.36, "va5", ("bigquote", dict(text="I genuinely believe *yes.*", who="ARSÈNE WENGER · ASKED IF ARTETA CAN WIN THE LEAGUE · OCTOBER 2020"), 0.0, None)), music="drone"),
- L("i01", F(.12, "@wg_clasp", SL("October 2020 — Arsène Wenger", a=0.2, b=-0.1), cut=12), F(.13, "va2"), F(.12, "walk", SL("October 2020 — his book tour, London", a=0.2, b=-0.1)),
+ L("i01", F(.12, "@wg_clasp", SL("October 2020 — Arsène Wenger", a=0.2, b=-0.1), cut=12), F(.13, "va2"), F(.12, "@wg_15", SL("October 2020 — his book tour", a=0.2, b=-0.1), cut=12),
       PLT(.22, "clipping", bg=ph("wg_arms38"), source="SKY SPORTS", date="13 October 2020", text="Arsène Wenger says Arsenal can *win the Premier League* under Mikel Arteta",
           note="Headline · skysports.com", size=56, sfx="paper"),
       F(.12, "va3"), F(.13, "@ar_jacket", cut=12), F(.16, "@ar_coat", cut=12)),
@@ -332,6 +334,10 @@ def main():
             for x in shots:
                 if x["kind"] in ("video", "photo") and x.get("face0"):
                     x["frx"] = 0.6; x.update(camera.plan({k: v for k, v in x.items() if k not in ("z0", "z1", "fx0", "fx1", "fy0", "fy1")}))
+        if s["start"] < 105:
+            for x in shots:
+                if x["kind"] in ("photo", "video") and not x.get("pillar"): x["punch"] = 0.045
+        if any(x["kind"] == "plate" and "_impact" in str(x.get("states")) for x in shots): sc["flash"] = True
         sc.update(shots=shots, ovs=ovs, sfx=sfx)
         if s.get("card") in ("chapter", "title", "end"): sc["fin"] = 0.45
         if nxt and nxt.get("card") in ("chapter", "end"): sc["fout"] = 0.35

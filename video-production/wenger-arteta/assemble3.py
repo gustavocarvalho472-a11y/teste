@@ -43,6 +43,7 @@ class Mover:
         sh = self.sh; p = ease(i / self.n)
         z = sh.get("z0", 1) + (sh.get("z1", 1) - sh.get("z0", 1)) * p
         fx = sh.get("fx0", .5) + (sh.get("fx1", .5) - sh.get("fx0", .5)) * p; fy = sh.get("fy0", .5) + (sh.get("fy1", .5) - sh.get("fy0", .5)) * p
+        if sh.get("punch"): z *= 1 + sh["punch"] * (1 - ease(min(1.0, i / 10)))   # attention punch: starts 4-5% tighter, settles in 0.4 s
         S = self.s0 * z; Wz, Hz = self.cw * S, self.ch * S
         x = min(max(fx * Wz - sh.get("frx", .5) * W, 0), Wz - W); y = min(max(fy * Hz - sh.get("fry", .5) * H, 0), Hz - H)
         k = S / self.pre
@@ -92,7 +93,7 @@ def frames_video(sh):
 def shot_frames(sh):
     return {"photo": frames_photo, "plate": frames_plate, "video": frames_video}[sh["kind"]](sh)
 
-GLIDE = {"_l3.png": 18, "_slate.png": 10, "_score.png": 10, "_cta.png": 14}
+GLIDE = {"_l3.png": 18, "_slate.png": 10, "_score.png": 10, "_cta.png": 14, "_bigquote.png": 26}
 def encode(s):
     out = f"{B}/seg/{s['id']}.mp4"; nf = s["nf"]; D = nf / FPS
     if REUSE and os.path.exists(out) and os.path.getsize(out) > 1000: return out
@@ -109,6 +110,7 @@ def encode(s):
         cur = f"[b{j + 1}]"
     fades = []
     if s.get("fin"): fades.append(f"fade=t=in:st=0:d={s['fin']}")
+    if s.get("flash"): fades.append("eq=brightness='0.22*max(0\\,1-t/0.22)':eval=frame")   # soft light hit on stat cards
     if s.get("fout"): fades.append(f"fade=t=out:st={D - s['fout']:.2f}:d={s['fout']}")
     fc.append(f"{cur}{','.join(fades) or 'null'},format=yuv420p[o]")
     p = subprocess.Popen(cmd + ["-filter_complex", ";".join(fc), "-map", "[o]", "-frames:v", str(nf)] + X264 + [out], stdin=subprocess.PIPE, stderr=subprocess.PIPE)

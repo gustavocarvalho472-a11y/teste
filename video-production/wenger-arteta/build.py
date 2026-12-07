@@ -155,19 +155,18 @@ Q = lambda n: bgfit(n)
 
 SEQ = [
  # ---------------------------------------------------------------- cold open (v2): Wenger in colour, October 2020, the sentence revealed word by word
- L("c00", F(.34, "va1", ("bigquote", dict(text="I genuinely", rest=" believe yes."), 0.25, None)),
-      F(.30, "@wg_close14", ("bigquote", dict(text="I genuinely believe", rest=" yes."), 0.0, None), cut=12),
-      F(.36, "va5", ("bigquote", dict(text="I genuinely believe *yes.*", who="ARSÈNE WENGER · ASKED IF ARTETA CAN WIN THE LEAGUE · OCTOBER 2020"), 0.0, None)), music="drone"),
- L("i01", F(.12, "@wg_clasp", SL("October 2020 — Arsène Wenger", a=0.2, b=-0.1), cut=12), F(.13, "va2"), F(.12, "@wg_15", SL("October 2020 — his book tour", a=0.2, b=-0.1), cut=12),
-      PLT(.22, "clipping", bg=ph("wg_arms38"), source="SKY SPORTS", date="13 October 2020", text="Arsène Wenger says Arsenal can *win the Premier League* under Mikel Arteta",
+ L("c00", F(.5, "va1", ("bigquote", dict(text="I genuinely believe", rest=" yes."), 0.3, None)),
+      F(.5, "@wg_close14", ("bigquote", dict(text="I genuinely believe *yes.*", who="ARSÈNE WENGER · ASKED IF ARTETA CAN WIN THE LEAGUE · OCTOBER 2020"), 0.0, None), cut=12), music="drone"),
+ L("i01", F(.22, "@wg_clasp", SL("October 2020 — Arsène Wenger", a=0.2, b=-0.1), cut=12), F(.17, "va2"),
+      PLT(.27, "clipping", bg=ph("wg_arms38"), source="SKY SPORTS", date="13 October 2020", text="Arsène Wenger says Arsenal can *win the Premier League* under Mikel Arteta",
           note="Headline · skysports.com", size=56, sfx="paper"),
-      F(.12, "va3"), F(.13, "@ar_jacket", cut=12), F(.16, "@ar_coat", cut=12)),
- L("i02", F(.16, "@ar_down", cut=12), F(.15, "@ar_serious", cut=12),
-      PLT(.22, "impact", big="15th", label="Premier League · Christmas 2020 · 14 points from 14 games", **Q("ar_walk_down"), size=330, sfx="hit", focus=(0.3, 0.35)),
-      F(.15, "@ar_dark2", cut=12), F(.16, "@ar_10", cut=12), F(.16, "@ar_mj", cut=12), pad=0.3),
- L("i03", F(.14, "@ar_17", cut=12), F(.14, "@ar_tunnel", cut=12),
-      PLT(.2, "impact", big="20th", label="Premier League · 28 August 2021 · after Man City 5–0 Arsenal", **Q("ar_14"), size=330, sfx="hit", focus=(0.3, 0.35)),
-      F(.18, "@ar_w8", SL("2011 — Wenger and his new midfielder", a=0.2, b=-0.1), cut=12), F(.34, "@wg_think,ar_pl_red", cut=12), pad=0.3),
+      F(.17, "@wg_15", cut=12), F(.17, "@ar_jacket,ar_coat", cut=12)),
+ L("i02", F(.3, "@ar_down", cut=12),
+      PLT(.3, "impact", big="15th", label="Premier League · Christmas 2020 · 14 points from 14 games", **Q("ar_walk_down"), size=330, sfx="hit", focus=(0.3, 0.35)),
+      F(.4, "@ar_dark2,ar_mj", cut=12), pad=0.3),
+ L("i03", F(.2, "@ar_17", cut=12),
+      PLT(.25, "impact", big="20th", label="Premier League · 28 August 2021 · after Man City 5–0 Arsenal", **Q("ar_14"), size=330, sfx="hit", focus=(0.3, 0.35)),
+      F(.25, "@ar_w8", SL("2011 — Wenger and his new midfielder", a=0.2, b=-0.1), cut=12), F(.3, "@wg_think,ar_pl_red", cut=12), pad=0.3),
  L("i04", PLT(.55, "timeline", title="THREE SEASONS · THREE TIMES SECOND", sfx="whoosh",
           states=[(0.0, dict(hi=0)), (2.4, dict(hi=1)), (4.8, dict(hi=2))],
           items=[[ph("city23"), "2022/23 · 2nd", "City champions after 248 days of Arsenal on top"], [ph("pep_fist"), "2023/24 · 2nd", "89 points · two short of City"],
@@ -176,9 +175,9 @@ SEQ = [
  CARD("quote", 3.2, sfx="hit", text="<em>Handbrake on.</em>", who="Gary Neville &amp; Jamie Carragher on Arteta's Arsenal · Sky Sports · after Arsenal 1–1 Man City, 21 September 2025",
       **Q("gn_carra"), size=150),
  L("i05", F(.45, "va4"), F(.55, "@wg_point,wg_walk", cut=12), pad=0.4),
- L("i06", F(.12, "@t26_room", SL("19 · 05 · 2026", a=0.2, b=-0.1), cut=12), F(.12, "@t26_02,t26_p4", cut=12), F(.12, "@t26_kiss,t26_13", cut=12),
-      PLT(.16, "impact", big="22<br>years", label="Arsenal · champions of England · 2025/26", **Q("t26_lift5"), size=230, sfx="hit", focus=(0.3, 0.35)),
-      F(.12, "@wg_build", cut=12), F(.16, "@ar_fa_bus", cut=12), F(.2, "@ar_pl_red2", SL("2011 — Arsenal", a=0.2, b=-0.1), cut=12)),
+ L("i06", F(.2, "@t26_room", SL("19 · 05 · 2026", a=0.2, b=-0.1), cut=12), F(.18, "@t26_kiss,t26_13", cut=12),
+      PLT(.2, "impact", big="22<br>years", label="Arsenal · champions of England · 2025/26", **Q("t26_lift5"), size=230, sfx="hit", focus=(0.3, 0.35)),
+      F(.2, "@wg_build", cut=12), F(.22, "@ar_pl_red2", SL("2011 — Arsenal", a=0.2, b=-0.1), cut=12)),
  CARD("title", 3.4, sfx="title", kicker="A football story", l1="Wenger Was Right", l2="<i>About Arteta All Along.</i>",
       sub="2020 · \"I genuinely believe yes\" &nbsp;·&nbsp; 2026 · Champions", photo=ph("wg_close"), pos="50% 30%"),
  # ---------------------------------------------------------------- 01 · the man Wenger chose
@@ -334,9 +333,6 @@ def main():
             for x in shots:
                 if x["kind"] in ("video", "photo") and x.get("face0"):
                     x["frx"] = 0.6; x.update(camera.plan({k: v for k, v in x.items() if k not in ("z0", "z1", "fx0", "fx1", "fy0", "fy1")}))
-        if s["start"] < 105:
-            for x in shots:
-                if x["kind"] in ("photo", "video") and not x.get("pillar"): x["punch"] = 0.045
         if any(x["kind"] == "plate" and "_impact" in str(x.get("states")) for x in shots): sc["flash"] = True
         sc.update(shots=shots, ovs=ovs, sfx=sfx)
         if s.get("card") in ("chapter", "title", "end"): sc["fin"] = 0.45

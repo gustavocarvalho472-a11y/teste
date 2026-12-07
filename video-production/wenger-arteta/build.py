@@ -20,7 +20,7 @@ def pmeta(n):
         if face == "auto": face = faces.face_box(f)
         _meta[n] = {"w": w, "h": h, "face": face, "kind": "full" if w >= 1440 else ("print" if w / h >= 1.25 else "panel")}
     return _meta[n]
-FIX = {}
+FIX = {"ar_sorry": {"face0": [0.52, 0.18, 0.2]}, "kid_13": {"face0": [0.5, 0.3, 0.2]}}
 def obj_pos(n, pw, ph, ycen=0.36):
     """CSS background-position that puts the face at the centre of a pw x ph panel (eyes on the upper third)."""
     m = pmeta(n); f = m["face"]
@@ -143,7 +143,7 @@ NOFACE = (RET,)
 def Vs(a, b): return V(STAT, a, b)
 POOLS = {
  "st_a": [Vs(0.2, 2.6)], "st_b": [Vs(3.0, 5.6)], "st_c": [Vs(9.4, 11.9)], "st_d": [Vs(14.6, 17.1)],
- "ret_a": [V(RET, 4.0, 6.5)],
+ "ret_a": [V(RET, 19.0, 21.5)],
 }
 Q = lambda n: bgfit(n)
 
@@ -194,7 +194,7 @@ SEQ = [
       F(.3, "@kid_10", SC("ARS", "3 – 1", "CHE", "FT · Emirates · 26.12.2020", "Seven league games unbeaten", a=0.3), cut=12)),
  L("n11", F(.6, "@ar_down2", SC("MCI", "5 – 0", "ARS", "FT · Etihad · 28.08.2021", "Three games · no goals · bottom", a=0.3), cut=12),
       PLT(.4, "impact", big="Trust the<br>process", label="August 2021 · the slogan becomes a joke", **Q("ar_cross"), size=170, sfx="hit", focus=(0.3, 0.35))),
- SB(SORRY, 150.9, 4.6, [(0.0, 4.55, "I'm sorry we cannot give the result right now, and *we have to fix it.*", "Mikel Arteta · 28 August 2021")], visual="@ar_fists", vcut=12),
+ SB(SORRY, 150.9, 4.6, [(0.0, 4.55, "I'm sorry we cannot give the result right now, and *we have to fix it.*", "Mikel Arteta · 28 August 2021")], visual="@ar_sorry", vcut=12),
  L("n12", F(.35, "@kid_13", cut=12), F(.3, "@kid_02,ar_clap15", cut=12),
       PLT(.35, "impact", big="5th", label="2021/22 · bottom in August, fifth in May", **Q("ar_smile"), size=330, sfx="hit", focus=(0.3, 0.35))),
  # ---------------------------------------------------------------- 04 · the night Wenger came home
@@ -226,7 +226,7 @@ SEQ = [
  # ---------------------------------------------------------------- final · the trophy that waited in the dark
  CARD("chapter", 2.9, num="07", date="2023 — 2026", title="The Trophy That<br>Waited in the Dark", size=120, synopsis="A statue outside. A silhouette inside.", photo=ph("tr_dark"), pos=chap("tr_dark")),
  L("n24", F(.26, "st_b", SL("Emirates Stadium — the Wenger statue, unveiled October 2023", a=0.3, b=-0.2)), F(.24, "@statue_head", cut=12), F(.22, "st_a"), F(.28, "@wg_troph03", cut=12)),
- L("n25", PLT(.6, "impact", big="Unlit", label="Arsenal training ground · a trophy silhouette, dark until the title", **Q("tr_dark2"), size=300, sfx=None, focus=(0.3, 0.35)),
+ L("n25", PLT(.6, "impact", big="Unlit", label="Arsenal training ground · a trophy silhouette, dark until the title", **Q("tr_dark3"), size=300, sfx=None, focus=(0.3, 0.35)),
       F(.4, "@t26_19", cut=12)),
  L("n26", F(.37, "@wg_inv", SL("2004 — the last title, until now", a=0.3, b=-0.2), cut=12), F(.18, "st_c"), F(.45, "@ar_bw_troph,wg_close08b", cut=12)),
  CARD("quote", 4.6, sfx=None, text="I genuinely believe <em>yes.</em>", who="Arsène Wenger on Mikel Arteta · October 2020", **Q("wg_bench"), size=120),

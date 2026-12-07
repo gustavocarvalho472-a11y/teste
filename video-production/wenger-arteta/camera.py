@@ -52,6 +52,7 @@ def plan(shot, i=0):
     zmax = 1.0 if kind == "plate" else max(1.0, (MAXMAG_PHOTO if kind == "photo" else shot.get("maxmag", MAXMAG)) / s0)
     if kind == "plate":
         zmax = 1.08
+    if kind == "photo": zmax = max(zmax, 1.08)   # low-res photos still get a slow push (a dead-still frame reads as frozen)
     zmax = min(zmax, max(1.0, shot.get("zcap", 9.0)))   # moving subjects: keep a looser frame so they stay in shot
     f0, f1 = shot.get("face0"), shot.get("face1") or shot.get("face0")
     if f0 is None and f1 is not None: f0 = f1

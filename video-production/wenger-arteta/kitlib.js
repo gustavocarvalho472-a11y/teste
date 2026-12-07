@@ -54,6 +54,12 @@ const OV = {
   // name super: serif name + mono role. Once per person, the first time we see them.
   l3: p => `${p.shade === false ? '' : '<div class="shade-b"></div>'}<div class="l3" style="bottom:${p.bottom || 210}px"><div class="r"></div><div class="n">${p.name}</div><div class="t">${p.role}</div></div>`,
   // soundbite subtitle (one phrase per PNG). The scene gets one 'shade' overlay for its whole length.
+  // big quote over a full-bleed photo/video, revealed word by word (one overlay per state)
+  bigquote: p => `<div class="abs" style="inset:0;background:linear-gradient(0deg,rgba(0,0,0,.82),rgba(0,0,0,.35) 45%,rgba(0,0,0,0) 70%)"></div>
+    <div class="abs" style="left:${T.m}px;bottom:150px;width:1500px">
+      <div style="font:400 160px/0.6 Serif;color:${T.lime};height:70px">“</div>
+      <div style="font:italic 400 ${p.size || 118}px/1.08 Serif;color:#fff;text-shadow:0 6px 30px rgba(0,0,0,.6)">${hl(p.text)}<span style="opacity:0">${p.rest || ''}</span></div>
+      <div class="mono" style="font-size:22px;color:${T.lime};margin-top:34px;letter-spacing:.16em;opacity:${p.who ? 1 : 0}">${p.who || '&nbsp;'}</div></div>`,
   sub: p => `<div class="sub">${p.who ? `<span class="who">${p.who}</span>` : ''}${hl(p.text)}</div>`,
   shade: () => `<div class="shade-b"></div>`,
   // final score, top-left, with an optional lime note under it.

@@ -22,16 +22,16 @@ In October 2020, Arsène Wenger was asked if Mikel Arteta could win the Premier 
 This is the story of what Wenger saw in his former captain, long before the results proved him right.
 
 0:00 "I genuinely believe yes"
-1:33 The Man Wenger Chose
-2:25 The Arsenal He Left Behind
-3:06 The Cost of Believing
-4:21 The Night Wenger Came Home
-5:03 Three Seasons of Second
-5:56 Twenty-Two Years
-6:45 The Trophy That Waited in the Dark
+1:41 The Man Wenger Chose
+2:36 The Arsenal He Left Behind
+3:20 The Cost of Believing
+4:36 The Night Wenger Came Home
+5:22 Three Seasons of Second
+6:19 Twenty-Two Years
+7:10 The Trophy That Waited in the Dark
 
 Sources: Sky Sports (Wenger, 13 Oct 2020; Gary Neville, 22 Dec 2020; Neville & Carragher, 22 Sep 2025), FourFourTwo (Arteta on Wenger, Nov 2021), AFTV (Wenger, Jan 2026), Arsenal FC (Wenger message, 19 May 2026; Wenger statue), BT Sport (Arteta, 28 Aug 2021), Premier League (trophy silhouette), ESPN.
-Footage used for commentary and criticism: AFTV, Arsenal FC, supporters' video. Interview audio: BT Sport. Photos: press photography.
+Footage used for commentary and criticism: VA Plus, AFTV, Arsenal FC, supporters' video. Interview audio: BT Sport. Photos: press photography.
 Narration: AI voice. Music: AI-generated.
 ```
 
@@ -45,5 +45,5 @@ Wenger said it in October 2020, weeks before Arsenal sank to 15th. Did you belie
 
 ## Notas
 - Publicar primeiro como não listado (checar Content ID por 24 h).
-- A fala de 2020 do Wenger aparece como cartão de citação: o vídeo original da Sky é bloqueado fora do Reino Unido.
+- v2: abertura com o Wenger em cores (entrevista VA Plus, out/2020) e a frase de 2020 em texto; o vídeo original da Sky é bloqueado fora do Reino Unido.
 - O trecho do Arteta de 2021 (entrevista BT Sport com o painel da Premier League) entra só com áudio sobre foto.

@@ -3,231 +3,231 @@
   "frases": [
    0
   ],
-  "bloco": "casa",
-  "tag": "alpes",
+  "bloco": "filhos",
+  "tag": "picos_neve",
   "inicio": 0.0,
-  "fim": 5.473,
+  "fim": 5.547,
   "clip": {
-   "id": 32730916,
-   "tag": "alpes",
-   "duracao": 17,
-   "autor": "Eclipse Chasers",
-   "autor_url": "https://www.pexels.com/@eclipse-chasers-716719984",
-   "url": "https://www.pexels.com/video/stunning-timelapse-of-swiss-mountains-and-lakes-32730916/",
-   "arquivo": "https://videos.pexels.com/video-files/32730916/13954198_1920_1080_30fps.mp4",
+   "id": 36482374,
+   "tag": "picos_neve",
+   "duracao": 12,
+   "autor": "Alex Moliski",
+   "autor_url": "https://www.pexels.com/@alexmoliski",
+   "url": "https://www.pexels.com/video/breathtaking-timelapse-of-wasatch-mountain-peaks-36482374/",
+   "arquivo": "https://videos.pexels.com/video-files/36482374/15469524_1920_1080_60fps.mp4",
    "w": 1920,
    "h": 1080,
-   "arquivo_local": "clips/32730916.mp4"
+   "arquivo_local": "clips/36482374.mp4"
   }
  },
  {
   "frases": [
    0
   ],
-  "bloco": "casa",
-  "tag": "alpes",
-  "inicio": 5.473,
-  "fim": 10.947,
+  "bloco": "filhos",
+  "tag": "picos_neve",
+  "inicio": 5.547,
+  "fim": 11.093,
   "clip": {
-   "id": 29292754,
-   "tag": "alpes",
-   "duracao": 21,
-   "autor": "Sergey Guk",
-   "autor_url": "https://www.pexels.com/@gsn-travel",
-   "url": "https://www.pexels.com/video/breathtaking-aerial-view-of-albanian-alps-29292754/",
-   "arquivo": "https://videos.pexels.com/video-files/29292754/12632692_1920_1080_60fps.mp4",
+   "id": 36201179,
+   "tag": "picos_neve",
+   "duracao": 8,
+   "autor": "Erhan Day\u0131",
+   "autor_url": "https://www.pexels.com/@moments",
+   "url": "https://www.pexels.com/video/majestic-mountain-landscape-under-cloudy-sky-36201179/",
+   "arquivo": "https://videos.pexels.com/video-files/36201179/15351840_1920_1080_30fps.mp4",
    "w": 1920,
    "h": 1080,
-   "arquivo_local": "clips/29292754.mp4"
+   "arquivo_local": "clips/36201179.mp4"
   }
  },
  {
   "frases": [
    0
   ],
-  "bloco": "casa",
-  "tag": "alpes",
-  "inicio": 10.947,
-  "fim": 16.42,
+  "bloco": "filhos",
+  "tag": "picos_neve",
+  "inicio": 11.093,
+  "fim": 16.64,
   "clip": {
-   "id": 27535251,
-   "tag": "alpes",
-   "duracao": 42,
-   "autor": "A.S. Kacar",
-   "autor_url": "https://www.pexels.com/@a-s-kacar-1606080415",
-   "url": "https://www.pexels.com/video/montriond-27535251/",
-   "arquivo": "https://videos.pexels.com/video-files/27535251/12161954_1920_1080_30fps.mp4",
-   "w": 1920,
-   "h": 1080,
-   "arquivo_local": "clips/27535251.mp4"
-  }
- },
- {
-  "frases": [
-   1
-  ],
-  "bloco": "casa",
-  "tag": "por_do_sol",
-  "inicio": 16.42,
-  "fim": 22.07,
-  "clip": {
-   "id": 27783858,
-   "tag": "por_do_sol",
-   "duracao": 9,
-   "autor": "Dubang chang",
-   "autor_url": "https://www.pexels.com/@dudubangbang",
-   "url": "https://www.pexels.com/video/the-sun-sets-over-a-lake-and-mountains-27783858/",
-   "arquivo": "https://videos.pexels.com/video-files/27783858/12223881_1920_1080_30fps.mp4",
-   "w": 1920,
-   "h": 1080,
-   "arquivo_local": "clips/27783858.mp4"
-  }
- },
- {
-  "frases": [
-   1
-  ],
-  "bloco": "casa",
-  "tag": "por_do_sol",
-  "inicio": 22.07,
-  "fim": 27.72,
-  "clip": {
-   "id": 28760854,
-   "tag": "por_do_sol",
+   "id": 28651219,
+   "tag": "picos_neve",
    "duracao": 10,
-   "autor": "Silvia C\u00e1rcamo",
-   "autor_url": "https://www.pexels.com/@silvia-carcamo-637661752",
-   "url": "https://www.pexels.com/video/serene-sunrise-over-misty-lake-28760854/",
-   "arquivo": "https://videos.pexels.com/video-files/28760854/12470261_1920_1080_30fps.mp4",
+   "autor": "K",
+   "autor_url": "https://www.pexels.com/@kelly",
+   "url": "https://www.pexels.com/video/aerial-view-of-snowy-mountain-landscape-28651219/",
+   "arquivo": "https://videos.pexels.com/video-files/28651219/12443791_1920_1080_24fps.mp4",
    "w": 1920,
    "h": 1080,
-   "arquivo_local": "clips/28760854.mp4"
+   "arquivo_local": "clips/28651219.mp4"
+  }
+ },
+ {
+  "frases": [
+   1
+  ],
+  "bloco": "filhos",
+  "tag": "nascer_sol",
+  "inicio": 16.64,
+  "fim": 24.08,
+  "clip": {
+   "id": 12300235,
+   "tag": "nuvens",
+   "duracao": 14,
+   "autor": "Ilya Klimenko",
+   "autor_url": "https://www.pexels.com/@tact-tm",
+   "url": "https://www.pexels.com/video/time-lapse-of-white-clouds-on-a-blue-sky-12300235/",
+   "arquivo": "https://videos.pexels.com/video-files/12300235/12300235-hd_1920_1080_30fps.mp4",
+   "w": 1920,
+   "h": 1080,
+   "arquivo_local": "clips/12300235.mp4"
+  }
+ },
+ {
+  "frases": [
+   1
+  ],
+  "bloco": "filhos",
+  "tag": "nascer_sol",
+  "inicio": 24.08,
+  "fim": 31.52,
+  "clip": {
+   "id": 5607929,
+   "tag": "nascer_sol",
+   "duracao": 13,
+   "autor": "Jyoti  Pur",
+   "autor_url": "https://www.pexels.com/@jyoti-pur-1340574",
+   "url": "https://www.pexels.com/video/time-lapse-video-of-the-sky-5607929/",
+   "arquivo": "https://videos.pexels.com/video-files/5607929/5607929-hd_1920_1080_30fps.mp4",
+   "w": 1920,
+   "h": 1080,
+   "arquivo_local": "clips/5607929.mp4"
   }
  },
  {
   "frases": [
    2
   ],
-  "bloco": "casa",
-  "tag": "lago_montanha",
-  "inicio": 27.72,
-  "fim": 34.1,
+  "bloco": "filhos",
+  "tag": "floresta",
+  "inicio": 31.52,
+  "fim": 36.51,
   "clip": {
-   "id": 40818325,
-   "tag": "riacho",
-   "duracao": 14,
-   "autor": "Evgenij Mikhailov",
-   "autor_url": "https://www.pexels.com/@evgenij-mikhailov-118166450",
-   "url": "https://www.pexels.com/video/tranquil-stream-flowing-through-mossy-rocks-40818325/",
-   "arquivo": "https://videos.pexels.com/video-files/40818325/17438992_1920_1080_30fps.mp4",
-   "w": 1920,
-   "h": 1080,
-   "arquivo_local": "clips/40818325.mp4"
-  }
- },
- {
-  "frases": [
-   3
-  ],
-  "bloco": "casa",
-  "tag": "nascer_sol",
-  "inicio": 34.1,
-  "fim": 40.0,
-  "clip": {
-   "id": 40558910,
-   "tag": "nascer_sol",
-   "duracao": 15,
-   "autor": "Tom Fisk",
-   "autor_url": "https://www.pexels.com/@tomfisk",
-   "url": "https://www.pexels.com/video/dramatic-aerial-sunrise-over-foggy-river-40558910/",
-   "arquivo": "https://videos.pexels.com/video-files/40558910/17332828_1920_1080_25fps.mp4",
-   "w": 1920,
-   "h": 1080,
-   "arquivo_local": "clips/40558910.mp4"
-  }
- },
- {
-  "frases": [
-   3
-  ],
-  "bloco": "casa",
-  "tag": "nascer_sol",
-  "inicio": 40.0,
-  "fim": 45.9,
-  "clip": {
-   "id": 36186170,
-   "tag": "nascer_sol",
-   "duracao": 114,
-   "autor": "Sa\u00fal Sig\u00fcenza",
-   "autor_url": "https://www.pexels.com/@saul-siguenza-355267816",
-   "url": "https://www.pexels.com/video/aerial-view-of-serene-sunset-over-clouds-36186170/",
-   "arquivo": "https://videos.pexels.com/video-files/36186170/15346031_1920_1080_30fps.mp4",
-   "w": 1920,
-   "h": 1080,
-   "arquivo_local": "clips/36186170.mp4"
-  }
- },
- {
-  "frases": [
-   3
-  ],
-  "bloco": "casa",
-  "tag": "nascer_sol",
-  "inicio": 45.9,
-  "fim": 51.8,
-  "clip": {
-   "id": 40131239,
-   "tag": "nascer_sol",
+   "id": 6327822,
+   "tag": "floresta",
    "duracao": 13,
-   "autor": "Major &Wang",
-   "autor_url": "https://www.pexels.com/@major",
-   "url": "https://www.pexels.com/video/stunning-aerial-sunrise-above-the-clouds-40131239/",
-   "arquivo": "https://videos.pexels.com/video-files/40131239/17136297_1920_1080_30fps.mp4",
+   "autor": "Matthias Groeneveld",
+   "autor_url": "https://www.pexels.com/@matthiasgroeneveld",
+   "url": "https://www.pexels.com/video/sun-rays-coming-through-the-trees-6327822/",
+   "arquivo": "https://videos.pexels.com/video-files/6327822/6327822-hd_1920_1080_24fps.mp4",
    "w": 1920,
    "h": 1080,
-   "arquivo_local": "clips/40131239.mp4"
+   "arquivo_local": "clips/6327822.mp4"
+  }
+ },
+ {
+  "frases": [
+   2
+  ],
+  "bloco": "filhos",
+  "tag": "floresta",
+  "inicio": 36.51,
+  "fim": 41.5,
+  "clip": {
+   "id": 34551314,
+   "tag": "floresta",
+   "duracao": 21,
+   "autor": "Dominik Gryzbon",
+   "autor_url": "https://www.pexels.com/@gryziu",
+   "url": "https://www.pexels.com/video/sunlight-filtering-through-autumn-forest-trees-34551314/",
+   "arquivo": "https://videos.pexels.com/video-files/34551314/14639610_1920_1080_24fps.mp4",
+   "w": 1920,
+   "h": 1080,
+   "arquivo_local": "clips/34551314.mp4"
+  }
+ },
+ {
+  "frases": [
+   3
+  ],
+  "bloco": "filhos",
+  "tag": "rio",
+  "inicio": 41.5,
+  "fim": 47.02,
+  "clip": {
+   "id": 5963468,
+   "tag": "rio",
+   "duracao": 18,
+   "autor": "Grisha Grishkoff",
+   "autor_url": "https://www.pexels.com/@grishkoff",
+   "url": "https://www.pexels.com/video/view-of-a-flowing-river-5963468/",
+   "arquivo": "https://videos.pexels.com/video-files/5963468/5963468-hd_1920_1080_25fps.mp4",
+   "w": 1920,
+   "h": 1080,
+   "arquivo_local": "clips/5963468.mp4"
+  }
+ },
+ {
+  "frases": [
+   3
+  ],
+  "bloco": "filhos",
+  "tag": "rio",
+  "inicio": 47.02,
+  "fim": 52.54,
+  "clip": {
+   "id": 12177468,
+   "tag": "cachoeira",
+   "duracao": 43,
+   "autor": "hasan kurt",
+   "autor_url": "https://www.pexels.com/@hasan-kurt-154798938",
+   "url": "https://www.pexels.com/video/upper-duden-waterfalls-in-antalya-12177468/",
+   "arquivo": "https://videos.pexels.com/video-files/12177468/12177468-hd_1920_1080_24fps.mp4",
+   "w": 1920,
+   "h": 1080,
+   "arquivo_local": "clips/12177468.mp4"
   }
  },
  {
   "frases": [
    4
   ],
-  "bloco": "casa",
-  "tag": "campo_flores",
-  "inicio": 51.8,
-  "fim": 57.7,
+  "bloco": "filhos",
+  "tag": "cachoeira",
+  "inicio": 52.54,
+  "fim": 59.18,
   "clip": {
-   "id": 25559415,
-   "tag": "campo_flores",
-   "duracao": 15,
-   "autor": "Jozef Papp",
-   "autor_url": "https://www.pexels.com/@jozef-papp-2504818",
-   "url": "https://www.pexels.com/video/an-aerial-view-of-a-field-with-red-flowers-25559415/",
-   "arquivo": "https://videos.pexels.com/video-files/25559415/11902580_1920_1080_30fps.mp4",
+   "id": 6901753,
+   "tag": "cachoeira",
+   "duracao": 25,
+   "autor": "ArtHouse Studio",
+   "autor_url": "https://www.pexels.com/@arthousestudio",
+   "url": "https://www.pexels.com/video/aerial-footage-of-waterfalls-6901753/",
+   "arquivo": "https://videos.pexels.com/video-files/6901753/6901753-hd_1920_1080_24fps.mp4",
    "w": 1920,
    "h": 1080,
-   "arquivo_local": "clips/25559415.mp4"
+   "arquivo_local": "clips/6901753.mp4"
   }
  },
  {
   "frases": [
    4
   ],
-  "bloco": "casa",
-  "tag": "campo_flores",
-  "inicio": 57.7,
-  "fim": 63.6,
+  "bloco": "filhos",
+  "tag": "cachoeira",
+  "inicio": 59.18,
+  "fim": 65.82,
   "clip": {
-   "id": 8416261,
-   "tag": "campo_flores",
-   "duracao": 31,
-   "autor": "\ub300\uc815 \uae40",
-   "autor_url": "https://www.pexels.com/@daejeung",
-   "url": "https://www.pexels.com/video/wildflowers-swaying-in-the-wind-8416261/",
-   "arquivo": "https://videos.pexels.com/video-files/8416261/8416261-hd_1920_1080_30fps.mp4",
+   "id": 855143,
+   "tag": "cachoeira",
+   "duracao": 20,
+   "autor": "Pixabay",
+   "autor_url": "https://www.pexels.com/@pixabay",
+   "url": "https://www.pexels.com/video/video-of-cascade-855143/",
+   "arquivo": "https://videos.pexels.com/video-files/855143/855143-hd_1920_1080_25fps.mp4",
    "w": 1920,
    "h": 1080,
-   "arquivo_local": "clips/8416261.mp4"
+   "arquivo_local": "clips/855143.mp4"
   }
  },
  {
@@ -235,20 +235,20 @@
    5
   ],
   "bloco": "palavra",
-  "tag": "alpes",
-  "inicio": 63.6,
-  "fim": 70.12,
+  "tag": "picos_neve",
+  "inicio": 65.82,
+  "fim": 73.66,
   "clip": {
-   "id": 4148182,
+   "id": 5317800,
    "tag": "picos_neve",
-   "duracao": 40,
-   "autor": "SwissHumanity Stories",
-   "autor_url": "https://www.pexels.com/@swisshumanity-stories-1686058",
-   "url": "https://www.pexels.com/video/drone-shot-of-a-beautiful-mountain-peak-4148182/",
-   "arquivo": "https://videos.pexels.com/video-files/4148182/4148182-hd_1920_1080_30fps.mp4",
+   "duracao": 72,
+   "autor": "Magda Ehlers",
+   "autor_url": "https://www.pexels.com/@magda-ehlers-pexels",
+   "url": "https://www.pexels.com/video/snowy-mountains-under-cumulus-clouds-5317800/",
+   "arquivo": "https://videos.pexels.com/video-files/5317800/5317800-hd_1920_1080_30fps.mp4",
    "w": 1920,
    "h": 1080,
-   "arquivo_local": "clips/4148182.mp4"
+   "arquivo_local": "clips/5317800.mp4"
   }
  },
  {
@@ -256,20 +256,20 @@
    6
   ],
   "bloco": "palavra",
-  "tag": "nascer_sol",
-  "inicio": 70.12,
-  "fim": 77.72,
+  "tag": "rio",
+  "inicio": 73.66,
+  "fim": 80.72,
   "clip": {
-   "id": 3858858,
-   "tag": "nascer_sol",
-   "duracao": 16,
+   "id": 5596922,
+   "tag": "rio",
+   "duracao": 27,
    "autor": "K",
    "autor_url": "https://www.pexels.com/@kelly",
-   "url": "https://www.pexels.com/video/view-of-sunset-over-the-horizon-3858858/",
-   "arquivo": "https://videos.pexels.com/video-files/3858858/3858858-hd_1920_1080_24fps.mp4",
+   "url": "https://www.pexels.com/video/a-shallow-body-of-water-in-the-wilderness-5596922/",
+   "arquivo": "https://videos.pexels.com/video-files/5596922/5596922-hd_1920_1080_24fps.mp4",
    "w": 1920,
    "h": 1080,
-   "arquivo_local": "clips/3858858.mp4"
+   "arquivo_local": "clips/5596922.mp4"
   }
  },
  {
@@ -277,482 +277,440 @@
    7
   ],
   "bloco": "palavra",
-  "tag": "vale_nevoa",
-  "inicio": 77.72,
-  "fim": 84.11,
+  "tag": "lago_nevoa",
+  "inicio": 80.72,
+  "fim": 88.32,
   "clip": {
-   "id": 40951671,
-   "tag": "vale_nevoa",
-   "duracao": 33,
-   "autor": "Suarez Media",
-   "autor_url": "https://www.pexels.com/@suarezmedia",
-   "url": "https://www.pexels.com/video/serene-foggy-forest-at-dawn-with-misty-hills-40951671/",
-   "arquivo": "https://videos.pexels.com/video-files/40951671/17513125_1920_1080_24fps.mp4",
-   "w": 1920,
-   "h": 1080,
-   "arquivo_local": "clips/40951671.mp4"
-  }
- },
- {
-  "frases": [
-   7
-  ],
-  "bloco": "palavra",
-  "tag": "vale_nevoa",
-  "inicio": 84.11,
-  "fim": 90.5,
-  "clip": {
-   "id": 18309538,
-   "tag": "vale_nevoa",
-   "duracao": 21,
-   "autor": "Matthias Groeneveld",
-   "autor_url": "https://www.pexels.com/@matthiasgroeneveld",
-   "url": "https://www.pexels.com/video/aerial-view-of-a-foggy-landscape-at-sunrise-18309538/",
-   "arquivo": "https://videos.pexels.com/video-files/18309538/18309538-hd_1920_1080_30fps.mp4",
-   "w": 1920,
-   "h": 1080,
-   "arquivo_local": "clips/18309538.mp4"
-  }
- },
- {
-  "frases": [
-   8
-  ],
-  "bloco": "palavra",
-  "tag": "lago_montanha",
-  "inicio": 90.5,
-  "fim": 96.76,
-  "clip": {
-   "id": 37300458,
-   "tag": "lago_montanha",
-   "duracao": 15,
-   "autor": "Ahmet Y\u00fcksek \u272a",
-   "autor_url": "https://www.pexels.com/@ahmetyuksek",
-   "url": "https://www.pexels.com/video/scenic-view-of-hallstatt-lake-with-alpine-mountains-37300458/",
-   "arquivo": "https://videos.pexels.com/video-files/37300458/15800486_1920_1080_30fps.mp4",
-   "w": 1920,
-   "h": 1080,
-   "arquivo_local": "clips/37300458.mp4"
-  }
- },
- {
-  "frases": [
-   8
-  ],
-  "bloco": "palavra",
-  "tag": "lago_montanha",
-  "inicio": 96.76,
-  "fim": 103.02,
-  "clip": {
-   "id": 4208381,
-   "tag": "cachoeira",
-   "duracao": 29,
-   "autor": "K",
-   "autor_url": "https://www.pexels.com/@kelly",
-   "url": "https://www.pexels.com/video/close-up-shot-of-a-cascading-water-4208381/",
-   "arquivo": "https://videos.pexels.com/video-files/4208381/4208381-hd_1920_1080_24fps.mp4",
-   "w": 1920,
-   "h": 1080,
-   "arquivo_local": "clips/4208381.mp4"
-  }
- },
- {
-  "frases": [
-   9
-  ],
-  "bloco": "escolha",
-  "tag": "lago_montanha",
-  "inicio": 103.02,
-  "fim": 107.51,
-  "clip": {
-   "id": 7830160,
-   "tag": "cachoeira",
-   "duracao": 16,
-   "autor": "Zlatin Georgiev",
-   "autor_url": "https://www.pexels.com/@zlatin-georgiev-3778528",
-   "url": "https://www.pexels.com/video/video-of-a-waterfalls-7830160/",
-   "arquivo": "https://videos.pexels.com/video-files/7830160/7830160-hd_1920_1080_24fps.mp4",
-   "w": 1920,
-   "h": 1080,
-   "arquivo_local": "clips/7830160.mp4"
-  }
- },
- {
-  "frases": [
-   9
-  ],
-  "bloco": "escolha",
-  "tag": "lago_montanha",
-  "inicio": 107.51,
-  "fim": 112.0,
-  "clip": {
-   "id": 10386785,
+   "id": 35997189,
    "tag": "lago_nevoa",
-   "duracao": 75,
-   "autor": "Henry",
-   "autor_url": "https://www.pexels.com/@henry-3608544",
-   "url": "https://www.pexels.com/video/aerial-footage-of-trees-beside-a-lake-10386785/",
-   "arquivo": "https://videos.pexels.com/video-files/10386785/10386785-hd_1920_1080_30fps.mp4",
+   "duracao": 34,
+   "autor": "Giuseppe Paoletti",
+   "autor_url": "https://www.pexels.com/@giusxpe",
+   "url": "https://www.pexels.com/video/serene-blue-hour-at-mountain-lake-35997189/",
+   "arquivo": "https://videos.pexels.com/video-files/35997189/15263281_1920_1080_25fps.mp4",
    "w": 1920,
    "h": 1080,
-   "arquivo_local": "clips/10386785.mp4"
+   "arquivo_local": "clips/35997189.mp4"
   }
  },
  {
   "frases": [
-   10
+   8
   ],
-  "bloco": "escolha",
-  "tag": "alpes",
-  "inicio": 112.0,
-  "fim": 118.27,
+  "bloco": "palavra",
+  "tag": "picos_neve",
+  "inicio": 88.32,
+  "fim": 94.93,
   "clip": {
-   "id": 28638515,
-   "tag": "alpes",
+   "id": 28891495,
+   "tag": "picos_neve",
    "duracao": 13,
    "autor": "K",
    "autor_url": "https://www.pexels.com/@kelly",
-   "url": "https://www.pexels.com/video/stunning-aerial-view-of-snowy-mountains-28638515/",
-   "arquivo": "https://videos.pexels.com/video-files/28638515/12438508_1920_1080_24fps.mp4",
+   "url": "https://www.pexels.com/video/majestic-mountain-range-at-sunset-28891495/",
+   "arquivo": "https://videos.pexels.com/video-files/28891495/12521586_1920_1080_24fps.mp4",
    "w": 1920,
    "h": 1080,
-   "arquivo_local": "clips/28638515.mp4"
+   "arquivo_local": "clips/28891495.mp4"
+  }
+ },
+ {
+  "frases": [
+   8
+  ],
+  "bloco": "palavra",
+  "tag": "picos_neve",
+  "inicio": 94.93,
+  "fim": 101.54,
+  "clip": {
+   "id": 32045863,
+   "tag": "picos_neve",
+   "duracao": 27,
+   "autor": "Chen Joyce",
+   "autor_url": "https://www.pexels.com/@chen-joyce-2152143840",
+   "url": "https://www.pexels.com/video/majestic-mountain-peaks-under-cloudy-sky-32045863/",
+   "arquivo": "https://videos.pexels.com/video-files/32045863/13660238_1920_1080_30fps.mp4",
+   "w": 1920,
+   "h": 1080,
+   "arquivo_local": "clips/32045863.mp4"
+  }
+ },
+ {
+  "frases": [
+   9
+  ],
+  "bloco": "ensinados",
+  "tag": "floresta",
+  "inicio": 101.54,
+  "fim": 107.01,
+  "clip": {
+   "id": 5292464,
+   "tag": "floresta",
+   "duracao": 14,
+   "autor": "\u00c5ke Wall",
+   "autor_url": "https://www.pexels.com/@ake-wall-1839052",
+   "url": "https://www.pexels.com/video/close-up-footage-of-a-tree-bark-5292464/",
+   "arquivo": "https://videos.pexels.com/video-files/5292464/5292464-hd_1920_1080_25fps.mp4",
+   "w": 1920,
+   "h": 1080,
+   "arquivo_local": "clips/5292464.mp4"
+  }
+ },
+ {
+  "frases": [
+   9
+  ],
+  "bloco": "ensinados",
+  "tag": "floresta",
+  "inicio": 107.01,
+  "fim": 112.48,
+  "clip": {
+   "id": 6056835,
+   "tag": "floresta",
+   "duracao": 20,
+   "autor": "Matthias Groeneveld",
+   "autor_url": "https://www.pexels.com/@matthiasgroeneveld",
+   "url": "https://www.pexels.com/video/sunset-rays-over-the-forest-trees-6056835/",
+   "arquivo": "https://videos.pexels.com/video-files/6056835/6056835-hd_1920_1080_30fps.mp4",
+   "w": 1920,
+   "h": 1080,
+   "arquivo_local": "clips/6056835.mp4"
   }
  },
  {
   "frases": [
    10
   ],
-  "bloco": "escolha",
-  "tag": "alpes",
-  "inicio": 118.27,
-  "fim": 124.54,
+  "bloco": "ensinados",
+  "tag": "cachoeira",
+  "inicio": 112.48,
+  "fim": 117.83,
   "clip": {
-   "id": 28891518,
-   "tag": "dolomitas",
-   "duracao": 26,
-   "autor": "K",
-   "autor_url": "https://www.pexels.com/@kelly",
-   "url": "https://www.pexels.com/video/snowy-mountain-landscape-under-clear-blue-sky-28891518/",
-   "arquivo": "https://videos.pexels.com/video-files/28891518/12521406_1920_1080_24fps.mp4",
+   "id": 5408564,
+   "tag": "cachoeira",
+   "duracao": 13,
+   "autor": "F. POLETTO",
+   "autor_url": "https://www.pexels.com/@f-poletto-3342818",
+   "url": "https://www.pexels.com/video/rive-waterfalls-in-a-vertical-flow-off-the-cliffs-5408564/",
+   "arquivo": "https://videos.pexels.com/video-files/5408564/5408564-hd_1920_1080_30fps.mp4",
    "w": 1920,
    "h": 1080,
-   "arquivo_local": "clips/28891518.mp4"
+   "arquivo_local": "clips/5408564.mp4"
+  }
+ },
+ {
+  "frases": [
+   10
+  ],
+  "bloco": "ensinados",
+  "tag": "cachoeira",
+  "inicio": 117.83,
+  "fim": 123.18,
+  "clip": {
+   "id": 8858430,
+   "tag": "cachoeira",
+   "duracao": 19,
+   "autor": "Pavel Danilyuk",
+   "autor_url": "https://www.pexels.com/@pavel-danilyuk",
+   "url": "https://www.pexels.com/video/close-up-shot-of-the-waterfalls-8858430/",
+   "arquivo": "https://videos.pexels.com/video-files/8858430/8858430-hd_1920_1080_25fps.mp4",
+   "w": 1920,
+   "h": 1080,
+   "arquivo_local": "clips/8858430.mp4"
   }
  },
  {
   "frases": [
    11
   ],
-  "bloco": "escolha",
-  "tag": "por_do_sol",
-  "inicio": 124.54,
-  "fim": 129.13,
+  "bloco": "ensinados",
+  "tag": "nascer_sol",
+  "inicio": 123.18,
+  "fim": 127.22,
   "clip": {
-   "id": 39013585,
-   "tag": "nascer_sol",
-   "duracao": 16,
-   "autor": "Florian Del\u00e9e",
-   "autor_url": "https://www.pexels.com/@florian-delee-209542985",
-   "url": "https://www.pexels.com/video/vibrant-sunset-over-silhouetted-trees-39013585/",
-   "arquivo": "https://videos.pexels.com/video-files/39013585/16601456_1920_1080_25fps.mp4",
+   "id": 4364659,
+   "tag": "nuvens",
+   "duracao": 28,
+   "autor": "Ilya Klimenko",
+   "autor_url": "https://www.pexels.com/@tact-tm",
+   "url": "https://www.pexels.com/video/clouds-in-the-sky-4364659/",
+   "arquivo": "https://videos.pexels.com/video-files/4364659/4364659-hd_1920_1080_30fps.mp4",
    "w": 1920,
    "h": 1080,
-   "arquivo_local": "clips/39013585.mp4"
+   "arquivo_local": "clips/4364659.mp4"
   }
  },
  {
   "frases": [
    11
   ],
-  "bloco": "escolha",
-  "tag": "por_do_sol",
-  "inicio": 129.13,
-  "fim": 133.72,
+  "bloco": "ensinados",
+  "tag": "nascer_sol",
+  "inicio": 127.22,
+  "fim": 131.26,
   "clip": {
-   "id": 39013588,
+   "id": 6989014,
    "tag": "nascer_sol",
-   "duracao": 15,
-   "autor": "Florian Del\u00e9e",
-   "autor_url": "https://www.pexels.com/@florian-delee-209542985",
-   "url": "https://www.pexels.com/video/stunning-evening-sky-with-dramatic-clouds-39013588/",
-   "arquivo": "https://videos.pexels.com/video-files/39013588/16601460_1920_1080_25fps.mp4",
+   "duracao": 11,
+   "autor": "Mikhail Nilov",
+   "autor_url": "https://www.pexels.com/@mikhail-nilov",
+   "url": "https://www.pexels.com/video/sea-of-clouds-and-mountains-during-golden-hour-6989014/",
+   "arquivo": "https://videos.pexels.com/video-files/6989014/6989014-hd_1920_1080_25fps.mp4",
    "w": 1920,
    "h": 1080,
-   "arquivo_local": "clips/39013588.mp4"
+   "arquivo_local": "clips/6989014.mp4"
   }
  },
  {
   "frases": [
    12
   ],
-  "bloco": "escolha",
-  "tag": "campo_flores",
-  "inicio": 133.72,
-  "fim": 140.73,
+  "bloco": "ensinados",
+  "tag": "rio",
+  "inicio": 131.26,
+  "fim": 137.72,
   "clip": {
-   "id": 9196050,
-   "tag": "campo_flores",
+   "id": 17871163,
+   "tag": "rio",
+   "duracao": 11,
+   "autor": "Maciej Cisowski",
+   "autor_url": "https://www.pexels.com/@maciej-cisowski-174297128",
+   "url": "https://www.pexels.com/video/a-river-with-grass-and-trees-in-the-background-17871163/",
+   "arquivo": "https://videos.pexels.com/video-files/17871163/17871163-hd_1920_1080_25fps.mp4",
+   "w": 1920,
+   "h": 1080,
+   "arquivo_local": "clips/17871163.mp4"
+  }
+ },
+ {
+  "frases": [
+   12
+  ],
+  "bloco": "ensinados",
+  "tag": "rio",
+  "inicio": 137.72,
+  "fim": 144.18,
+  "clip": {
+   "id": 6006139,
+   "tag": "rio",
    "duracao": 21,
-   "autor": "PureRaw: Camera & Film Grain",
-   "autor_url": "https://www.pexels.com/@whiterecord",
-   "url": "https://www.pexels.com/video/close-up-of-poppies-9196050/",
-   "arquivo": "https://videos.pexels.com/video-files/9196050/9196050-hd_1920_1080_25fps.mp4",
+   "autor": "Ambient_Nature_ Atmosphere",
+   "autor_url": "https://www.pexels.com/@ambient_nature_-atmosphere-1682386",
+   "url": "https://www.pexels.com/video/river-flowing-among-fall-woods-6006139/",
+   "arquivo": "https://videos.pexels.com/video-files/6006139/6006139-hd_1920_1080_30fps.mp4",
    "w": 1920,
    "h": 1080,
-   "arquivo_local": "clips/9196050.mp4"
+   "arquivo_local": "clips/6006139.mp4"
   }
  },
  {
   "frases": [
-   12
+   13
   ],
-  "bloco": "escolha",
-  "tag": "campo_flores",
-  "inicio": 140.73,
-  "fim": 147.74,
+  "bloco": "heranca",
+  "tag": "rio",
+  "inicio": 144.18,
+  "fim": 149.68,
   "clip": {
-   "id": 37239462,
-   "tag": "campo_flores",
+   "id": 4941173,
+   "tag": "rio",
    "duracao": 12,
-   "autor": "\uc815\uaddc\uc1a1 Nui MALAMA",
-   "autor_url": "https://www.pexels.com/@nui-malama-169330637",
-   "url": "https://www.pexels.com/video/serene-white-daisies-in-gentle-breeze-37239462/",
-   "arquivo": "https://videos.pexels.com/video-files/37239462/15776180_1920_1080_30fps.mp4",
+   "autor": "Ambient_Nature_ Atmosphere",
+   "autor_url": "https://www.pexels.com/@ambient_nature_-atmosphere-1682386",
+   "url": "https://www.pexels.com/video/a-reflection-of-a-scenic-sunset-4941173/",
+   "arquivo": "https://videos.pexels.com/video-files/4941173/4941173-hd_1920_1080_30fps.mp4",
    "w": 1920,
    "h": 1080,
-   "arquivo_local": "clips/37239462.mp4"
+   "arquivo_local": "clips/4941173.mp4"
   }
  },
  {
   "frases": [
    13
   ],
-  "bloco": "construir",
-  "tag": "alpes",
-  "inicio": 147.74,
-  "fim": 153.41,
+  "bloco": "heranca",
+  "tag": "rio",
+  "inicio": 149.68,
+  "fim": 155.18,
   "clip": {
-   "id": 38450146,
-   "tag": "picos_neve",
-   "duracao": 10,
-   "autor": "knoMe",
-   "autor_url": "https://www.pexels.com/@knome-14125941",
-   "url": "https://www.pexels.com/video/majestic-panoramic-view-of-himalayan-peaks-38450146/",
-   "arquivo": "https://videos.pexels.com/video-files/38450146/16327650_1920_1080_30fps.mp4",
+   "id": 32391219,
+   "tag": "rio",
+   "duracao": 21,
+   "autor": "Nikola Toma\u0161i\u0107",
+   "autor_url": "https://www.pexels.com/@nikola-tomasic-58494762",
+   "url": "https://www.pexels.com/video/aerial-view-of-serene-river-in-summer-forest-32391219/",
+   "arquivo": "https://videos.pexels.com/video-files/32391219/13816982_1920_1080_30fps.mp4",
    "w": 1920,
    "h": 1080,
-   "arquivo_local": "clips/38450146.mp4"
-  }
- },
- {
-  "frases": [
-   13
-  ],
-  "bloco": "construir",
-  "tag": "alpes",
-  "inicio": 153.41,
-  "fim": 159.08,
-  "clip": {
-   "id": 30925760,
-   "tag": "alpes",
-   "duracao": 20,
-   "autor": "Florian Del\u00e9e",
-   "autor_url": "https://www.pexels.com/@florian-delee-209542985",
-   "url": "https://www.pexels.com/video/aerial-view-of-snowy-mountain-landscape-at-sunrise-30925760/",
-   "arquivo": "https://videos.pexels.com/video-files/30925760/13223649_1920_1080_60fps.mp4",
-   "w": 1920,
-   "h": 1080,
-   "arquivo_local": "clips/30925760.mp4"
+   "arquivo_local": "clips/32391219.mp4"
   }
  },
  {
   "frases": [
    14
   ],
-  "bloco": "construir",
-  "tag": "nascer_sol",
-  "inicio": 159.08,
-  "fim": 163.25,
+  "bloco": "heranca",
+  "tag": "lago_nevoa",
+  "inicio": 155.18,
+  "fim": 160.533,
   "clip": {
-   "id": 5036550,
-   "tag": "nascer_sol",
-   "duracao": 20,
-   "autor": "Jerry Geraldi",
-   "autor_url": "https://www.pexels.com/@photosbyjerryg",
-   "url": "https://www.pexels.com/video/time-lapse-footage-of-a-sunrise-5036550/",
-   "arquivo": "https://videos.pexels.com/video-files/5036550/5036550-hd_1920_1080_30fps.mp4",
+   "id": 5452389,
+   "tag": "lago_nevoa",
+   "duracao": 29,
+   "autor": "Matthias Groeneveld",
+   "autor_url": "https://www.pexels.com/@matthiasgroeneveld",
+   "url": "https://www.pexels.com/video/video-of-a-misty-lake-in-the-morning-5452389/",
+   "arquivo": "https://videos.pexels.com/video-files/5452389/5452389-hd_1920_1080_24fps.mp4",
    "w": 1920,
    "h": 1080,
-   "arquivo_local": "clips/5036550.mp4"
+   "arquivo_local": "clips/5452389.mp4"
   }
  },
  {
   "frases": [
    14
   ],
-  "bloco": "construir",
-  "tag": "nascer_sol",
-  "inicio": 163.25,
-  "fim": 167.42,
+  "bloco": "heranca",
+  "tag": "lago_nevoa",
+  "inicio": 160.533,
+  "fim": 165.887,
   "clip": {
-   "id": 39013584,
-   "tag": "nascer_sol",
-   "duracao": 17,
-   "autor": "Florian Del\u00e9e",
-   "autor_url": "https://www.pexels.com/@florian-delee-209542985",
-   "url": "https://www.pexels.com/video/stunning-summer-sunset-over-tranquil-trees-39013584/",
-   "arquivo": "https://videos.pexels.com/video-files/39013584/16601447_1920_1080_25fps.mp4",
+   "id": 14176360,
+   "tag": "lago_nevoa",
+   "duracao": 39,
+   "autor": "Desmond Smith",
+   "autor_url": "https://www.pexels.com/@desmond-smith-62199283",
+   "url": "https://www.pexels.com/video/driftwood-floating-in-water-14176360/",
+   "arquivo": "https://videos.pexels.com/video-files/14176360/14176360-hd_1920_1080_60fps.mp4",
    "w": 1920,
    "h": 1080,
-   "arquivo_local": "clips/39013584.mp4"
+   "arquivo_local": "clips/14176360.mp4"
+  }
+ },
+ {
+  "frases": [
+   14
+  ],
+  "bloco": "heranca",
+  "tag": "lago_nevoa",
+  "inicio": 165.887,
+  "fim": 171.24,
+  "clip": {
+   "id": 35580744,
+   "tag": "lago_nevoa",
+   "duracao": 9,
+   "autor": "Valeriy  Pet-ko",
+   "autor_url": "https://www.pexels.com/@valeriy-pet-ko-1243579685",
+   "url": "https://www.pexels.com/video/misty-forest-lake-at-sunrise-35580744/",
+   "arquivo": "https://videos.pexels.com/video-files/35580744/15077311_1920_1080_30fps.mp4",
+   "w": 1920,
+   "h": 1080,
+   "arquivo_local": "clips/35580744.mp4"
   }
  },
  {
   "frases": [
    15
   ],
-  "bloco": "construir",
-  "tag": "campo_flores",
-  "inicio": 167.42,
-  "fim": 175.04,
+  "bloco": "heranca",
+  "tag": "cachoeira",
+  "inicio": 171.24,
+  "fim": 176.87,
   "clip": {
-   "id": 40454298,
-   "tag": "campo_flores",
-   "duracao": 25,
-   "autor": "\ub300\uc815 \uae40",
-   "autor_url": "https://www.pexels.com/@daejeung",
-   "url": "https://www.pexels.com/video/vibrant-pink-poppy-in-blooming-meadow-40454298/",
-   "arquivo": "https://videos.pexels.com/video-files/40454298/17286428_1920_1080_30fps.mp4",
-   "w": 1920,
-   "h": 1080,
-   "arquivo_local": "clips/40454298.mp4"
-  }
- },
- {
-  "frases": [
-   16
-  ],
-  "bloco": "construir",
-  "tag": "vale_nevoa",
-  "inicio": 175.04,
-  "fim": 180.55,
-  "clip": {
-   "id": 857022,
-   "tag": "vale_nevoa",
-   "duracao": 11,
-   "autor": "invisiblepower",
-   "autor_url": "https://www.pexels.com/@invisiblepower",
-   "url": "https://www.pexels.com/video/sunset-view-from-up-above-857022/",
-   "arquivo": "https://videos.pexels.com/video-files/857022/857022-hd_1920_1080_30fps.mp4",
-   "w": 1920,
-   "h": 1080,
-   "arquivo_local": "clips/857022.mp4"
-  }
- },
- {
-  "frases": [
-   16
-  ],
-  "bloco": "construir",
-  "tag": "vale_nevoa",
-  "inicio": 180.55,
-  "fim": 186.06,
-  "clip": {
-   "id": 28599933,
+   "id": 6965816,
    "tag": "cachoeira",
-   "duracao": 11,
-   "autor": "LayG Traveller",
-   "autor_url": "https://www.pexels.com/@layg-traveller-593127578",
-   "url": "https://www.pexels.com/video/majestic-kuang-si-waterfall-in-lush-forest-28599933/",
-   "arquivo": "https://videos.pexels.com/video-files/28599933/12430329_1920_1080_50fps.mp4",
+   "duracao": 12,
+   "autor": "Pavel Danilyuk",
+   "autor_url": "https://www.pexels.com/@pavel-danilyuk",
+   "url": "https://www.pexels.com/video/waterfalls-cascading-over-the-rocks-6965816/",
+   "arquivo": "https://videos.pexels.com/video-files/6965816/6965816-hd_1920_1080_30fps.mp4",
    "w": 1920,
    "h": 1080,
-   "arquivo_local": "clips/28599933.mp4"
+   "arquivo_local": "clips/6965816.mp4"
   }
  },
  {
   "frases": [
-   17
+   15
   ],
-  "bloco": "construir",
-  "tag": "lago_montanha",
-  "inicio": 186.06,
-  "fim": 192.1,
+  "bloco": "heranca",
+  "tag": "cachoeira",
+  "inicio": 176.87,
+  "fim": 182.5,
   "clip": {
-   "id": 15683505,
-   "tag": "lago_montanha",
-   "duracao": 39,
-   "autor": "Engin Akyurt",
-   "autor_url": "https://www.pexels.com/@enginakyurt",
-   "url": "https://www.pexels.com/video/beautiful-lake-in-the-forest-15683505/",
-   "arquivo": "https://videos.pexels.com/video-files/15683505/15683505-hd_2048_1080_30fps.mp4",
-   "w": 2048,
-   "h": 1080,
-   "arquivo_local": "clips/15683505.mp4"
-  }
- },
- {
-  "frases": [
-   17
-  ],
-  "bloco": "construir",
-  "tag": "lago_montanha",
-  "inicio": 192.1,
-  "fim": 198.14,
-  "clip": {
-   "id": 37319577,
-   "tag": "lago_montanha",
-   "duracao": 35,
-   "autor": "Ahmet Y\u00fcksek \u272a",
-   "autor_url": "https://www.pexels.com/@ahmetyuksek",
-   "url": "https://www.pexels.com/video/serene-mountain-lake-with-pristine-waters-37319577/",
-   "arquivo": "https://videos.pexels.com/video-files/37319577/15807096_1920_1080_30fps.mp4",
-   "w": 1920,
-   "h": 1080,
-   "arquivo_local": "clips/37319577.mp4"
-  }
- },
- {
-  "frases": [
-   17
-  ],
-  "bloco": "construir",
-  "tag": "lago_montanha",
-  "inicio": 198.14,
-  "fim": 204.18,
-  "clip": {
-   "id": 5727660,
-   "tag": "lago_montanha",
-   "duracao": 21,
-   "autor": "Ambient_Nature_ Atmosphere",
-   "autor_url": "https://www.pexels.com/@ambient_nature_-atmosphere-1682386",
-   "url": "https://www.pexels.com/video/a-lake-surrounded-by-mountains-5727660/",
-   "arquivo": "https://videos.pexels.com/video-files/5727660/5727660-hd_1920_1080_30fps.mp4",
-   "w": 1920,
-   "h": 1080,
-   "arquivo_local": "clips/5727660.mp4"
-  }
- },
- {
-  "frases": [
-   18
-  ],
-  "bloco": "oracao",
-  "tag": "alpes",
-  "inicio": 204.18,
-  "fim": 210.17,
-  "clip": {
-   "id": 35827071,
+   "id": 39109064,
    "tag": "picos_neve",
-   "duracao": 13,
-   "autor": "Florian Del\u00e9e",
-   "autor_url": "https://www.pexels.com/@florian-delee-209542985",
-   "url": "https://www.pexels.com/video/breathtaking-aerial-view-of-snowy-alps-35827071/",
-   "arquivo": "https://videos.pexels.com/video-files/35827071/15191449_1920_1080_30fps.mp4",
+   "duracao": 20,
+   "autor": "Artem Korolev",
+   "autor_url": "https://www.pexels.com/@artem-korolev-2159253660",
+   "url": "https://www.pexels.com/video/breathtaking-aerial-view-of-snowy-mountains-39109064/",
+   "arquivo": "https://videos.pexels.com/video-files/39109064/16639329_1920_1080_60fps.mp4",
    "w": 1920,
    "h": 1080,
-   "arquivo_local": "clips/35827071.mp4"
+   "arquivo_local": "clips/39109064.mp4"
+  }
+ },
+ {
+  "frases": [
+   16
+  ],
+  "bloco": "heranca",
+  "tag": "picos_neve",
+  "inicio": 182.5,
+  "fim": 189.22,
+  "clip": {
+   "id": 7592926,
+   "tag": "picos_neve",
+   "duracao": 12,
+   "autor": "ROMAN ODINTSOV",
+   "autor_url": "https://www.pexels.com/@roman-odintsov",
+   "url": "https://www.pexels.com/video/snow-capped-mountain-7592926/",
+   "arquivo": "https://videos.pexels.com/video-files/7592926/7592926-hd_2048_988_30fps.mp4",
+   "w": 2048,
+   "h": 988,
+   "arquivo_local": "clips/7592926.mp4"
+  }
+ },
+ {
+  "frases": [
+   17
+  ],
+  "bloco": "heranca",
+  "tag": "floresta",
+  "inicio": 189.22,
+  "fim": 194.54,
+  "clip": {
+   "id": 11899038,
+   "tag": "floresta",
+   "duracao": 59,
+   "autor": "Matthias Groeneveld",
+   "autor_url": "https://www.pexels.com/@matthiasgroeneveld",
+   "url": "https://www.pexels.com/video/tracking-shot-of-the-sun-shining-through-forest-trees-11899038/",
+   "arquivo": "https://videos.pexels.com/video-files/11899038/11899038-hd_1920_1080_30fps.mp4",
+   "w": 1920,
+   "h": 1080,
+   "arquivo_local": "clips/11899038.mp4"
+  }
+ },
+ {
+  "frases": [
+   17
+  ],
+  "bloco": "heranca",
+  "tag": "floresta",
+  "inicio": 194.54,
+  "fim": 199.86,
+  "clip": {
+   "id": 5623800,
+   "tag": "floresta",
+   "duracao": 19,
+   "autor": "K",
+   "autor_url": "https://www.pexels.com/@kelly",
+   "url": "https://www.pexels.com/video/sunrays-through-the-tree-branches-5623800/",
+   "arquivo": "https://videos.pexels.com/video-files/5623800/5623800-hd_1920_1080_24fps.mp4",
+   "w": 1920,
+   "h": 1080,
+   "arquivo_local": "clips/5623800.mp4"
   }
  },
  {
@@ -760,20 +718,41 @@
    18
   ],
   "bloco": "oracao",
-  "tag": "alpes",
-  "inicio": 210.17,
-  "fim": 216.16,
+  "tag": "cachoeira",
+  "inicio": 199.86,
+  "fim": 205.63,
   "clip": {
-   "id": 35487263,
-   "tag": "alpes",
-   "duracao": 11,
-   "autor": "Oskar Gross",
-   "autor_url": "https://www.pexels.com/@oskar-gross-1074333632",
-   "url": "https://www.pexels.com/video/stunning-aerial-view-of-snowy-alpine-mountains-35487263/",
-   "arquivo": "https://videos.pexels.com/video-files/35487263/15035577_1920_1080_60fps.mp4",
+   "id": 18367566,
+   "tag": "cachoeira",
+   "duracao": 24,
+   "autor": "Tony Flanagan",
+   "autor_url": "https://www.pexels.com/@tony-flanagan-43720808",
+   "url": "https://www.pexels.com/video/asian-nature-10-1-18367566/",
+   "arquivo": "https://videos.pexels.com/video-files/18367566/18367566-hd_1920_1080_25fps.mp4",
    "w": 1920,
    "h": 1080,
-   "arquivo_local": "clips/35487263.mp4"
+   "arquivo_local": "clips/18367566.mp4"
+  }
+ },
+ {
+  "frases": [
+   18
+  ],
+  "bloco": "oracao",
+  "tag": "cachoeira",
+  "inicio": 205.63,
+  "fim": 211.4,
+  "clip": {
+   "id": 6942726,
+   "tag": "cachoeira",
+   "duracao": 29,
+   "autor": "Mikhail Nilov",
+   "autor_url": "https://www.pexels.com/@mikhail-nilov",
+   "url": "https://www.pexels.com/video/aerial-view-of-beautiful-mountain-waterfalls-6942726/",
+   "arquivo": "https://videos.pexels.com/video-files/6942726/6942726-hd_1920_1080_25fps.mp4",
+   "w": 1920,
+   "h": 1080,
+   "arquivo_local": "clips/6942726.mp4"
   }
  },
  {
@@ -781,41 +760,62 @@
    19
   ],
   "bloco": "oracao",
-  "tag": "por_do_sol",
-  "inicio": 216.16,
-  "fim": 222.7,
+  "tag": "nascer_sol",
+  "inicio": 211.4,
+  "fim": 216.767,
   "clip": {
-   "id": 31986473,
+   "id": 4377454,
+   "tag": "nuvens",
+   "duracao": 19,
+   "autor": "Ilya Klimenko",
+   "autor_url": "https://www.pexels.com/@tact-tm",
+   "url": "https://www.pexels.com/video/a-timelapse-video-of-a-moving-clouds-4377454/",
+   "arquivo": "https://videos.pexels.com/video-files/4377454/4377454-hd_1920_1080_30fps.mp4",
+   "w": 1920,
+   "h": 1080,
+   "arquivo_local": "clips/4377454.mp4"
+  }
+ },
+ {
+  "frases": [
+   19
+  ],
+  "bloco": "oracao",
+  "tag": "nascer_sol",
+  "inicio": 216.767,
+  "fim": 222.133,
+  "clip": {
+   "id": 37944283,
+   "tag": "nuvens",
+   "duracao": 10,
+   "autor": "Gizem G\u00f6kce",
+   "autor_url": "https://www.pexels.com/@gizem-gokce-1072613075",
+   "url": "https://www.pexels.com/video/clear-blue-sky-with-white-clouds-timelapse-37944283/",
+   "arquivo": "https://videos.pexels.com/video-files/37944283/16100818_1920_1080_30fps.mp4",
+   "w": 1920,
+   "h": 1080,
+   "arquivo_local": "clips/37944283.mp4"
+  }
+ },
+ {
+  "frases": [
+   19
+  ],
+  "bloco": "oracao",
+  "tag": "nascer_sol",
+  "inicio": 222.133,
+  "fim": 227.5,
+  "clip": {
+   "id": 2534298,
    "tag": "nascer_sol",
    "duracao": 16,
-   "autor": "Christopher Borges",
-   "autor_url": "https://www.pexels.com/@christopher-borges-1300281899",
-   "url": "https://www.pexels.com/video/sunrise-with-mist-over-foggy-river-31986473/",
-   "arquivo": "https://videos.pexels.com/video-files/31986473/13631046_1920_1080_60fps.mp4",
+   "autor": "Aaron Burden",
+   "autor_url": "https://www.pexels.com/@aaronburden",
+   "url": "https://www.pexels.com/video/sunset-from-above-the-clouds-2534298/",
+   "arquivo": "https://videos.pexels.com/video-files/2534298/2534298-hd_1920_1080_30fps.mp4",
    "w": 1920,
    "h": 1080,
-   "arquivo_local": "clips/31986473.mp4"
-  }
- },
- {
-  "frases": [
-   19
-  ],
-  "bloco": "oracao",
-  "tag": "por_do_sol",
-  "inicio": 222.7,
-  "fim": 229.24,
-  "clip": {
-   "id": 34023405,
-   "tag": "nascer_sol",
-   "duracao": 13,
-   "autor": "Santhosh Peddi",
-   "autor_url": "https://www.pexels.com/@santhosh-peddi-133964295",
-   "url": "https://www.pexels.com/video/aerial-drone-shot-of-foggy-sunrise-over-hills-34023405/",
-   "arquivo": "https://videos.pexels.com/video-files/34023405/14432330_1920_1080_48fps.mp4",
-   "w": 1920,
-   "h": 1080,
-   "arquivo_local": "clips/34023405.mp4"
+   "arquivo_local": "clips/2534298.mp4"
   }
  },
  {
@@ -823,20 +823,20 @@
    20
   ],
   "bloco": "oracao",
-  "tag": "campo_flores",
-  "inicio": 229.24,
-  "fim": 234.61,
+  "tag": "rio",
+  "inicio": 227.5,
+  "fim": 234.71,
   "clip": {
-   "id": 40454293,
-   "tag": "campo_flores",
-   "duracao": 25,
-   "autor": "\ub300\uc815 \uae40",
-   "autor_url": "https://www.pexels.com/@daejeung",
-   "url": "https://www.pexels.com/video/sunny-field-of-vibrant-yellow-wildflowers-40454293/",
-   "arquivo": "https://videos.pexels.com/video-files/40454293/17286463_1920_1080_30fps.mp4",
+   "id": 5963544,
+   "tag": "rio",
+   "duracao": 11,
+   "autor": "Grisha Grishkoff",
+   "autor_url": "https://www.pexels.com/@grishkoff",
+   "url": "https://www.pexels.com/video/low-angle-shot-of-a-river-flowing-5963544/",
+   "arquivo": "https://videos.pexels.com/video-files/5963544/5963544-hd_1920_1080_25fps.mp4",
    "w": 1920,
    "h": 1080,
-   "arquivo_local": "clips/40454293.mp4"
+   "arquivo_local": "clips/5963544.mp4"
   }
  },
  {
@@ -844,20 +844,20 @@
    20
   ],
   "bloco": "oracao",
-  "tag": "campo_flores",
-  "inicio": 234.61,
-  "fim": 239.98,
+  "tag": "rio",
+  "inicio": 234.71,
+  "fim": 241.92,
   "clip": {
-   "id": 17540697,
-   "tag": "campo_flores",
-   "duracao": 18,
-   "autor": "L T",
-   "autor_url": "https://www.pexels.com/@l-t-639082966",
-   "url": "https://www.pexels.com/video/pink-flowers-in-the-grass-with-a-cloudy-sky-17540697/",
-   "arquivo": "https://videos.pexels.com/video-files/17540697/17540697-hd_1920_1080_24fps.mp4",
+   "id": 6007734,
+   "tag": "cachoeira",
+   "duracao": 15,
+   "autor": "Felipe David",
+   "autor_url": "https://www.pexels.com/@felipe-david-3493409",
+   "url": "https://www.pexels.com/video/aerial-shot-of-a-landscape-6007734/",
+   "arquivo": "https://videos.pexels.com/video-files/6007734/6007734-hd_1920_1080_30fps.mp4",
    "w": 1920,
    "h": 1080,
-   "arquivo_local": "clips/17540697.mp4"
+   "arquivo_local": "clips/6007734.mp4"
   }
  },
  {
@@ -865,20 +865,20 @@
    21
   ],
   "bloco": "oracao",
-  "tag": "lago_montanha",
-  "inicio": 239.98,
-  "fim": 245.39,
+  "tag": "lago_nevoa",
+  "inicio": 241.92,
+  "fim": 247.42,
   "clip": {
-   "id": 38502465,
-   "tag": "lago_montanha",
-   "duracao": 9,
-   "autor": "Major &Wang",
-   "autor_url": "https://www.pexels.com/@major",
-   "url": "https://www.pexels.com/video/serene-alpine-lake-with-snowy-mountain-view-38502465/",
-   "arquivo": "https://videos.pexels.com/video-files/38502465/16351583_1920_1080_30fps.mp4",
+   "id": 8928262,
+   "tag": "lago_nevoa",
+   "duracao": 22,
+   "autor": "SHVETS production",
+   "autor_url": "https://www.pexels.com/@shvets-production",
+   "url": "https://www.pexels.com/video/ducks-on-the-lake-8928262/",
+   "arquivo": "https://videos.pexels.com/video-files/8928262/8928262-hd_1920_1080_25fps.mp4",
    "w": 1920,
    "h": 1080,
-   "arquivo_local": "clips/38502465.mp4"
+   "arquivo_local": "clips/8928262.mp4"
   }
  },
  {
@@ -886,20 +886,20 @@
    21
   ],
   "bloco": "oracao",
-  "tag": "lago_montanha",
-  "inicio": 245.39,
-  "fim": 250.8,
+  "tag": "lago_nevoa",
+  "inicio": 247.42,
+  "fim": 252.92,
   "clip": {
-   "id": 18270650,
-   "tag": "lago_montanha",
-   "duracao": 25,
-   "autor": "Nicky Pe",
-   "autor_url": "https://www.pexels.com/@nicky",
-   "url": "https://www.pexels.com/video/langbathsee_bergsee-18270650/",
-   "arquivo": "https://videos.pexels.com/video-files/18270650/18270650-hd_1920_1080_30fps.mp4",
+   "id": 19073684,
+   "tag": "lago_nevoa",
+   "duracao": 54,
+   "autor": "Tom Fisk",
+   "autor_url": "https://www.pexels.com/@tomfisk",
+   "url": "https://www.pexels.com/video/a-lake-with-fog-and-mist-in-the-background-19073684/",
+   "arquivo": "https://videos.pexels.com/video-files/19073684/19073684-hd_1920_1080_30fps.mp4",
    "w": 1920,
    "h": 1080,
-   "arquivo_local": "clips/18270650.mp4"
+   "arquivo_local": "clips/19073684.mp4"
   }
  },
  {
@@ -907,230 +907,251 @@
    22
   ],
   "bloco": "oracao",
-  "tag": "nascer_sol",
-  "inicio": 250.8,
-  "fim": 257.16,
+  "tag": "floresta",
+  "inicio": 252.92,
+  "fim": 259.75,
   "clip": {
-   "id": 6989287,
-   "tag": "nascer_sol",
-   "duracao": 33,
-   "autor": "Mikhail Nilov",
-   "autor_url": "https://www.pexels.com/@mikhail-nilov",
-   "url": "https://www.pexels.com/video/drone-footage-of-mountain-peaks-in-a-sea-of-clouds-6989287/",
-   "arquivo": "https://videos.pexels.com/video-files/6989287/6989287-hd_1920_1080_25fps.mp4",
+   "id": 5437224,
+   "tag": "floresta",
+   "duracao": 17,
+   "autor": "K",
+   "autor_url": "https://www.pexels.com/@kelly",
+   "url": "https://www.pexels.com/video/sunlight-through-tree-branches-and-leaves-5437224/",
+   "arquivo": "https://videos.pexels.com/video-files/5437224/5437224-hd_1920_1080_24fps.mp4",
    "w": 1920,
    "h": 1080,
-   "arquivo_local": "clips/6989287.mp4"
+   "arquivo_local": "clips/5437224.mp4"
+  }
+ },
+ {
+  "frases": [
+   22
+  ],
+  "bloco": "oracao",
+  "tag": "floresta",
+  "inicio": 259.75,
+  "fim": 266.58,
+  "clip": {
+   "id": 5390628,
+   "tag": "floresta",
+   "duracao": 20,
+   "autor": "Etoile",
+   "autor_url": "https://www.pexels.com/@etoile-3061668",
+   "url": "https://www.pexels.com/video/low-angle-shot-of-swaying-branches-in-the-forest-5390628/",
+   "arquivo": "https://videos.pexels.com/video-files/5390628/5390628-hd_1920_1080_25fps.mp4",
+   "w": 1920,
+   "h": 1080,
+   "arquivo_local": "clips/5390628.mp4"
   }
  },
  {
   "frases": [
    23
   ],
-  "bloco": "restaura",
-  "tag": "lago_montanha",
-  "inicio": 257.16,
-  "fim": 261.17,
+  "bloco": "oracao",
+  "tag": "rio",
+  "inicio": 266.58,
+  "fim": 271.78,
   "clip": {
-   "id": 9357203,
-   "tag": "lago_montanha",
-   "duracao": 21,
-   "autor": "Marc Espejo",
-   "autor_url": "https://www.pexels.com/@badkz777",
-   "url": "https://www.pexels.com/video/mountains-and-a-lake-9357203/",
-   "arquivo": "https://videos.pexels.com/video-files/9357203/9357203-hd_1920_1080_30fps.mp4",
+   "id": 35835828,
+   "tag": "rio",
+   "duracao": 40,
+   "autor": "Christophe G\u00e9not",
+   "autor_url": "https://www.pexels.com/@christophe-genot-38714229",
+   "url": "https://www.pexels.com/video/scenic-river-in-lush-green-valley-35835828/",
+   "arquivo": "https://videos.pexels.com/video-files/35835828/15195560_1920_1080_25fps.mp4",
    "w": 1920,
    "h": 1080,
-   "arquivo_local": "clips/9357203.mp4"
+   "arquivo_local": "clips/35835828.mp4"
   }
  },
  {
   "frases": [
    23
   ],
-  "bloco": "restaura",
-  "tag": "lago_montanha",
-  "inicio": 261.17,
-  "fim": 265.18,
+  "bloco": "oracao",
+  "tag": "rio",
+  "inicio": 271.78,
+  "fim": 276.98,
   "clip": {
-   "id": 28599941,
-   "tag": "cachoeira",
-   "duracao": 9,
-   "autor": "LayG Traveller",
-   "autor_url": "https://www.pexels.com/@layg-traveller-593127578",
-   "url": "https://www.pexels.com/video/scenic-kuang-si-waterfall-in-lush-forest-28599941/",
-   "arquivo": "https://videos.pexels.com/video-files/28599941/12430303_1920_1080_25fps.mp4",
+   "id": 7154664,
+   "tag": "rio",
+   "duracao": 20,
+   "autor": "Yan Krukau",
+   "autor_url": "https://www.pexels.com/@yankrukov",
+   "url": "https://www.pexels.com/video/drone-footage-of-a-body-of-water-in-the-wilderness-7154664/",
+   "arquivo": "https://videos.pexels.com/video-files/7154664/7154664-hd_1920_1080_25fps.mp4",
    "w": 1920,
    "h": 1080,
-   "arquivo_local": "clips/28599941.mp4"
+   "arquivo_local": "clips/7154664.mp4"
   }
  },
  {
   "frases": [
    24
   ],
-  "bloco": "restaura",
-  "tag": "vale_nevoa",
-  "inicio": 265.18,
-  "fim": 269.89,
+  "bloco": "volta",
+  "tag": "floresta",
+  "inicio": 276.98,
+  "fim": 282.04,
   "clip": {
-   "id": 28303679,
-   "tag": "vale_nevoa",
-   "duracao": 23,
-   "autor": "Marius Manzat",
-   "autor_url": "https://www.pexels.com/@marius-manzat-1050580660",
-   "url": "https://www.pexels.com/video/the-sun-setting-over-a-valley-with-mountains-in-the-distance-28303679/",
-   "arquivo": "https://videos.pexels.com/video-files/28303679/12355974_1920_1080_30fps.mp4",
+   "id": 6677775,
+   "tag": "floresta",
+   "duracao": 22,
+   "autor": "Connor kane",
+   "autor_url": "https://www.pexels.com/@connor-kane-3369264",
+   "url": "https://www.pexels.com/video/sun-light-trough-the-branches-6677775/",
+   "arquivo": "https://videos.pexels.com/video-files/6677775/6677775-hd_1920_1080_30fps.mp4",
    "w": 1920,
    "h": 1080,
-   "arquivo_local": "clips/28303679.mp4"
+   "arquivo_local": "clips/6677775.mp4"
   }
  },
  {
   "frases": [
    24
   ],
-  "bloco": "restaura",
-  "tag": "vale_nevoa",
-  "inicio": 269.89,
-  "fim": 274.6,
+  "bloco": "volta",
+  "tag": "floresta",
+  "inicio": 282.04,
+  "fim": 287.1,
   "clip": {
-   "id": 8495771,
-   "tag": "vale_nevoa",
-   "duracao": 27,
-   "autor": "ArtHouse Studio",
-   "autor_url": "https://www.pexels.com/@arthousestudio",
-   "url": "https://www.pexels.com/video/aerial-footage-of-rice-terraces-8495771/",
-   "arquivo": "https://videos.pexels.com/video-files/8495771/8495771-hd_2048_1080_24fps.mp4",
-   "w": 2048,
+   "id": 4216162,
+   "tag": "floresta",
+   "duracao": 18,
+   "autor": "SANTSCHi FILMS",
+   "autor_url": "https://www.pexels.com/@santschi-films",
+   "url": "https://www.pexels.com/video/video-of-trees-on-a-windy-day-4216162/",
+   "arquivo": "https://videos.pexels.com/video-files/4216162/4216162-hd_1920_1080_25fps.mp4",
+   "w": 1920,
    "h": 1080,
-   "arquivo_local": "clips/8495771.mp4"
+   "arquivo_local": "clips/4216162.mp4"
   }
  },
  {
   "frases": [
    25
   ],
-  "bloco": "restaura",
-  "tag": "campo_flores",
-  "inicio": 274.6,
-  "fim": 280.52,
+  "bloco": "volta",
+  "tag": "picos_neve",
+  "inicio": 287.1,
+  "fim": 292.99,
   "clip": {
-   "id": 4975895,
-   "tag": "campo_flores",
-   "duracao": 11,
-   "autor": "Deeana Arts \ud83c\uddf5\ud83c\uddf7",
-   "autor_url": "https://www.pexels.com/@deeanacreates",
-   "url": "https://www.pexels.com/video/small-flowers-on-the-ground-4975895/",
-   "arquivo": "https://videos.pexels.com/video-files/4975895/4975895-hd_1920_1080_25fps.mp4",
+   "id": 7437720,
+   "tag": "picos_neve",
+   "duracao": 13,
+   "autor": "ROMAN ODINTSOV",
+   "autor_url": "https://www.pexels.com/@roman-odintsov",
+   "url": "https://www.pexels.com/video/video-of-a-mountains-view-7437720/",
+   "arquivo": "https://videos.pexels.com/video-files/7437720/7437720-hd_2048_988_30fps.mp4",
+   "w": 2048,
+   "h": 988,
+   "arquivo_local": "clips/7437720.mp4"
+  }
+ },
+ {
+  "frases": [
+   25
+  ],
+  "bloco": "volta",
+  "tag": "picos_neve",
+  "inicio": 292.99,
+  "fim": 298.88,
+  "clip": {
+   "id": 37947641,
+   "tag": "picos_neve",
+   "duracao": 10,
+   "autor": "Major &Wang",
+   "autor_url": "https://www.pexels.com/@major",
+   "url": "https://www.pexels.com/video/aerial-view-of-snow-capped-mountain-range-37947641/",
+   "arquivo": "https://videos.pexels.com/video-files/37947641/16101993_1920_1080_25fps.mp4",
    "w": 1920,
    "h": 1080,
-   "arquivo_local": "clips/4975895.mp4"
+   "arquivo_local": "clips/37947641.mp4"
   }
  },
  {
   "frases": [
    26
   ],
-  "bloco": "restaura",
-  "tag": "alpes",
-  "inicio": 280.52,
-  "fim": 287.72,
+  "bloco": "volta",
+  "tag": "cachoeira",
+  "inicio": 298.88,
+  "fim": 303.39,
   "clip": {
-   "id": 12215337,
-   "tag": "picos_neve",
-   "duracao": 25,
-   "autor": "\u0412\u0438\u0442\u0430\u043b\u0438\u0439 \u0417\u043e\u0440\u0438\u043d",
-   "autor_url": "https://www.pexels.com/@152665633",
-   "url": "https://www.pexels.com/video/clouds-over-mountains-12215337/",
-   "arquivo": "https://videos.pexels.com/video-files/12215337/12215337-hd_1920_1080_30fps.mp4",
+   "id": 4208084,
+   "tag": "cachoeira",
+   "duracao": 21,
+   "autor": "K",
+   "autor_url": "https://www.pexels.com/@kelly",
+   "url": "https://www.pexels.com/video/stop-motion-video-of-cascading-water-in-the-forest-4208084/",
+   "arquivo": "https://videos.pexels.com/video-files/4208084/4208084-hd_2048_1080_24fps.mp4",
+   "w": 2048,
+   "h": 1080,
+   "arquivo_local": "clips/4208084.mp4"
+  }
+ },
+ {
+  "frases": [
+   26
+  ],
+  "bloco": "volta",
+  "tag": "cachoeira",
+  "inicio": 303.39,
+  "fim": 307.9,
+  "clip": {
+   "id": 28599931,
+   "tag": "cachoeira",
+   "duracao": 8,
+   "autor": "LayG Traveller",
+   "autor_url": "https://www.pexels.com/@layg-traveller-593127578",
+   "url": "https://www.pexels.com/video/scenic-waterfall-over-rocks-in-lush-forest-28599931/",
+   "arquivo": "https://videos.pexels.com/video-files/28599931/12430311_1920_1080_25fps.mp4",
    "w": 1920,
    "h": 1080,
-   "arquivo_local": "clips/12215337.mp4"
+   "arquivo_local": "clips/28599931.mp4"
   }
  },
  {
   "frases": [
    27
   ],
-  "bloco": "restaura",
-  "tag": "nascer_sol",
-  "inicio": 287.72,
-  "fim": 293.45,
+  "bloco": "volta",
+  "tag": "lago_nevoa",
+  "inicio": 307.9,
+  "fim": 315.82,
   "clip": {
-   "id": 41322880,
-   "tag": "nascer_sol",
-   "duracao": 23,
-   "autor": "Marcel R.",
-   "autor_url": "https://www.pexels.com/@masel",
-   "url": "https://www.pexels.com/video/enchanting-sunrise-over-misty-landscape-41322880/",
-   "arquivo": "https://videos.pexels.com/video-files/41322880/17711731_1920_1080_30fps.mp4",
+   "id": 17267032,
+   "tag": "lago_nevoa",
+   "duracao": 21,
+   "autor": "K\u0119stutis Pa\u0161kevi\u010dius",
+   "autor_url": "https://www.pexels.com/@kestutis-paskevicius-3362867",
+   "url": "https://www.pexels.com/video/flight-over-lake-and-forest-17267032/",
+   "arquivo": "https://videos.pexels.com/video-files/17267032/17267032-hd_1920_1080_30fps.mp4",
    "w": 1920,
    "h": 1080,
-   "arquivo_local": "clips/41322880.mp4"
-  }
- },
- {
-  "frases": [
-   27
-  ],
-  "bloco": "restaura",
-  "tag": "nascer_sol",
-  "inicio": 293.45,
-  "fim": 299.18,
-  "clip": {
-   "id": 41233269,
-   "tag": "nascer_sol",
-   "duracao": 20,
-   "autor": "Tom Fisk",
-   "autor_url": "https://www.pexels.com/@tomfisk",
-   "url": "https://www.pexels.com/video/majestic-sunrise-over-misty-forest-landscape-41233269/",
-   "arquivo": "https://videos.pexels.com/video-files/41233269/17667493_1920_1080_25fps.mp4",
-   "w": 1920,
-   "h": 1080,
-   "arquivo_local": "clips/41233269.mp4"
+   "arquivo_local": "clips/17267032.mp4"
   }
  },
  {
   "frases": [
    28
   ],
-  "bloco": "restaura",
-  "tag": "por_do_sol",
-  "inicio": 299.18,
-  "fim": 306.42,
+  "bloco": "volta",
+  "tag": "nascer_sol",
+  "inicio": 315.82,
+  "fim": 322.8,
   "clip": {
-   "id": 33029561,
-   "tag": "nuvens",
-   "duracao": 16,
-   "autor": "Larkkid Dung",
-   "autor_url": "https://www.pexels.com/@larkkid-dung-363901731",
-   "url": "https://www.pexels.com/video/stunning-blue-sky-and-fluffy-cloud-timelapse-33029561/",
-   "arquivo": "https://videos.pexels.com/video-files/33029561/14078820_1920_1080_30fps.mp4",
+   "id": 40131235,
+   "tag": "nascer_sol",
+   "duracao": 10,
+   "autor": "Major &Wang",
+   "autor_url": "https://www.pexels.com/@major",
+   "url": "https://www.pexels.com/video/serene-sunrise-over-misty-clouds-40131235/",
+   "arquivo": "https://videos.pexels.com/video-files/40131235/17136334_1920_1080_30fps.mp4",
    "w": 1920,
    "h": 1080,
-   "arquivo_local": "clips/33029561.mp4"
-  }
- },
- {
-  "frases": [
-   28
-  ],
-  "bloco": "restaura",
-  "tag": "por_do_sol",
-  "inicio": 306.42,
-  "fim": 313.66,
-  "clip": {
-   "id": 9540152,
-   "tag": "nuvens",
-   "duracao": 15,
-   "autor": "Ilya Klimenko",
-   "autor_url": "https://www.pexels.com/@tact-tm",
-   "url": "https://www.pexels.com/video/time-lapse-video-of-the-sky-9540152/",
-   "arquivo": "https://videos.pexels.com/video-files/9540152/9540152-hd_1920_1080_25fps.mp4",
-   "w": 1920,
-   "h": 1080,
-   "arquivo_local": "clips/9540152.mp4"
+   "arquivo_local": "clips/40131235.mp4"
   }
  },
  {
@@ -1138,125 +1159,104 @@
    29
   ],
   "bloco": "porvoce",
-  "tag": "campo_flores",
-  "inicio": 313.66,
-  "fim": 318.98,
+  "tag": "rio",
+  "inicio": 322.8,
+  "fim": 329.0,
   "clip": {
-   "id": 25786067,
-   "tag": "campo_flores",
-   "duracao": 13,
-   "autor": "Joshua Woroniecki",
-   "autor_url": "https://www.pexels.com/@joshuaworoniecki",
-   "url": "https://www.pexels.com/video/field-of-golden-yellow-flowers-25786067/",
-   "arquivo": "https://videos.pexels.com/video-files/25786067/11909545_1920_1080_60fps.mp4",
-   "w": 1920,
-   "h": 1080,
-   "arquivo_local": "clips/25786067.mp4"
-  }
- },
- {
-  "frases": [
-   30
-  ],
-  "bloco": "porvoce",
-  "tag": "nascer_sol",
-  "inicio": 318.98,
-  "fim": 326.06,
-  "clip": {
-   "id": 40679633,
-   "tag": "nascer_sol",
-   "duracao": 15,
-   "autor": "\u5c0f\u5c0f \u5175",
-   "autor_url": "https://www.pexels.com/@1516822895",
-   "url": "https://www.pexels.com/video/sunrise-above-the-clouds-in-a-serene-sky-40679633/",
-   "arquivo": "https://videos.pexels.com/video-files/40679633/17378161_1920_1080_60fps.mp4",
-   "w": 1920,
-   "h": 1080,
-   "arquivo_local": "clips/40679633.mp4"
-  }
- },
- {
-  "frases": [
-   30
-  ],
-  "bloco": "porvoce",
-  "tag": "nascer_sol",
-  "inicio": 326.06,
-  "fim": 333.14,
-  "clip": {
-   "id": 1375991,
-   "tag": "nascer_sol",
-   "duracao": 15,
-   "autor": "Zuzanna Musial",
-   "autor_url": "https://www.pexels.com/@042896ec25",
-   "url": "https://www.pexels.com/video/view-of-the-sun-through-a-tree-1375991/",
-   "arquivo": "https://videos.pexels.com/video-files/1375991/1375991-hd_1920_1080_30fps.mp4",
-   "w": 1920,
-   "h": 1080,
-   "arquivo_local": "clips/1375991.mp4"
-  }
- },
- {
-  "frases": [
-   31
-  ],
-  "bloco": "porvoce",
-  "tag": "lago_montanha",
-  "inicio": 333.14,
-  "fim": 338.36,
-  "clip": {
-   "id": 38067892,
-   "tag": "cachoeira",
-   "duracao": 59,
-   "autor": "Engin Akyurt",
-   "autor_url": "https://www.pexels.com/@enginakyurt",
-   "url": "https://www.pexels.com/video/tranquil-forest-waterfall-in-summer-38067892/",
-   "arquivo": "https://videos.pexels.com/video-files/38067892/16162249_1920_1080_60fps.mp4",
-   "w": 1920,
-   "h": 1080,
-   "arquivo_local": "clips/38067892.mp4"
-  }
- },
- {
-  "frases": [
-   31
-  ],
-  "bloco": "porvoce",
-  "tag": "lago_montanha",
-  "inicio": 338.36,
-  "fim": 343.58,
-  "clip": {
-   "id": 4296652,
-   "tag": "lago_nevoa",
-   "duracao": 17,
-   "autor": "K",
-   "autor_url": "https://www.pexels.com/@kelly",
-   "url": "https://www.pexels.com/video/a-misty-lake-in-the-forest-4296652/",
-   "arquivo": "https://videos.pexels.com/video-files/4296652/4296652-hd_1920_1080_24fps.mp4",
-   "w": 1920,
-   "h": 1080,
-   "arquivo_local": "clips/4296652.mp4"
-  }
- },
- {
-  "frases": [
-   32
-  ],
-  "bloco": "porvoce",
-  "tag": "vale_nevoa",
-  "inicio": 343.58,
-  "fim": 349.3,
-  "clip": {
-   "id": 6227245,
-   "tag": "lago_nevoa",
-   "duracao": 24,
+   "id": 6444749,
+   "tag": "rio",
+   "duracao": 28,
    "autor": "Ambient_Nature_ Atmosphere",
    "autor_url": "https://www.pexels.com/@ambient_nature_-atmosphere-1682386",
-   "url": "https://www.pexels.com/video/foggy-day-in-a-lake-6227245/",
-   "arquivo": "https://videos.pexels.com/video-files/6227245/6227245-hd_1920_1080_30fps.mp4",
+   "url": "https://www.pexels.com/video/wide-forest-river-6444749/",
+   "arquivo": "https://videos.pexels.com/video-files/6444749/6444749-hd_1920_1080_30fps.mp4",
    "w": 1920,
    "h": 1080,
-   "arquivo_local": "clips/6227245.mp4"
+   "arquivo_local": "clips/6444749.mp4"
+  }
+ },
+ {
+  "frases": [
+   30
+  ],
+  "bloco": "porvoce",
+  "tag": "lago_nevoa",
+  "inicio": 329.0,
+  "fim": 335.16,
+  "clip": {
+   "id": 37121720,
+   "tag": "floresta",
+   "duracao": 53,
+   "autor": "Everett Bumstead",
+   "autor_url": "https://www.pexels.com/@whateverett-takes",
+   "url": "https://www.pexels.com/video/sunset-through-forest-trees-with-golden-light-37121720/",
+   "arquivo": "https://videos.pexels.com/video-files/37121720/15726464_1920_1080_24fps.mp4",
+   "w": 1920,
+   "h": 1080,
+   "arquivo_local": "clips/37121720.mp4"
+  }
+ },
+ {
+  "frases": [
+   30
+  ],
+  "bloco": "porvoce",
+  "tag": "lago_nevoa",
+  "inicio": 335.16,
+  "fim": 341.32,
+  "clip": {
+   "id": 33535615,
+   "tag": "lago_nevoa",
+   "duracao": 25,
+   "autor": "Matthias Groeneveld",
+   "autor_url": "https://www.pexels.com/@matthiasgroeneveld",
+   "url": "https://www.pexels.com/video/serene-sunrise-over-misty-landscape-33535615/",
+   "arquivo": "https://videos.pexels.com/video-files/33535615/14259972_1920_1080_30fps.mp4",
+   "w": 1920,
+   "h": 1080,
+   "arquivo_local": "clips/33535615.mp4"
+  }
+ },
+ {
+  "frases": [
+   31
+  ],
+  "bloco": "porvoce",
+  "tag": "floresta",
+  "inicio": 341.32,
+  "fim": 346.18,
+  "clip": {
+   "id": 854210,
+   "tag": "floresta",
+   "duracao": 9,
+   "autor": "Little Cloud Cinema",
+   "autor_url": "https://www.pexels.com/@little-cloud-cinema",
+   "url": "https://www.pexels.com/video/blurred-trees-from-below-854210/",
+   "arquivo": "https://videos.pexels.com/video-files/854210/854210-hd_1920_1080_30fps.mp4",
+   "w": 1920,
+   "h": 1080,
+   "arquivo_local": "clips/854210.mp4"
+  }
+ },
+ {
+  "frases": [
+   31
+  ],
+  "bloco": "porvoce",
+  "tag": "floresta",
+  "inicio": 346.18,
+  "fim": 351.04,
+  "clip": {
+   "id": 31984979,
+   "tag": "floresta",
+   "duracao": 11,
+   "autor": "Israyosoy S.",
+   "autor_url": "https://www.pexels.com/@israyosoy",
+   "url": "https://www.pexels.com/video/serene-sunlight-in-forest-canopy-31984979/",
+   "arquivo": "https://videos.pexels.com/video-files/31984979/13629688_1920_1080_24fps.mp4",
+   "w": 1920,
+   "h": 1080,
+   "arquivo_local": "clips/31984979.mp4"
   }
  },
  {
@@ -1264,20 +1264,62 @@
    32
   ],
   "bloco": "porvoce",
-  "tag": "vale_nevoa",
-  "inicio": 349.3,
-  "fim": 355.02,
+  "tag": "picos_neve",
+  "inicio": 351.04,
+  "fim": 357.673,
   "clip": {
-   "id": 31807860,
-   "tag": "vale_nevoa",
-   "duracao": 24,
-   "autor": "Matthias Groeneveld",
-   "autor_url": "https://www.pexels.com/@matthiasgroeneveld",
-   "url": "https://www.pexels.com/video/serene-sunrise-over-misty-dutch-landscape-31807860/",
-   "arquivo": "https://videos.pexels.com/video-files/31807860/13551602_1920_1080_60fps.mp4",
+   "id": 40021021,
+   "tag": "picos_neve",
+   "duracao": 11,
+   "autor": "\u5b5d\u53f8 \u52a0\u85e4",
+   "autor_url": "https://www.pexels.com/@1637532084",
+   "url": "https://www.pexels.com/video/majestic-view-of-mount-fuji-s-snowy-peak-40021021/",
+   "arquivo": "https://videos.pexels.com/video-files/40021021/17081500_1920_1080_30fps.mp4",
    "w": 1920,
    "h": 1080,
-   "arquivo_local": "clips/31807860.mp4"
+   "arquivo_local": "clips/40021021.mp4"
+  }
+ },
+ {
+  "frases": [
+   32
+  ],
+  "bloco": "porvoce",
+  "tag": "picos_neve",
+  "inicio": 357.673,
+  "fim": 364.307,
+  "clip": {
+   "id": 20349948,
+   "tag": "picos_neve",
+   "duracao": 17,
+   "autor": "Alexey Chudin",
+   "autor_url": "https://www.pexels.com/@chudin-alexey",
+   "url": "https://www.pexels.com/video/a-mountain-range-with-snow-covered-peaks-and-clouds-20349948/",
+   "arquivo": "https://videos.pexels.com/video-files/20349948/20349948-hd_1920_1080_50fps.mp4",
+   "w": 1920,
+   "h": 1080,
+   "arquivo_local": "clips/20349948.mp4"
+  }
+ },
+ {
+  "frases": [
+   32
+  ],
+  "bloco": "porvoce",
+  "tag": "picos_neve",
+  "inicio": 364.307,
+  "fim": 370.94,
+  "clip": {
+   "id": 34505181,
+   "tag": "picos_neve",
+   "duracao": 9,
+   "autor": "Sergey Guk",
+   "autor_url": "https://www.pexels.com/@gsn-travel",
+   "url": "https://www.pexels.com/video/majestic-snowy-peaks-in-bulgaria-s-national-park-34505181/",
+   "arquivo": "https://videos.pexels.com/video-files/34505181/14619834_1920_1080_60fps.mp4",
+   "w": 1920,
+   "h": 1080,
+   "arquivo_local": "clips/34505181.mp4"
   }
  },
  {
@@ -1285,20 +1327,20 @@
    33
   ],
   "bloco": "porvoce",
-  "tag": "por_do_sol",
-  "inicio": 355.02,
-  "fim": 360.87,
+  "tag": "rio",
+  "inicio": 370.94,
+  "fim": 376.7,
   "clip": {
-   "id": 13338463,
-   "tag": "nuvens",
-   "duracao": 163,
-   "autor": "Dmitry Marchenkov",
-   "autor_url": "https://www.pexels.com/@electrotrack",
-   "url": "https://www.pexels.com/video/clouds-in-blue-sky-13338463/",
-   "arquivo": "https://videos.pexels.com/video-files/13338463/13338463-hd_1920_1080_24fps.mp4",
+   "id": 32161403,
+   "tag": "floresta",
+   "duracao": 37,
+   "autor": "Igor Vieira",
+   "autor_url": "https://www.pexels.com/@igorsix",
+   "url": "https://www.pexels.com/video/sunlight-filtering-through-tree-canopy-in-spring-32161403/",
+   "arquivo": "https://videos.pexels.com/video-files/32161403/13713658_1920_1080_24fps.mp4",
    "w": 1920,
    "h": 1080,
-   "arquivo_local": "clips/13338463.mp4"
+   "arquivo_local": "clips/32161403.mp4"
   }
  },
  {
@@ -1306,20 +1348,20 @@
    33
   ],
   "bloco": "porvoce",
-  "tag": "por_do_sol",
-  "inicio": 360.87,
-  "fim": 366.72,
+  "tag": "rio",
+  "inicio": 376.7,
+  "fim": 382.46,
   "clip": {
-   "id": 12296967,
-   "tag": "nuvens",
-   "duracao": 91,
-   "autor": "Dmitry Marchenkov",
-   "autor_url": "https://www.pexels.com/@electrotrack",
-   "url": "https://www.pexels.com/video/white-clouds-and-sun-12296967/",
-   "arquivo": "https://videos.pexels.com/video-files/12296967/12296967-hd_1920_1080_30fps.mp4",
+   "id": 3677042,
+   "tag": "rio",
+   "duracao": 20,
+   "autor": "Ambient_Nature_ Atmosphere",
+   "autor_url": "https://www.pexels.com/@ambient_nature_-atmosphere-1682386",
+   "url": "https://www.pexels.com/video/footage-of-the-lake-with-reflection-of-the-sunset-3677042/",
+   "arquivo": "https://videos.pexels.com/video-files/3677042/3677042-hd_1920_1080_30fps.mp4",
    "w": 1920,
    "h": 1080,
-   "arquivo_local": "clips/12296967.mp4"
+   "arquivo_local": "clips/3677042.mp4"
   }
  },
  {
@@ -1327,20 +1369,41 @@
    34
   ],
   "bloco": "porvoce",
-  "tag": "alpes",
-  "inicio": 366.72,
-  "fim": 374.58,
+  "tag": "cachoeira",
+  "inicio": 382.46,
+  "fim": 386.57,
   "clip": {
-   "id": 37457465,
-   "tag": "picos_neve",
-   "duracao": 11,
-   "autor": "Marek Piwnicki",
-   "autor_url": "https://www.pexels.com/@marek-piwnicki-3907296",
-   "url": "https://www.pexels.com/video/breathtaking-timelapse-of-mont-blanc-summit-37457465/",
-   "arquivo": "https://videos.pexels.com/video-files/37457465/15865530_1920_1080_30fps.mp4",
+   "id": 39451771,
+   "tag": "cachoeira",
+   "duracao": 26,
+   "autor": "Gylfi Gylfason",
+   "autor_url": "https://www.pexels.com/@just-icelandic",
+   "url": "https://www.pexels.com/video/breathtaking-icelandic-waterfall-cascades-39451771/",
+   "arquivo": "https://videos.pexels.com/video-files/39451771/16801662_1920_1080_30fps.mp4",
    "w": 1920,
    "h": 1080,
-   "arquivo_local": "clips/37457465.mp4"
+   "arquivo_local": "clips/39451771.mp4"
+  }
+ },
+ {
+  "frases": [
+   34
+  ],
+  "bloco": "porvoce",
+  "tag": "cachoeira",
+  "inicio": 386.57,
+  "fim": 390.68,
+  "clip": {
+   "id": 1474751,
+   "tag": "cachoeira",
+   "duracao": 9,
+   "autor": "Avinash Patel",
+   "autor_url": "https://www.pexels.com/@avinashpatel",
+   "url": "https://www.pexels.com/video/an-amazing-waterfalls-1474751/",
+   "arquivo": "https://videos.pexels.com/video-files/1474751/1474751-hd_1920_1080_30fps.mp4",
+   "w": 1920,
+   "h": 1080,
+   "arquivo_local": "clips/1474751.mp4"
   }
  },
  {
@@ -1348,20 +1411,20 @@
    35
   ],
   "bloco": "porvoce",
-  "tag": "por_do_sol",
-  "inicio": 374.58,
-  "fim": 378.56,
+  "tag": "nascer_sol",
+  "inicio": 390.68,
+  "fim": 395.44,
   "clip": {
-   "id": 30043372,
-   "tag": "por_do_sol",
-   "duracao": 10,
-   "autor": "Mihman Du\u011fanl\u0131",
-   "autor_url": "https://www.pexels.com/@mihmanduganli",
-   "url": "https://www.pexels.com/video/serene-golden-sunset-over-tranquil-lake-30043372/",
-   "arquivo": "https://videos.pexels.com/video-files/30043372/12887906_1920_1080_30fps.mp4",
+   "id": 7357483,
+   "tag": "nascer_sol",
+   "duracao": 16,
+   "autor": "Atlantic Ambience",
+   "autor_url": "https://www.pexels.com/@freestockpro",
+   "url": "https://www.pexels.com/video/clouds-hovering-over-water-7357483/",
+   "arquivo": "https://videos.pexels.com/video-files/7357483/7357483-hd_1920_1080_25fps.mp4",
    "w": 1920,
    "h": 1080,
-   "arquivo_local": "clips/30043372.mp4"
+   "arquivo_local": "clips/7357483.mp4"
   }
  },
  {
@@ -1369,20 +1432,20 @@
    36
   ],
   "bloco": "passo",
-  "tag": "campo_flores",
-  "inicio": 378.56,
-  "fim": 384.94,
+  "tag": "rio",
+  "inicio": 395.44,
+  "fim": 401.7,
   "clip": {
-   "id": 5098231,
-   "tag": "campo_flores",
-   "duracao": 10,
+   "id": 6573924,
+   "tag": "cachoeira",
+   "duracao": 9,
    "autor": "ArtHouse Studio",
    "autor_url": "https://www.pexels.com/@arthousestudio",
-   "url": "https://www.pexels.com/video/breathtaking-view-of-sunflower-fields-5098231/",
-   "arquivo": "https://videos.pexels.com/video-files/5098231/5098231-hd_1920_1080_25fps.mp4",
+   "url": "https://www.pexels.com/video/waterfalls-in-the-forest-6573924/",
+   "arquivo": "https://videos.pexels.com/video-files/6573924/6573924-hd_1920_1080_24fps.mp4",
    "w": 1920,
    "h": 1080,
-   "arquivo_local": "clips/5098231.mp4"
+   "arquivo_local": "clips/6573924.mp4"
   }
  },
  {
@@ -1390,20 +1453,20 @@
    36
   ],
   "bloco": "passo",
-  "tag": "campo_flores",
-  "inicio": 384.94,
-  "fim": 391.32,
+  "tag": "rio",
+  "inicio": 401.7,
+  "fim": 407.96,
   "clip": {
-   "id": 10148847,
-   "tag": "campo_flores",
-   "duracao": 96,
-   "autor": "\u015eahin Durmaz",
-   "autor_url": "https://www.pexels.com/@sahin-durmaz-115342707",
-   "url": "https://www.pexels.com/video/close-up-of-lavender-plants-10148847/",
-   "arquivo": "https://videos.pexels.com/video-files/10148847/10148847-hd_1920_1080_30fps.mp4",
+   "id": 34174105,
+   "tag": "rio",
+   "duracao": 13,
+   "autor": "MR VWolfsburg",
+   "autor_url": "https://www.pexels.com/@mr-vwolfsburg-774953501",
+   "url": "https://www.pexels.com/video/scenic-4k-aerial-view-of-a-serene-riverbank-34174105/",
+   "arquivo": "https://videos.pexels.com/video-files/34174105/14487470_1920_1080_30fps.mp4",
    "w": 1920,
    "h": 1080,
-   "arquivo_local": "clips/10148847.mp4"
+   "arquivo_local": "clips/34174105.mp4"
   }
  },
  {
@@ -1411,209 +1474,167 @@
    37
   ],
   "bloco": "passo",
-  "tag": "lago_montanha",
-  "inicio": 391.32,
-  "fim": 398.0,
+  "tag": "picos_neve",
+  "inicio": 407.96,
+  "fim": 413.3,
   "clip": {
-   "id": 12001150,
-   "tag": "riacho",
-   "duracao": 60,
-   "autor": "I Am Sorin",
-   "autor_url": "https://www.pexels.com/@iamsorin",
-   "url": "https://www.pexels.com/video/stream-in-forest-12001150/",
-   "arquivo": "https://videos.pexels.com/video-files/12001150/12001150-hd_1920_1080_30fps.mp4",
-   "w": 1920,
-   "h": 1080,
-   "arquivo_local": "clips/12001150.mp4"
-  }
- },
- {
-  "frases": [
-   37
-  ],
-  "bloco": "passo",
-  "tag": "lago_montanha",
-  "inicio": 398.0,
-  "fim": 404.68,
-  "clip": {
-   "id": 6189248,
-   "tag": "lago_montanha",
-   "duracao": 64,
-   "autor": "Koshkit K",
-   "autor_url": "https://www.pexels.com/@koshkit-k-11438505",
-   "url": "https://www.pexels.com/video/video-of-a-dam-and-mountains-6189248/",
-   "arquivo": "https://videos.pexels.com/video-files/6189248/6189248-hd_1920_1080_24fps.mp4",
-   "w": 1920,
-   "h": 1080,
-   "arquivo_local": "clips/6189248.mp4"
-  }
- },
- {
-  "frases": [
-   37
-  ],
-  "bloco": "passo",
-  "tag": "lago_montanha",
-  "inicio": 404.68,
-  "fim": 411.36,
-  "clip": {
-   "id": 5533412,
-   "tag": "lago_nevoa",
-   "duracao": 34,
-   "autor": "Matthias Groeneveld",
-   "autor_url": "https://www.pexels.com/@matthiasgroeneveld",
-   "url": "https://www.pexels.com/video/view-of-lake-among-trees-5533412/",
-   "arquivo": "https://videos.pexels.com/video-files/5533412/5533412-hd_1920_1080_30fps.mp4",
-   "w": 1920,
-   "h": 1080,
-   "arquivo_local": "clips/5533412.mp4"
-  }
- },
- {
-  "frases": [
-   38
-  ],
-  "bloco": "passo",
-  "tag": "nascer_sol",
-  "inicio": 411.36,
-  "fim": 415.68,
-  "clip": {
-   "id": 4331386,
-   "tag": "nuvens",
-   "duracao": 23,
-   "autor": "Ilya Klimenko",
-   "autor_url": "https://www.pexels.com/@tact-tm",
-   "url": "https://www.pexels.com/video/a-timelapse-video-of-a-moving-clouds-4331386/",
-   "arquivo": "https://videos.pexels.com/video-files/4331386/4331386-hd_1920_1080_30fps.mp4",
-   "w": 1920,
-   "h": 1080,
-   "arquivo_local": "clips/4331386.mp4"
-  }
- },
- {
-  "frases": [
-   38
-  ],
-  "bloco": "passo",
-  "tag": "nascer_sol",
-  "inicio": 415.68,
-  "fim": 420.0,
-  "clip": {
-   "id": 36599213,
-   "tag": "nascer_sol",
-   "duracao": 10,
-   "autor": "Brandon Morrison",
-   "autor_url": "https://www.pexels.com/@brandon-morrison-119560",
-   "url": "https://www.pexels.com/video/stunning-orange-sunset-over-horizon-36599213/",
-   "arquivo": "https://videos.pexels.com/video-files/36599213/15517388_1920_1080_60fps.mp4",
-   "w": 1920,
-   "h": 1080,
-   "arquivo_local": "clips/36599213.mp4"
-  }
- },
- {
-  "frases": [
-   39
-  ],
-  "bloco": "final",
-  "tag": "lago_montanha",
-  "inicio": 420.0,
-  "fim": 425.607,
-  "clip": {
-   "id": 4046200,
-   "tag": "lago_montanha",
-   "duracao": 16,
-   "autor": "Taryn Elliott",
-   "autor_url": "https://www.pexels.com/@taryn-elliott",
-   "url": "https://www.pexels.com/video/drone-footage-of-a-lake-valley-in-between-mountains-4046200/",
-   "arquivo": "https://videos.pexels.com/video-files/4046200/4046200-hd_1920_1080_25fps.mp4",
-   "w": 1920,
-   "h": 1080,
-   "arquivo_local": "clips/4046200.mp4"
-  }
- },
- {
-  "frases": [
-   39
-  ],
-  "bloco": "final",
-  "tag": "lago_montanha",
-  "inicio": 425.607,
-  "fim": 431.213,
-  "clip": {
-   "id": 41208256,
-   "tag": "lago_montanha",
-   "duracao": 22,
-   "autor": "Ahmet Y\u00fcksek \u272a",
-   "autor_url": "https://www.pexels.com/@ahmetyuksek",
-   "url": "https://www.pexels.com/video/tranquil-forested-mountain-lake-panorama-41208256/",
-   "arquivo": "https://videos.pexels.com/video-files/41208256/17653483_1920_1080_30fps.mp4",
-   "w": 1920,
-   "h": 1080,
-   "arquivo_local": "clips/41208256.mp4"
-  }
- },
- {
-  "frases": [
-   39
-  ],
-  "bloco": "final",
-  "tag": "lago_montanha",
-  "inicio": 431.213,
-  "fim": 436.82,
-  "clip": {
-   "id": 29048807,
-   "tag": "lago_montanha",
-   "duracao": 30,
-   "autor": "Flex Journey",
-   "autor_url": "https://www.pexels.com/@flexjourney",
-   "url": "https://www.pexels.com/video/scenic-aerial-view-of-mountain-lake-in-autumn-29048807/",
-   "arquivo": "https://videos.pexels.com/video-files/29048807/12557457_1920_1080_30fps.mp4",
-   "w": 1920,
-   "h": 1080,
-   "arquivo_local": "clips/29048807.mp4"
-  }
- },
- {
-  "frases": [
-   40
-  ],
-  "bloco": "final",
-  "tag": "alpes",
-  "inicio": 436.82,
-  "fim": 444.63,
-  "clip": {
-   "id": 38811850,
+   "id": 36697191,
    "tag": "picos_neve",
-   "duracao": 50,
-   "autor": "Marek Piwnicki",
-   "autor_url": "https://www.pexels.com/@marek-piwnicki-3907296",
-   "url": "https://www.pexels.com/video/majestic-snow-capped-alps-in-winter-splendor-38811850/",
-   "arquivo": "https://videos.pexels.com/video-files/38811850/16497538_1920_1080_30fps.mp4",
+   "duracao": 17,
+   "autor": "Giuseppe Paoletti",
+   "autor_url": "https://www.pexels.com/@giusxpe",
+   "url": "https://www.pexels.com/video/breathtaking-aerial-view-of-snowy-mountain-peaks-36697191/",
+   "arquivo": "https://videos.pexels.com/video-files/36697191/15555949_1920_1080_30fps.mp4",
    "w": 1920,
    "h": 1080,
-   "arquivo_local": "clips/38811850.mp4"
+   "arquivo_local": "clips/36697191.mp4"
   }
  },
  {
   "frases": [
-   40
+   37
+  ],
+  "bloco": "passo",
+  "tag": "picos_neve",
+  "inicio": 413.3,
+  "fim": 418.64,
+  "clip": {
+   "id": 16003270,
+   "tag": "picos_neve",
+   "duracao": 11,
+   "autor": "EJ Merl",
+   "autor_url": "https://www.pexels.com/@ej-merl-421916742",
+   "url": "https://www.pexels.com/video/drone-footage-of-a-snowy-mountain-range-16003270/",
+   "arquivo": "https://videos.pexels.com/video-files/16003270/16003270-hd_1920_1080_24fps.mp4",
+   "w": 1920,
+   "h": 1080,
+   "arquivo_local": "clips/16003270.mp4"
+  }
+ },
+ {
+  "frases": [
+   38
+  ],
+  "bloco": "passo",
+  "tag": "lago_nevoa",
+  "inicio": 418.64,
+  "fim": 424.34,
+  "clip": {
+   "id": 28744511,
+   "tag": "lago_nevoa",
+   "duracao": 74,
+   "autor": "Ahto Palmre",
+   "autor_url": "https://www.pexels.com/@ahtopalmre",
+   "url": "https://www.pexels.com/video/serene-misty-lake-at-sunrise-28744511/",
+   "arquivo": "https://videos.pexels.com/video-files/28744511/12465697_1920_1080_30fps.mp4",
+   "w": 1920,
+   "h": 1080,
+   "arquivo_local": "clips/28744511.mp4"
+  }
+ },
+ {
+  "frases": [
+   38
+  ],
+  "bloco": "passo",
+  "tag": "lago_nevoa",
+  "inicio": 424.34,
+  "fim": 430.04,
+  "clip": {
+   "id": 9559187,
+   "tag": "lago_nevoa",
+   "duracao": 18,
+   "autor": "Aaron Burden",
+   "autor_url": "https://www.pexels.com/@aaronburden",
+   "url": "https://www.pexels.com/video/a-lake-with-fog-and-trees-in-the-distance-9559187/",
+   "arquivo": "https://videos.pexels.com/video-files/9559187/9559187-hd_1920_1080_30fps.mp4",
+   "w": 1920,
+   "h": 1080,
+   "arquivo_local": "clips/9559187.mp4"
+  }
+ },
+ {
+  "frases": [
+   39
   ],
   "bloco": "final",
-  "tag": "alpes",
-  "inicio": 444.63,
-  "fim": 452.44,
+  "tag": "floresta",
+  "inicio": 430.04,
+  "fim": 437.49,
   "clip": {
-   "id": 28638644,
-   "tag": "alpes",
-   "duracao": 21,
+   "id": 6093379,
+   "tag": "floresta",
+   "duracao": 23,
    "autor": "K",
    "autor_url": "https://www.pexels.com/@kelly",
-   "url": "https://www.pexels.com/video/majestic-snow-covered-mountain-range-28638644/",
-   "arquivo": "https://videos.pexels.com/video-files/28638644/12438870_1920_1080_24fps.mp4",
+   "url": "https://www.pexels.com/video/tracking-shot-of-trees-in-the-forest-6093379/",
+   "arquivo": "https://videos.pexels.com/video-files/6093379/6093379-hd_1920_1080_24fps.mp4",
    "w": 1920,
    "h": 1080,
-   "arquivo_local": "clips/28638644.mp4"
+   "arquivo_local": "clips/6093379.mp4"
+  }
+ },
+ {
+  "frases": [
+   39
+  ],
+  "bloco": "final",
+  "tag": "floresta",
+  "inicio": 437.49,
+  "fim": 444.94,
+  "clip": {
+   "id": 5909385,
+   "tag": "floresta",
+   "duracao": 44,
+   "autor": "Yaroslav Shuraev",
+   "autor_url": "https://www.pexels.com/@yaroslav-shuraev",
+   "url": "https://www.pexels.com/video/sunlight-through-tree-branches-and-leaves-5909385/",
+   "arquivo": "https://videos.pexels.com/video-files/5909385/5909385-hd_1920_1080_24fps.mp4",
+   "w": 1920,
+   "h": 1080,
+   "arquivo_local": "clips/5909385.mp4"
+  }
+ },
+ {
+  "frases": [
+   40
+  ],
+  "bloco": "final",
+  "tag": "picos_neve",
+  "inicio": 444.94,
+  "fim": 452.22,
+  "clip": {
+   "id": 37219533,
+   "tag": "picos_neve",
+   "duracao": 21,
+   "autor": "Oskar Gross",
+   "autor_url": "https://www.pexels.com/@oskar-gross-1074333632",
+   "url": "https://www.pexels.com/video/aerial-view-of-snowy-mountain-landscape-37219533/",
+   "arquivo": "https://videos.pexels.com/video-files/37219533/15767463_1920_1080_30fps.mp4",
+   "w": 1920,
+   "h": 1080,
+   "arquivo_local": "clips/37219533.mp4"
+  }
+ },
+ {
+  "frases": [
+   40
+  ],
+  "bloco": "final",
+  "tag": "picos_neve",
+  "inicio": 452.22,
+  "fim": 459.5,
+  "clip": {
+   "id": 36680639,
+   "tag": "picos_neve",
+   "duracao": 11,
+   "autor": "Giuseppe Paoletti",
+   "autor_url": "https://www.pexels.com/@giusxpe",
+   "url": "https://www.pexels.com/video/majestic-aerial-view-of-snow-covered-mountains-36680639/",
+   "arquivo": "https://videos.pexels.com/video-files/36680639/15549986_1920_1080_30fps.mp4",
+   "w": 1920,
+   "h": 1080,
+   "arquivo_local": "clips/36680639.mp4"
   }
  },
  {
@@ -1621,62 +1642,62 @@
    41
   ],
   "bloco": "final",
-  "tag": "vale_nevoa",
-  "inicio": 452.44,
-  "fim": 457.96,
+  "tag": "cachoeira",
+  "inicio": 459.5,
+  "fim": 465.467,
   "clip": {
-   "id": 13506388,
-   "tag": "vale_nevoa",
-   "duracao": 43,
-   "autor": "Matthias Groeneveld",
-   "autor_url": "https://www.pexels.com/@matthiasgroeneveld",
-   "url": "https://www.pexels.com/video/sunrise-over-fields-13506388/",
-   "arquivo": "https://videos.pexels.com/video-files/13506388/13506388-hd_1920_1080_30fps.mp4",
-   "w": 1920,
-   "h": 1080,
-   "arquivo_local": "clips/13506388.mp4"
-  }
- },
- {
-  "frases": [
-   41
-  ],
-  "bloco": "final",
-  "tag": "vale_nevoa",
-  "inicio": 457.96,
-  "fim": 463.48,
-  "clip": {
-   "id": 34023406,
-   "tag": "vale_nevoa",
-   "duracao": 40,
-   "autor": "Santhosh Peddi",
-   "autor_url": "https://www.pexels.com/@santhosh-peddi-133964295",
-   "url": "https://www.pexels.com/video/aerial-view-of-foggy-sunrise-over-scenic-landscape-34023406/",
-   "arquivo": "https://videos.pexels.com/video-files/34023406/14432397_1920_1080_48fps.mp4",
-   "w": 1920,
-   "h": 1080,
-   "arquivo_local": "clips/34023406.mp4"
-  }
- },
- {
-  "frases": [
-   41
-  ],
-  "bloco": "final",
-  "tag": "vale_nevoa",
-  "inicio": 463.48,
-  "fim": 469.0,
-  "clip": {
-   "id": 30862059,
+   "id": 6174601,
    "tag": "cachoeira",
-   "duracao": 13,
-   "autor": "Steve  Noleto",
-   "autor_url": "https://www.pexels.com/@steve-noleto-2149050760",
-   "url": "https://www.pexels.com/video/stunning-waterfall-in-lush-forest-setting-30862059/",
-   "arquivo": "https://videos.pexels.com/video-files/30862059/13197596_1920_1080_30fps.mp4",
+   "duracao": 24,
+   "autor": "Ambient_Nature_ Atmosphere",
+   "autor_url": "https://www.pexels.com/@ambient_nature_-atmosphere-1682386",
+   "url": "https://www.pexels.com/video/a-waterfall-pouring-down-the-mountain-cliff-6174601/",
+   "arquivo": "https://videos.pexels.com/video-files/6174601/6174601-hd_1920_1080_30fps.mp4",
    "w": 1920,
    "h": 1080,
-   "arquivo_local": "clips/30862059.mp4"
+   "arquivo_local": "clips/6174601.mp4"
+  }
+ },
+ {
+  "frases": [
+   41
+  ],
+  "bloco": "final",
+  "tag": "cachoeira",
+  "inicio": 465.467,
+  "fim": 471.433,
+  "clip": {
+   "id": 3123961,
+   "tag": "cachoeira",
+   "duracao": 41,
+   "autor": "Taryn Elliott",
+   "autor_url": "https://www.pexels.com/@taryn-elliott",
+   "url": "https://www.pexels.com/video/a-waterfalls-from-high-atop-a-mountain-to-a-river-3123961/",
+   "arquivo": "https://videos.pexels.com/video-files/3123961/3123961-hd_1920_1080_24fps.mp4",
+   "w": 1920,
+   "h": 1080,
+   "arquivo_local": "clips/3123961.mp4"
+  }
+ },
+ {
+  "frases": [
+   41
+  ],
+  "bloco": "final",
+  "tag": "cachoeira",
+  "inicio": 471.433,
+  "fim": 477.4,
+  "clip": {
+   "id": 6498050,
+   "tag": "cachoeira",
+   "duracao": 43,
+   "autor": "Neugiernase",
+   "autor_url": "https://www.pexels.com/@neugiernase-12652911",
+   "url": "https://www.pexels.com/video/waterfall-on-rocky-ledge-6498050/",
+   "arquivo": "https://videos.pexels.com/video-files/6498050/6498050-hd_1920_1080_25fps.mp4",
+   "w": 1920,
+   "h": 1080,
+   "arquivo_local": "clips/6498050.mp4"
   }
  },
  {
@@ -1684,41 +1705,41 @@
    42
   ],
   "bloco": "final",
-  "tag": "alpes",
-  "inicio": 469.0,
-  "fim": 473.25,
+  "tag": "picos_neve",
+  "inicio": 477.4,
+  "fim": 481.65,
   "clip": {
-   "id": 18284722,
-   "tag": "alpes",
+   "id": 7593088,
+   "tag": "picos_neve",
+   "duracao": 11,
+   "autor": "ROMAN ODINTSOV",
+   "autor_url": "https://www.pexels.com/@roman-odintsov",
+   "url": "https://www.pexels.com/video/aerial-view-of-snowy-mountains-7593088/",
+   "arquivo": "https://videos.pexels.com/video-files/7593088/7593088-hd_2048_988_30fps.mp4",
+   "w": 2048,
+   "h": 988,
+   "arquivo_local": "clips/7593088.mp4"
+  }
+ },
+ {
+  "frases": [
+   42
+  ],
+  "bloco": "final",
+  "tag": "picos_neve",
+  "inicio": 481.65,
+  "fim": 485.9,
+  "clip": {
+   "id": 34532245,
+   "tag": "picos_neve",
    "duracao": 20,
-   "autor": "Valentin ERRARD",
-   "autor_url": "https://www.pexels.com/@valentin-errard-586311610",
-   "url": "https://www.pexels.com/video/a-snow-covered-mountain-with-a-sunset-in-the-background-18284722/",
-   "arquivo": "https://videos.pexels.com/video-files/18284722/18284722-hd_1920_1080_25fps.mp4",
+   "autor": "Sergey Guk",
+   "autor_url": "https://www.pexels.com/@gsn-travel",
+   "url": "https://www.pexels.com/video/majestic-pirin-mountains-winter-wonderland-34532245/",
+   "arquivo": "https://videos.pexels.com/video-files/34532245/14631160_1920_1080_60fps.mp4",
    "w": 1920,
    "h": 1080,
-   "arquivo_local": "clips/18284722.mp4"
-  }
- },
- {
-  "frases": [
-   42
-  ],
-  "bloco": "final",
-  "tag": "alpes",
-  "inicio": 473.25,
-  "fim": 477.5,
-  "clip": {
-   "id": 33157590,
-   "tag": "dolomitas",
-   "duracao": 10,
-   "autor": "Anton Massalov",
-   "autor_url": "https://www.pexels.com/@antonhansenphotography",
-   "url": "https://www.pexels.com/video/stunning-aerial-view-of-dolomite-mountains-33157590/",
-   "arquivo": "https://videos.pexels.com/video-files/33157590/14131474_1920_1080_24fps.mp4",
-   "w": 1920,
-   "h": 1080,
-   "arquivo_local": "clips/33157590.mp4"
+   "arquivo_local": "clips/34532245.mp4"
   }
  }
 ]

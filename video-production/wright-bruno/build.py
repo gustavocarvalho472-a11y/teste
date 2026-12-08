@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Timeline for "Wenger Was Right About Arteta All Along" (v3 style: Cinema + Revista, photo-led, smooth camera).
+"""Timeline for "Ian Wright Was Right About Bruno Fernandes" (v3 style: Cinema + Revista, photo-led, smooth camera).
 Sources: AFTV interview, Arsenal club videos, fan-phone clip, post-match interview audio, Pinterest photos. No match footage.
 Writes build/v3/timeline.json + gfx.json; render with node gfx2.js build/v3 and BUILD=build/v3 python3 assemble3.py."""
 import json, os
@@ -20,7 +20,7 @@ def pmeta(n):
         if face == "auto": face = faces.face_box(f)
         _meta[n] = {"w": w, "h": h, "face": face, "kind": "full" if w >= 1440 else ("print" if w / h >= 1.25 else "panel")}
     return _meta[n]
-FIX = {"ar_sorry": {"face0": [0.52, 0.18, 0.2]}, "kid_13": {"face0": [0.5, 0.3, 0.2]}}
+FIX = {}
 def obj_pos(n, pw, ph, ycen=0.36):
     """CSS background-position that puts the face at the centre of a pw x ph panel (eyes on the upper third)."""
     m = pmeta(n); f = m["face"]
@@ -134,118 +134,100 @@ def bgfit(n, x=1000, w=920, ycen=0.40):
 
 
 
-# ================================================================== Wenger Was Right About Arteta All Along
-AFTV, SORRY, MSG, RET, STAT, VA, WALK = "wenger_aftv", "arteta_sorry", "wenger_message", "wenger_return", "wenger_statue", "wenger_vaplus", "wenger_walker"
+# ================================================================== Ian Wright Was Right About Bruno Fernandes
+STF, STF2, DOAC = "stf72", "stf132", "doac"
 PK = "__no_presser__"
-AFTVS = (0.62, 0.62, 0.38, 0.08)      # AFTV: logo top-left, burned subtitles at the bottom -> keep Wenger (right) from the chest up
-STATS = (0.90, 0.90, 0.10, 0.10)      # Arsenal crest bug top-left
-VAS = (0.82, 0.82, 0.0, 0.0)           # VA Plus (360p): logo top-right
-WALKS = (0.42, 0.42, 0.50, 0.30)      # book-tour stage, phone UI on the right
-SAFE = {AFTV: AFTVS, STAT: STATS, VA: VAS, WALK: WALKS}
-BANNED = []                           # no match / flash-interview pictures at all: BT Sport interview is audio only (channel rule)
-NOFACE = (RET, WALK)
-def Vs(a, b): return V(STAT, a, b)
+STFS = (0.88, 0.88, 0.12, 0.10)       # Stick to Football: show logo + Sky Bet top-left -> crop it out
+SAFE = {STF: STFS, STF2: STFS}
+BANNED = []                           # no match footage (Everton, Brighton, Coventry): photos + our graphics only
+NOFACE = ()
 POOLS = {
- "st_a": [Vs(0.2, 2.6)], "st_b": [Vs(3.0, 5.6)], "st_c": [Vs(9.4, 11.9)], "st_d": [Vs(14.6, 17.1)],
- "ret_a": [V(RET, 19.0, 21.5)],
- **{f"va{i}": [V(VA, t, t + 2.5)] for i, t in ((1, 300.0), (2, 620.0), (3, 1100.0), (4, 1900.0), (5, 1500.0))},
- "walk": [V(WALK, 200.0, 202.5)],
+ "doac_a": [V(DOAC, 1500.0, 1502.5)], "doac_b": [V(DOAC, 3000.0, 3002.5)], "doac_c": [V(DOAC, 2400.0, 2402.5)],
+ "stf2_a": [V(STF2, 4300.0, 4302.5)], "stf_a": [V(STF, 3640.0, 3642.5)],
 }
 Q = lambda n: bgfit(n)
 
 SEQ = [
- # ---------------------------------------------------------------- cold open (v2): Wenger in colour, October 2020, the sentence revealed word by word
- L("c00", F(.5, "va1", ("bigquote", dict(text="I genuinely believe", rest=" yes."), 0.3, None)),
-      F(.5, "@wg_close14", ("bigquote", dict(text="I genuinely believe *yes.*", who="ARSÈNE WENGER · ASKED IF ARTETA CAN WIN THE LEAGUE · OCTOBER 2020"), 0.0, None), cut=12), music="drone"),
- L("i01", F(.22, "@wg_clasp", SL("October 2020 — Arsène Wenger", a=0.2, b=-0.1), cut=12), F(.17, "va2"),
-      PLT(.27, "clipping", bg=ph("wg_arms38"), source="SKY SPORTS", date="13 October 2020", text="Arsène Wenger says Arsenal can *win the Premier League* under Mikel Arteta",
-          note="Headline · skysports.com", size=56, sfx="paper"),
-      F(.17, "@wg_15", cut=12), F(.17, "@ar_jacket,ar_coat", cut=12)),
- L("i02", F(.3, "@ar_down", cut=12),
-      PLT(.3, "impact", big="15th", label="Premier League · Christmas 2020 · 14 points from 14 games", **Q("ar_walk_down"), size=330, sfx="hit", focus=(0.3, 0.35)),
-      F(.4, "@ar_dark2,ar_mj", cut=12), pad=0.3),
- L("i03", F(.2, "@ar_17", cut=12),
-      PLT(.25, "impact", big="20th", label="Premier League · 28 August 2021 · after Man City 5–0 Arsenal", **Q("ar_14"), size=330, sfx="hit", focus=(0.3, 0.35)),
-      F(.25, "@ar_w8", SL("2011 — Wenger and his new midfielder", a=0.2, b=-0.1), cut=12), F(.3, "@wg_think,ar_pl_red", cut=12), pad=0.3),
- L("i04", PLT(.55, "timeline", title="THREE SEASONS · THREE TIMES SECOND", sfx="whoosh",
-          states=[(0.0, dict(hi=0)), (2.4, dict(hi=1)), (4.8, dict(hi=2))],
-          items=[[ph("city23"), "2022/23 · 2nd", "City champions after 248 days of Arsenal on top"], [ph("pep_fist"), "2023/24 · 2nd", "89 points · two short of City"],
-                 [ph("liv25"), "2024/25 · 2nd", "Liverpool champions"]], hi=0),
-      F(.45, "@ar_hands,ar_think,ar_14b,ar_crest", cut=3.1)),
- CARD("quote", 3.2, sfx="hit", text="<em>Handbrake on.</em>", who="Gary Neville &amp; Jamie Carragher on Arteta's Arsenal · Sky Sports · after Arsenal 1–1 Man City, 21 September 2025",
-      **Q("gn_carra"), size=150),
- L("i05", F(.45, "va4"), F(.55, "@wg_point,wg_walk", cut=12), pad=0.4),
- L("i06", F(.2, "@t26_room", SL("19 · 05 · 2026", a=0.2, b=-0.1), cut=12), F(.18, "@t26_kiss,t26_13", cut=12),
-      PLT(.2, "impact", big="22<br>years", label="Arsenal · champions of England · 2025/26", **Q("t26_lift5"), size=230, sfx="hit", focus=(0.3, 0.35)),
-      F(.2, "@wg_build", cut=12), F(.22, "@ar_pl_red2", SL("2011 — Arsenal", a=0.2, b=-0.1), cut=12)),
- CARD("title", 3.4, sfx="title", kicker="A football story", l1="Wenger Was Right", l2="<i>About Arteta All Along.</i>",
-      sub="2020 · \"I genuinely believe yes\" &nbsp;·&nbsp; 2026 · Champions", photo=ph("wg_close"), pos="50% 30%"),
- # ---------------------------------------------------------------- 01 · the man Wenger chose
- CARD("chapter", 2.9, num="01", date="2011 — 2019", title="The Man<br>Wenger Chose", size=150, synopsis="A midfielder nobody wanted, a captain, a coach in waiting.", photo=ph("ar_pl_puma"), pos=chap("ar_pl_puma")),
- L("n01", F(.5, "@wg_09,wg_16", SL("31 · 08 · 2011 — Deadline day", a=0.3, b=-0.2), cut=12), F(.5, "@ar_pl_cele,ar_pl_jump", cut=12)),
- L("n02", F(1, "@ar_cap_fa", SL("2014 — Arsenal captain", a=0.3, b=-0.2), cut=12)),
- CARD("quote", 6.2, sfx=None, text="100 per cent… he was <em>a different level of inspiration</em> on how I looked at the game.",
-      who="Mikel Arteta, asked if Wenger is the reason he became a manager · November 2021", **Q("ar_portrait"), size=70),
- L("n03", F(.35, "@ar_city", SL("2016 — Manchester City · assistant to Pep Guardiola", a=0.3, b=-0.2), cut=12), F(.3, "@ar_pep_hug", cut=12),
-      F(.35, "@wg_corr", SL("2018 — Wenger's last season", a=0.3, b=-0.2), cut=12)),
- L("n04", F(.5, "@emery", L3("Unai Emery", "Arsenal head coach · 2018 – 2019", a=0.3, b=-0.1), cut=12), F(.5, "@ar_02,ar_portrait2", cut=12)),
- # ---------------------------------------------------------------- 02 · the Arsenal Wenger left behind
- CARD("chapter", 2.9, num="02", date="December 2019 — October 2020", title="The Arsenal<br>He Left Behind", size=140, synopsis="Five days on the wrong bench, then the job.", photo=ph("ar_studio"), pos=chap("ar_studio")),
- L("n05", F(.5, "@ar_city2", SC("ARS", "0 – 3", "MCI", "FT · Emirates · 15.12.2019", "Three goals before half-time", a=0.3), cut=12), F(.5, "@emi_aerial", cut=12)),
- L("n06", F(.4, "@ar_sign", SL("20 · 12 · 2019 — Arsenal head coach", a=0.3, b=-0.2), cut=12),
-      F(.6, "@ar_shield", SC("ARS", "2 – 1", "CHE", "FA Cup final · Wembley · 01.08.2020", "Semi-final: Arsenal 2–0 Man City", a=0.3), cut=12)),
- L("n07", F(.5, "@wg_stand", cut=12), F(.5, "@ar_touch", cut=12)),
- # ---------------------------------------------------------------- 03 · the cost of believing
- CARD("chapter", 2.9, num="03", date="December 2020 — May 2022", title="The Cost<br>of Believing", size=150, synopsis="Fifteenth, then bottom. And the club still believes.", photo=ph("ar_dark"), pos=chap("ar_dark"), music="beat"),
- L("n08", F(.5, "@ar_point", cut=12), F(.5, "@gn_sky", L3("Gary Neville", "Sky Sports · December 2020", a=0.3, b=-0.1), cut=12)),
- CARD("quote", 4.2, sfx="hit", text="<em>Arsenal look bored.</em>", who="Gary Neville · Sky Sports · 22 December 2020", **Q("gn_sky2"), size=130),
- L("n09", F(1, "@ar_shh,ar_fa20", cut=12)),
- L("n10", F(.3, "@kid_17,kid_01", SL("26 · 12 · 2020 — Boxing Day", a=0.3, b=-0.2), cut=12), F(.4, "@kid_06,kid_12", cut=3.2),
-      F(.3, "@kid_10", SC("ARS", "3 – 1", "CHE", "FT · Emirates · 26.12.2020", "Seven league games unbeaten", a=0.3), cut=12)),
- L("n11", F(.6, "@ar_down2", SC("MCI", "5 – 0", "ARS", "FT · Etihad · 28.08.2021", "Three games · no goals · bottom", a=0.3), cut=12),
-      PLT(.4, "impact", big="Trust the<br>process", label="August 2021 · the slogan becomes a joke", **Q("ar_cross"), size=170, sfx="hit", focus=(0.3, 0.35))),
- SB(SORRY, 150.9, 4.6, [(0.0, 4.55, "I'm sorry we cannot give the result right now, and *we have to fix it.*", "Mikel Arteta · 28 August 2021")], visual="@ar_sorry", vcut=12),
- L("n12", F(.35, "@kid_13", cut=12), F(.3, "@kid_02,ar_clap15", cut=12),
-      PLT(.35, "impact", big="5th", label="2021/22 · bottom in August, fifth in May", **Q("ar_smile"), size=330, sfx="hit", focus=(0.3, 0.35))),
- # ---------------------------------------------------------------- 04 · the night Wenger came home
- CARD("chapter", 2.9, num="04", date="26 December 2022", title="The Night<br>Wenger Came Home", size=140, synopsis="First place, and a name sung again at the Emirates.", photo=ph("wg_emi"), pos=chap("wg_emi")),
- L("n13", F(.4, "@wg_pitch", SL("26 · 12 · 2022 — Emirates Stadium", a=0.3, b=-0.2), cut=12), F(.43, "@emi_night", cut=12), F(.17, "ret_a")),
- L("n14", F(1, "@wg_clap", SC("ARS", "3 – 1", "WHU", "FT · Emirates · 26.12.2022", "Saka · Martinelli · Nketiah", a=0.3), cut=12)),
- SB(RET, 14.0, 2.9, [], slate="Arsenal supporters · Emirates · 26 December 2022", zcap=1.0, punch=False, fo=0.5),
- L("n15", F(.5, "@wg_00,wg_coat", cut=12), F(.5, "@ar_clap,ar_train", cut=12)),
- # ---------------------------------------------------------------- 05 · three seasons
- CARD("chapter", 2.9, num="05", date="2023 — 2025", title="Three Seasons<br>Of Second", size=140, synopsis="The team is ready. The doubt changes shape.", photo=ph("ar_arms"), pos=chap("ar_arms")),
- L("n16", F(.3, "@pep_ucl,pep_11,pep_pl", SL("2022/23 — 248 days on top · second", a=0.3, b=-0.2), cut=12), F(.3, "@haal_pl,city_b", cut=3.0),
-      PLT(.4, "impact", big="89", label="Arsenal points in 2023/24 · Manchester City 91", **Q("t26_flag"), size=360, sfx="hit", focus=(0.3, 0.35))),
- L("n17", F(.24, "@ar_arms2", cut=12), F(.3, "@raya_01", cut=12), F(.16, "@raya_00", cut=12),
-      PLT(.3, "impact", big="3", label="Golden Gloves in a row · David Raya · 2024 – 2026", **Q("raya_08"), size=380, sfx="hit", focus=(0.3, 0.35))),
- L("n19", F(1, "@wg_old19", cut=12)),
- SB(AFTV, 24.9, 9.3, [(0.0, 2.6, "Honestly, *I'm very confident.*", "Arsène Wenger"), (2.7, 5.4, "Maybe because I'm not involved, but…", None),
-                      (5.6, 9.25, "I'm very confident *we will do that.*", None)],
-    l3=("Arsène Wenger", "to AFTV · January 2026"), safe=AFTVS, zcap=1.5, after="@wg_close08,wg_16", vcut=12, punch=False, vmax=3.0),
- # ---------------------------------------------------------------- 06 · twenty-two years
- CARD("chapter", 2.9, num="06", date="May 2026", title="Twenty-Two<br>Years", size=150, synopsis="One draw in Bournemouth, and a wait is over.", photo=ph("t26_conf"), pos=chap("t26_conf"), music="finale"),
- L("n20", F(.4, "@t26_team", SC("ARS", "1 – 0", "BUR", "FT · Emirates · 18.05.2026", "Then: Bournemouth 1–1 Man City", a=0.3), cut=12), F(.3, "@t26_sel,t26_35", cut=12),
-      PLT(.3, "impact", big="Champions", label="First league title since the Invincibles, 2004", **Q("t26_14"), size=190, sfx="hit", focus=(0.3, 0.35)), pad=0.6),
- L("n21", F(.33, "@ar_jacket2", SL("Christmas 2020 — 15th", a=0.2, b=-0.1), cut=12), F(.33, "@ar_17b", SL("August 2021 — 20th", a=0.2, b=-0.1), cut=12),
-      F(.34, "@ar_think2,ar_emi", SL("May 2025 — 2nd, again", a=0.2, b=-0.1), cut=12)),
- L("n22", F(.5, "@inv_0304", cut=12), F(.5, "@t26_tifo", cut=12)),
- SB(MSG, 4.2, 7.4, [(0.0, 1.5, "*You did it.*", "Arsène Wenger"), (1.6, 4.8, "Champions go on when others stop.", None), (5.9, 7.35, "*This is your time.*", None)],
-    l3=("Arsène Wenger", "Message to the Arsenal players · 19 May 2026"), pillar="crop=iw:ih*0.58:0:ih*0.08", after="@t26_room2,t26_p11", vcut=12, vmax=3.0, punch=False),
- L("n23", F(.5, "@t26_15", cut=12), F(.5, "@t26_parade,t26_bus", cut=12)),
- # ---------------------------------------------------------------- final · the trophy that waited in the dark
- CARD("chapter", 2.9, num="07", date="2023 — 2026", title="The Trophy That<br>Waited in the Dark", size=120, synopsis="A statue outside. A silhouette inside.", photo=ph("tr_dark"), pos=chap("tr_dark")),
- L("n24", F(.26, "st_b", SL("Emirates Stadium — the Wenger statue, unveiled October 2023", a=0.3, b=-0.2)), F(.24, "@statue_head", cut=12), F(.22, "st_a"), F(.28, "@wg_troph03", cut=12)),
- L("n25", PLT(.6, "impact", big="Unlit", label="Arsenal training ground · a trophy silhouette, dark until the title", **Q("tr_dark3"), size=300, sfx=None, focus=(0.3, 0.35)),
-      F(.4, "@t26_19", cut=12)),
- L("n26", F(.37, "@wg_inv", SL("2004 — the last title, until now", a=0.3, b=-0.2), cut=12), F(.18, "st_c"), F(.45, "@ar_bw_troph,wg_close08b", cut=12)),
- CARD("quote", 4.6, sfx=None, text="I genuinely believe <em>yes.</em>", who="Arsène Wenger on Mikel Arteta · October 2020", **Q("wg_bench"), size=120),
- L("n27", F(.45, "@wg_lift11,wg_inv2", cut=12),
-      PLT(.55, "impact", big="He<br>knew.", label="Arsène Wenger · Mikel Arteta · 2011 → 2026", **Q("t26_lift"), size=260, sfx="hit", focus=(0.3, 0.35)), pad=1.4),
- CARD("end", 7.0, sfx=None, title="Wenger Was Right About<br><i>Arteta All Along.</i>", next=ph("emi_night2"),
-      next_title="Liverpool Fans Gave Up on Wirtz. <i>Klopp Never Did.</i>",
-      credits="Footage: AFTV, Arsenal FC, supporters' video · interview audio: BT Sport · photos: press photography via Pinterest · quotes: Sky Sports, AFTV, Arsenal FC — full credits in the description<br>Narration: AI voice · Music: AI-generated"),
+ # ---------------------------------------------------------------- cold open: the argument, in its real order (Wright asks, Keane answers)
+ SB(STF, 3700.3, 3.1, [(0.0, 3.05, "…brought them back into the game? *Who's bringing you guys back into the game?*", "Ian Wright")],
+    l3=("Ian Wright", "Stick to Football · 27 February 2025"), safe=STFS, zcap=1.4, punch=False, fo=0.12),
+ SB(STF, 3725.4, 2.3, [(0.0, 2.25, "I said *talent is not enough.*", "Roy Keane")], visual="@k_beard", vcut=12, fo=0.15, tail=0.3),
+ L("i01", F(.2, "@w_back8", SL("Ian Wright · Arsenal, 1991 – 1998", a=0.3, b=-0.2), cut=12), F(.2, "@k_capt", SL("Roy Keane · Manchester United captain, 1997 – 2005", a=0.3, b=-0.2), cut=12),
+      F(.2, "@b_back8,b_back8b", cut=12), F(.2, "@w_ears,w_jvc", cut=12), F(.2, "@k_point,k_arm", cut=12), music="drone"),
+ L("i02", PLT(1, "timeline", title="MOST ASSISTS IN A PREMIER LEAGUE SEASON", sfx="whoosh",
+          states=[(0.0, dict(hi=0)), (2.6, dict(hi=1)), (5.2, dict(hi=2))],
+          items=[[ph("h_00"), "HENRY · 20", "Arsenal · 2002/03"], [ph("kdb_04"), "DE BRUYNE · 20", "Manchester City · 2019/20"],
+                 [ph("b_cele07"), "FERNANDES · 21", "Manchester United · 2025/26"]], hi=0)),
+ L("i03", F(.5, "@b_jacket,b_dark", cut=12), F(.5, "@k_pundit", cut=12)),
+ L("i04", F(.25, "@u_dejected", cut=12), F(.25, "@p_22", cut=12),
+      PLT(.25, "impact", big="11", label="Premier League games without a win · worst run since 1989/90", **Q("p_23"), size=380, sfx="hit", focus=(0.3, 0.35)),
+      F(.25, "@ot_aerial,ot_aerial2", SL("Goodison Park — February 2025", a=0.6, b=-0.2), cut=12)),
+ CARD("title", 3.4, sfx="title", kicker="A football story", l1="Ian Wright Was Right", l2="<i>About Bruno Fernandes.</i>",
+      sub="2025 · \"Who's bringing you back?\" &nbsp;·&nbsp; 2026 · 21 assists", photo=ph("b_roar"), pos="50% 30%"),
+ # ---------------------------------------------------------------- 01
+ CARD("chapter", 2.9, num="01", date="22 – 27 February 2025", title="Two Men,<br>One Game", synopsis="A draw at Everton, and an argument on a sofa.", photo=ph("k_hood"), pos=chap("k_hood")),
+ L("n01", F(.5, "@b_fk,b_31", SC("EVE", "2 – 2", "MUN", "FT · Goodison Park · 22.02.2025", "Fernandes free-kick · Ugarte late on", a=0.3), cut=12), F(.5, "@b_shoot", cut=12)),
+ L("n02", F(.5, "@k_portrait,k_19", cut=12), F(.5, "@w_mod2", SL("Stick to Football · 27 February 2025", a=0.3, b=-0.2), cut=12)),
+ SB(STF, 3677.4, 3.9, [(0.0, 2.4, "I see these boys, I think you're *imposters.*", "Roy Keane"), (2.5, 3.85, "No, bro. *Not Bruno.*", "Ian Wright")], safe=STFS, zcap=1.6, punch=False, fo=0.15, after="@k_suit,k_troph4", vcut=12),
+ L("n03", F(.35, "@k_troph", cut=12), F(.35, "@k_giggs", cut=12), F(.3, "@k_ron", cut=12)),
+ L("n04", F(.25, "@w_mod1", cut=12), F(.25, "@b_head,b_down", cut=12), F(.25, "@w_hat", cut=12), F(.25, "@b_bw", cut=12)),
+ # ---------------------------------------------------------------- 02
+ CARD("chapter", 2.9, num="02", date="2020 — 2023", title="The Weight<br>of the Armband", size=140, synopsis="A creator who takes every risk, and a captain who shows every frustration.", photo=ph("b_armshout"), pos=chap("b_armshout"), music="beat"),
+ L("n05", F(.2, "@b_sporting", SL("January 2020 — from Sporting", a=0.3, b=-0.2), cut=12), F(.27, "@b20_cele,b20_ears", cut=12), F(.27, "@b20_drib,b20_slide", cut=12), F(.26, "@b20_kneel,b20_back", cut=12)),
+ L("n06", F(.5, "@b_20,b_fist", cut=12), F(.5, "@k_22", cut=12)),
+ CARD("quote", 6.0, sfx="hit", text="The first thing I would do after today is <em>take the captaincy off him.</em>", who="Roy Keane · Sky Sports · after Man Utd 0–3 Man City, 29 October 2023", **Q("k_suit2"), size=74),
+ L("n07", F(.45, "doac_a", L3("Bruno Fernandes", "The Diary of a CEO · 25 May 2026", a=0.2, b=-0.1)), F(.55, "@b_clap,b_clap29", cut=12)),
+ SB(DOAC, 3685.2, 8.0, [(0.0, 3.9, "Something that I've never dreamed about… you can have many dreams,", "Bruno Fernandes"), (4.0, 7.95, "but you don't dream about *being the captain of your club.*", None)],
+    zcap=1.5, punch=False, after="@b20_corner,b_ron", vcut=12),
+ L("n08", F(.5, "@w_jvc2", cut=12), F(.5, "@b_run,b_10", cut=12)),
+ # ---------------------------------------------------------------- 03
+ CARD("chapter", 2.9, num="03", date="2025 / 26", title="The Record<br>Nobody Could Argue With", size=110, synopsis="Twenty assists had been the ceiling for twenty years.", photo=ph("b_cele15"), pos=chap("b_cele15")),
+ L("n09", F(.25, "@h_pray,h_shout", cut=12), F(.25, "@h_07", cut=12), F(.25, "@kdb_09,kdb_15", cut=12), F(.25, "@kdb_troph,kdb_03", cut=12)),
+ L("n10", F(.5, "@m_06,m_04", SC("LIV", "1 – 2", "MUN", "FT · Anfield · 19.10.2025", "Fernandes → Maguire · his first assist", a=0.3), cut=12), F(.5, "@b_kdb", cut=12)),
+ L("n11", F(.5, "@a_down,a_crouch", cut=12), F(.5, "@u_cele", cut=12)),
+ L("n12", F(1, "@b_roar2", SL("May 2026 — FWA Footballer of the Year · Premier League Player of the Season", a=0.3, b=-0.2), cut=12)),
+ L("n13", F(.45, "@b_corner,b_kneel26", SL("24 · 05 · 2026 — Brighton, final day", a=0.3, b=-0.2), cut=12),
+      PLT(.55, "impact", big="21", label="Assists · new Premier League record · 2025/26", **Q("b_slide"), size=400, sfx="hit", focus=(0.3, 0.35)), pad=1.2),
+ L("n14", F(.5, "@b_slide24,b_cele07b", cut=12), F(.5, "@k_pundit2", cut=12)),
+ # ---------------------------------------------------------------- 04
+ CARD("chapter", 2.9, num="04", date="May – June 2026", title="When Bruno<br>Finally Spoke", size=140, synopsis="A podcast, a phone number, a call.", photo=ph("b_dark2"), pos=chap("b_dark2")),
+ L("n15", F(.2, "stf_a"), F(.3, "@k_clap,k_troph3", cut=12), F(.2, "doac_b", L3("Bruno Fernandes", "The Diary of a CEO · 25 May 2026", a=0.2, b=-0.1)), F(.3, "@b_studio,b_studio2", cut=12)),
+ SB(DOAC, 4052.0, 8.0, [(0.0, 3.4, "What I don't like is when people *lie about things.*", "Bruno Fernandes"), (3.5, 7.95, "And in this case… basically, *what he said is a lie.*", None)],
+    zcap=1.5, punch=False, after="@b_fans,b_jacket2", vcut=12),
+ L("n16", F(1, "@b_31b", cut=12)),
+ SB(DOAC, 4141.4, 4.2, [(0.0, 4.15, "I even asked *Ole* his number, to text him… to have a word with him.", "Bruno Fernandes")], zcap=1.5, punch=False, after="@b_jacket3", vcut=12),
+ L("n17", F(.35, "stf2_a", SL("10 · 06 · 2026 — Stick to Football", a=0.2, b=-0.1)), F(.65, "@k_ron2", cut=12)),
+ SB(STF2, 4398.0, 11.5, [(0.0, 3.3, "There was a reaction to what we said on the pod a few weeks ago,", "Roy Keane"), (3.4, 6.9, "and he reached out to me, *he wanted a chat.*", None),
+                         (7.0, 11.45, "And you know what I did? I called him. *Lovely chat.*", None)], safe=STFS, zcap=1.6, punch=False, after="@k_beard2", vcut=12),
+ L("n18", F(.5, "@b_clap3", cut=12), F(.5, "@k_point2", cut=12)),
+ # ---------------------------------------------------------------- 05
+ CARD("chapter", 2.9, num="05", date="2026 / 27", title="When United<br>Fell Apart Again", size=130, synopsis="A new manager, a relegation fight, and a verdict online.", photo=ph("p_24"), pos=chap("p_24")),
+ L("n19", F(.35, "@p_23b", cut=12), F(.3, "@u_dejected2", cut=12), F(.35, "@b_head2,b_down2", cut=12)),
+ L("n20", F(.5, "@k_pundit3", cut=12), F(.5, "@gn_sky", L3("Gary Neville", "Manchester United, 1992 – 2011", a=0.3, b=-0.1), cut=12)),
+ SB(STF2, 4696.8, 3.6, [(0.0, 3.55, "I don't think Bruno's the problem, actually. *He's not the problem.*", "Gary Neville")], l3=("Gary Neville", "Stick to Football · 10 June 2026"), safe=STFS, zcap=1.6, punch=False, fo=0.12, after="@gn_sky2", vcut=12),
+ CARD("impact", 3.4, sfx="hit", focus=(0.3, 0.35), big="11", label="Games without a win · Manchester United in the relegation zone", **Q("u_dejected3"), size=380),
+ # ---------------------------------------------------------------- 06
+ CARD("chapter", 2.9, num="06", date="5 December 2026", title="Saturday", synopsis="Ninety-five minutes late, thirty minutes to change everything.", photo=ph("c_bruno"), pos=chap("c_bruno"), music="finale"),
+ L("n21", F(1, "@u_line", SL("05 · 12 · 2026 — Old Trafford · kick-off 95 minutes late", a=0.3, b=-0.2), cut=12)),
+ L("n22", F(1, "@c_red,c_19", SC("MUN", "1 – 0", "COV", "8' · Cunha · assist Fernandes", "", a=0.3), cut=12)),
+ L("n23", F(.5, "@c_cele", cut=12), F(.5, "@b_roar3", SC("MUN", "3 – 0", "COV", "30' · Fernandes · his 3rd goal involvement", "", a=0.3), cut=12)),
+ L("n24", PLT(1, "results", tag="75+ PREMIER LEAGUE GOALS AND 75+ ASSISTS", foot="Bruno Fernandes · 76 goals · 76 assists · the eighth",
+          rows=[["Wayne Rooney", "", ""], ["Ryan Giggs", "", ""], ["Steven Gerrard", "", ""], ["Frank Lampard", "", ""], ["Mohamed Salah", "", ""],
+                ["Dennis Bergkamp", "", ""], ["Teddy Sheringham", "", ""], ["Bruno Fernandes", "", ""]], photo=ph("b_cele15b"), pos="60% 30%",
+          states=[(0.0, dict(n=0)), (6.0, dict(n=1)), (7.0, dict(n=2)), (8.0, dict(n=3)), (9.0, dict(n=4)), (10.0, dict(n=5)), (11.0, dict(n=6)), (12.0, dict(n=7)), (14.5, dict(n=8))], sfx="whoosh")),
+ L("n25", F(.5, "@w_bike", cut=12), F(.5, "@b_fans2", cut=12)),
+ # ---------------------------------------------------------------- final
+ CARD("chapter", 2.9, num="07", date="2025 → 2026", title="What Ian Wright<br>Saw", size=140, synopsis="Same player, two readings, one answer.", photo=ph("w_cap"), pos=chap("w_cap")),
+ L("n26", F(.5, "@k_troph2", cut=12), F(.5, "@w_crowd", cut=12)),
+ L("n27", F(.35, "@w_troph", cut=12), F(.35, "@b_dark3", cut=12), F(.3, "@b_35", cut=12)),
+ SB(STF, 3704.5, 5.5, [(0.0, 3.0, "When we're talking about somebody who can actually do something,", "Ian Wright"), (3.1, 5.45, "to save you lot… *it's Bruno.*", None)],
+    safe=STFS, zcap=1.4, punch=False, after="@b_white", vcut=12, fo=0.4),
+ L("n28", PLT(1, "impact", big="Where<br>would they be?", label="Ian Wright · Roy Keane · Bruno Fernandes · 2025 → 2026", **Q("b_fans3"), size=180, sfx="hit", focus=(0.3, 0.35)), music=None, pad=1.6),
+ CARD("end", 7.0, sfx=None, title="Ian Wright Was Right<br><i>About Bruno Fernandes.</i>", next=ph("ot_aerial4"),
+      next_title="Wenger Was Right About <i>Arteta All Along.</i>",
+      credits="Footage: Stick to Football (The Overlap), The Diary of a CEO · photos: press photography via Pinterest · quotes: Sky Sports, The Overlap, The Diary of a CEO — full credits in the description<br>Narration: AI voice (Cartesia) · Music: AI-generated"),
 ]
+
 ALT = os.environ.get("ALT_END") == "1"   # Real Madrid lose to Real Sociedad (2 Dec): the verdict cannot lean on the streak
 if ALT: SEQ = [dict(x, line="n41b") if x.get("line") == "n41" else x for x in SEQ if x.get("line") != "n42"]
 
@@ -345,7 +327,7 @@ def main():
             for src, a, b in BANNED:
                 assert not (x["src"] == R(src) and t0 < b and t1 > a), f"{sc['id']}: banned UEFA/PL archive {src} {a}-{b}"
     total = (scenes[-1]["f0"] + scenes[-1]["nf"]) / FPS
-    json.dump({"fps": FPS, "total": total, "scenes": out, "vo": vo, "music": music, "name": "wenger-was-right-about-arteta-all-along-EN"}, open(f"{B3}/timeline.json", "w"), indent=1, ensure_ascii=False)
+    json.dump({"fps": FPS, "total": total, "scenes": out, "vo": vo, "music": music, "name": "ian-wright-was-right-about-bruno-fernandes-EN"}, open(f"{B3}/timeline.json", "w"), indent=1, ensure_ascii=False)
     json.dump(GFX, open(f"{B3}/gfx.json", "w"), indent=1, ensure_ascii=False); faces.save()
     sh = [x for s in out for x in s["shots"]]; tot = sum(x["frames"] for x in sh)
     kinds = {}

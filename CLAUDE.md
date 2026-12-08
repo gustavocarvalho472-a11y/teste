@@ -9,6 +9,14 @@ O trabalho deste repositório está em `video-salmos/` (branch `video-salmos`). 
 - O venv fica em `~/venv-salmos` (o script de setup do ambiente o cria). Se não existir: `python3 -m venv ~/venv-salmos && ~/venv-salmos/bin/pip install -r video-salmos/requirements.txt`.
 - Clipes (`clips/*.mp4`), áudios e vídeos não vão para o git: numa sessão nova o `02_pexels.py` baixa de novo o que precisar.
 
+## Situação em dez/2026 (ler antes de começar)
+- **Suno voltou ao plano grátis em 6/dez/2026**: 50 créditos, só `v6-mini`, **0 downloads**. Música feita no plano grátis não tem licença comercial: não usar Suno novo no canal monetizado. Áudio de vídeo novo: MP3 do usuário, Cartesia (`01_tts.py`, ~1 vídeo/mês grátis) ou voz do vidIQ (último caso). Perguntar ao usuário antes.
+- A chave do Pexels ficava só no `.env` da sessão antiga. Numa sessão nova, se `PEXELS_API_KEY` não existir, pedir ao usuário para criá-la nas variáveis do ambiente (menu do ambiente → Edit).
+- Lote 2 (r11–r26): r11, r12 e r13 entregues; r14–r17 renderizando e r18–r20 com áudio pronto **só no disco da sessão antiga** (`work/p2..p4`, fora do git); r21–r26 têm roteiro e letra, sem áudio.
+- Ferramentas novas: `01c_externo.py --saida-audio/--saida-timeline` (alinha sem mexer nos arquivos ativos da raiz); `02_pexels.py` com `TIMELINE=`/`CENAS_OUT=` e que evita clipes de outros `lote10/cenas_r*.json`; `trocar.py` com rodízio entre as buscas de `TAGS_SUB` e `NAO_BLOQUEAR=id,...`; `lote10/retime.py rXX idx...` refaz o tempo das palavras de frases mal alinhadas (procure palavras espremidas com <0,08 s antes de renderizar).
+- Revisão de cenas: as buscas `lago_alpino`, `alpes`, `alpes_verde`, `cordilheira`, `campo_flores` e `luz_divina` trazem muita vila, estrada, gente e prédio (troque 25–40%); `cachoeira`, `riacho`, `nuvens`, `dolomitas`, `trigo` e `mar_calmo` são as mais limpas. Sempre conferir também telas escuras e P&B.
+- Suno pago (se voltar): 3 orações por música; voz degrada após 25–70 s nas extensões profundas; resolver cortando na última frase limpa e fazendo uma ponte instrumental (`instrumental: true`, 20–35 s) e voltando a voz 4–12 s dentro dela. Cadeia de até 20 trechos.
+
 ## Fluxo do lote (desde nov/2026): áudio gerado pela API do Suno + identidade editorial
 Usado no lote de 10 (`lote10/`, roteiros `roteiro_r01..r10_fonte.txt`). Mais rápido que esperar o MP3 do usuário:
 1. **Roteiro** em `roteiro_<rXX>_fonte.txt`: linha `%` divide as gerações do Suno; linha `@ Frase com *destaque* / RODAPÉ` logo abaixo de uma frase vira o **gráfico editorial** do versículo (serifa Instrument Serif subindo, palavra entre * em itálico amarelo, grade fina, referência e rodapé em micro caixa alta). `python3 fonte_para_letra.py roteiro_rXX_fonte.txt lote10/letra_rXX` gera `_A`, `_B`, `_C`.

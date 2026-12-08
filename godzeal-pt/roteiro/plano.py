@@ -1,0 +1,60 @@
+# Plano de cenas do vídeo "Se você caiu de novo."
+# Cada bloco: (texto, palavra(s) em destaque na serifa itálica, tipo, cena em PT, busca/prompt em EN)
+#   tipo "banco" = clipe gratuito do Pexels (busca)  |  tipo "ia" = gerado por IA (prompt)
+# Regra de estilo das cenas (GODZEAL): silhuetas e pessoas de costas, rosto nunca em destaque,
+# luz de fim de tarde quente OU noite azul fria, câmera lenta, push-in suave, nada de texto na imagem.
+
+ESTILO_IA = ("Cinematic slow-motion shot, 35mm film look, shallow depth of field, soft grain, "
+             "slow push-in. Faces are never shown clearly: silhouettes, backs, hands. "
+             "No text, no captions, no logos.")
+
+BLOCOS = [
+ ("Você prometeu que essa seria a última vez.", "última vez", "banco", "homem em silhueta no quarto escuro, janela", "man silhouette dark bedroom window night"),
+ ("Você chorou. Você orou. Você jurou para Deus que nunca mais.", "nunca mais", "banco", "mãos em oração à luz de velas", "hands praying close up candle"),
+ ("E por alguns dias, você realmente acreditou.", "acreditou", "banco", "pessoa andando no campo com névoa ao nascer do sol", "person walking field sunrise mist"),
+ ("Mas aí veio aquela noite.", "noite", "banco", "cidade à noite vista de cima", "city lights at night aerial"),
+ ("Aquele cansaço. Aquela solidão. Aquela tela acesa às duas da manhã.", "solidão", "ia", "jovem deitado no escuro, só a luz azul do celular, visto de costas", "At 2 a.m. a young man lies in bed in a completely dark bedroom, seen from behind over his shoulder, face hidden; the only light is the cold blue glow of a phone screen in his hands, screen not readable."),
+ ("E você caiu de novo.", "caiu", "ia", "jovem sentado no chão solta o celular e põe a cabeça nas mãos", "In a dark bedroom at night a young man sits on the floor against the bed, lets his phone slip onto the carpet and lowers his head into his hands; silhouette against a cold blue window."),
+ ("Agora você está aí, com vergonha até de abrir a Bíblia.", "vergonha", "ia", "Bíblia fechada no criado-mudo, quarto à meia-luz", "A closed worn Bible rests on a nightstand in a dim bedroom, cold moonlight from a window, a hand hesitates near it and pulls back."),
+ ("Achando que Deus cansou de você.", "cansou", "banco", "pessoa sozinha num banco à noite sob poste", "person sitting alone on bench at night street light"),
+ ("Achando que dessa vez você passou do limite.", "limite", "banco", "silhueta na beira de um penhasco ao entardecer", "silhouette standing on cliff edge dusk"),
+ ("Deixa eu te dizer uma coisa.", "uma coisa", "banco", "luz do sol entrando pela cortina", "sunlight through window curtains slow motion"),
+ ("Essa voz que diz que você não tem mais volta não vem de Deus.", "não vem de Deus", "banco", "homem com a cabeça nas mãos, tom azul", "man head in hands dark room"),
+ ("O inimigo é quem te tenta antes da queda e te acusa depois dela.", "acusa", "banco", "nuvens de tempestade escuras se movendo", "dark storm clouds moving timelapse"),
+ ("Antes, ele diz: \"é só mais uma vez.\"", "mais uma vez", "ia", "rosto iluminado pela tela, de perfil na sombra, polegar rolando", "Extreme close-up in profile, face mostly in shadow, lit only by a phone screen; a thumb keeps scrolling; the screen is out of frame."),
+ ("Depois, ele diz: \"olha só quem você é.\"", "quem você é", "banco", "chuva escorrendo na janela à noite", "rain on window at night"),
+ ("Ele quer que a sua culpa te afaste do único lugar onde existe cura.", "cura", "banco", "pessoa se afastando numa estrada escura", "person walking away on empty road dusk"),
+ ("Romanos 8:1 diz: \"Portanto, agora nenhuma condenação há para os que estão em Cristo Jesus.\"", "nenhuma condenação", "banco", "páginas da Bíblia à luz de abajur", "bible pages turning warm light"),
+ ("Repara no que esse versículo diz.", "Repara", "banco", "dedo correndo pelas linhas da Bíblia", "finger reading bible close up"),
+ ("Ele não diz \"para quem nunca caiu\".", "nunca caiu", "banco", "pessoa sentada no chão de um campo dourado", "person sitting in golden field sunset"),
+ ("Ele diz \"para os que estão em Cristo\".", "em Cristo", "banco", "raios de sol atravessando nuvens", "sun rays through clouds"),
+ ("A sua segurança nunca esteve no seu desempenho. Ela está na cruz.", "cruz", "banco", "cruz de madeira no monte, contraluz do pôr do sol", "wooden cross silhouette sunset hill"),
+ ("Pensa em Pedro.", "Pedro", "ia", "barco de pesca antigo no mar da Galileia, névoa ao amanhecer", "An ancient wooden fishing boat drifts on a calm misty lake at dawn, first-century Galilee, a lone fisherman seen from behind."),
+ ("Ele jurou que morreria por Jesus.", "morreria", "ia", "homem barbado de túnica à luz de tochas, perfil na sombra", "A bearded first-century man in a rough tunic stands in torchlight at night, seen in shadowed profile, jaw set, determined."),
+ ("E, na mesma noite, negou três vezes que o conhecia.", "três vezes", "ia", "pátio antigo à noite, pessoas se aquecendo na fogueira", "A first-century Jerusalem courtyard at night, figures warming their hands around a small fire, one man pulls his hood over his head and turns away."),
+ ("Quando o galo cantou, Jesus se virou e olhou para ele.", "olhou", "ia", "silhueta de um galo no muro ao amanhecer", "A rooster silhouette crows on an ancient stone wall against a pale dawn sky."),
+ ("Não foi um olhar de desprezo. Foi o olhar de quem já sabia, e amava mesmo assim.", "amava", "ia", "homem de túnica de costas, olhando pelo pátio ao amanhecer", "A man in a first-century robe, seen from behind, slowly turns his head across a courtyard in soft blue dawn light."),
+ ("Depois da ressurreição, Jesus não foi atrás de outro discípulo.", "ressurreição", "ia", "túmulo vazio, pedra removida, nascer do sol", "An empty rock-cut tomb at sunrise, the large round stone rolled aside, golden light pouring in."),
+ ("Ele foi atrás de Pedro.", "Pedro", "ia", "praia ao amanhecer, figura caminhando até uma fogueira de brasas", "A lone robed figure walks along a lakeshore at dawn toward a small charcoal fire on the beach, seen from behind."),
+ ("Perguntou três vezes: \"Tu me amas?\"", "Tu me amas?", "ia", "dois homens de túnica sentados junto às brasas, de costas", "Two men in first-century robes sit side by side by a charcoal fire on the beach at sunrise, seen from behind, one with his head bowed."),
+ ("Uma pergunta para cada negação.", "negação", "banco", "ondas na areia em câmera lenta, luz dourada", "waves on shore slow motion golden hour"),
+ ("Deus não estava apagando Pedro da história. Estava restaurando.", "restaurando", "banco", "mãos se segurando, abraço", "hands holding comfort close up"),
+ ("Provérbios 24:16 diz: \"Sete vezes cairá o justo, e se levantará.\"", "se levantará", "banco", "páginas da Bíblia com vela", "open bible candle light"),
+ ("O justo não é quem nunca cai. É quem se levanta.", "se levanta", "banco", "pessoa subindo a montanha no fim de tarde", "hiker climbing mountain golden hour"),
+ ("Mas escuta: isso não é permissão para continuar.", "permissão", "banco", "homem parado na chuva", "man standing in rain"),
+ ("Existe diferença entre quem luta contra o pecado e quem fez as pazes com ele.", "luta", "banco", "homem correndo ao entardecer", "man running at dusk silhouette"),
+ ("Se ainda dói ter caído, é porque o Espírito Santo ainda está falando com você.", "Espírito Santo", "banco", "vento no capim alto dourado", "wind tall grass golden light"),
+ ("Então não fuja de Deus. Corra para Ele.", "Corra", "banco", "pessoa correndo no campo em direção ao sol", "person running through field toward sun"),
+ ("Não espere se sentir digno para orar. Ninguém nunca foi.", "digno", "banco", "homem ajoelhado orando na igreja escura", "man kneeling praying church"),
+ ("Confesse. Pelo nome. Sem desculpa.", "Confesse", "banco", "mãos juntas em oração à luz de velas", "praying hands candlelight dark"),
+ ("1 João 1:9 diz: \"Se confessarmos os nossos pecados, ele é fiel e justo para nos perdoar.\"", "fiel e justo", "banco", "Bíblia aberta com luz quente", "open bible warm lamp"),
+ ("Depois, corte o caminho que te levou até lá.", "corte", "banco", "porta se fechando, luz no corredor", "closing door dark hallway light"),
+ ("Apague o que precisa ser apagado. Conte para alguém de confiança.", "alguém", "banco", "dois amigos conversando num banco ao pôr do sol, de costas", "two friends talking bench sunset from behind"),
+ ("Não ande sozinho no escuro onde você sempre cai.", "sozinho", "banco", "pessoa andando numa estrada na floresta à noite", "person walking forest road at night"),
+ ("E amanhã cedo, quando a vergonha tentar acordar antes de você,", "vergonha", "banco", "quarto ao amanhecer, luz azulada", "bedroom early morning blue light waking up"),
+ ("lembre: as misericórdias Dele se renovam a cada manhã.", "a cada manhã", "banco", "abrindo a cortina para o nascer do sol", "opening curtains sunrise"),
+ ("Você não é o seu pior dia.", "pior dia", "banco", "pessoa no topo da montanha acima das nuvens", "person on mountain top above clouds sunrise"),
+ ("O pai do filho pródigo não esperou ele chegar. Ele correu.", "correu", "ia", "pai idoso de túnica correndo pelo campo dourado", "An elderly father in first-century robes runs across a golden field at sunset toward a distant young man, wide shot from behind."),
+ ("E Ele está correndo na sua direção agora.", "na sua direção", "ia", "abraço de pai e filho, contraluz dourado", "Wide shot, strong golden backlight: an elderly father embraces his ragged returning son in an open field, both in silhouette."),
+ ("Levanta. Volta para casa.", "casa", "ia", "caminho até uma casa de luz acesa ao entardecer", "A dirt path leads to a small stone house with warm light glowing in the windows at dusk, a lone figure walking toward it from behind."),
+]

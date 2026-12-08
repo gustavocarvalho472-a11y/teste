@@ -1,0 +1,10 @@
+scale=1920:1080:force_original_aspect_ratio=increase:flags=lanczos,crop=1920:1080,fps=30,setsar=1,
+colorbalance=rs=-0.06:gs=0.0:bs=0.05:rm=0.06:gm=0.01:bm=-0.06:rh=0.10:gh=0.03:bh=-0.12,
+eq=saturation=1.15:contrast=1.04,
+format=gbrp,split[base][glow];
+[glow]curves=all='0/0 0.55/0 1/1',gblur=sigma=25[glowb];
+[base][glowb]blend=all_mode=screen:all_opacity=0.45,
+curves=all='0/0 0.06/0.025 0.5/0.5 1/0.97',
+unsharp=5:5:-0.4,
+vignette=PI/5,
+format=yuv420p

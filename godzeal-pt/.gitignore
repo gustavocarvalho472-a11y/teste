@@ -11,3 +11,7 @@ build/*.mp4
 narracao.mp3
 # SF Pro: licença da Apple não permite redistribuir
 fonts/SF-Pro-*.otf
+build/look_test/*.png
+build/previews/
+build/concat.txt
+__pycache__/

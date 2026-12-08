@@ -10,7 +10,7 @@
 
 BLOCOS = [
  # --- gancho: a madrugada depois da queda
- ("São três da manhã e você está olhando para o teto.", "", "ia", "jovem deitado no escuro com o celular", "man lying awake in bed at night"),
+ ("São três da manhã e você está olhando para o teto.", "", "banco", "homem deitado acordado no escuro", "man lying awake in bed at night"),
  ("A tela já apagou. A vergonha, não.", "vergonha", "banco", "celular virado na cama, quarto escuro", "phone on bed dark room night"),
  ("Você conhece bem esse silêncio.", "", "banco", "rua vazia à noite com um poste", "empty street at night street lamp"),
  ("É o silêncio de quem fez de novo aquilo que jurou abandonar.", "de novo", "ia", "jovem solta o celular e põe a cabeça nas mãos", "man head in hands dark room"),

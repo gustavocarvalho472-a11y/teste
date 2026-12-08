@@ -1,12 +1,12 @@
 # Se você caiu de novo. — roteiro e cenas (v2: família documental + película)
 
-48 blocos · 457 palavras · ~3.6 min · 46 cenas de banco gratuito, 2 de IA (já gerada, reaproveitada)
+48 blocos · 457 palavras · ~3.6 min · 47 cenas de banco gratuito, 1 de IA (já gerada, reaproveitada)
 
 Palavra em *itálico* = destaque na serifa itálica.
 
 | # | Texto na tela | Cena | Origem |
 |---|---|---|---|
-| 1 | São três da manhã e você está olhando para o teto. | jovem deitado no escuro com o celular | IA |
+| 1 | São três da manhã e você está olhando para o teto. | homem deitado acordado no escuro | banco |
 | 2 | A tela já apagou. A *vergonha,* não. | celular virado na cama, quarto escuro | banco |
 | 3 | Você conhece bem esse silêncio. | rua vazia à noite com um poste | banco |
 | 4 | É o silêncio de quem fez *de* *novo* aquilo que jurou abandonar. | jovem solta o celular e põe a cabeça nas mãos | IA |

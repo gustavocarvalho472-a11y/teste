@@ -15,3 +15,5 @@ build/look_test/*.png
 build/previews/
 build/concat.txt
 __pycache__/
+build/contato.txt
+build/contact_sheet.jpg

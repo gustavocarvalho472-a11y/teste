@@ -1,52 +1,58 @@
-# Guia de estilo: vídeos no visual GODZEAL
+# Guia de estilo: identidade visual GODZEAL
 
-Medido no vídeo de referência "Why You're Always Sad." (GODZEAL, 14:26), pela transcrição
-e por uma análise visual quadro a quadro. Vale para todo vídeo do canal. Só o roteiro muda.
+Estudado em 3 vídeos do canal (transcrição + análise visual completa + frames reais das prévias do YouTube):
 
-## Roteiro (a fórmula)
-1. **Gancho em 2ª pessoa (0–20 s):** descreve a situação do espectador sem rodeio ("Você prometeu…", "Você sabe que…").
-2. **Virada:** "Deixa eu te dizer uma coisa." Nomeia a mentira por trás da dor.
-3. **Versículo + leitura lenta:** "Romanos 8:1 diz: …" e logo depois "Repara no que esse versículo diz. Ele não diz X. Ele diz Y."
-4. **Uma história bíblica** contada em frases curtas, uma imagem por frase.
-5. **O contrapeso:** "Mas escuta: isso não é permissão…" (graça sem licença).
-6. **Passos práticos** no imperativo, em frases de 2 a 6 palavras.
-7. **Fechamento emocional:** promessa + chamado curto ("Levanta. Volta para casa.").
+| Vídeo | Views | Duração | Família |
+|---|---|---|---|
+| Jesus wants you to know this. | 2 mi | 9:21 | Paisagem pastoral, Deus falando em 1ª pessoa |
+| If you've fallen to lust again.. | 714 mil | 3:28 | **Documental + película** (a nossa) |
+| Why You're Always Sad. | 9,9 mil (recente) | 14:26 | Cinematográfico: silhuetas, noite, Bíblia |
 
-Ritmo: ~2 palavras por segundo na narração. Um bloco de tela tem de 5 a 15 palavras e dura de 2,2 a 7 s.
+## O que é igual nos três (a identidade)
+- **Cenas 100% de banco de imagens.** Zero IA, zero trecho de filme nos vídeos.
+  (Só as miniaturas usam closes de filme.)
+- **Metáfora, nunca literal:** o texto fala de pecado e a imagem mostra um idoso olhando o mar.
+- **Corte seco, sem transição**, cenas de 3 a 6 s, velocidade normal (quase sem câmera lenta).
+- **Legenda branca, sem contorno, centralizada**, 2 a 4 palavras por vez, trocando junto com a fala.
+- **Luz quente:** fim de tarde, sépia, dourado. Grão, vinheta, imagem levemente mole.
+- **Trilha:** piano ambiente melancólico, baixo. Narrador homem, grave, calmo, empático.
 
-## Legenda
+## As 3 famílias de cena (escolher uma por vídeo)
+1. **Documental + película** (temas de queda, culpa, graça): gente comum de verdade, como um gari, um idoso sozinho,
+   alguém dando comida a animais, crianças, pescadores, um artesão trabalhando, rua, mercado, barco.
+   Rostos aparecem. Look `build/look_pelicula.txt` + moldura de fotograma com cantos arredondados + cintilação.
+2. **Paisagem pastoral** (temas de paz, confiança, "carta de Deus"): campo de trigo, estrada de terra,
+   trem no litoral, banco olhando o vale, ovelhas, drone sobre floresta, pessoa de costas na paisagem. Cenas de 4–10 s.
+3. **Cinematográfico** (temas de disciplina, carne vs. espírito): silhuetas, quarto escuro, Bíblia em macro,
+   adoração, trilha na montanha. Look `build/look.txt` (pretos esmagados, glow forte). `PELICULA = False`.
+
+## Roteiro
+- Abre na **2ª pessoa, no meio da dor** ("Você…"), em frases curtas.
+- **Pergunta-âncora** que o espectador faz em silêncio ("Será que Deus ainda me quer?").
+- Responde com **graça + um contraponto** (graça não é licença).
+- Usa **imagens bíblicas rápidas** (a ovelha perdida, Lázaro, Pedro, o pródigo) mais do que versículos longos.
+- Fecha com **chamado curto**.
+- Formato que mais performa (2 mi): **Deus falando em 1ª pessoa** ("Meu filho, eu vejo você…").
+- ⚠️ Escrever sempre do zero. Nunca traduzir frases do canal.
+
+## Legenda (`pipeline.py`)
 | | |
 |---|---|
-| Fonte | **Inter Display Bold**, tracking −2 |
-| Destaque | 1 palavra-chave por bloco em **Instrument Serif Italic** (96 px), sem negrito |
-| Tamanho | 74 px em 1080p (maiúsculas ≈ 4,8% da altura) |
-| Cor | branco puro, sem contorno |
-| Sombra | camada separada: preta 40%, deslocada 2 px, blur 6 (a letra continua nítida) |
-| Posição | centro, y = 45% da altura |
-| Ritmo | pedaços de 1 a 4 palavras, um por vez; corte seco + fade-in de 120 ms |
-| Quebra | sempre na pontuação; nunca termina em "de/que/o/para…"; nunca parte o destaque |
-
-## Cenas
-- **Corte a cada 2,5–4 s**, uma cena por bloco, sem transições, sem telas pretas.
-- **Ninguém de frente:** silhuetas, pessoas de costas, mãos, perfis na sombra.
-- **Dois climas de luz:** fim de tarde laranja (graça, esperança) e noite azul fria (culpa, queda).
-- Câmera lenta e push-in suave; close de mãos na Bíblia nos versículos.
-- **Origem:** cenas genéricas (natureza, silhuetas, Bíblia, oração) vêm do **Pexels**: grátis, uso comercial liberado, sem Content ID.
-  Cenas específicas (personagens bíblicos, celular às 2h) são **geradas por IA**, com o sufixo de estilo de `roteiro/plano.py`.
-
-## Cor (`build/look.txt`)
-Sombras azul-petróleo, meios-tons e realces quentes, pretos esmagados, saturação 1,15.
-Glow só nas áreas claras (as luzes "vazam"), imagem levemente mole, vinheta e grão de película aplicado por último, sobre tudo.
+| Fonte | Inter Display Bold, tracking −1 |
+| Tamanho | 64 px em 1080p (maiúsculas ≈ 4,3%) |
+| Posição | centro exato (50%) |
+| Sombra | muito leve: preta 25%, blur 6 (o canal quase não usa) |
+| Destaque | 1 a cada ~3 blocos, Instrument Serif Italic 84 px |
+| Quebra | na pontuação; nunca termina em "de/que/o…"; nunca parte o destaque |
+| Caixa | como no texto: o pedaço do meio da frase começa minúsculo ("remember My words") |
 
 ## Escala
 | Por vídeo de ~3min30 | |
 |---|---|
-| Cenas de IA | ~15 × 24 créditos ≈ 360 |
-| Buscas no banco | ~35 × 1 crédito ≈ 35 |
-| Render | ~10 min nesta máquina |
+| Cenas | ~48 do Pexels: **grátis** (com chave própria da API) ou 1 crédito vidIQ por busca |
+| IA | **nenhuma** (opcional: Google Flow para 1 ou 2 cenas-assinatura) |
+| Render | ~10 min |
 
-- **Biblioteca reaproveitável:** cada clipe baixado ou gerado fica em `clips_raw/` com nome descritivo.
-  Cenas de Pedro, do filho pródigo, da cruz e de oração servem para dezenas de vídeos, então o custo cai a cada vídeo.
-- **Por que não clipes de filme do Pinterest/TikTok:** o GODZEAL às vezes usa cenas de filmes (a miniatura deste vídeo é de um).
-  Em escala, isso gera reivindicações de Content ID e risco de desmonetização por "conteúdo reutilizado".
-  Banco livre + IA própria deixa o canal monetizável e sem dono de direitos no caminho.
+Fluxo: `roteiro/plano.py` (texto + cena + busca) → baixar candidatos → `python3 pipeline.py contato`
+→ escolher em `roteiro/clipes.csv` → `python3 pipeline.py edl` → `python3 pipeline.py render`.
+Os clipes ficam em `clips_raw/` e viram biblioteca para os próximos vídeos.

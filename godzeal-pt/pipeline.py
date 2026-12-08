@@ -24,13 +24,18 @@ GRADED = ROOT / "clips_graded"
 FPS = 30
 
 # ---- estilo da legenda (medido a partir do GODZEAL, ver ESTILO.md) ----
-FONTE = "Inter Display"          # bold, tracking negativo
-FONTE_DESTAQUE = "Instrument Serif"  # itálico, palavra-chave
-TAM = 74                          # altura das maiúsculas ~4,8% de 1080
-TAM_DESTAQUE = 96                 # serifa tem olho menor: compensa
-TRACKING = -2
-POS = (960, round(1080 * 0.45))   # centro, levemente acima do meio
-SOMBRA_DESLOC, SOMBRA_BLUR, SOMBRA_ALPHA = 2, 6, "99"  # 40% de opacidade
+FONTE = "Inter Display"          # bold
+FONTE_DESTAQUE = "Instrument Serif"  # itálico, palavra-chave (~1 a cada 3 blocos)
+TAM = 64                          # maiúsculas ~4,3% da altura (GODZEAL: 4–5%)
+TAM_DESTAQUE = 84                 # serifa tem olho menor: compensa
+TRACKING = -1                     # quase neutro (frames reais não mostram aperto forte)
+POS = (960, 540)                  # centro exato (frames reais: ~49–50% da altura)
+SOMBRA_DESLOC, SOMBRA_BLUR, SOMBRA_ALPHA = 2, 6, "BF"  # 25%: GODZEAL quase não usa sombra
+
+# ---- película (família "documental", vídeo de 714 mil views) ----
+PELICULA = True                   # moldura de fotograma + cintilação
+GRAO = 10                         # intensidade do grão (6 = sutil, 10–12 = película)
+CINTILACAO = "0.018*sin(t*11)+0.012*sin(t*29)+0.008*sin(t*53)"
 FADE_MS = 120
 PALAVRAS_POR_SEG = 2.1  # GODZEAL narra a ~2,0; 2,1 dá ~3min30 com este roteiro
 
@@ -212,7 +217,8 @@ def run(cmd):
 
 
 def look():
-    return " ".join((BUILD / "look.txt").read_text().split())
+    arq = "look_pelicula.txt" if PELICULA else "look.txt"  # documental/película | cinematográfico
+    return " ".join((BUILD / arq).read_text().split())
 
 
 def cmd_render(ate=None, saida=None):
@@ -240,16 +246,21 @@ def cmd_render(ate=None, saida=None):
     cmd_legendas(edl, ass)
     saida = Path(saida) if saida else OUT / "se_voce_caiu_de_novo_v1.mp4"
     fontes = ROOT / "fonts"
-    # grão vai por último, sobre tudo (inclusive legenda), como película
-    vf = f"ass={ass}:fontsdir={fontes},noise=alls=6:allf=t"
-    entradas = ["-i", corte, "-f", "lavfi", "-t", f"{total:.3f}", "-i", "anullsrc=r=48000:cl=stereo"]
+    entradas = ["-i", corte, "-f", "lavfi", "-t", f"{total:.3f}", "-i", "anullsrc=r=48000:cl=stereo",
+                "-loop", "1", "-i", BUILD / "moldura_pelicula.png"]
+    fc = "[0:v]"
+    if PELICULA:  # cintilação + moldura de fotograma com cantos arredondados
+        fc += f"eq=brightness='{CINTILACAO}':eval=frame[f0];[f0][2:v]overlay=0:0:shortest=1"
+    else:
+        fc += "null"
+    # legenda por cima da moldura; grão por último, sobre tudo, como película
+    fc += f",ass={ass}:fontsdir={fontes},noise=alls={GRAO}:allf=t"
     logo = ROOT / "logo.png"
     if logo.exists():
         entradas += ["-i", logo]
-        fc = (f"[2:v]scale=110:-1,format=rgba,colorchannelmixer=aa=0.6[lg];"
-              f"[0:v]{vf}[v0];[v0][lg]overlay=W-w-40:H-h-40[v]")
+        fc += "[v0];[3:v]scale=110:-1,format=rgba,colorchannelmixer=aa=0.6[lg];[v0][lg]overlay=W-w-40:H-h-40[v]"
     else:
-        fc = f"[0:v]{vf}[v]"
+        fc += "[v]"
     run(["ffmpeg", "-v", "error", "-stats", "-y", *entradas, "-filter_complex", fc, "-map", "[v]", "-map", "1:a",
          "-c:v", "libx264", "-crf", "18", "-preset", "veryfast", "-maxrate", "16M", "-bufsize", "32M",
          "-r", str(FPS), "-pix_fmt", "yuv420p",
@@ -257,10 +268,45 @@ def cmd_render(ate=None, saida=None):
     print(f"\n{saida}  {total:.1f}s  {len(edl)} cortes")
 
 
+# ------------------------------------------------------ folha de contato
+def cmd_contato(filtro=""):
+    """Um quadro por clipe (3 momentos: 20%, 50%, 80%) com nome e duração -> build/contact_sheet.jpg"""
+    thumbs = BUILD / "thumbs"; thumbs.mkdir(exist_ok=True)
+    fonte = ROOT / "fonts" / "InterDisplay-Bold.otf"
+    linhas = []
+    for c in sorted(RAW.glob("*.mp4")):
+        if filtro and filtro not in c.name:
+            continue
+        d = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", c],
+                                 capture_output=True, text=True).stdout or 0)
+        tira = thumbs / f"{c.stem}.jpg"
+        quadros = []
+        for k, frac in enumerate((0.2, 0.5, 0.8)):
+            q = thumbs / f"{c.stem}_{k}.png"
+            subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{d * frac:.2f}", "-i", c, "-frames:v", "1",
+                            "-vf", "scale=400:225:force_original_aspect_ratio=increase,crop=400:225", q], check=True)
+            quadros.append(q)
+        rot = f"{c.stem}  {d:.0f}s  · 20 / 50 / 80".replace(":", "\\:")
+        subprocess.run(["ffmpeg", "-v", "error", "-y", *sum([["-i", q] for q in quadros], []), "-filter_complex",
+                        f"hstack=3,pad=iw:ih+44:0:44:color=0x111111,drawtext=fontfile={fonte}:text='{rot}':"
+                        f"fontcolor=white:fontsize=26:x=12:y=10", tira], check=True)
+        for q in quadros:
+            q.unlink()
+        linhas.append(tira)
+    lista = BUILD / "contato.txt"
+    lista.write_text("".join(f"file '{t}'\n" for t in linhas))
+    saida = BUILD / "contact_sheet.jpg"
+    subprocess.run(["ffmpeg", "-v", "error", "-y", *sum([["-i", t] for t in linhas], []), "-filter_complex",
+                    f"vstack={len(linhas)}" if len(linhas) > 1 else "null", saida], check=True)
+    print(f"{saida}: {len(linhas)} clipes")
+
+
 if __name__ == "__main__":
     a = sys.argv[1:] or ["render"]
     if a[0] == "edl":
         cmd_edl()
+    elif a[0] == "contato":
+        cmd_contato(a[1] if len(a) > 1 else "")
     elif a[0] == "legendas":
         cmd_legendas()
     elif a[0] == "render":

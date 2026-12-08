@@ -10,41 +10,61 @@ ScriptType: v4.00+
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Default,Inter Display,74,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,-2,0,1,0,0,5,0,0,0,1
+Style: Default,Inter Display,64,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,-1,0,1,0,0,5,0,0,0,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:00.00,0:00:00.87,Default,,0,0,0,,{\an5\pos(962,488)\fad(120,0)\blur6\1c&H000000&\1a&H99&}{\fnInter Display\b1\i0\fs74\fsp-2}Você prometeu
-Dialogue: 1,0:00:00.00,0:00:00.87,Default,,0,0,0,,{\an5\pos(960,486)\fad(120,0)}{\fnInter Display\b1\i0\fs74\fsp-2}Você prometeu
-Dialogue: 0,0:00:00.87,0:00:02.18,Default,,0,0,0,,{\an5\pos(962,488)\fad(120,0)\blur6\1c&H000000&\1a&H99&}{\fnInter Display\b1\i0\fs74\fsp-2}que essa seria
-Dialogue: 1,0:00:00.87,0:00:02.18,Default,,0,0,0,,{\an5\pos(960,486)\fad(120,0)}{\fnInter Display\b1\i0\fs74\fsp-2}que essa seria
-Dialogue: 0,0:00:02.18,0:00:03.48,Default,,0,0,0,,{\an5\pos(962,488)\fad(120,0)\blur6\1c&H000000&\1a&H99&}{\fnInter Display\b1\i0\fs74\fsp-2}a {\fnInstrument Serif\b0\i1\fs96\fsp0}última vez.
-Dialogue: 1,0:00:02.18,0:00:03.48,Default,,0,0,0,,{\an5\pos(960,486)\fad(120,0)}{\fnInter Display\b1\i0\fs74\fsp-2}a {\fnInstrument Serif\b0\i1\fs96\fsp0}última vez.
-Dialogue: 0,0:00:03.48,0:00:04.35,Default,,0,0,0,,{\an5\pos(962,488)\fad(120,0)\blur6\1c&H000000&\1a&H99&}{\fnInter Display\b1\i0\fs74\fsp-2}Você chorou.
-Dialogue: 1,0:00:03.48,0:00:04.35,Default,,0,0,0,,{\an5\pos(960,486)\fad(120,0)}{\fnInter Display\b1\i0\fs74\fsp-2}Você chorou.
-Dialogue: 0,0:00:04.35,0:00:05.22,Default,,0,0,0,,{\an5\pos(962,488)\fad(120,0)\blur6\1c&H000000&\1a&H99&}{\fnInter Display\b1\i0\fs74\fsp-2}Você orou.
-Dialogue: 1,0:00:04.35,0:00:05.22,Default,,0,0,0,,{\an5\pos(960,486)\fad(120,0)}{\fnInter Display\b1\i0\fs74\fsp-2}Você orou.
-Dialogue: 0,0:00:05.22,0:00:06.96,Default,,0,0,0,,{\an5\pos(962,488)\fad(120,0)\blur6\1c&H000000&\1a&H99&}{\fnInter Display\b1\i0\fs74\fsp-2}Você jurou para Deus
-Dialogue: 1,0:00:05.22,0:00:06.96,Default,,0,0,0,,{\an5\pos(960,486)\fad(120,0)}{\fnInter Display\b1\i0\fs74\fsp-2}Você jurou para Deus
-Dialogue: 0,0:00:06.96,0:00:08.26,Default,,0,0,0,,{\an5\pos(962,488)\fad(120,0)\blur6\1c&H000000&\1a&H99&}{\fnInter Display\b1\i0\fs74\fsp-2}que {\fnInstrument Serif\b0\i1\fs96\fsp0}nunca mais.
-Dialogue: 1,0:00:06.96,0:00:08.26,Default,,0,0,0,,{\an5\pos(960,486)\fad(120,0)}{\fnInter Display\b1\i0\fs74\fsp-2}que {\fnInstrument Serif\b0\i1\fs96\fsp0}nunca mais.
-Dialogue: 0,0:00:08.26,0:00:10.00,Default,,0,0,0,,{\an5\pos(962,488)\fad(120,0)\blur6\1c&H000000&\1a&H99&}{\fnInter Display\b1\i0\fs74\fsp-2}E por alguns dias,
-Dialogue: 1,0:00:08.26,0:00:10.00,Default,,0,0,0,,{\an5\pos(960,486)\fad(120,0)}{\fnInter Display\b1\i0\fs74\fsp-2}E por alguns dias,
-Dialogue: 0,0:00:10.00,0:00:11.30,Default,,0,0,0,,{\an5\pos(962,488)\fad(120,0)\blur6\1c&H000000&\1a&H99&}{\fnInter Display\b1\i0\fs74\fsp-2}você realmente {\fnInstrument Serif\b0\i1\fs96\fsp0}acreditou.
-Dialogue: 1,0:00:10.00,0:00:11.30,Default,,0,0,0,,{\an5\pos(960,486)\fad(120,0)}{\fnInter Display\b1\i0\fs74\fsp-2}você realmente {\fnInstrument Serif\b0\i1\fs96\fsp0}acreditou.
-Dialogue: 0,0:00:11.30,0:00:12.62,Default,,0,0,0,,{\an5\pos(962,488)\fad(120,0)\blur6\1c&H000000&\1a&H99&}{\fnInter Display\b1\i0\fs74\fsp-2}Mas aí veio
-Dialogue: 1,0:00:11.30,0:00:12.62,Default,,0,0,0,,{\an5\pos(960,486)\fad(120,0)}{\fnInter Display\b1\i0\fs74\fsp-2}Mas aí veio
-Dialogue: 0,0:00:12.62,0:00:13.50,Default,,0,0,0,,{\an5\pos(962,488)\fad(120,0)\blur6\1c&H000000&\1a&H99&}{\fnInter Display\b1\i0\fs74\fsp-2}aquela {\fnInstrument Serif\b0\i1\fs96\fsp0}noite.
-Dialogue: 1,0:00:12.62,0:00:13.50,Default,,0,0,0,,{\an5\pos(960,486)\fad(120,0)}{\fnInter Display\b1\i0\fs74\fsp-2}aquela {\fnInstrument Serif\b0\i1\fs96\fsp0}noite.
-Dialogue: 0,0:00:13.50,0:00:14.37,Default,,0,0,0,,{\an5\pos(962,488)\fad(120,0)\blur6\1c&H000000&\1a&H99&}{\fnInter Display\b1\i0\fs74\fsp-2}Aquele cansaço.
-Dialogue: 1,0:00:13.50,0:00:14.37,Default,,0,0,0,,{\an5\pos(960,486)\fad(120,0)}{\fnInter Display\b1\i0\fs74\fsp-2}Aquele cansaço.
-Dialogue: 0,0:00:14.37,0:00:15.24,Default,,0,0,0,,{\an5\pos(962,488)\fad(120,0)\blur6\1c&H000000&\1a&H99&}{\fnInter Display\b1\i0\fs74\fsp-2}Aquela {\fnInstrument Serif\b0\i1\fs96\fsp0}solidão.
-Dialogue: 1,0:00:14.37,0:00:15.24,Default,,0,0,0,,{\an5\pos(960,486)\fad(120,0)}{\fnInter Display\b1\i0\fs74\fsp-2}Aquela {\fnInstrument Serif\b0\i1\fs96\fsp0}solidão.
-Dialogue: 0,0:00:15.24,0:00:16.54,Default,,0,0,0,,{\an5\pos(962,488)\fad(120,0)\blur6\1c&H000000&\1a&H99&}{\fnInter Display\b1\i0\fs74\fsp-2}Aquela tela acesa
-Dialogue: 1,0:00:15.24,0:00:16.54,Default,,0,0,0,,{\an5\pos(960,486)\fad(120,0)}{\fnInter Display\b1\i0\fs74\fsp-2}Aquela tela acesa
-Dialogue: 0,0:00:16.54,0:00:18.28,Default,,0,0,0,,{\an5\pos(962,488)\fad(120,0)\blur6\1c&H000000&\1a&H99&}{\fnInter Display\b1\i0\fs74\fsp-2}às duas da manhã.
-Dialogue: 1,0:00:16.54,0:00:18.28,Default,,0,0,0,,{\an5\pos(960,486)\fad(120,0)}{\fnInter Display\b1\i0\fs74\fsp-2}às duas da manhã.
-Dialogue: 0,0:00:18.28,0:00:19.60,Default,,0,0,0,,{\an5\pos(962,488)\fad(120,0)\blur6\1c&H000000&\1a&H99&}{\fnInter Display\b1\i0\fs74\fsp-2}E você {\fnInstrument Serif\b0\i1\fs96\fsp0}caiu
-Dialogue: 1,0:00:18.28,0:00:19.60,Default,,0,0,0,,{\an5\pos(960,486)\fad(120,0)}{\fnInter Display\b1\i0\fs74\fsp-2}E você {\fnInstrument Serif\b0\i1\fs96\fsp0}caiu
-Dialogue: 0,0:00:19.60,0:00:20.48,Default,,0,0,0,,{\an5\pos(962,488)\fad(120,0)\blur6\1c&H000000&\1a&H99&}{\fnInter Display\b1\i0\fs74\fsp-2}de novo.
-Dialogue: 1,0:00:19.60,0:00:20.48,Default,,0,0,0,,{\an5\pos(960,486)\fad(120,0)}{\fnInter Display\b1\i0\fs74\fsp-2}de novo.
+Dialogue: 0,0:00:00.00,0:00:01.91,Default,,0,0,0,,{\an5\pos(962,542)\fad(120,0)\blur6\1c&H000000&\1a&HBF&}{\fnInter Display\b1\i0\fs64\fsp-1}São três da manhã
+Dialogue: 1,0:00:00.00,0:00:01.91,Default,,0,0,0,,{\an5\pos(960,540)\fad(120,0)}{\fnInter Display\b1\i0\fs64\fsp-1}São três da manhã
+Dialogue: 0,0:00:01.91,0:00:03.81,Default,,0,0,0,,{\an5\pos(962,542)\fad(120,0)\blur6\1c&H000000&\1a&HBF&}{\fnInter Display\b1\i0\fs64\fsp-1}e você está olhando
+Dialogue: 1,0:00:01.91,0:00:03.81,Default,,0,0,0,,{\an5\pos(960,540)\fad(120,0)}{\fnInter Display\b1\i0\fs64\fsp-1}e você está olhando
+Dialogue: 0,0:00:03.81,0:00:05.24,Default,,0,0,0,,{\an5\pos(962,542)\fad(120,0)\blur6\1c&H000000&\1a&HBF&}{\fnInter Display\b1\i0\fs64\fsp-1}para o teto.
+Dialogue: 1,0:00:03.81,0:00:05.24,Default,,0,0,0,,{\an5\pos(960,540)\fad(120,0)}{\fnInter Display\b1\i0\fs64\fsp-1}para o teto.
+Dialogue: 0,0:00:05.24,0:00:07.14,Default,,0,0,0,,{\an5\pos(962,542)\fad(120,0)\blur6\1c&H000000&\1a&HBF&}{\fnInter Display\b1\i0\fs64\fsp-1}A tela já apagou.
+Dialogue: 1,0:00:05.24,0:00:07.14,Default,,0,0,0,,{\an5\pos(960,540)\fad(120,0)}{\fnInter Display\b1\i0\fs64\fsp-1}A tela já apagou.
+Dialogue: 0,0:00:07.14,0:00:08.09,Default,,0,0,0,,{\an5\pos(962,542)\fad(120,0)\blur6\1c&H000000&\1a&HBF&}{\fnInter Display\b1\i0\fs64\fsp-1}A {\fnInstrument Serif\b0\i1\fs84\fsp0}vergonha,
+Dialogue: 1,0:00:07.14,0:00:08.09,Default,,0,0,0,,{\an5\pos(960,540)\fad(120,0)}{\fnInter Display\b1\i0\fs64\fsp-1}A {\fnInstrument Serif\b0\i1\fs84\fsp0}vergonha,
+Dialogue: 0,0:00:08.09,0:00:08.57,Default,,0,0,0,,{\an5\pos(962,542)\fad(120,0)\blur6\1c&H000000&\1a&HBF&}{\fnInter Display\b1\i0\fs64\fsp-1}não.
+Dialogue: 1,0:00:08.09,0:00:08.57,Default,,0,0,0,,{\an5\pos(960,540)\fad(120,0)}{\fnInter Display\b1\i0\fs64\fsp-1}não.
+Dialogue: 0,0:00:08.57,0:00:10.00,Default,,0,0,0,,{\an5\pos(962,542)\fad(120,0)\blur6\1c&H000000&\1a&HBF&}{\fnInter Display\b1\i0\fs64\fsp-1}Você conhece bem
+Dialogue: 1,0:00:08.57,0:00:10.00,Default,,0,0,0,,{\an5\pos(960,540)\fad(120,0)}{\fnInter Display\b1\i0\fs64\fsp-1}Você conhece bem
+Dialogue: 0,0:00:10.00,0:00:10.95,Default,,0,0,0,,{\an5\pos(962,542)\fad(120,0)\blur6\1c&H000000&\1a&HBF&}{\fnInter Display\b1\i0\fs64\fsp-1}esse silêncio.
+Dialogue: 1,0:00:10.00,0:00:10.95,Default,,0,0,0,,{\an5\pos(960,540)\fad(120,0)}{\fnInter Display\b1\i0\fs64\fsp-1}esse silêncio.
+Dialogue: 0,0:00:10.95,0:00:12.38,Default,,0,0,0,,{\an5\pos(962,542)\fad(120,0)\blur6\1c&H000000&\1a&HBF&}{\fnInter Display\b1\i0\fs64\fsp-1}É o silêncio
+Dialogue: 1,0:00:10.95,0:00:12.38,Default,,0,0,0,,{\an5\pos(960,540)\fad(120,0)}{\fnInter Display\b1\i0\fs64\fsp-1}É o silêncio
+Dialogue: 0,0:00:12.38,0:00:13.81,Default,,0,0,0,,{\an5\pos(962,542)\fad(120,0)\blur6\1c&H000000&\1a&HBF&}{\fnInter Display\b1\i0\fs64\fsp-1}de quem fez
+Dialogue: 1,0:00:12.38,0:00:13.81,Default,,0,0,0,,{\an5\pos(960,540)\fad(120,0)}{\fnInter Display\b1\i0\fs64\fsp-1}de quem fez
+Dialogue: 0,0:00:13.81,0:00:15.23,Default,,0,0,0,,{\an5\pos(962,542)\fad(120,0)\blur6\1c&H000000&\1a&HBF&}{\fnInstrument Serif\b0\i1\fs84\fsp0}de novo {\fnInter Display\b1\i0\fs64\fsp-1}aquilo
+Dialogue: 1,0:00:13.81,0:00:15.23,Default,,0,0,0,,{\an5\pos(960,540)\fad(120,0)}{\fnInstrument Serif\b0\i1\fs84\fsp0}de novo {\fnInter Display\b1\i0\fs64\fsp-1}aquilo
+Dialogue: 0,0:00:15.23,0:00:16.66,Default,,0,0,0,,{\an5\pos(962,542)\fad(120,0)\blur6\1c&H000000&\1a&HBF&}{\fnInter Display\b1\i0\fs64\fsp-1}que jurou abandonar.
+Dialogue: 1,0:00:15.23,0:00:16.66,Default,,0,0,0,,{\an5\pos(960,540)\fad(120,0)}{\fnInter Display\b1\i0\fs64\fsp-1}que jurou abandonar.
+Dialogue: 0,0:00:16.66,0:00:18.09,Default,,0,0,0,,{\an5\pos(962,542)\fad(120,0)\blur6\1c&H000000&\1a&HBF&}{\fnInter Display\b1\i0\fs64\fsp-1}E agora vem
+Dialogue: 1,0:00:16.66,0:00:18.09,Default,,0,0,0,,{\an5\pos(960,540)\fad(120,0)}{\fnInter Display\b1\i0\fs64\fsp-1}E agora vem
+Dialogue: 0,0:00:18.09,0:00:19.99,Default,,0,0,0,,{\an5\pos(962,542)\fad(120,0)\blur6\1c&H000000&\1a&HBF&}{\fnInter Display\b1\i0\fs64\fsp-1}a pergunta que dói
+Dialogue: 1,0:00:18.09,0:00:19.99,Default,,0,0,0,,{\an5\pos(960,540)\fad(120,0)}{\fnInter Display\b1\i0\fs64\fsp-1}a pergunta que dói
+Dialogue: 0,0:00:19.99,0:00:21.42,Default,,0,0,0,,{\an5\pos(962,542)\fad(120,0)\blur6\1c&H000000&\1a&HBF&}{\fnInter Display\b1\i0\fs64\fsp-1}mais do que
+Dialogue: 1,0:00:19.99,0:00:21.42,Default,,0,0,0,,{\an5\pos(960,540)\fad(120,0)}{\fnInter Display\b1\i0\fs64\fsp-1}mais do que
+Dialogue: 0,0:00:21.42,0:00:22.37,Default,,0,0,0,,{\an5\pos(962,542)\fad(120,0)\blur6\1c&H000000&\1a&HBF&}{\fnInter Display\b1\i0\fs64\fsp-1}a queda:
+Dialogue: 1,0:00:21.42,0:00:22.37,Default,,0,0,0,,{\an5\pos(960,540)\fad(120,0)}{\fnInter Display\b1\i0\fs64\fsp-1}a queda:
+Dialogue: 0,0:00:22.37,0:00:23.80,Default,,0,0,0,,{\an5\pos(962,542)\fad(120,0)\blur6\1c&H000000&\1a&HBF&}{\fnInter Display\b1\i0\fs64\fsp-1}"Será que Deus
+Dialogue: 1,0:00:22.37,0:00:23.80,Default,,0,0,0,,{\an5\pos(960,540)\fad(120,0)}{\fnInter Display\b1\i0\fs64\fsp-1}"Será que Deus
+Dialogue: 0,0:00:23.80,0:00:25.23,Default,,0,0,0,,{\an5\pos(962,542)\fad(120,0)\blur6\1c&H000000&\1a&HBF&}{\fnInstrument Serif\b0\i1\fs84\fsp0}ainda me quer?"
+Dialogue: 1,0:00:23.80,0:00:25.23,Default,,0,0,0,,{\an5\pos(960,540)\fad(120,0)}{\fnInstrument Serif\b0\i1\fs84\fsp0}ainda me quer?"
+Dialogue: 0,0:00:25.23,0:00:27.14,Default,,0,0,0,,{\an5\pos(962,542)\fad(120,0)\blur6\1c&H000000&\1a&HBF&}{\fnInter Display\b1\i0\fs64\fsp-1}Você foge da oração.
+Dialogue: 1,0:00:25.23,0:00:27.14,Default,,0,0,0,,{\an5\pos(960,540)\fad(120,0)}{\fnInter Display\b1\i0\fs64\fsp-1}Você foge da oração.
+Dialogue: 0,0:00:27.14,0:00:28.56,Default,,0,0,0,,{\an5\pos(962,542)\fad(120,0)\blur6\1c&H000000&\1a&HBF&}{\fnInter Display\b1\i0\fs64\fsp-1}Foge da Bíblia.
+Dialogue: 1,0:00:27.14,0:00:28.56,Default,,0,0,0,,{\an5\pos(960,540)\fad(120,0)}{\fnInter Display\b1\i0\fs64\fsp-1}Foge da Bíblia.
+Dialogue: 0,0:00:28.56,0:00:30.47,Default,,0,0,0,,{\an5\pos(962,542)\fad(120,0)\blur6\1c&H000000&\1a&HBF&}{\fnInter Display\b1\i0\fs64\fsp-1}Foge até do culto
+Dialogue: 1,0:00:28.56,0:00:30.47,Default,,0,0,0,,{\an5\pos(960,540)\fad(120,0)}{\fnInter Display\b1\i0\fs64\fsp-1}Foge até do culto
+Dialogue: 0,0:00:30.47,0:00:31.42,Default,,0,0,0,,{\an5\pos(962,542)\fad(120,0)\blur6\1c&H000000&\1a&HBF&}{\fnInter Display\b1\i0\fs64\fsp-1}no domingo.
+Dialogue: 1,0:00:30.47,0:00:31.42,Default,,0,0,0,,{\an5\pos(960,540)\fad(120,0)}{\fnInter Display\b1\i0\fs64\fsp-1}no domingo.
+Dialogue: 0,0:00:31.42,0:00:32.85,Default,,0,0,0,,{\an5\pos(962,542)\fad(120,0)\blur6\1c&H000000&\1a&HBF&}{\fnInter Display\b1\i0\fs64\fsp-1}Não porque deixou
+Dialogue: 1,0:00:31.42,0:00:32.85,Default,,0,0,0,,{\an5\pos(960,540)\fad(120,0)}{\fnInter Display\b1\i0\fs64\fsp-1}Não porque deixou
+Dialogue: 0,0:00:32.85,0:00:33.80,Default,,0,0,0,,{\an5\pos(962,542)\fad(120,0)\blur6\1c&H000000&\1a&HBF&}{\fnInter Display\b1\i0\fs64\fsp-1}de crer.
+Dialogue: 1,0:00:32.85,0:00:33.80,Default,,0,0,0,,{\an5\pos(960,540)\fad(120,0)}{\fnInter Display\b1\i0\fs64\fsp-1}de crer.
+Dialogue: 0,0:00:33.80,0:00:34.75,Default,,0,0,0,,{\an5\pos(962,542)\fad(120,0)\blur6\1c&H000000&\1a&HBF&}{\fnInter Display\b1\i0\fs64\fsp-1}Mas porque
+Dialogue: 1,0:00:33.80,0:00:34.75,Default,,0,0,0,,{\an5\pos(960,540)\fad(120,0)}{\fnInter Display\b1\i0\fs64\fsp-1}Mas porque
+Dialogue: 0,0:00:34.75,0:00:36.66,Default,,0,0,0,,{\an5\pos(962,542)\fad(120,0)\blur6\1c&H000000&\1a&HBF&}{\fnInter Display\b1\i0\fs64\fsp-1}não sabe como {\fnInstrument Serif\b0\i1\fs84\fsp0}olhar
+Dialogue: 1,0:00:34.75,0:00:36.66,Default,,0,0,0,,{\an5\pos(960,540)\fad(120,0)}{\fnInter Display\b1\i0\fs64\fsp-1}não sabe como {\fnInstrument Serif\b0\i1\fs84\fsp0}olhar
+Dialogue: 0,0:00:36.66,0:00:38.56,Default,,0,0,0,,{\an5\pos(962,542)\fad(120,0)\blur6\1c&H000000&\1a&HBF&}{\fnInter Display\b1\i0\fs64\fsp-1}para Ele depois disso.
+Dialogue: 1,0:00:36.66,0:00:38.56,Default,,0,0,0,,{\an5\pos(960,540)\fad(120,0)}{\fnInter Display\b1\i0\fs64\fsp-1}para Ele depois disso.

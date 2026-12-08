@@ -1,0 +1,20 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: SF,SF Pro Display,78,&H00FFFFFF,&H00FFFFFF,&H00000000,&H99000000,-1,0,0,0,100,100,-2,0,1,0,2,5,0,0,0,1
+Style: IN,Inter Display,78,&H00FFFFFF,&H00FFFFFF,&H00000000,&H99000000,-1,0,0,0,100,100,-2,0,1,0,2,5,0,0,0,1
+Style: Lab,Inter Display,30,&H00FFFFFF,&H00FFFFFF,&H00000000,&H99000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:05.00,SF,,0,0,0,,{\pos(962,332)\fsp-2\shad0\blur6\1c&H000000&\1a&H99&}I gave everything for you.
+Dialogue: 1,0:00:00.00,0:00:05.00,SF,,0,0,0,,{\pos(960,330)\fsp-2\shad0}I gave everything for you.
+Dialogue: 0,0:00:00.00,0:00:05.00,IN,,0,0,0,,{\pos(962,752)\fsp-2\shad0\blur6\1c&H000000&\1a&H99&}I gave everything for you.
+Dialogue: 1,0:00:00.00,0:00:05.00,IN,,0,0,0,,{\pos(960,750)\fsp-2\shad0}I gave everything for you.
+Dialogue: 0,0:00:00.00,0:00:05.00,Lab,,0,0,0,,{\pos(960,440)\alpha&H40&}A — SF Pro Display Bold
+Dialogue: 0,0:00:00.00,0:00:05.00,Lab,,0,0,0,,{\pos(960,860)\alpha&H40&}B — Inter Display Bold

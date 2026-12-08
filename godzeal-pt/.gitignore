@@ -1,0 +1,13 @@
+# mídia pesada: fica só local
+clips_raw/*
+!clips_raw/.gitkeep
+clips_graded/*
+!clips_graded/.gitkeep
+out/*
+!out/.gitkeep
+build/thumbs/
+build/segments/
+build/*.mp4
+narracao.mp3
+# SF Pro: licença da Apple não permite redistribuir
+fonts/SF-Pro-*.otf

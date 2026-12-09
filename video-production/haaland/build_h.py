@@ -25,7 +25,11 @@ SAFE = {NEV: (0.86, 0.86, 0.12, 0.14), FLK: (0.86, 0.86, 0.07, 0.0)}      # show
 # ------------------------------------------------------------------ helpers
 _meta = {}
 FIX = {"cn_inside": None, "cn_inside2": None, "cn_aerial": None, "cn_night": None, "cn_facade": None, "bern_aerial": None, "bern_in": None,
-       "bern_in2": None, "bern_night": None, "bern_street": None, "city_lift": [0.5, 0.25, 0.08], "ct_letter": None}
+       "bern_in2": None, "bern_night": None, "bern_street": None, "city_lift": [0.5, 0.25, 0.08], "ct_letter": None,
+       # detector misses checked by eye (cx, cy, h)
+       "bern_ext": None, "flick_coat": [0.53, 0.2, 0.1], "hal_wide": [0.57, 0.12, 0.06], "mbp_shot": [0.39, 0.44, 0.05], "mbp_trophy": [0.45, 0.53, 0.08],
+       "mr_hand": [0.49, 0.13, 0.08], "mr_young": [0.45, 0.4, 0.15], "fcb_duo": [0.45, 0.33, 0.05], "mbp_goal": [0.42, 0.16, 0.06],
+       "mr_clasico": [0.55, 0.2, 0.08], "mr_clasico2": [0.55, 0.36, 0.1], "mbp_rmcele": [0.58, 0.28, 0.06]}
 def pmeta(n):
     if n not in _meta:
         f = f"{PHD}/p/{n}.jpg"; im = cv2.imread(f); h, w = im.shape[:2]
@@ -298,7 +302,7 @@ SEQ = [
          PL(.5, "split", sfx="whoosh", a=cut("hal_shout"), abw=True, b=cut("mbp_studio"), ah=900, bh=940, ax=150, bx=1120, title="", la="Conceptual — Barcelona", lb="Real Madrid")),
  L("S10b", PL(1, "split", focus=(0.5, 0.3), a=cut("hal_dark"), abw=True, b=cut("mbp_backarms"), ah=800, bh=820, ax=140, bx=1100, title="ONE LEAGUE.", sub="TWO GENERATIONAL TALENTS.",
               la="Conceptual — Barcelona", lb="Real Madrid", top=50, size=110)),
- L("S10c", P(.35, "mbp_shot2", amp=0.1), P(.3, "hal_wide", amp=0.1), P(.35, "hal_wide2", amp=0.08, move="out")),
+ L("S10c", P(.35, "mbp_run", amp=0.08), P(.3, "hal_wide", amp=0.1), P(.35, "hal_wide2", amp=0.08, move="out")),
  L("S10d", P(.35, "bern_in2", amp=0.06), P(.3, "mbp_rmcele", amp=0.08), P(.35, "cn_night", amp=0.06)),
  L("S10e", P(.5, "hal_slide", amp=0.1), P(.5, "mbp_trophy", amp=0.08)),
  # 11 — RAPHINHA: FLICK'S DILEMMA
@@ -331,7 +335,7 @@ SEQ = [
          DUO(.5, ["mr_duel2", "mr_manutd"], bw=True)),
  L("S13f", P(1, "mr_clasico2", grade="bw", amp=0.06, move="in")),
  # 14 — ENDING (no subscribe interruption; let the last line breathe; fade to black)
- L("S14a", V(.5, NEV, 3614.5, style="talk"), P(.5, "mbp_three", amp=0.06)),
+ L("S14a", V(.5, NEV, 3590.5, style="talk"), P(.5, "mbp_three", amp=0.06)),
  L("S14b", V(.3, FLK, 632.0, style="talk"), PX(.35, "hal_smile", bg="cn_inside", fx=0.58, dark=0.45), P(.35, "fcb_duo", amp=0.06)),
  L("S14c", V(1, CTV, 58.0, style="broll")),
  L("S14d", P(.3, "mr_clasico", grade="bw", amp=0.05, move="out"),
@@ -380,7 +384,7 @@ def main():
             sb = s["sb"]; cuts = list(sb["cuts"]) or [(0.0, "talk")]
             if sb.get("monitor"):
                 bg = gfx("plate", "monitor", **sb["monitor"]); use(f"{sb['src']}@{sb['ss']}")
-                shots = [{"kind": "video", "src": R(sb["src"]), "ss": sb["ss"], "frames": nf, "slow": 1.0, "grade": "color", "monitor": bg}]
+                shots = [{"kind": "video", "src": R(sb["src"]), "ss": sb["ss"], "frames": nf, "slow": 1.0, "grade": "color", "monitor": bg, "safe": (0.76, 0.76, 0.14, 0.0)}]   # crop the uploader's banner
             else:
                 for j, (ta, spec) in enumerate(cuts):
                     a = round(ta * FPS); b = round(cuts[j + 1][0] * FPS) if j + 1 < len(cuts) else nf

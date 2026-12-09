@@ -120,3 +120,14 @@ Cada pool mistura janelas de vídeo (`V`/`span`) e fotos (`Ph`), e `SAFE` define
 ## Fotos
 - Antes de usar qualquer quadro congelado como foto, olhe-o grande. Já apareceram relógio de TV, tarja de canal e etiqueta "MADRID" da NBC. Recorte para 16:9 limpo (`assets/photos/orig/` guarda o original).
 - Quando o Commons funcionar, prefira fotos livres e credite na descrição. Quando der 429, use quadros das fontes (sem crédito de foto, mas com crédito da fonte).
+
+## Lições do vídeo do Haaland (Beyond Success, dez/2026) — briefing de cliente com storyboard próprio
+- **Briefing com storyboard cena a cena**: em vez de pools aleatórios, escreva o storyboard explícito (`haaland/build_h.py`): cada beat de narração tem partes com peso, cada parte é UMA linguagem (foto, parallax, prancha, tática, vídeo). Assim cada foto aparece uma vez; o build imprime as repetições.
+- **Foto pequena nunca em tela cheia** (largura < 1650 px): vertical vira painel emoldurado sobre a própria foto desfocada (`side`), horizontal vira foto impressa (`print`). Só foto ≥ 1650 px ocupa a tela toda.
+- **Estádios em alta**: os painéis "ideas" do Pinterest (ex.: `pinterest.com/ideas/new-santiago-bernabeu/...`) trazem fotos de 2300–2700 px; busca simples de pins traz pouco. Para achar painéis, `WebSearch` com `allowed_domains: ["pinterest.com"]` e depois `curl` do painel.
+- **Filmes oficiais de clube escondem lances de jogo** (o vídeo do contrato do City tinha inserts de Premier League/Champions a cada poucos segundos). Antes de usar, gere uma folha de contato a 2 qps (`fps=2,tile=12x12`) e use só as janelas limpas; anote-as no build.
+- **Parallax** (recorte rembg sobre a própria foto desfocada, fundo recua e sujeito avança) e **pranchas táticas** (`tactics.js`, tempos em fração da duração, rótulo HYPOTHETICAL) entram no `assemble3.py` como `kind: parallax` e `kind: seq`.
+- **Entrevista em baixa resolução** (360p): dentro de um "monitor" editorial (`monitor` no kit, composto pelo ffmpeg), nunca em tela cheia.
+- **Visor de câmera (HUD)** só nas falas-chave; o timecode corre de verdade (drawtext `timecode=` no assembler).
+- **Thumbnail com camisa conceitual**: `thumb/recolor.py` repinta a camisa azul-clara de um recorte em listras planas (sem escudo nem patrocinador) — ilustração óbvia, sem gastar crédito de IA.
+- **Duração**: o roteiro do cliente veio fixo; com Kokoro a 1.12 a narração de 1.645 palavras dá ~10:35 + falas ≈ 11:40. Avise antes se o briefing pede 9–11 min.

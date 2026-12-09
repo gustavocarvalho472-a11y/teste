@@ -20,3 +20,11 @@ vinicius/assets/pin/
 vinicius/pt/vo/
 vinicius/pt/out/
 vinicius/thumb/
+haaland/assets/photos/
+haaland/assets/pin/
+haaland/assets/music/
+haaland/assets/vo/
+haaland/assets/vo107/
+haaland/node_modules
+haaland/thumb/*.png
+haaland/thumb/_*.html

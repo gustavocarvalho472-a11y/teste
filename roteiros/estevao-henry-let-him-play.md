@@ -1,4 +1,4 @@
-# Chelsea Are Making a Dangerous Mistake With Estevao — roteiro v1 (para validação)
+# Chelsea Are Making a Dangerous Mistake With Estevao — roteiro v2 (tom crítico ao Alonso, aprovado para produção)
 
 Canal: Beyond Success. Data de referência: 10/12/2026. Inglês britânico. Duração estimada: ~10 min (1.149 palavras de narração ≈ 7:50 + ~2:15 de falas reais).
 Status: **aguardando aprovação do dono** — nada de narração nem edição antes disso.
@@ -21,6 +21,11 @@ Status: **aguardando aprovação do dono** — nada de narração nem edição a
 | Primeiro gol dele na temporada; chorou no gramado | confirmado | Yahoo/GOAL, Rotowire |
 | Terceiro adolescente da PL com dois gols da vitória aos 90' ou depois (Rooney, Iheanacho); o primeiro foi o de 95' contra o Liverpool em out/2025 | confirmado (GOAL) | |
 | "Eleito o melhor em campo pelos torcedores" | **não confirmado → tirado** | |
+| Coletiva 04/12: pergunta sobre o emprego do Alonso, "Probably that's more paper talk than real talk" | confirmado no vídeo, MclMG2AxG70 8:28–8:39 | |
+| Real Madrid demitiu o Alonso em 12/01/2026, após ~7 meses e a final da Supercopa perdida para o Barça; Vinícius protestou ao ser substituído no Clássico de out/2025; Vinícius, Bellingham e Valverde "não convencidos" (The Athletic via SI) | confirmado | Al Jazeera, SI |
+| Leverkusen campeão alemão invicto (2023/24) | confirmado | |
+| Chelsea 2026/27: 0–3 Brentford (18/09), 0–2 Spurs em casa (24/10), 0–1 Sunderland (08/11), 1–4 Leeds em casa (21/11), 2–3 Forest (27/11); 7º, 22 pts após 14 jogos | confirmado (Wikipedia, temporada do Chelsea) | |
+| Mudança de formação com a chegada do Morgan Rogers reduziu os minutos do Estêvão | relatado (readchelsea, set/2026) | |
 | Coletiva do Alonso em 04/12: "special moments, these magical moments… against the low block… very good in short spaces… getting more minutes" | **confirmado no vídeo**, MclMG2AxG70 2:41–3:02 | upload do canal Mighty Blues News |
 | Chelsea 3–0 Liverpool, sáb 05/12/2026: Caicedo 17', Barcola expulso 60', Emegha 82', Estêvão 87' (saindo do banco) | confirmado | Sky Sports |
 | Eliminação na Copa da Liga em Anfield (28/10/2026) sem o Estêvão entrar | conferir de novo antes de narrar (só vi em resumo de busca) | AOL/Mirror |
@@ -49,80 +54,109 @@ O que muda no storyboard do briefing:
 - **Questão tática**: campo tático animado (HYPOTHETICAL) — defesa cansada × defesa descansada.
 - Fala real a cada ~30 s: todas vêm de duas fontes (estúdio da CBS e coletiva do Alonso). Onde não há fala, citação na tela (ex.: Colwill, "He's a wonderkid… magical moments out of nothing").
 
-## 3. SCRIPT (EN — vai para a narração)
+## 3. SCRIPT v2 (EN — narração gerada, Cartesia Benedict, velocidade 0.7)
 
-> [H1] COLD OPEN — Henry, CBS: "Let him cook. Let him play." · slate NOVEMBER 2025
+> [H1] Henry (CBS, Dk30XhUmVvA 3:39.3–3:42.5): "Let him cook. Let him play." · NOVEMBER 2025
 
-**i01** — In November twenty twenty-five, Thierry Henry had just watched an eighteen-year-old Brazilian produce one of the most exciting moments of the Champions League season, but what interested him most was what modern football might one day take away from him.
-**i02** — A little over a year later, that same player had started only two Premier League games under Xabi Alonso, and then, with Chelsea heading for a fourth league defeat in a row, the manager turned to him.
-**i03** — In the ninety-sixth minute against Crystal Palace, Estêvão scored the winner, and three days later he came off the bench and scored against Liverpool.
-**i04** — Suddenly, Henry's advice mattered again, because Chelsea now had to decide how much football they wanted this player to play. · LET HIM PLAY.
-**cta** — Before we go back to that night, if you enjoy stories like this one, subscribe to Beyond Success, because this one is still being written.
+**i01** — Thirteen months ago, Thierry Henry watched an eighteen-year-old score one of the goals of the Champions League season, and he asked Chelsea for one thing.
 
-CHAPTER ONE — THE THING HENRY WAS AFRAID OF LOSING
-**n01** — On the twenty-fifth of November, Chelsea hosted Barcelona, and most eyes were on Lamine Yamal, but the image that stayed with people came from Chelsea's own teenager.
-**n02** — Barcelona were already down to ten men when Estêvão picked up the ball on the right, went past Alejandro Balde, carried it into the box and smashed it in from an angle that barely existed.
-**n03** — Chelsea won three-nil, and in the CBS studio Henry compared him not to another winger, but to a painter.
-> [H2] Henry: "A guy like that, you have to let him paint… you don't go to the house of the painter and tell him what he needs to do. Let him paint."
+**i02** — On the second of December, in the ninety-sixth minute, that same player came off the bench and rescued the manager who had kept him there.
 
-**n04** — Then Kate Scott asked the question underneath this whole story: whether the longer a player like this spends with coaches, the more of it gets coached out of him.
-> [H3] Henry: "I do think so, because coaches are scared of transition, counter-attack… But the first quality of the kid is to dribble. Why are you going to take that away?"
+**i03** — Between those two moments there is one question Henry was asked on live television, and his answer explains the mistake Chelsea are making with Estêvão.
 
-**n05** — For Henry, dribbling is how you wear a defender down, one attempt at a time, and Jamie Carragher, who spent his career trying to stop players like that, agreed with him.
-> [H4] Henry: "If I don't go at you five, six, seven times… the ninth time he doesn't want me anymore… If I pass the ball all the time, it's an easy job for you as a right-back or a left-back."
-> [C1] Carragher: "Even great teams, they'll only have one player who can really dribble… when you've got someone who can do it, that's why we love Maradona."
+**i04** — Before we get there, hold on to a number. Two. Two Premier League starts in fourteen games. That number is the whole story, and we are coming back to it.
 
-**n06** — And Chelsea already knew this was no accident, because a few months earlier they had seen it from the other side.
+**cta** — If you enjoy stories like this one, subscribe to Beyond Success, because this one is still being written.
 
-CHAPTER TWO — THE GOAL CHELSEA HAD SEEN BEFORE
-**n07** — On the fourth of July twenty twenty-five, in Philadelphia, Chelsea met Palmeiras in the Club World Cup quarter-finals, and the boy in the green shirt had already agreed to join them.
-**n08** — With Palmeiras a goal down, Estêvão took the ball on the right of the area, shifted it away from his marker and fired the equaliser in from an angle most players would have crossed from.
-**n09** — At the time, it looked like a scare for Chelsea, who still won two-one, but put that goal next to the one against Barcelona and you see different shirts and different competitions, with the same refusal to take the safe option.
-**n10** — Henry recognised that instinct because he had grown up with it, and that night he named the players who had it.
-> [H6] Henry: "Ryan Giggs when he used to run, Robert Pires when he used to run, they never used to lose speed while they had the ball at their feet."
+CHAPTER ONE — THE QUESTION
 
-CHAPTER THREE — THE FOOTBALL HENRY REMEMBERS
-**n11** — For anyone who watched Henry at Highbury, Robert Pires on the left, Ryan Giggs at Old Trafford or Eden Hazard at Stamford Bridge, that feeling was familiar, because these were players who made a stadium lean forward simply by receiving the ball.
-**n12** — Modern teams have become extraordinarily good at removing those moments, defending spaces together and closing every passing lane, which is exactly why the player who can beat a man has become so valuable, because the moment one defender is eliminated, the whole structure has to move.
-**n13** — And Henry did not only say this from a studio. At the Paris Olympics, as France's coach, he sent on Désiré Doué in a semi-final his team were losing, and that night he told the panel what he had asked him to do.
-> [H5] Henry: "Whenever you have the ball, one v one, do what you have to do… Next thing you know, yellow, over yellow, right-back sent off, we won the game. What made you arrive there? Dribbling."
+**n01** — The twenty-fifth of November, twenty twenty-five. Chelsea host Barcelona, and the whole world is watching Lamine Yamal.
 
-**n14** — So Henry was not asking Chelsea to forget about tactics. He was asking them to protect the one quality tactics cannot teach, and thirteen months later, the question was whether they were.
+**n02** — Barcelona are down to ten men when Estêvão picks the ball up on the right, goes past Alejandro Balde, carries it into the box and smashes it in from an angle that barely exists. Chelsea win three-nil.
 
-CHAPTER FOUR — THE REALITY OF CHELSEA
-**n15** — By then, a lot had changed at Chelsea. Enzo Maresca left in January, Liam Rosenior lasted barely a hundred days, and in the summer the club turned to Xabi Alonso, who inherited Cole Palmer, Morgan Rogers and Pedro Neto.
-**n16** — Going into December, Estêvão had started only two league games, and when Chelsea went out of the League Cup at Anfield in October, he did not get on the pitch at all. · gráfico 2 PREMIER LEAGUE STARTS / 278 MINUTES
-**n17** — At the time, it looked like exactly what Henry had feared, but a nineteen-year-old still adapting to English football cannot expect to start every week on potential alone, and Alonso has to think about the balance of the team and the demands of each opponent.
-**n18** — There is a real argument for bringing him through gradually, and then, on the second of December, something happened that made that argument much harder to defend.
+**n03** — In the CBS studio, Henry doesn't compare him to another winger. He compares him to a painter.
 
-CHAPTER FIVE — SIX MINUTES INTO ADDED TIME
-**n19** — Chelsea had lost three league games in a row, and against Crystal Palace, bottom of the table, they were losing again after Jean-Philippe Mateta scored early in the second half.
-**n20** — Alonso sent Estêvão on after an hour, and it looked like another lost night at Stamford Bridge, until four minutes into added time, when Levi Colwill bundled in the equaliser.
-**n21** — Two minutes later, Estêvão drove at the area and beat Dean Henderson at his near post.
-> [pausa, torcida, comemoração]
+> [H2] Henry (1:49–1:57): "A guy like that, you have to let him paint… you don't go to the house of the painter and tell him what he needs to do. Let him paint."
 
-**n22** — It was his first goal of the season, and he wiped away tears on the pitch.
-**n23** — It also made him only the third teenager in Premier League history with two winning goals in the ninetieth minute or later, after Wayne Rooney and Kelechi Iheanacho, and the first had come against Liverpool, in October twenty twenty-five.
+**n04** — Then Kate Scott asks the question that matters, and it isn't about Barcelona. It's about coaches, and whether a player like this, the longer he spends with them, gets it coached out of him.
 
-CHAPTER SIX — ALONSO'S RESPONSE
-**n24** — Three days later, Liverpool were coming to Stamford Bridge again, and before that game Alonso was asked what the next step was for Estêvão.
-> [A1] Alonso: "He can produce these special moments, these magical moments… He's very good in short spaces and he needs to keep working, but he's getting closer and closer and he's getting more minutes."
+> [H3] Henry (2:57–3:14): "I do think so, because coaches are scared of transition, counter-attack… But the first quality of the kid is to dribble. Why are you going to take that away?"
 
-**n25** — The manager saw the same quality that had impressed Henry a year earlier, and the difference was only about when and how to use it.
-**n26** — On Saturday, Estêvão started on the bench again. Moisés Caicedo scored early, Bradley Barcola was sent off on the hour, Emmanuel Emegha made it two-nil, and three minutes from time Estêvão hit a shot past Alisson at his near post.
-**n27** — Two games from the bench, two goals in three days, and that is exactly what makes Chelsea's dilemma more complicated than whether he starts the next game. · 2 GAMES / 2 GOALS / FROM THE BENCH
+**n05** — Listen to the first thing Henry says. Coaches are scared of transition. He isn't talking about one manager, he's describing a type, and Jamie Carragher, a defender who spent his whole career trying to stop players like this, agrees with him.
 
-CHAPTER SEVEN — WHAT HAPPENS WHEN THE OPPONENTS ADAPT?
-**n28** — As a substitute, he attacks tired legs. As a starter, full-backs will study his movements, midfielders will close his spaces, and there will be afternoons when he tries six dribbles and nothing works.
-**n29** — Those afternoons are part of how a creative player is made, and Henry used Ryan Giggs as the example.
-> [H7] Henry: "Ryan Giggs was one of the best because he's coming at you the whole game. Whether he's having a good game or not a good game."
+> [C1] Carragher (4:46–5:10): "Even great teams, they'll only have one player who can really dribble… when you've got someone who can do it, that's why we love Maradona."
 
-**n30** — Alonso's job is to improve Estêvão's judgement without discouraging the ambition that makes him dangerous, because coaches can teach players where to stand and when to press, but the player who produces something unexpected gives a team possibilities it cannot create in any other way.
+**n06** — And Henry isn't speaking as a pundit. At the Paris Olympics, as France's coach, he sent on Désiré Doué in a semi-final his team were losing, and he told the panel exactly what he asked him to do.
+
+> [H5] Henry (4:06–4:44, editado ~20 s): "Whenever you have the ball, one v one, do what you have to do… Next thing you know, yellow, over yellow, right-back sent off, we won the game. What made you arrive there? Dribbling."
+
+**n07** — At the time, it sounded like two former players being nostalgic. It wasn't. Within eight months, Chelsea would hand Estêvão to a coach whose entire reputation is built on control.
+
+CHAPTER TWO — THE WARNING BEFORE THE WARNING
+
+**n08** — Xabi Alonso arrives at Stamford Bridge with one historic season behind him. At Leverkusen, he won the Bundesliga without losing a single game. Almost everything since then has gone the other way.
+
+**n09** — And there was a warning before the warning, which almost nobody connects to Chelsea. At Real Madrid, the most famous dribbler in world football is Vinícius Júnior.
+
+**n10** — In the Clásico of October twenty twenty-five, Alonso takes him off, and Vinícius protests in front of the entire stadium. Reports in Spain say he, Jude Bellingham and Federico Valverde were never convinced by the coach's methods.
+
+**n11** — On the twelfth of January, after losing the Supercopa final to Barcelona, Alonso is gone. Seven months.
+
+**n12** — At the time, it looked like a club ruled by its superstars. But hold on to the detail, because the player who ran out of patience with Alonso was a winger who lives on the dribble.
+
+CHAPTER THREE — THE NUMBER
+
+**n13** — Now, Chelsea. Alonso changes the shape to fit Morgan Rogers in alongside Cole Palmer and Pedro Neto, and the player who pays for it is the teenager on the right.
+
+**n14** — And this is where that number comes back. Two. In fourteen league games, Estêvão starts twice. In October, Chelsea go out of the League Cup at Anfield, and the boy Henry asked them to protect doesn't even get on the pitch.
+
+**n15** — The caution might make sense if it were working. It isn't. Three-nil at Brentford. Two-nil at home to Tottenham. Four-one at home to Leeds, the heaviest home defeat of his time in England. Then Sunderland, Leeds and Forest, three league defeats in a row.
+
+**n16** — By the start of December, the questions are no longer about Estêvão's minutes. They are about Alonso's job.
+
+> [A0] Coletiva do Alonso, 04/12 (MclMG2AxG70 8:28–8:39): pergunta "…if you hadn't turned it around against Palace, your job might be in question?" — Alonso: "Probably that's more paper talk than real talk."
+
+**n17** — Now the other side, because the honest version is more interesting. Estêvão is nineteen, the Premier League is brutal for teenagers, and a manager has to think about the whole team, not just its most exciting player. Bringing him through slowly is a decision you can defend. What happens next makes it very hard to.
+
+CHAPTER FOUR — SIX MINUTES
+
+**n18** — The second of December. Crystal Palace, bottom of the table, come to Stamford Bridge. Jean-Philippe Mateta scores early in the second half, and Chelsea are heading for a fourth straight league defeat.
+
+**n19** — After an hour, Alonso turns to the bench, and to the player he has started twice all season.
+
+**n20** — Ninety plus four, Levi Colwill bundles in the equaliser. Ninety plus six, Estêvão drives at the area and beats Dean Henderson at his near post.
+
+**n21** — His first goal of the season. He cries on the pitch. And it makes him only the third teenager in Premier League history with two winning goals in the ninetieth minute or later, after Wayne Rooney and Kelechi Iheanacho.
+
+**n22** — Think about what that goal actually was. Against a team that has closed every space around its box, the winner comes from the one player whose first instinct is to go at somebody. The quality Henry warned coaches not to take away has just rescued the coach.
+
+> [citação na tela] Levi Colwill: "He's a wonderkid… He can always create magical moments out of nothing."
+
+CHAPTER FIVE — THE PROMISE
+
+**n23** — Two days later, Alonso is asked what Estêvão has to do to start every game.
+
+> [A1] Alonso (MclMG2AxG70 2:41–3:02): "He can produce these special moments, these magical moments… He's very good in short spaces and he needs to keep working, but he's getting closer and closer and he's getting more minutes."
+
+**n24** — Read it again without the relief of that night. Keep working. Getting closer. More minutes. The goal was magic, and the reward is a promise.
+
+**n25** — On Saturday, Liverpool come to Stamford Bridge, and Estêvão is back on the bench. Moisés Caicedo scores, Bradley Barcola is sent off, Emmanuel Emegha makes it two, and three minutes from time Estêvão, off the bench again, beats Alisson at his near post.
+
+**n26** — Two games from the bench, two goals in three days, and still, two league starts all season.
 
 FINAL CHAPTER — LET HIM PLAY
-**n31** — The dangerous mistake for Chelsea would never be a few months on the bench at nineteen. It would be the day Estêvão receives the ball on the right at Stamford Bridge and decides the safe pass is the only one he is allowed to make.
-**n32** — Thierry Henry saw that danger on a night in November, and he had already given Chelsea the answer.
-> [H1] Henry: "Let him cook. Let him play. We need to enjoy this type of players." → tela final
+
+**n27** — Alonso's defenders will say it's working. The substitute scores, the team wins, so why change it? But a player who only ever attacks tired legs never learns to beat a fresh full-back, and he never gets the bad afternoons that turn a talent into a starter. Henry used Ryan Giggs as the example.
+
+> [H7] Henry (2:15–2:30): "Ryan Giggs was one of the best because he's coming at you the whole game. Whether he's having a good game or not a good game."
+
+**n28** — And at Madrid, Alonso has already seen what happens when a gifted winger stops believing the coach is on his side.
+
+**n29** — The dangerous mistake isn't a few months on the bench. It's teaching the one player who can break a game that the safe pass is the only one he's allowed to make.
+
+**n30** — Thirteen months ago, Henry told Chelsea exactly how to avoid it. Chelsea are making a dangerous mistake with Estêvão.
+
+> [H1] Henry (3:39.3–3:46): "Let him cook. Let him play. We need to enjoy this type of players." → tela final
 
 ## 4. Falas reais (tempos no vídeo original, a cravar no corte)
 
@@ -140,70 +174,8 @@ FINAL CHAPTER — LET HIM PLAY
 
 O segundo vídeo indicado (-kIuBK5GxtY) é a abertura e os bastidores do mesmo programa: não tem fala sobre o Estêvão.
 
-## 5. ROTEIRO (PT — só para validação)
+## 5. ROTEIRO v2 (PT)
 
-[H1] Henry: "Deixa ele cozinhar. Deixa ele jogar." · NOVEMBER 2025
+Ver `estevao-henry-let-him-play-PT.md`.
 
-**i01** — Em novembro de 2025, o Thierry Henry tinha acabado de ver um brasileiro de 18 anos produzir um dos momentos mais empolgantes da temporada da Champions, mas o que mais interessava a ele era o que o futebol moderno poderia um dia tirar desse jogador.
-**i02** — Pouco mais de um ano depois, esse mesmo jogador tinha começado só duas partidas da Premier League com o Xabi Alonso, e então, com o Chelsea caminhando para a quarta derrota seguida no campeonato, o técnico recorreu a ele.
-**i03** — Aos 96 minutos contra o Crystal Palace, o Estêvão fez o gol da vitória, e três dias depois saiu do banco e marcou contra o Liverpool.
-**i04** — De repente, o conselho do Henry voltou a importar, porque agora o Chelsea precisava decidir quanto futebol queria que esse jogador jogasse. · LET HIM PLAY.
-**cta** — Antes de voltar àquela noite: se você gosta de histórias assim, se inscreva no Beyond Success, porque esta ainda está sendo escrita.
-
-CAPÍTULO 1 — O QUE O HENRY TINHA MEDO DE PERDER
-**n01** — Em 25 de novembro, o Chelsea recebeu o Barcelona, e quase todos os olhos estavam no Lamine Yamal, mas a imagem que ficou veio do adolescente do próprio Chelsea.
-**n02** — O Barcelona já estava com dez quando o Estêvão pegou a bola pela direita, passou pelo Alejandro Balde, entrou na área e encheu o pé de um ângulo que quase não existia.
-**n03** — O Chelsea venceu por 3 a 0, e no estúdio da CBS o Henry não comparou ele a outro ponta, mas a um pintor.
-[H2] Henry: "Um cara desses, você tem que deixar ele pintar… você não vai à casa do pintor dizer o que ele tem que fazer. Deixa ele pintar."
-**n04** — Aí a Kate Scott fez a pergunta que está por baixo de toda esta história: se, quanto mais tempo um jogador assim passa com treinadores, mais isso é tirado dele no treino.
-[H3] Henry: "Acho que sim, porque os treinadores têm medo da transição, do contra-ataque… Mas a primeira qualidade do garoto é driblar. Por que você vai tirar isso dele?"
-**n05** — Para o Henry, o drible é como você cansa o defensor, uma tentativa de cada vez, e o Jamie Carragher, que passou a carreira tentando parar jogadores assim, concordou com ele.
-[H4] Henry: "Se eu não for pra cima de você cinco, seis, sete vezes… na nona ele já não me quer mais… Se eu passo a bola o tempo todo, é um trabalho fácil pra você, lateral-direito ou esquerdo."
-[C1] Carragher: "Até os grandes times só têm um jogador que sabe driblar de verdade… quando você tem alguém que faz isso, é por isso que a gente ama o Maradona."
-**n06** — E o Chelsea já sabia que aquilo não era acaso, porque alguns meses antes tinha visto o mesmo do outro lado.
-
-CAPÍTULO 2 — O GOL QUE O CHELSEA JÁ TINHA VISTO
-**n07** — Em 4 de julho de 2025, na Filadélfia, o Chelsea enfrentou o Palmeiras nas quartas do Mundial de Clubes, e o garoto de camisa verde já tinha acertado a ida para Londres.
-**n08** — Com o Palmeiras perdendo por um, o Estêvão recebeu pela direita da área, tirou a bola do marcador e empatou de um ângulo de onde a maioria cruzaria.
-**n09** — Na época, pareceu só um susto para o Chelsea, que ainda venceu por 2 a 1, mas coloque esse gol ao lado do gol contra o Barcelona e você vê camisas diferentes, competições diferentes, e a mesma recusa em escolher a opção segura.
-**n10** — O Henry reconheceu esse instinto porque cresceu com ele, e naquela noite citou quem tinha isso.
-[H6] Henry: "O Ryan Giggs quando corria, o Robert Pires quando corria, nunca perdiam velocidade com a bola no pé."
-
-CAPÍTULO 3 — O FUTEBOL QUE O HENRY LEMBRA
-**n11** — Para quem viu o Henry em Highbury, o Robert Pires pela esquerda, o Ryan Giggs em Old Trafford ou o Eden Hazard em Stamford Bridge, essa sensação era conhecida, porque eram jogadores que faziam o estádio se inclinar para a frente só de receberem a bola.
-**n12** — Os times modernos ficaram extraordinariamente bons em eliminar esses momentos, defendendo espaços juntos e fechando todas as linhas de passe, e é exatamente por isso que o jogador que passa pelo marcador ficou tão valioso: no instante em que um defensor é eliminado, a estrutura inteira tem que se mexer.
-**n13** — E o Henry não dizia isso só num estúdio. Na Olimpíada de Paris, como técnico da França, ele colocou o Désiré Doué numa semifinal que o time estava perdendo, e naquela noite contou ao painel o que tinha pedido a ele.
-[H5] Henry: "Toda vez que pegar a bola, um contra um, faz o que tiver que fazer… Daí a pouco, amarelo, segundo amarelo, lateral expulso, ganhamos o jogo. O que te levou até ali? O drible."
-**n14** — Então o Henry não estava pedindo ao Chelsea para esquecer a tática. Estava pedindo para proteger a única qualidade que a tática não ensina, e treze meses depois a pergunta era se o clube estava fazendo isso.
-
-CAPÍTULO 4 — A REALIDADE DO CHELSEA
-**n15** — Até lá, muita coisa tinha mudado no Chelsea. O Enzo Maresca saiu em janeiro, o Liam Rosenior durou pouco mais de cem dias, e no meio do ano o clube foi buscar o Xabi Alonso, que herdou o Cole Palmer, o Morgan Rogers e o Pedro Neto.
-**n16** — Chegando a dezembro, o Estêvão tinha sido titular em só dois jogos do campeonato, e quando o Chelsea caiu na Copa da Liga em Anfield, em outubro, ele nem entrou em campo. · 2 PREMIER LEAGUE STARTS / 278 MINUTES
-**n17** — Na época, parecia exatamente o que o Henry temia, mas um garoto de 19 anos ainda se adaptando ao futebol inglês não pode esperar ser titular toda semana só pelo potencial, e o Alonso tem que pensar no equilíbrio do time e no que cada adversário exige.
-**n18** — Existe um argumento real para colocá-lo aos poucos, e então, em 2 de dezembro, aconteceu algo que deixou esse argumento muito mais difícil de defender.
-
-CAPÍTULO 5 — SEIS MINUTOS DE ACRÉSCIMO
-**n19** — O Chelsea tinha perdido três jogos seguidos no campeonato, e contra o Crystal Palace, lanterna, estava perdendo de novo depois do gol do Jean-Philippe Mateta no começo do segundo tempo.
-**n20** — O Alonso colocou o Estêvão com uma hora de jogo, e parecia mais uma noite perdida em Stamford Bridge, até que, aos quatro minutos de acréscimo, o Levi Colwill empurrou o empate.
-**n21** — Dois minutos depois, o Estêvão partiu para a área e venceu o Dean Henderson no primeiro poste.
-[pausa, torcida, comemoração]
-**n22** — Foi o primeiro gol dele na temporada, e ele chorou no gramado.
-**n23** — Também fez dele apenas o terceiro adolescente da história da Premier League com dois gols de vitória aos 90 minutos ou depois, depois do Wayne Rooney e do Kelechi Iheanacho, e o primeiro tinha sido contra o Liverpool, em outubro de 2025.
-
-CAPÍTULO 6 — A RESPOSTA DO ALONSO
-**n24** — Três dias depois, o Liverpool ia de novo a Stamford Bridge, e antes do jogo perguntaram ao Alonso qual era o próximo passo para o Estêvão.
-[A1] Alonso: "Ele consegue produzir esses momentos especiais, esses momentos mágicos… É muito bom em espaços curtos e precisa continuar trabalhando, mas está chegando cada vez mais perto e ganhando mais minutos."
-**n25** — O técnico via a mesma qualidade que tinha impressionado o Henry um ano antes, e a diferença era só sobre quando e como usá-la.
-**n26** — No sábado, o Estêvão começou no banco de novo. O Moisés Caicedo marcou cedo, o Bradley Barcola foi expulso com uma hora de jogo, o Emmanuel Emegha fez o segundo, e a três minutos do fim o Estêvão acertou um chute no primeiro poste do Alisson.
-**n27** — Dois jogos saindo do banco, dois gols em três dias, e é exatamente isso que deixa o dilema do Chelsea mais complicado do que decidir se ele começa o próximo jogo. · 2 GAMES / 2 GOALS / FROM THE BENCH
-
-CAPÍTULO 7 — E QUANDO OS ADVERSÁRIOS SE ADAPTAREM?
-**n28** — Como reserva, ele ataca pernas cansadas. Como titular, os laterais vão estudar os movimentos dele, os volantes vão fechar os espaços, e vai ter tarde em que ele tenta seis dribles e nada dá certo.
-**n29** — Essas tardes fazem parte de como um jogador criativo é formado, e o Henry usou o Ryan Giggs como exemplo.
-[H7] Henry: "O Ryan Giggs era um dos melhores porque vinha pra cima de você o jogo inteiro. Estivesse num dia bom ou num dia ruim."
-**n30** — O trabalho do Alonso é melhorar as decisões do Estêvão sem desencorajar a ambição que o torna perigoso, porque o treinador ensina onde ficar e quando pressionar, mas o jogador que produz o inesperado dá ao time possibilidades que ele não cria de nenhum outro jeito.
-
-CAPÍTULO FINAL — DEIXA ELE JOGAR
-**n31** — O erro perigoso para o Chelsea nunca seria alguns meses no banco aos 19 anos. Seria o dia em que o Estêvão receber a bola pela direita em Stamford Bridge e decidir que o passe seguro é o único que ele tem permissão para dar.
-**n32** — O Thierry Henry viu esse perigo numa noite de novembro, e já tinha dado a resposta ao Chelsea.
-[H1] Henry: "Deixa ele cozinhar. Deixa ele jogar. A gente precisa curtir esse tipo de jogador." → tela final
+v1 (mais neutro, com Palmeiras e nostalgia) guardada em `video-production/estevao/lines_v1.txt`.

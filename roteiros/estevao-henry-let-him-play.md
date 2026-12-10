@@ -28,7 +28,7 @@ Status: **aguardando aprovação do dono** — nada de narração nem edição a
 | Mudança de formação com a chegada do Morgan Rogers reduziu os minutos do Estêvão | relatado (readchelsea, set/2026) | |
 | Coletiva do Alonso em 04/12: "special moments, these magical moments… against the low block… very good in short spaces… getting more minutes" | **confirmado no vídeo**, MclMG2AxG70 2:41–3:02 | upload do canal Mighty Blues News |
 | Chelsea 3–0 Liverpool, sáb 05/12/2026: Caicedo 17', Barcola expulso 60', Emegha 82', Estêvão 87' (saindo do banco) | confirmado | Sky Sports |
-| Eliminação na Copa da Liga em Anfield (28/10/2026) sem o Estêvão entrar | conferir de novo antes de narrar (só vi em resumo de busca) | AOL/Mirror |
+| Eliminação na Copa da Liga em Anfield (1–1, 5–6 nos pênaltis, 4ª fase) com o Estêvão no banco sem entrar | confirmado | LiveScore, AOL |
 
 ## 2. Plano de direitos (fonte → dono provável → decisão)
 

@@ -34,3 +34,9 @@ vini_bench/assets/music/
 vini_bench/assets/vo/
 vini_bench/node_modules
 estevao/out/
+estevao/assets/pin/
+estevao/assets/pinhtml/
+estevao/assets/photos/
+estevao/assets/music/
+estevao/node_modules
+estevao/thumb/*.jpg

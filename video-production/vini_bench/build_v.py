@@ -31,6 +31,7 @@ FIX = {"cn_inside": None, "cn_inside2": None, "cn_aerial": None, "cn_night": Non
        "mr_clasico": [0.55, 0.2, 0.08], "mr_clasico2": [0.55, 0.36, 0.1], "mbp_rmcele": [0.58, 0.28, 0.06],
        # from the Vinicius film
        "vini_back_bw": [0.55, 0.12, 0.12], "vini_back_dark": [0.5, 0.45, 0.1], "vini_walk7": [0.42, 0.18, 0.08], "vini_walk7b": [0.5, 0.2, 0.08], "diom_25": [0.55, 0.2, 0.15], "diom_walk": [0.5, 0.55, 0.05], "bern_street": None, "bern_in": None, "bern_in2": None, "bern_aerial": None, "bern_night": None, "bern_night2": None, "art_stands": [0.42, 0.32, 0.15], "vini_barca": [0.6, 0.3, 0.05], "vini_atleti": [0.45, 0.3, 0.08], "vini_drib": [0.55, 0.38, 0.07], "vini_gala": [0.42, 0.22, 0.07], "vini_best2": [0.5, 0.3, 0.08], "vini_orange": [0.45, 0.24, 0.08], "vini_shirtless": [0.48, 0.22, 0.08], "vini_stand2": [0.45, 0.2, 0.05], "vini_dance2": [0.42, 0.17, 0.1], "vini_clap": [0.5, 0.28, 0.06], "vini_cover": [0.5, 0.28, 0.06], "vini_corner": [0.48, 0.27, 0.07], "vini_arms": [0.48, 0.3, 0.06], "vini_night": [0.55, 0.55, 0.04], "vini_liv": [0.62, 0.27, 0.07], "vini_land": [0.45, 0.25, 0.12], "vini_flag": [0.5, 0.32, 0.06], "vini_walkdark": [0.52, 0.45, 0.05], "vini_ucl": [0.38, 0.1, 0.06], "vini_triangle": [0.42, 0.32, 0.2], "vini_point": [0.45, 0.22, 0.1], "vini_eyes": [0.45, 0.25, 0.25], "vini_slide": [0.55, 0.45, 0.07], "diom_civ2": [0.32, 0.18, 0.06], "mou_rmpoint": [0.45, 0.15, 0.12], "xabi_jacket": [0.55, 0.3, 0.1],
+       "vini_cele_wide": [0.6, 0.38, 0.05], "vini_lift24": [0.32, 0.45, 0.06], "cam_run": [0.36, 0.22, 0.05], "dio_drib": [0.5, 0.1, 0.06],
        "emi_night": None, "emi_ext": None, "emi_in": None, "emi_aerial": None, "bern_tifo": None}
 def pmeta(n):
     if n not in _meta:
@@ -321,10 +322,10 @@ SEQ = [
  L("C4a", PX(.5, "dio_stand", CH("FOUR", "THE OTHER PLAYER ON THE LEFT"), bg="emi_in", fx=0.6, dark=0.5),
          PL(.5, "split", sfx="whoosh", a=cut("vini_angry"), abw=True, b=cut("dio_cele"), ah=880, bh=900, ax=200, bx=1150, title="",
             at="VINÍCIUS — BENCH", bt="DIOMANDE — XI", la="9 December 2026", lb="Emirates Stadium"), music=("beat", 1.0)),
- L("C4b", P(.34, "dio_point", amp=0.06), P(.33, "dio_back", amp=0.06), P(.33, "dio_bw", grade="bw", amp=0.06)),
+ L("C4b", P(.34, "dio_point", amp=0.06), P(.33, "dio_back", amp=0.06), P(.33, "dio_drib", amp=0.07)),
  L("C4c", P(1, "vini_eyes", amp=0.05)),
  L("C4d", P(.5, "bern_tifo", amp=0.05), DUO(.5, ["vini_high5", "dio_pray"])),
- L("C4e", P(1, "vini_best2", amp=0.07)),
+ L("C4e", P(1, "vini_land", amp=0.06)),
  L("C4f", TAC(.58, T8), P(.42, "mou_desk", amp=0.06)),
  L("C4g", P(1, "mou_studio", amp=0.05)),
  # CHAPTER FIVE — what Mourinho really said (fewer cuts, music down, viewfinder)

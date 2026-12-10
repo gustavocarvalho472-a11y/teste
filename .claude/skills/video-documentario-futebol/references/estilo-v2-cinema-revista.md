@@ -131,3 +131,11 @@ Cada pool mistura janelas de vídeo (`V`/`span`) e fotos (`Ph`), e `SAFE` define
 - **Visor de câmera (HUD)** só nas falas-chave; o timecode corre de verdade (drawtext `timecode=` no assembler).
 - **Thumbnail com camisa conceitual**: `thumb/recolor.py` repinta a camisa azul-clara de um recorte em listras planas (sem escudo nem patrocinador) — ilustração óbvia, sem gastar crédito de IA.
 - **Duração**: o roteiro do cliente veio fixo; com Kokoro a 1.12 a narração de 1.645 palavras dá ~10:35 + falas ≈ 11:40. Avise antes se o briefing pede 9–11 min.
+
+## Lições do vídeo "Is Real Madrid Better Without Vinicius?" (dez/2026)
+- **Projeto novo a partir de um anterior**: copie o motor do projeto anterior (`asr.py faces.py camera.py gfx2.js assemble2.py assemble3.py cutout.py tactics.js tts.py scan.py`), crie um kit próprio (`kit_vj.js`, identidade verde-limão) e um `build_*.py` com storyboard explícito. Links de música são relativos a `assets/music` (`../../../vinicius/assets/music/x.wav`).
+- **Coletiva com voz original**: confira o idioma antes de cortar (detecção automática do Whisper). Uploads "oficiais" podem ter intérprete em inglês por cima; a versão integral costuma ter a voz original. Uploads de TV (AS TV) trazem legendas e logos queimados: recorte o quadro (`SAFE`), nunca cubra por cima.
+- **Fatos**: as páginas do realmadrid.com dão erro no WebFetch, mas o `curl` simples traz o texto no JSON `"articleBody"` (escalação, crônica, coletiva, comunicados). A Sky Sports e a Cadena SER também abrem com `curl` (título exato em `og:title`, data em `datePublished`).
+- **Gols sem imagem de jogo**: reconstrução tática com rótulo "ILLUSTRATIVE RECONSTRUCTION", fiel à crônica oficial (quem lançou, quem correu, quem finalizou).
+- **Pranchetas com recortes de jogadores**: `imgs` no `tactics.js` (PNG do rembg sobre o campo escuro); setas podem sumir (`until`).
+- **Fotos com logos da FIFA** (painel The Best, backdrop do Mundial de Clubes): evite, mesmo sendo foto.

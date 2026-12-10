@@ -139,3 +139,9 @@ Cada pool mistura janelas de vídeo (`V`/`span`) e fotos (`Ph`), e `SAFE` define
 - **Gols sem imagem de jogo**: reconstrução tática com rótulo "ILLUSTRATIVE RECONSTRUCTION", fiel à crônica oficial (quem lançou, quem correu, quem finalizou).
 - **Pranchetas com recortes de jogadores**: `imgs` no `tactics.js` (PNG do rembg sobre o campo escuro); setas podem sumir (`until`).
 - **Fotos com logos da FIFA** (painel The Best, backdrop do Mundial de Clubes): evite, mesmo sendo foto.
+
+## Lições do vídeo "Chelsea Are Making a Dangerous Mistake With Estevao" (dez/2026)
+- **Estúdio de TV com marca da UEFA (CBS Golazo)**: só os closes servem; os planos abertos mostram a bancada da Champions e placares. Faça detecção de corte (`select='gt(scene,0.2)'`), uma folha com o quadro do meio de cada plano e marque close × aberto. Nos soundbites, cubra os planos abertos com foto (`cuts=[(t, P(...))]`). Nas inserções sem fala (`V(...)`), confira que `ss + duração` termina antes do próximo plano aberto: a duração vem do peso da parte e estoura a janela sem aviso.
+- **Fala sobre lance de jogo** (Henry "let him paint" por cima do replay da UEFA): só áudio, com fotos (`cuts` só com `P`), e `assert` impedindo vídeo antes do tempo proibido.
+- **Pinterest**: a busca `search/pins` não traz pins no HTML; use páginas `ideas/...` e painéis achados por WebSearch, e páginas de pin (trazem 2 imagens). Descarte foto com marca d'água (Getty) e arte de fã com texto.
+- **Thumbnail por código**: HTML em arquivo local (`page.goto('file://…')`, não `setContent`, senão fontes e imagens locais não carregam) com recortes rembg; evite camisa com o selo grande da FIFA no peito.

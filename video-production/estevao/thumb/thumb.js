@@ -7,7 +7,7 @@ const html = `<!doctype html><html><head><style>@font-face{font-family:Anton;src
 .h{position:absolute;left:650px;bottom:-40px;height:740px;filter:grayscale(1) brightness(.55) contrast(1.2);opacity:.9}
 .e{position:absolute;left:340px;bottom:-60px;height:740px;filter:drop-shadow(0 20px 40px rgba(0,0,0,.8)) contrast(1.08) saturate(1.1)}
 .w{position:absolute;font:400 150px/0.9 Anton;color:#fff;text-shadow:0 8px 30px rgba(0,0,0,.8);letter-spacing:.01em}
-</style></head><body><div class="glow"></div><img class="h" src="${P('th_hips')}"><img class="e" src="${P('est_arms')}">
+</style></head><body><div class="glow"></div><img class="h" src="${P('th_hips')}"><img class="e" src="${P(process.env.EST || 'est_fists')}">
 <div class="w" style="left:40px;top:200px">LET<br>HIM</div><div class="w" style="right:40px;top:250px;color:#C6FF00">PLAY.</div></body></html>`;
 (async () => { const b = await chromium.launch(); const p = await b.newPage({ viewport: { width: 1280, height: 720 } });
   require('fs').writeFileSync(path.join(__dirname,'_t.html'),html); await p.goto('file://'+path.join(__dirname,'_t.html')); await p.evaluate(() => document.fonts.ready); await p.waitForTimeout(300);

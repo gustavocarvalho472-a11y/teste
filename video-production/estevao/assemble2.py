@@ -95,7 +95,7 @@ def build_audio():
     vo *= 0.12 / np.sqrt((vo[np.abs(vo).sum(1) > 0.02] ** 2).mean())
     for s in TL["scenes"]:
         if s.get("nat"):
-            x = load(s["nat"]["src"], f"highpass=f=90,acompressor=threshold=-22dB:ratio=3:makeup=3,afade=t=in:d=0.12,afade=t=out:st={s['dur'] - 0.35}:d=0.35", s["nat"]["ss"], s["dur"])
+            x = load(s["nat"]["src"], f"highpass=f=90,acompressor=threshold=-22dB:ratio=3:makeup=3,afade=t=in:d=0.12,afade=t=out:st={s['dur'] - 0.12}:d=0.12", s["nat"]["ss"], s["dur"])
             put(vo, x * (0.11 / np.sqrt((x ** 2).mean() + 1e-9)), s["start"])
     runs = []
     for m in TL["music"]:

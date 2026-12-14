@@ -21,12 +21,12 @@ Thirteen months later, Estêvão had started only two Premier League games under
 Should Estêvão be starting every week? Tell us in the comments.
 
 0:00 Let him cook
-0:51 The question
-3:36 The warning before the warning
-4:45 The number
-6:18 Six minutes
-7:36 The promise
-8:43 Let him play
+0:55 The question
+3:42 The warning before the warning
+4:59 The number
+6:31 Six minutes
+7:50 The promise
+8:49 Let him play
 
 Sources: CBS Sports Golazo (Thierry Henry & Jamie Carragher, 25 November 2025) · Xabi Alonso's Chelsea press conference (4 December 2026) · Chelsea FC player stats · match reports from Sky Sports, ESPN and GOAL (Chelsea 3–0 Barcelona, Chelsea 2–1 Crystal Palace, Chelsea 3–0 Liverpool) · Sports Illustrated and Al Jazeera on Alonso's exit from Real Madrid.
 

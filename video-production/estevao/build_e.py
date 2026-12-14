@@ -171,13 +171,13 @@ T2 = {"id": "t2_legs", "title": "TIRED LEGS  ·  FRESH LEGS", "label": LAB_HYPO.
 
 # ------------------------------------------------------------------ soundbite cut lists (source times checked by ASR + shot detection)
 # CBS close-ups only: wide studio shots (UEFA desk/scoreboards) and match footage are covered with photos.
-H1a = SB(CBS, 221.35, 2.05, [(0.0, 2.0, "Let him cook. *Let him play.*", HEN)], cuts=[(0.0, "tight")], music=("none", 1.0),
+H1a = SB(CBS, 221.30, 3.65, [(0.05, 1.7, "Let him cook. *Let him play.*", HEN), (1.75, 3.6, "We need to enjoy this type of players.", HEN)], cuts=[(0.0, "tight")], music=("none", 1.0),
          ovs=[O("date", 0.0, None, text="NOVEMBER 2025 · CBS SPORTS")])
 H2 = SB(CBS, 109.5, 7.4, [(0.0, 3.6, "A guy like that, *you have to let him paint.*", HEN), (3.7, 7.35, "You don't go to the house of the painter and tell him what to do. *Let him paint.*", HEN)],
         cuts=[(0.0, P(1, "th_smile", amp=0.06)), (3.7, P(1, "est_kiss", amp=0.07))])
 H3 = SB(CBS, 177.5, 16.8, [(0.0, 6.8, "I do think so, because coaches are scared of transition, counter-attack, playing against a low block.", HEN),
                           (6.9, 11.8, "If you lose the ball too early, you're going to get done.", HEN), (11.9, 16.75, "But the first quality of the kid is to dribble. *Why are you going to take that away?*", HEN)],
-        cuts=[(0.0, P(1, "th_burg", grade="bw", amp=0.05)), (1.4, "talk"), (6.9, P(1, "est_pray", amp=0.06)), (10.1, "tight"), (13.1, P(1, "est_bw41", grade="bw", amp=0.06))],
+        cuts=[(0.0, "talk"), (6.9, P(1, "est_pray", amp=0.06)), (10.1, "tight"), (13.1, P(1, "est_pal2", amp=0.06))],
         ovs=[O("lower", 1.5, 6.6, name="Thierry Henry", role="CBS Sports Golazo · 25 November 2025", col="#C6FF00")])
 H4 = SB(CBS, 204.4, 16.5, [(0.0, 5.6, "If I don't go at you five, six, seven times… how am I going to have the eighth time?", HEN),
                           (5.7, 9.6, "The ninth time, he doesn't want me any more.", HEN), (9.7, 16.45, "If I pass the ball all the time, *it's an easy job for you* as a right-back or a left-back.", HEN)],
@@ -193,25 +193,34 @@ H5b = SB(CBS, 272.0, 10.2, [(0.0, 4.6, "Next thing you know: yellow, second yell
          cuts=[(0.0, P(1, "dou", amp=0.06)), (3.4, "talk"), (7.7, P(1, "est_scream", amp=0.06))])
 A0 = SB(ALO, 528.5, 11.8, [(0.0, 7.6, "There's a bit of noise that, if Chelsea hadn't turned it around against Palace, your job might be in question?", "Question"),
                           (8.9, 11.75, "Probably that's more *paper talk than real talk.*", XA)], cuts=[(0.0, "talk"), (8.8, "tight")], ovs=[XAL])
-A1 = SB(ALO, 163.0, 20.3, [(0.0, 9.6, "He can produce these *special moments, these magical moments*, to break through a moment that was needed against the low block.", XA),
-                          (9.7, 20.25, "He's very good in short spaces and *he needs to keep working*, but he's getting closer and closer and he's getting more minutes.", XA)],
-        cuts=[(0.0, "talk"), (9.7, "tight"), (15.0, "talk")], ovs=[XAL])
+A1 = SB(ALO, 163.0, 13.0, [(0.0, 9.6, "He can produce these *special moments, these magical moments*, to break through a moment that was needed against the low block.", XA),
+                          (9.7, 12.95, "He's very good in short spaces…", XA)],
+        cuts=[(0.0, "talk"), (9.7, "tight")], ovs=[XAL])
+AT = SB(ALO, 178.45, 4.85, [(0.0, 4.8, "…but he's getting *closer and closer* and he's getting *more minutes.*", XA)], cuts=[(0.0, "tight")],
+        ovs=[O("lower", 0.3, 4.5, name="Xabi Alonso", role="Chelsea press conference · 4 December 2026", col="#C6FF00")])
+KQ = SB(CBS, 161.4, 10.5, [(0.0, 5.3, "Is the worry that, because he's young and he's playing a bit free…", "Kate Scott · CBS Sports"),
+                          (5.4, 10.45, "…the longer he's with coaches, *it ends up getting coached out of him* a little bit?", "Kate Scott · CBS Sports")],
+        cuts=[(0.0, P(1, "est_pal3", amp=0.06)), (1.1, "talk"), (4.9, P(1, "th_burg", grade="bw", amp=0.05)), (8.6, "talk")])
 H7 = SB(CBS, 142.0, 9.5, [(0.0, 5.0, "That's why I think Ryan Giggs was one of the best: he's coming at you the whole game.", HEN),
                          (5.1, 9.45, "Whether he's having a good game or not, *he's trying to take you on.*", HEN)],
         cuts=[(0.0, P(1, "gig_young", amp=0.06)), (5.9, "talk")])
-H1b = SB(CBS, 221.35, 4.4, [(0.0, 2.0, "Let him cook. *Let him play.*", HEN), (2.05, 4.35, "We need to enjoy this type of players.", HEN)], cuts=[(0.0, "talk")],
+H1b = SB(CBS, 221.30, 3.65, [(0.05, 1.7, "Let him cook. *Let him play.*", HEN), (1.75, 3.6, "We need to enjoy this type of players.", HEN)], cuts=[(0.0, "talk")],
          music=("finale", 0.5), fout=1.6)
 
 # ------------------------------------------------------------------ STORYBOARD
 SEQ = [
- # COLD OPEN — Henry's line at second 0
+ # COLD OPEN (Goalato structure): Henry's full sentence at second 0 → the recent scene in present tense → real voice → title line → planted number
  H1a,
- L("i01", P(.5, "est_barca", O("date", 0.2, None, text="CHELSEA 3–0 BARCELONA · 25.11.2025"), amp=0.08), P(.5, "est_ucl", amp=0.07), music=("drone", 0.9)),
- L("i02", P(.45, "est_fists", O("date", 0.2, None, text="2 DECEMBER 2026 · 90+6'"), amp=0.08), P(.55, "xa_dug", amp=0.06)),
- L("i03", P(.5, "th_cap", grade="bw", amp=0.06), P(.5, "est_close", amp=0.07)),
- L("i04", PL(.6, "numbers", sfx="hit", states=[(0.0, {"step": 0}), (1.6, {"step": 1})], **NUM1),
-          P(.4, "est_back57", O("word", 0.2, None, text="LET HIM PLAY", size=170), amp=0.06)),
- L("cta", P(.55, "est_smile", O("cta", 0.4, None, main="Subscribe", small="Beyond Success"), amp=0.06), V(.45, CBS, 170.5, style="talk", face=True)),
+ L("o01", PL(.38, "scorecard", sfx="hit", photo=ph("sb_stand"), kicker="Premier League · 2 December 2026 · Stamford Bridge", home="Chelsea", score="0–1", away="Palace",
+             c1="#034694", c2="#C41E3A", scorers="Three league defeats in a row"), P(.31, "xa_dug", amp=0.07), P(.31, "est_bw41", grade="bw", amp=0.07), music=("drone", 1.0)),
+ L("o02", PL(.42, "clock", sfx="tick", photo=ph("sb_wide"), states=[(0.0, dict(kicker="Chelsea v Crystal Palace", big="90+4'", label="Colwill · 1–1")),
+                                                                     (1.3, dict(kicker="Chelsea v Crystal Palace", big="90+6'", label="Estêvão · 2–1", col="#C6FF00"))]),
+          P(.3, "est_fists", amp=0.09), P(.28, "est_ucl", amp=0.08)),
+ L("o03", P(.5, "est_smile", O("date", 0.2, None, text="5 DECEMBER · CHELSEA 3–0 LIVERPOOL"), amp=0.08), V(.5, ALO, 200.0, style="talk")),
+ AT,
+ L("o04", P(.5, "th_cap", grade="bw", amp=0.07), P(.5, "est_close", O("word", 0.3, None, text="LET HIM PLAY", size=170), amp=0.07), music=("beat", 0.85)),
+ L("o05", PL(.66, "numbers", sfx="hit", states=[(0.0, {"step": 0}), (3.2, {"step": 1})], **NUM1), P(.34, "est_back57", amp=0.07)),
+ L("o06", V(.3, CBS, 228.5, style="talk"), P(.7, "est_barca", amp=0.07)),
  # CHAPTER ONE — the question
  L("n01", P(.5, "sb_night", CH("ONE", "THE QUESTION"), amp=0.05), P(.5, "est_ucl2", amp=0.07), music=("beat", 0.75)),
  L("n02", TAC(.62, T1), PL(.38, "scorecard", sfx="hit", photo=ph("est_cele10"), pos="50% 25%", kicker="UEFA Champions League · 25 November 2025 · Stamford Bridge",
@@ -219,7 +228,7 @@ SEQ = [
  L("n03", P(.55, "th_finger", grade="bw", amp=0.05), V(.45, CBS, 268.6, style="talk")),
  H2,
  L("n04", V(.45, CBS, 152.6, style="talk"), P(.55, "est_head", amp=0.07)),
- H3,
+ KQ, H3,
  L("n05", P(.4, "th_slide", grade="bw", amp=0.05), V(.2, CBS, 137.6, style="talk"), P(.4, "est_close6", amp=0.06)),
  H4, C1,
  L("n06", P(.6, "th_14", grade="bw", amp=0.05), V(.4, CBS, 241.0, style="talk")),
@@ -235,6 +244,7 @@ SEQ = [
              label="months — gone after the Supercopa final defeat to Barcelona", focus=(0.3, 0.5)),
           PL(.45, "clip", photo=ph("xa_rmpres"), outlet="Al Jazeera", date="13 January 2026", size=54, head="Why was Alonso sacked by Real Madrid, and *who’s their new manager Arbeloa?*")),
  L("n12", DUO(1, ["xa_vini", "vin_bw"], caps=["Alonso & Vinícius · 2025", None])),
+ L("cta", P(1, "est_wings", O("cta", 0.4, None, main="Subscribe", small="Beyond Success"), amp=0.06) if False else P(1, "est_pal", O("cta", 0.4, None, main="Subscribe", small="Beyond Success"), amp=0.06)),
  # CHAPTER THREE — the number
  L("n13", P(.5, "xa_cfc", CH("THREE", "THE NUMBER"), amp=0.05), P(.5, "xa_cross", amp=0.06), music=("beat", 0.9)),
  L("n14", PL(.45, "numbers", amp=0.03, **{**NUM1, "step": 1}), P(.3, "xa_shield2", grade="bw", amp=0.06), P(.25, "est_kid", amp=0.06)),

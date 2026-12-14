@@ -179,3 +179,20 @@ O segundo vídeo indicado (-kIuBK5GxtY) é a abertura e os bastidores do mesmo p
 Ver `estevao-henry-let-him-play-PT.md`.
 
 v1 (mais neutro, com Palmeiras e nostalgia) guardada em `video-production/estevao/lines_v1.txt`.
+
+
+## v3 — nova abertura (14/12/2026, pedido do dono: retenção no início, CTA depois dos 4 min)
+Estrutura do Goalato ("Xabi Alonso Saw This Coming", "Hansi Flick Saw It Coming"): cena recente no presente → voz real em até 25 s → frase do título aos ~30 s → número plantado → "comece pelo estúdio, porque aqui o contexto importa mais que a frase".
+
+- [Henry, 0:00] "Let him cook. Let him play. We need to enjoy this type of players." (frase inteira; antes era cortada em 2 s)
+- **o01** — The second of December. Three league defeats in a row, and Chelsea are losing to the bottom side at ninety minutes.
+- **o02** — Two minutes after Levi Colwill equalises, a teenager who has started twice all season wins it at the near post.
+- **o03** — Three days later he scores again, against Liverpool, and his manager offers the same promise.
+- [Alonso, 0:24] "…but he's getting closer and closer and he's getting more minutes."
+- **o04** (0:31) — Thirteen months earlier, Thierry Henry had warned Chelsea exactly where this could lead. Chelsea are making a dangerous mistake with Estêvão.
+- **o05** — Before we go back to that night, hold on to a number. Two. That number is the trap in this whole story, and we are coming back to it.
+- **o06** — Start in the CBS studio, because here, the context matters more than the quote.
+- Capítulo 1 agora tem a pergunta da Kate Scott com a voz dela, emendada na resposta do Henry. **n04** — Then Kate Scott asks the question underneath this whole story.
+- CTA movido para 4:51 (fim do capítulo do Real Madrid).
+
+PT: "2 de dezembro. Três derrotas seguidas no campeonato, e o Chelsea perde para o lanterna aos 90 minutos. / Dois minutos depois do empate do Levi Colwill, um garoto que foi titular duas vezes na temporada inteira decide o jogo no primeiro poste. / Três dias depois ele marca de novo, contra o Liverpool, e o técnico oferece a mesma promessa. / [Alonso] '…mas ele está chegando cada vez mais perto e ganhando mais minutos.' / Treze meses antes, o Thierry Henry tinha avisado o Chelsea exatamente aonde isso podia levar. O Chelsea está cometendo um erro perigoso com o Estêvão. / Antes de voltar àquela noite, guarde um número: dois. Esse número é a armadilha desta história, e a gente vai voltar a ele. / Comece pelo estúdio da CBS, porque aqui o contexto importa mais que a frase."

@@ -1,0 +1,191 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Inter;font-weight:500;src:url(node_modules/@fontsource/inter/files/inter-latin-500-normal.woff2)}
+@font-face{font-family:Inter;font-weight:700;src:url(node_modules/@fontsource/inter/files/inter-latin-700-normal.woff2)}
+@font-face{font-family:Inter;font-weight:800;src:url(node_modules/@fontsource/inter/files/inter-latin-800-normal.woff2)}
+@font-face{font-family:Barlow;font-weight:700;src:url(node_modules/@fontsource/barlow-condensed/files/barlow-condensed-latin-700-normal.woff2)}
+@font-face{font-family:Barlow;font-weight:800;src:url(node_modules/@fontsource/barlow-condensed/files/barlow-condensed-latin-800-normal.woff2)}
+:root{--ink:#101317;--paper:#F1EDE3;--city:#86BFE8;--barca:#8C2444;--risk:#D94342;--lime:#C7F53B}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1920px;height:1080px;overflow:hidden;background:var(--ink);color:#fff;font-family:Inter}
+.shot{position:absolute;inset:0;overflow:hidden;display:none;background:var(--ink)}
+.abs{position:absolute}
+.cover{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.lbl{font:500 26px Inter;letter-spacing:.16em;text-transform:uppercase}
+.src{font:500 22px Inter;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.72)}
+.big{font:700 240px/0.86 Barlow;letter-spacing:-.01em}
+.hd{font:800 92px/1.0 Inter;letter-spacing:-.02em}
+.grade{filter:contrast(1.06) saturate(.86)}
+.vig{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,transparent 48%,rgba(0,0,0,.55))}
+.grain{position:absolute;inset:-40px;opacity:.10;mix-blend-mode:overlay;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+.paper{background:var(--paper);color:var(--ink)}
+.slate{left:96px;top:54px;display:flex;align-items:center;gap:16px}
+.slate i{display:block;width:12px;height:12px;background:var(--lime)}
+.sub{left:0;right:0;bottom:92px;text-align:center;font:700 52px/1.25 Inter;text-shadow:0 2px 14px rgba(0,0,0,.7)}
+.mk{background:linear-gradient(transparent 58%,var(--lime) 58%,var(--lime) 92%,transparent 92%);background-repeat:no-repeat}
+.card{position:absolute;width:520px;height:640px;box-shadow:0 30px 60px rgba(0,0,0,.45)}
+</style></head>
+<body>
+<div id="root"></div>
+<script>
+const P = n => 'assets/photos/' + n;
+const SEQ = (d, i) => `assets/seq/${d}/${String(i).padStart(3, '0')}.jpg`;
+const cl = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const io = x => .5 - Math.cos(Math.PI * cl(x)) / 2;           // sine in-out (camera)
+const oc = x => 1 - Math.pow(1 - cl(x), 3);                   // cubic out (type)
+const rise = (t, t0, dur = .3) => oc((t - t0) / dur);         // 0..1 reveal
+const H = (tag, css, html = '') => `<div class="abs ${tag}" style="${css}">${html}</div>`;
+const root = document.getElementById('root');
+// camera: scale s0->s1 around focus point (fx,fy in %), applied to a layer
+function cam(el, p, s0, s1, fx = 50, fy = 40, dx0 = 0, dx1 = 0) {
+  const s = s0 + (s1 - s0) * io(p), dx = dx0 + (dx1 - dx0) * io(p);
+  el.style.transformOrigin = `${fx}% ${fy}%`; el.style.transform = `translate3d(${dx}px,0,0) scale(${s})`;
+}
+const SH = [];
+function shot(a, b, html, upd) { const el = document.createElement('div'); el.className = 'shot'; el.innerHTML = html; root.appendChild(el); SH.push({ a, b, el, upd }); }
+const q = (el, s) => el.querySelector(s), qa = (el, s) => [...el.querySelectorAll(s)];
+
+// ---- S1 signing (film) -------------------------------------------------
+shot(0, 2.05, `<img class="cover grade L" src="${SEQ('sign', 1)}"><div class="vig"></div><div class="grain"></div>
+  ${H('slate', 'opacity:0', '<i></i><span class="lbl">17 January 2025 · Manchester</span>')}`,
+  (el, t, p) => { const f = q(el, '.L'); f.src = SEQ('sign', 1 + Math.min(65, Math.floor(t * 30))); cam(f, p, 1.04, 1.10, 55, 55);
+    const s = q(el, '.slate'); s.style.opacity = rise(t, .25); s.style.transform = `translateY(${(1 - rise(t, .25)) * 14}px)`; });
+// ---- S2 back of shirt (film) -------------------------------------------
+shot(2.05, 3.4, `<img class="cover grade L" src="${SEQ('back', 1)}"><div class="vig"></div><div class="grain"></div>`,
+  (el, t, p) => { const f = q(el, '.L'); f.src = SEQ('back', 1 + Math.min(44, Math.floor(t * 30))); cam(f, p, 1.06, 1.0, 50, 45); });
+// ---- S3 contract timeline / 2034 ---------------------------------------
+const TL = [['2022', 'Arrival'], ['2023', 'Treble'], ['2025', 'New contract'], ['2027', 'Previous deal ends'], ['2034', 'New deal ends']];
+const tx = i => 96 + [0, 230, 560, 820, 1600][i];
+shot(3.4, 6.45, `<img class="cover L" src="${P('desk_still.jpg')}" style="filter:blur(14px) brightness(.32) saturate(.6)">
+  <div class="abs" style="inset:0;background:linear-gradient(90deg,rgba(16,19,23,.92) 30%,rgba(16,19,23,.55))"></div>
+  ${H('slate', '', '<i style="background:var(--city)"></i><span class="lbl" style="color:var(--city)">The contract</span>')}
+  ${H('Y big', 'left:90px;top:190px;font-size:300px;clip-path:inset(0 100% 0 0)', '2034')}
+  ${H('NOTE', 'left:100px;top:470px;font:500 34px Inter;color:#d8dde3;opacity:0', 'Signed 17 January 2025 · runs until summer 2034')}
+  <div class="abs" style="left:96px;right:96px;top:720px;height:4px;background:rgba(255,255,255,.18)"></div>
+  <div class="abs BAR" style="left:${tx(3)}px;top:718px;height:8px;width:0;background:var(--city)"></div>
+  ${TL.map((d, i) => H('M', `left:${tx(i) - 7}px;top:${i == 4 ? 708 : 711}px;opacity:0`, `<div style="width:${i == 4 ? 28 : 18}px;height:${i == 4 ? 28 : 18}px;border-radius:50%;background:${i == 4 ? 'var(--city)' : '#fff'}"></div>
+     <div style="position:absolute;top:44px;left:0;white-space:nowrap;${i == 4 ? 'transform:translateX(-60%);' : ''}"><div style="font:700 54px Barlow">${d[0]}</div><div class="lbl" style="font-size:19px;color:#c7ccd2">${d[1]}</div></div>`)).join('')}
+  ${H('src', 'right:96px;bottom:54px', 'Source: Premier League / Manchester City · 17 Jan 2025')}<div class="grain"></div>`,
+  (el, t, p) => { cam(q(el, '.L'), p, 1.0, 1.05);
+    q(el, '.Y').style.clipPath = `inset(0 ${100 - 100 * rise(t, .05, .35)}% 0 0)`;
+    q(el, '.NOTE').style.opacity = rise(t, .55);
+    qa(el, '.M').forEach((m, i) => { const r = rise(t, .3 + i * .22, .25); m.style.opacity = r; m.style.transform = `translateY(${(1 - r) * 12}px)`; });
+    q(el, '.BAR').style.width = (tx(4) - tx(3)) * io((t - 1.5) / 1.2) + 'px'; });
+// ---- S4 Camp Nou -------------------------------------------------------
+shot(6.45, 8.4, `<img class="cover grade L" src="${P('nou_00.jpg')}"><div class="vig"></div>
+  <div class="abs" style="inset:0;background:linear-gradient(180deg,rgba(11,20,50,.35),rgba(140,36,68,.25))"></div>
+  ${H('slate', 'opacity:0', '<i style="background:var(--barca)"></i><span class="lbl">Camp Nou · Tuesday 8 December 2026</span>')}<div class="grain"></div>`,
+  (el, t, p) => { cam(q(el, '.L'), p, 1.0, 1.08, 50, 55); q(el, '.slate').style.opacity = rise(t, .2); });
+// ---- S5 Haaland + score --------------------------------------------------
+shot(8.4, 10.55, `<img class="cover grade L" src="${P('hcel_17.jpg')}" style="object-position:50% 30%"><div class="vig"></div>
+  ${H('S paper', 'left:96px;bottom:110px;padding:26px 34px;opacity:0;box-shadow:0 18px 40px rgba(0,0,0,.4)',
+    `<div style="font:700 74px/1 Barlow">BARCELONA 2–1 MAN CITY</div>
+     <div style="display:flex;gap:28px;margin-top:14px;font:700 30px Inter"><span>73′ Haaland</span><span style="color:var(--barca)">78′ Raphinha</span></div>`)}
+  ${H('src', 'right:96px;bottom:54px', 'File photo · Champions League, 8 Dec 2026')}<div class="grain"></div>`,
+  (el, t, p) => { cam(q(el, '.L'), p, 1.12, 1.03, 50, 28); const s = q(el, '.S'); const r = rise(t, .3); s.style.opacity = r; s.style.transform = `translateY(${(1 - r) * 18}px)`; });
+// ---- S6 the question (translated) ---------------------------------------
+shot(10.55, 12.5, `<img class="abs L" src="${P('flick_19.jpg')}" style="right:0;top:0;height:100%;width:62%;object-fit:cover;object-position:50% 25%;filter:grayscale(1) brightness(.55)">
+  <div class="abs" style="inset:0;background:linear-gradient(90deg,var(--ink) 42%,rgba(16,19,23,.2))"></div>
+  ${H('slate', '', '<i style="background:var(--barca)"></i><span class="lbl">The question · 7 Dec 2026</span>')}
+  ${H('Q', 'left:96px;top:250px;width:980px;font:700 50px/1.32 Inter', `<p>“Rodri says <span class="mk">Haaland would fit into any team</span>. Do you agree?</p><p style="margin-top:26px">Could you <span class="mk">imagine coaching him</span> one day?</p><p style="margin-top:26px;color:#b9bec4">And is Raphinha the most in-form player in the world?”</p>`)}
+  ${H('src', 'left:96px;bottom:54px', 'Culemanía reporter · translated from Spanish')}<div class="grain"></div>`,
+  (el, t, p) => { cam(q(el, '.L'), p, 1.0, 1.06, 50, 30); qa(el, '.Q p').forEach((x, i) => { const r = rise(t, .1 + i * .35, .25); x.style.opacity = r; x.style.transform = `translateY(${(1 - r) * 10}px)`; });
+    qa(el, '.mk').forEach((m, i) => m.style.backgroundSize = `${100 * rise(t, .45 + i * .35, .3)}% 100%`); });
+// ---- S7 Flick answer (audio only, photo) ---------------------------------
+shot(12.5, 17.3, `<img class="cover grade L" src="${P('flick_24.jpg')}" style="object-position:50% 30%"><div class="vig"></div>
+  <div class="abs" style="left:0;right:0;bottom:0;height:420px;background:linear-gradient(transparent,rgba(0,0,0,.75))"></div>
+  ${H('LT', 'left:96px;top:54px;opacity:0', `<div style="font:700 44px Inter">Hansi Flick</div><div class="src" style="margin-top:6px">Barcelona head coach · press conference · 7 Dec 2026</div><div style="width:120px;height:4px;background:var(--lime);margin-top:14px"></div>`)}
+  ${H('src', 'right:96px;top:62px', 'Audio · original')}
+  ${H('sub S1', 'opacity:0', '“Yes, yes, yes.')}${H('sub S2', 'opacity:0', '<span style="color:var(--lime)">Three times, yes.</span>”')}<div class="grain"></div>`,
+  (el, t, p) => { cam(q(el, '.L'), p, 1.04, 1.16, 50, 36); q(el, '.LT').style.opacity = rise(t, .2);
+    q(el, '.S1').style.opacity = t > .1 && t < 1.75 ? 1 : 0; q(el, '.S2').style.opacity = t > 1.75 && t < 4.6 ? 1 : 0; });
+// ---- S8 black beat -------------------------------------------------------
+shot(17.3, 17.6, ``, () => {});
+// ---- S9 headline reveal --------------------------------------------------
+shot(17.6, 20.85, `<div class="abs" style="inset:0;background:#0c0e11"></div>
+  ${H('D', 'right:96px;top:54px;text-align:right', `<div class="lbl" style="color:var(--risk)">Monday</div><div style="font:700 110px/1 Barlow;color:#fff">14 DECEMBER 2026</div>`)}
+  <div class="abs PG paper" style="left:150px;top:300px;width:1380px;padding:44px 56px 52px;transform:rotate(-1.6deg);box-shadow:0 30px 70px rgba(0,0,0,.6)">
+    <div style="display:flex;justify-content:space-between;font:700 22px Inter;letter-spacing:.14em;color:#5b6168"><span>SKY SPORTS · FOOTBALL NEWS</span><span>14 DEC 2026</span></div>
+    <div style="height:3px;background:var(--ink);margin:18px 0 26px"></div>
+    <div class="T" style="font:800 66px/1.12 Inter;letter-spacing:-.015em">Man City Premier League charges: <span class="mk2" style="background:linear-gradient(transparent 55%,rgba(217,67,66,.45) 55%,rgba(217,67,66,.45) 94%,transparent 94%);background-repeat:no-repeat;background-size:0% 100%">Appeal process</span>, punishment hearing and what happens now after guilty verdict</div>
+  </div>
+  ${H('src', 'left:96px;bottom:54px', 'Headline as published · Sky Sports, 14 Dec 2026')}<div class="grain"></div>`,
+  (el, t, p) => { const g = q(el, '.PG'); const r = rise(t, 0, .35); g.style.clipPath = `inset(0 0 ${100 - 100 * r}% 0)`;
+    g.style.transform = `rotate(-1.6deg) scale(${1 + .05 * io(p)})`; q(el, '.mk2').style.backgroundSize = `${100 * rise(t, .9, .45)}% 100%`;
+    const d = q(el, '.D'); d.style.opacity = rise(t, .2); });
+// ---- S10 big number 114 --------------------------------------------------
+shot(20.85, 25.15, `<div class="abs" style="inset:0;background:radial-gradient(ellipse at 30% 50%,#1b1f25,#0b0d10)"></div>
+  ${H('slate', '', '<i style="background:var(--risk)"></i><span class="lbl">The commission findings · 29 Sep 2026</span>')}
+  ${H('N big', 'left:90px;top:170px;font-size:420px;opacity:0', '114')}
+  <div class="abs U" style="left:104px;top:560px;height:10px;width:0;background:var(--risk)"></div>
+  ${H('K', 'left:100px;top:600px;font:800 64px Inter;opacity:0', 'PREMIER LEAGUE RULE BREACHES')}
+  ${H('K2', 'left:100px;top:690px;font:500 34px Inter;color:#cfd3d8;opacity:0', '80 financial · 34 failure to co-operate · 1 charge not proven')}
+  ${H('C', 'right:96px;top:300px;padding:14px 22px;border:2px solid var(--risk);color:var(--risk);font:700 28px Inter;letter-spacing:.18em;opacity:0;transform:rotate(-4deg)', 'CONTESTED BY CITY')}
+  ${H('src', 'left:96px;bottom:54px', 'Source: independent commission decision, published by the Premier League')}<div class="grain"></div>`,
+  (el, t, p) => { const n = q(el, '.N'); const r = rise(t, .05, .22); n.style.opacity = r; n.style.transform = `translateY(${(1 - r) * 30}px) scale(${1 + .03 * io(p)})`; n.style.transformOrigin = '0 50%';
+    q(el, '.U').style.width = 760 * rise(t, .35, .3) + 'px'; q(el, '.K').style.opacity = rise(t, .5); q(el, '.K2').style.opacity = rise(t, 1.1);
+    const c = q(el, '.C'); c.style.opacity = rise(t, 1.7, .15); c.style.transform = `rotate(-4deg) scale(${1.25 - .25 * rise(t, 1.7, .15)})`; });
+// ---- S11 split: contract x ruling ---------------------------------------
+shot(25.15, 29.1, `<div class="abs LH" style="left:0;top:0;width:50%;height:100%;overflow:hidden"><img class="cover L" src="${P('sign_still.jpg')}" style="filter:saturate(.8) brightness(.8)"></div>
+  <div class="abs RH" style="right:0;top:0;width:50%;height:100%;overflow:hidden;background:#15181c">
+    <div class="abs DOC paper" style="left:300px;top:230px;width:560px;height:760px;padding:50px;transform:rotate(2deg);box-shadow:0 30px 60px rgba(0,0,0,.6)">
+      <div style="font:700 22px Inter;letter-spacing:.16em;color:#555">PREMIER LEAGUE · INDEPENDENT COMMISSION</div>
+      <div style="font:800 44px/1.12 Inter;margin-top:26px">The Football Association Premier League Ltd <br>v<br> Manchester City FC</div>
+      <div style="margin-top:36px;height:2px;background:#222"></div>
+      ${Array.from({ length: 9 }, (_, i) => `<div style="height:14px;margin-top:22px;background:#c9c3b6;width:${[96, 88, 92, 70, 95, 84, 90, 60, 80][i]}%"></div>`).join('')}
+      <div style="position:absolute;left:60px;bottom:50px;font:700 22px Inter;letter-spacing:.14em;color:var(--risk)">958 PAGES · PUBLISHED 6 DEC 2026</div>
+    </div></div>
+  <div class="abs" style="left:50%;top:0;width:3px;height:100%;background:#fff;margin-left:-1px"></div>
+  <img class="abs HC" src="${P('hcel_27_cut.png')}" style="left:50%;bottom:0;height:820px;transform:translateX(-50%)">
+  ${H('', 'left:96px;top:54px', '<div class="lbl" style="color:var(--city)">The contract</div><div style="font:700 64px Barlow">UNTIL 2034</div>')}
+  ${H('', 'right:96px;top:54px;text-align:right', '<div class="lbl" style="color:var(--risk)">The ruling</div><div style="font:700 64px Barlow">GUILTY · UNDER APPEAL</div>')}
+  ${H('B', 'left:50%;bottom:54px;transform:translateX(-50%);background:rgba(16,19,23,.88);padding:16px 28px;white-space:nowrap;font:700 28px Inter;letter-spacing:.14em;opacity:0', 'APPEAL UNDERWAY <span style="color:var(--risk)">—</span> SANCTIONS NOT YET DECIDED')}${H('src', 'right:96px;bottom:20px;font-size:16px', 'Illustrative layout')}<div class="grain"></div>`,
+  (el, t, p) => { const w = io(t / .45); q(el, '.LH').style.clipPath = `inset(0 ${100 - 100 * w}% 0 0)`; q(el, '.RH').style.clipPath = `inset(0 0 0 ${100 - 100 * w}%)`;
+    cam(q(el, '.L'), p, 1.0, 1.06, 50, 50); q(el, '.DOC').style.transform = `rotate(2deg) scale(${1 + .04 * io(p)})`;
+    const h = q(el, '.HC'); const r = rise(t, .45, .4); h.style.opacity = r; h.style.transform = `translateX(-50%) translateY(${(1 - r) * 40}px) scale(${1 + .03 * io(p)})`;
+    q(el, '.B').style.opacity = rise(t, 1.0); });
+// ---- S12 three decisions -------------------------------------------------
+const CARDS = [['01', 'THE APPEAL', 'var(--risk)', 'DOC', '', 'London · decision due early 2027'],
+               ['02', 'THE PLAYER', 'var(--city)', P('hcel_17.jpg'), 'saturate(.9)', 'Contract until 2034'],
+               ['03', 'BARCELONA', 'var(--barca)', P('nou_00.jpg'), 'saturate(.9)', 'Can they make it work?']];
+shot(29.1, 34.5, `<div class="abs" style="inset:0;background:radial-gradient(ellipse at 50% 40%,#1a1e24,#090b0d)"></div>
+  ${H('slate', '', '<i></i><span class="lbl">Three decisions</span>')}
+  <img class="cover QB" src="${P('hcel_16.jpg')}" style="object-position:50% 8%;filter:grayscale(1) brightness(.35)">
+  ${H('QT', 'left:96px;top:380px;font:800 120px/1.02 Inter;letter-spacing:-.02em', 'WHAT WOULD<br>IT TAKE?')}
+  ${CARDS.map((c, i) => `<div class="card C${i}" style="left:${150 + i * 560}px;top:230px;opacity:0;background:#111">
+     ${c[3] == 'DOC' ? `<div style="position:absolute;inset:0;background:#1a1d22"><div class="paper" style="position:absolute;left:60px;top:70px;width:400px;height:330px;padding:30px;transform:rotate(-3deg)"><div style="font:700 16px Inter;letter-spacing:.14em;color:#555">APPEAL BOARD · LONDON</div><div style="font:700 110px/1 Barlow;color:var(--risk);margin-top:10px">114</div><div style="font:700 18px Inter;letter-spacing:.1em">BREACHES · CONTESTED</div>${[90, 75, 85].map(w => `<div style="height:10px;background:#c9c3b6;margin-top:14px;width:${w}%"></div>`).join('')}</div></div>` : `<img src="${c[3]}" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 70%;filter:${c[4]}">`}
+     <div style="position:absolute;inset:0;background:linear-gradient(transparent 35%,rgba(10,12,14,.92))"></div>
+     <div style="position:absolute;left:0;top:0;width:100%;height:10px;background:${c[2]}"></div>
+     <div style="position:absolute;left:36px;bottom:40px"><div style="font:700 120px/0.9 Barlow;color:${c[2]}">${c[0]}</div>
+       <div style="font:800 52px Inter;margin-top:8px">${c[1]}</div><div class="src" style="margin-top:10px;font-size:20px">${c[5]}</div></div></div>`).join('')}
+  <div class="grain"></div>`,
+  (el, t, p) => { const qo = Math.min(rise(t, .15, .3), 1 - rise(t, 1.95, .3)); q(el, '.QT').style.opacity = qo; q(el, '.QT').style.transform = `translateY(${(1 - rise(t, .15, .3)) * 16}px)`;
+    q(el, '.QB').style.opacity = 1 - rise(t, 1.95, .35); cam(q(el, '.QB'), Math.min(1, t / 2.3), 1.0, 1.06, 50, 30);
+    CARDS.forEach((c, i) => { const r = rise(t, 2.2 + i * .45, .35), e = q(el, '.C' + i);   // cards arrive on "Three decisions"
+      e.style.opacity = r; e.style.transform = `translateY(${(1 - r) * 40}px) rotate(${[-2.5, 1, 3][i] * (0.4 + .6 * r)}deg) scale(${1 + .025 * io(p)})`; }); });
+
+// ---- X1 scenarios (styleframe only, used at 3:20) -------------------------
+const SC = [['01', 'SUCCESSFUL APPEAL', 'Findings overturned or reduced', 'City keep full control of any negotiation'],
+            ['02', 'FINANCIAL PENALTY', 'A fine, no sporting sanction', 'No automatic change to where Haaland plays'],
+            ['03', 'POINTS DEDUCTION', 'Size decided by the commission', 'Europe or league status could be at risk'],
+            ['04', 'EXPULSION', 'Possible, not the same as relegation', 'Club would have to re-apply to the pyramid']];
+shot(34.5, 38, `<div class="abs" style="inset:0;background:#0d0f12"></div>
+  ${H('slate', '', '<i style="background:var(--risk)"></i><span class="lbl">What could actually happen?</span>')}
+  ${SC.map((c, i) => `<div class="abs S${i}" style="left:${96 + (i % 2) * 870}px;top:${190 + Math.floor(i / 2) * 370}px;width:858px;height:340px;background:${i == 2 ? 'var(--paper)' : '#171a1f'};color:${i == 2 ? 'var(--ink)' : '#fff'};padding:40px 44px;border-left:8px solid ${i == 2 ? 'var(--risk)' : 'rgba(255,255,255,.2)'};opacity:${i == 2 ? 1 : .55}">
+     <div style="font:700 80px/1 Barlow;color:${i == 2 ? 'var(--risk)' : '#9aa0a7'}">${c[0]}</div>
+     <div style="font:800 50px Inter;margin-top:10px">${c[1]}</div>
+     <div style="font:500 30px Inter;margin-top:14px;opacity:.85">${c[2]}</div>
+     <div style="font:500 30px Inter;margin-top:6px;opacity:.85">${c[3]}</div></div>`).join('')}
+  ${H('src', 'left:96px;bottom:40px', 'Scenarios only · no probabilities assigned · sanctions not yet decided')}<div class="grain"></div>`, () => {});
+
+window.DUR = 34.5;
+window.render = async t => {
+  let act = null;
+  for (const s of SH) { const on = t >= s.a && t < s.b; s.el.style.display = on ? 'block' : 'none'; if (on) act = s; }
+  if (!act) return;
+  act.upd(act.el, t - act.a, (t - act.a) / (act.b - act.a));
+  await Promise.all([...act.el.querySelectorAll('img')].map(i => i.decode().catch(() => {})));
+};
+window.SHOTS = SH.map(s => [s.a, s.b]);
+</script></body></html>

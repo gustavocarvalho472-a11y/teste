@@ -1,5 +1,5 @@
-A01|In January twenty twenty-five, Manchester City tied Erling Haaland to the club until twenty thirty-four.
+A01|That was January twenty twenty-five, when Manchester City tied him to the club until twenty thirty-four.
 A02|Last Tuesday, he scored at the Camp Nou, a day after Barcelona's manager was asked about coaching him.
 A03|Today, City began their appeal against a ruling that found them guilty of a hundred and fourteen breaches of Premier League rules.
-A04|No punishment has been decided, and City deny any wrongdoing.
-A05|So what would it take for City to let him go? Three decisions stand in the way.
+A04|No punishment has been decided, and City deny any wrongdoing. But three decisions stand in the way.
+A05|So what would it take for City to let him go?

@@ -34,7 +34,7 @@ Status: **aguardando aprovação do dono** (6 composições + prévia de 30 s + 
 | Fonte | Dono provável | Decisão |
 |---|---|---|
 | Jogo Barcelona 2–1 City (gols, entrada no Camp Nou, cumprimento) | **UEFA** (transmissão) | ❌ proibido. Fotos + placar em papel + reconstrução tática dos dois gols rotulada ILLUSTRATIVE RECONSTRUCTION |
-| Coletiva Flick/Rodri 7/12 (painel UEFA, upload DWS/AS) | UEFA | 🔊 **só áudio** (4–6 s cada) com fotos em tela; nunca a imagem do painel |
+| Coletiva Flick/Rodri 7/12 (painel UEFA, upload AS TV 1080p) | UEFA | ⚠️ **take em vídeo a pedido do dono** (14/12): close no rosto, sem o púlpito da Champions nem o logo da AS; o painel de patrocinadores aparece ao fundo (risco médio-alto; se vier reivindicação, trocar por foto + áudio) |
 | Vídeo Sky Sports do recurso (HX5wR7rS4cs, Kaveh Solhekol) | Sky | ❌ não usado (importação recusada aqui e risco alto). Substituto: manchete real da Sky na composição Headline Reveal + cartão de citação do explicador da Sky ("A separate hearing… will determine sanctions") |
 | Filme oficial da renovação (1qFREEIRQcg) | Man City | ✅ só janelas limpas: 0:00–0:10.9, 0:12.5–0:15.9, 0:18.5–0:20.4, 0:23.5–0:28.4, 0:31–0:32.9, 0:36.5–0:43.4, 0:47.5–0:53.4, 0:55–1:06.9. **Proibidas** (insertos de PL/Champions): 0:11–0:12.4, 0:16–0:18.4, 0:20.5–0:23.4, 0:29–0:30.9, 0:33–0:36.4, 0:43.5–0:47.4, 0:53.5–0:54.9 |
 | Entrevista City TV da renovação (qpArX_hBiow) | Man City | ✅ estúdio do clube; insertos de jogo/torcida evitados |
@@ -65,12 +65,13 @@ Ver o texto completo nas seções 3A (EN) e 3B (PT) abaixo.
 ### 3A. SCRIPT (EN, British)
 
 **01 — THE CONTRACT AND THE APPEAL (0:00–0:50)**
-In January 2025, Manchester City tied Erling Haaland to the club until 2034.
+[HAALAND, video, City TV, Jan 2025: "…and I look forward to staying there for a long time."]
+That was January 2025, when Manchester City tied him to the club until 2034.
 Last Tuesday, he scored at the Camp Nou, a day after Barcelona's manager was asked if he could imagine coaching him.
-[FLICK, audio, 7 Dec: "Yes, yes, yes. Three times, yes."]
+[FLICK, video, AS TV, 7 Dec: "Yes, yes, yes. Three times, yes."]
 Today, City began their appeal against a ruling that found them guilty of 114 breaches of Premier League rules.
-No punishment has been decided, and City deny any wrongdoing.
-So what would it take for City to let him go? Three decisions stand in the way.
+So what would it take for City to let him go?
+No punishment has been decided, and City deny any wrongdoing. But three decisions stand in the way.
 A case that has nothing to do with signing a striker could end up changing the circumstances in which that striker becomes available. And the first of those decisions is being made in London.
 
 **02 — THE CONTRACT THAT WAS SUPPOSED TO SETTLE EVERYTHING (0:50–1:55)**
@@ -174,12 +175,13 @@ It might come from an appeal board in London.
 ### 3B. ROTEIRO (PT, só para validação)
 
 **01 — O CONTRATO E O RECURSO**
-Em janeiro de 2025, o Manchester City prendeu Erling Haaland ao clube até 2034.
+[HAALAND, vídeo, City TV, jan/2025: "…e eu espero ficar lá por muito tempo."]
+Isso foi em janeiro de 2025, quando o Manchester City o prendeu ao clube até 2034.
 Na terça passada, ele marcou no Camp Nou, um dia depois de o técnico do Barcelona ser perguntado se se imaginava treinando-o.
-[FLICK, áudio, 7/12: "Sim, sim, sim. Três vezes sim."]
+[FLICK, vídeo, AS TV, 7/12: "Sim, sim, sim. Três vezes sim."]
 Hoje, o City começou o recurso contra a decisão que o considerou culpado de 114 infrações às regras da Premier League.
-Nenhuma punição foi decidida, e o City nega qualquer irregularidade.
-Então, o que teria de acontecer para o City deixá-lo sair? Três decisões estão no caminho.
+Então, o que teria de acontecer para o City deixá-lo sair?
+Nenhuma punição foi decidida, e o City nega qualquer irregularidade. Mas três decisões estão no caminho.
 Um processo que nada tem a ver com contratar um centroavante pode acabar mudando as circunstâncias em que esse centroavante fica disponível. E a primeira dessas decisões está sendo tomada em Londres.
 
 **02 — O CONTRATO QUE DEVIA RESOLVER TUDO**

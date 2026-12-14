@@ -171,7 +171,7 @@ T2 = {"id": "t2_legs", "title": "TIRED LEGS  ·  FRESH LEGS", "label": LAB_HYPO.
 
 # ------------------------------------------------------------------ soundbite cut lists (source times checked by ASR + shot detection)
 # CBS close-ups only: wide studio shots (UEFA desk/scoreboards) and match footage are covered with photos.
-H1a = SB(CBS, 221.30, 3.65, [(0.05, 1.7, "Let him cook. *Let him play.*", HEN), (1.75, 3.6, "We need to enjoy this type of players.", HEN)], cuts=[(0.0, "tight")], music=("none", 1.0),
+H1a = SB(CBS, 221.30, 3.65, [(0.05, 1.7, "Let him cook. *Let him play.*", HEN), (1.75, 3.6, "We need to enjoy this type of players.", HEN)], cuts=[(0.0, "tight"), (3.15, P(1, "hen_freeze", amp=0.0, face=[0.5, 0.3, 0.3]))], music=("none", 1.0),
          ovs=[O("date", 0.0, None, text="NOVEMBER 2025 · CBS SPORTS")])
 H2 = SB(CBS, 109.5, 7.4, [(0.0, 3.6, "A guy like that, *you have to let him paint.*", HEN), (3.7, 7.35, "You don't go to the house of the painter and tell him what to do. *Let him paint.*", HEN)],
         cuts=[(0.0, P(1, "th_smile", amp=0.06)), (3.7, P(1, "est_kiss", amp=0.07))])
@@ -204,7 +204,7 @@ KQ = SB(CBS, 161.4, 10.5, [(0.0, 5.3, "Is the worry that, because he's young and
 H7 = SB(CBS, 142.0, 9.5, [(0.0, 5.0, "That's why I think Ryan Giggs was one of the best: he's coming at you the whole game.", HEN),
                          (5.1, 9.45, "Whether he's having a good game or not, *he's trying to take you on.*", HEN)],
         cuts=[(0.0, P(1, "gig_young", amp=0.06)), (5.9, "talk")])
-H1b = SB(CBS, 221.30, 3.65, [(0.05, 1.7, "Let him cook. *Let him play.*", HEN), (1.75, 3.6, "We need to enjoy this type of players.", HEN)], cuts=[(0.0, "talk")],
+H1b = SB(CBS, 221.30, 3.65, [(0.05, 1.7, "Let him cook. *Let him play.*", HEN), (1.75, 3.6, "We need to enjoy this type of players.", HEN)], cuts=[(0.0, "talk"), (3.15, P(1, "hen_freeze", amp=0.0, face=[0.5, 0.3, 0.3]))],
          music=("finale", 0.5), fout=1.6)
 
 # ------------------------------------------------------------------ STORYBOARD

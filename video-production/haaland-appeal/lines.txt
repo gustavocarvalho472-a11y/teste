@@ -1,5 +1,67 @@
-A01|That was January twenty twenty-five, when Manchester City tied him to the club until twenty thirty-four.
-A02|Last Tuesday, he scored at the Camp Nou, a day after Barcelona's manager was asked about coaching him.
-A03|Today, City began their appeal against a ruling that found them guilty of a hundred and fourteen breaches of Premier League rules.
-A04|No punishment has been decided, and City deny any wrongdoing. But three decisions stand in the way.
+A01|That was January 2025, when Manchester City tied him to the club until 2034.
+A02|Last Tuesday, he scored at the Camp Nou, a day after Barcelona's manager was asked if he could imagine coaching him.
+A03|Today, City began their appeal against a ruling that found them guilty of 114 breaches of Premier League rules.
 A05|So what would it take for City to let him go?
+A04|No punishment has been decided, and City deny any wrongdoing. But three decisions stand in the way.
+A06|A case that has nothing to do with signing a striker could end up changing the circumstances in which that striker becomes available. And the first of those decisions is being made in London.
+B01|On the seventeenth of January 2025, the mood in Manchester could hardly have been more different. Haaland had agreed to spend the prime of his career at the club where he had won the treble.
+B02|The length of the deal was a remarkable statement from both sides. City were committing themselves to a goalscorer around whom they could build several versions of their team, while Haaland was giving up the chance to approach the end of his existing contract in 2027.
+B03|Think about the negotiating advantage that would have given him. With a year left on his previous deal, clubs across Europe could have been preparing offers, and City would have had a much harder decision to make.
+B04|Instead, they secured his future years in advance.
+B05|That is why the date on that piece of paper matters so much to Barcelona. A player can be admired by every manager in Europe and still be practically impossible to buy.
+B06|For that to change, something would have to alter the interests of the people who signed the agreement.
+C01|The first decision concerns the football club rather than the footballer.
+C02|The Premier League brought its case in February 2023. On the twenty-ninth of September this year, an independent commission announced its findings: City were guilty on 114 of the 115 charges, eighty of them financial.
+C03|Among other things, it concluded that arrangements involving commercial partners had inflated City's reported revenue.
+C04|The club disputes that conclusion. It argues that part of the sponsorship money came from the government of Abu Dhabi, which it says was entirely permissible, and that the commission wrongly rejected its evidence.
+C05|City lodged their appeal on the first of October. On the sixth of December, the league published the full, 958-page reasoning, and this morning the appeal hearing began. It can last five days, and the board has thirty days from the end of the hearing to give its decision.
+C06|Notice what has not happened. Nobody has announced a points deduction, and nobody has announced that Manchester City will be playing in a different division.
+C07|Only if the appeal fails would a sanctions hearing follow, in front of the same three people who made the original ruling, and both sides could appeal that too.
+C08|For a supporter reading transfer headlines, that distinction is enormous. Barcelona cannot plan a transfer around a punishment that has not been decided, and Haaland cannot know what it means for his career until much more of this process has played out.
+D01|We can, however, look at the different sporting consequences without pretending to know which one will happen.
+D02|Imagine City succeeding in their appeal and overturning the findings that matter most. Their position in any negotiation over Haaland would remain very strong.
+D03|Now consider a financial penalty without a major sporting sanction. It might be painful for the club, but it would not automatically change the competition in which Haaland plays.
+D04|A substantial points deduction could be a different matter. Depending on its size and City's position in the table, it could make qualifying for Europe much harder, or even put their Premier League status at risk.
+D05|Expulsion is another sanction discussed in coverage of the case, although it is not the same as relegation: an expelled club would have to apply to re-enter the football pyramid, and nobody can say at what level.
+D06|None of these outcomes is certain. What matters to Haaland is how severely an eventual decision might affect the football he can play.
+D07|Missing one Champions League campaign is a very different prospect from facing several seasons without the chance to compete at the highest level.
+E01|Enzo Maresca was asked about the appeal this morning.
+E02|And when he was asked whether the case was affecting his players, he pointed to fine margins instead.
+E03|That is an important counterpoint to the idea that everything happening on the pitch must be connected to events off it. City have won two of their last twelve games inside ninety minutes, but a late chance goes in, a header comes back off the post, a decision goes the other way, and a difficult run can suddenly look quite different.
+E04|City also have a reason to keep their striker that is rarely acknowledged in transfer discussions.
+E05|If they face a sporting penalty, the value of his goals could become even greater. Haaland already has thirteen in the Premier League this season, more than anyone else.
+E06|A club trying to recover points or return to European competition needs reliable attacking production. Selling the man who provides it might make that task considerably harder.
+E07|So even an unfavourable result in the appeal would not necessarily make Haaland cheaper. It could make City even more determined to keep him.
+F01|This brings us to the second decision, and it belongs in part to Haaland himself. When he was asked about the case last month, he would not be drawn.
+F02|The most interesting thing about a contract lasting until 2034 is that it protects the club's position without settling every sporting question that might arise between now and then.
+F03|If Haaland remains happy in Manchester and believes City can recover from any setback, there is little reason to assume he would seek a transfer. If circumstances changed dramatically, he and his representatives might reassess the project.
+F04|But a player wanting to leave and a player having the right to leave are two very different things.
+F05|A points deduction does not automatically cancel an employment contract, and there is no verified public evidence of a clause that would release Haaland in the event of sanctions.
+F06|Any contractual dispute would depend on its terms and the applicable rules. A negotiated departure would also require City to see some advantage in agreeing to it.
+F07|For Barcelona, the dream becomes a serious proposition only when both the sporting circumstances and the contractual route make a move realistic.
+G01|Which brings us back to Spain last week. The day before the game, Rodri, who shared a dressing room with Haaland for years, was asked about his former teammate.
+G02|Hansi Flick was then asked whether he agreed, and whether he could imagine coaching him. You heard his answer at the start.
+G03|Then the match provided a rather good illustration. Haaland headed City level in the seventy-third minute, only for Raphinha to score Barcelona's winner five minutes later.
+G04|Afterwards, Raphinha said Haaland had congratulated him, and when he was asked about playing alongside him, he did not hide his enthusiasm.
+G05|That matters because Barcelona already have a productive attack. The attraction of Haaland would be the additional problem he creates for opponents, not the need to rescue a team incapable of scoring.
+G06|Put him in the penalty area with creative players arriving around him, and defenders must decide which threat to prioritise.
+G07|Flick's enthusiasm is understandable. But it does not establish that Barcelona have made an offer, and nobody has reported one.
+H01|The third decision therefore belongs to Barcelona. Even if City became willing to discuss a sale, a transfer would have to work financially.
+H02|There is the fee, the salary, the length of the contract, and the cost of registering the player within Spanish football's financial controls.
+H03|And there is another cost that supporters tend to overlook: what Barcelona would be unable to do elsewhere in their squad if a large share of their resources went towards one signing.
+H04|A great centre-forward can improve an attack and still be the wrong investment at a particular moment. The club would have to weigh the value of Haaland's goals against keeping its existing players, strengthening other positions and maintaining a squad capable of challenging on several fronts.
+H05|Real Madrid, meanwhile, remain another destination in the debate about his future.
+H06|That is an opinion, not a report. But it is a reminder that an opening in Manchester would not belong exclusively to Barcelona. It could put the Catalan club into a competition with other buyers who have their own sporting and financial advantages.
+I01|There is a more subtle possibility here. Suppose City were eventually willing to discuss Haaland's departure, but Barcelona could not afford the deal.
+I02|They might still benefit from waiting rather than committing to another expensive striker immediately, although waiting carries its own risks. Another club could move first, or City could resolve the legal situation and remove the very circumstances that made a deal conceivable.
+I03|From Manchester's perspective, there is no reason to offer favourable terms simply because a rival sees an opportunity. The parties would have to agree on a price, or establish another valid route for the player to move.
+I04|So the most useful way to follow this story is not to count the reports linking Haaland with Spain.
+I05|Watch the outcome of the appeal, expected in the new year; the nature of any sanction that follows; the player's own statements; and Barcelona's ability to finance a deal.
+I06|Each is a separate piece of evidence. Until they point in the same direction, the speculation remains just that.
+J01|Haaland signed until 2034 because City offered him a place to spend the best years of his footballing life.
+J02|That project may survive the case entirely, and he may stay in Manchester long enough to challenge the greatest records in the club's history. It would be a mistake to treat his departure as an inevitable consequence of events in London.
+J03|But what makes this appeal so significant is the range of consequences it could have for people who were not responsible for the original financial arrangements.
+J04|Footballers have limited time at their peak, and the competitions available to them matter. A severe sporting sanction could force clubs and players to consider choices that previously seemed unnecessary.
+J05|Barcelona would still have to negotiate, find the money and persuade Haaland that their project offered something Manchester could not.
+J06|For now, he is City's number nine.
+J07|And the next development that really matters to Barcelona might not come from an agent or a transfer journalist. It might come from an appeal board in London.

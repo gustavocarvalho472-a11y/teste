@@ -3,14 +3,14 @@
 import os, sys, subprocess, json
 import soundfile as sf
 from kokoro_onnx import Kokoro
-ROOT = os.path.dirname(os.path.abspath(__file__)); OUT = f"{ROOT}/assets/vo"; os.makedirs(OUT, exist_ok=True)
+ROOT = os.path.dirname(os.path.abspath(__file__)); OUT = os.environ.get("OUTDIR", f"{ROOT}/assets/vo"); os.makedirs(OUT, exist_ok=True)
 SAY = {"Mbappé's": "Em-bappay's", "Mbappé": "Em-bappay", "Haaland's": "Hah-land's", "Haaland": "Hah-land", "Raphinha": "Rafeen-yah", "Yamal": "Yah-mal",
        "Lamine": "Lah-meen", "Bernabéu": "Bernabay-oo", "Clásicos": "Classicos", "Clásico": "Classico", "Camp Nou": "Camp Noo", "Mourinho's": "Mo-reen-yo's",
-       "Mourinho": "Mo-reen-yo", "José": "Hozay", "Maresca": "Ma-ress-ka", "Rodri": "Rod-ree", "Flick's": "Flick's", "six-yard": "six yard"}
+       "Mourinho": "Mo-reen-yo", "José": "Hozay", "Maresca": "Ma-ress-ka", "Rodri": "Rod-ree", "Flick's": "Flick's", "six-yard": "six yard", "2025": "twenty twenty-five", "2034": "twenty thirty-four", "2027": "twenty twenty-seven", "2023": "twenty twenty-three", "958-page": "nine-hundred-and-fifty-eight-page", "114 of the 115": "a hundred and fourteen of the hundred and fifteen", "114": "a hundred and fourteen", "Khusanov": "Hoo-sah-nov", "Laporta": "La-porta"}
 VOICE = os.environ.get("VOICE", "bm_george")
 k = Kokoro("/opt/kokoro/kokoro-v1.0.onnx", "/opt/kokoro/voices-v1.0.bin")
 only = sys.argv[1:]; durs = json.load(open(f"{OUT}/durations.json")) if os.path.exists(f"{OUT}/durations.json") else {}
-for line in open(f"{ROOT}/lines.txt"):
+for line in open(os.environ.get("LINES", f"{ROOT}/lines.txt")):
     if "|" not in line: continue
     i, t = line.strip().split("|", 1)
     if only and i not in only: continue

@@ -67,7 +67,7 @@ Ver o texto completo nas seções 3A (EN) e 3B (PT) abaixo.
 **01 — THE CONTRACT AND THE APPEAL (0:00–0:50)**
 [HAALAND, video, City TV, Jan 2025: "…and I look forward to staying there for a long time."]
 That was January 2025, when Manchester City tied him to the club until 2034.
-Last Tuesday, he scored at the Camp Nou, a day after Barcelona's manager was asked if he could imagine coaching him.
+Last Tuesday, he scored at the Camp Nou, a day after Barcelona's manager was asked about coaching him.
 [FLICK, video, AS TV, 7 Dec: "Yes, yes, yes. Three times, yes."]
 Today, City began their appeal against a ruling that found them guilty of 114 breaches of Premier League rules.
 So what would it take for City to let him go?

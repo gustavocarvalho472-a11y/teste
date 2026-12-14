@@ -54,7 +54,7 @@ _side = [0]
 def mk_photo(n, grade="color", amp=0.08, move=None, face="auto"):
     def f(nf, i):
         use(n); m = pmeta(n); fc = m["face"] if face == "auto" else face
-        if m["w"] < 1650:      # never blow a small photo up: frame it (vertical) or print it (landscape)
+        if m["w"] < 1300:      # never blow a small photo up: frame it (vertical) or print it (landscape)
             if m["w"] / m["h"] >= 1.2:
                 return mk_plate("print", photo=ph(n), pos=obj_pos(n, 1112, 690, 0.4), rot=[-1.1, 0.9][i % 2], filter=CSSF[grade], amp=0.05)(nf, i)
             _side[0] += 1; right = _side[0] % 2 == 0
@@ -69,10 +69,10 @@ def mk_px(n, bg=None, fh=0.95, fx=0.62, bw=False, tint=None, dark=0.55, blur=10)
         use("cut:" + n); return {"kind": "parallax", "cut": f"{PHD}/cut/{n}.png", "photo": f"{PHD}/p/{bg or n}.jpg", "frames": nf, "fh": fh, "fx": fx,
                                   "bw": bw, "tint": tint, "dark": dark, "blur": blur}
     return f
-def mk_video(src, ss, style="broll", slow=1.0, grade="color", move=None, face=True):
+def mk_video(src, ss, style="broll", slow=1.0, grade="color", move=None, face=True, safe=None):
     def f(nf, i):
         use(f"{src}@{ss}")
-        sh = {"kind": "video", "src": R(src), "ss": ss, "a": ss, "frames": nf, "safe": SAFE.get(src), "slow": slow, "grade": grade, "shot": style}
+        sh = {"kind": "video", "src": R(src), "ss": ss, "a": ss, "frames": nf, "safe": safe or SAFE.get(src), "slow": slow, "grade": grade, "shot": style}
         if move: sh["move"] = move
         fc = faces.face_box(sh["src"], round(ss + nf / FPS / 2 / slow, 1), camera.safe_crop(sh)) if face else None
         sh["face0"] = sh["face1"] = fc if (fc and fc[2] >= 0.08) else None
@@ -114,7 +114,7 @@ def O(comp, a=0.3, b=None, **p): return (comp, p, a, b)
 def part(w, mk, *ovs, sfx=None, fin=None, fout=None): return {"w": w, "mk": mk, "ovs": ovs, "sfx": sfx, "fin": fin, "fout": fout}
 def P(w, n, *ovs, grade="color", amp=0.08, move=None, face="auto", **k): return part(w, mk_photo(n, grade, amp, move, face), *ovs, **k)
 def PX(w, n, *ovs, bg=None, fh=0.95, fx=0.62, bw=False, tint=None, dark=0.55, sfx=None, **k): return part(w, mk_px(n, bg, fh, fx, bw, tint, dark), *ovs, sfx=sfx, **k)
-def V(w, src, ss, *ovs, style="broll", slow=1.0, grade="color", move=None, face=True, **k): return part(w, mk_video(src, ss, style, slow, grade, move, face), *ovs, **k)
+def V(w, src, ss, *ovs, style="broll", slow=1.0, grade="color", move=None, face=True, safe=None, **k): return part(w, mk_video(src, ss, style, slow, grade, move, face, safe), *ovs, **k)
 def PL(w, comp, *ovs, states=None, focus=(0.5, 0.5), amp=0.05, move="in", sfx=None, fin=None, fout=None, **p):
     return part(w, mk_plate(comp, states, focus, amp, move, **p), *ovs, sfx=sfx, fin=fin, fout=fout)
 def DUO(w, names, *ovs, caps=None, bw=False, **k): return part(w, mk_duo(names, caps, bw), *ovs, **k)
@@ -190,7 +190,7 @@ H5a = SB(CBS, 256.0, 7.6, [(0.0, 3.4, "I said: you come on, whenever you have th
          ovs=[O("date", 0.2, None, text="PARIS OLYMPICS · SEMI-FINAL · FRANCE v EGYPT")])
 H5b = SB(CBS, 272.0, 10.2, [(0.0, 4.6, "Next thing you know: yellow, second yellow, right-back sent off. We won the game.", HEN),
                            (4.7, 10.15, "What made you arrive there? *Dribbling.*", HEN)],
-         cuts=[(0.0, P(1, "dou", amp=0.06)), (3.4, "talk"), (7.7, P(1, "est_scream", amp=0.06))])
+         cuts=[(0.0, P(1, "th_14", grade="bw", amp=0.06)), (3.4, "talk"), (7.7, P(1, "est_scream", amp=0.06))])
 A0 = SB(ALO, 528.5, 11.8, [(0.0, 7.6, "There's a bit of noise that, if Chelsea hadn't turned it around against Palace, your job might be in question?", "Question"),
                           (8.9, 11.75, "Probably that's more *paper talk than real talk.*", XA)], cuts=[(0.0, "talk"), (8.8, "tight")], ovs=[XAL])
 A1 = SB(ALO, 163.0, 13.0, [(0.0, 9.6, "He can produce these *special moments, these magical moments*, to break through a moment that was needed against the low block.", XA),
@@ -213,25 +213,25 @@ SEQ = [
  H1a,
  L("o01", PL(.38, "scorecard", sfx="hit", photo=ph("sb_stand"), kicker="Premier League · 2 December 2026 · Stamford Bridge", home="Chelsea", score="0–1", away="Palace",
              c1="#034694", c2="#C41E3A", scorers="Three league defeats in a row"), P(.31, "xa_dug", amp=0.07), P(.31, "est_bw41", grade="bw", amp=0.07), music=("drone", 1.0)),
- L("o02", PL(.42, "clock", sfx="tick", photo=ph("sb_wide"), states=[(0.0, dict(kicker="Chelsea v Crystal Palace", big="90+4'", label="Colwill · 1–1")),
+ L("o02", PL(.3, "clock", sfx="tick", photo=ph("sb_wide"), states=[(0.0, dict(kicker="Chelsea v Crystal Palace", big="90+4'", label="Colwill · 1–1")),
                                                                      (1.3, dict(kicker="Chelsea v Crystal Palace", big="90+6'", label="Estêvão · 2–1", col="#C6FF00"))]),
-          P(.3, "est_fists", amp=0.09), P(.28, "est_ucl", amp=0.08)),
+          V(.5, "pal_fan3", 1.6, O("date", 0.1, None, text="FILMED FROM THE STANDS · 2 DECEMBER 2026"), face=False, move="in", safe=(1.0, 0.317, 0.0, 0.2)), P(.2, "est_fists", amp=0.09)),
  L("o03", P(.5, "est_smile", O("date", 0.2, None, text="5 DECEMBER · CHELSEA 3–0 LIVERPOOL"), amp=0.08), V(.5, ALO, 200.0, style="talk")),
  AT,
  L("o04", P(.5, "th_cap", grade="bw", amp=0.07), P(.5, "est_close", O("word", 0.3, None, text="LET HIM PLAY", size=170), amp=0.07), music=("beat", 0.85)),
  L("o05", PL(.66, "numbers", sfx="hit", states=[(0.0, {"step": 0}), (3.2, {"step": 1})], **NUM1), P(.34, "est_back57", amp=0.07)),
  L("o06", V(.3, CBS, 228.5, style="talk"), P(.7, "est_barca", amp=0.07)),
  # CHAPTER ONE — the question
- L("n01", P(.5, "sb_night", CH("ONE", "THE QUESTION"), amp=0.05), P(.5, "est_ucl2", amp=0.07), music=("beat", 0.75)),
- L("n02", TAC(.62, T1), PL(.38, "scorecard", sfx="hit", photo=ph("est_cele10"), pos="50% 25%", kicker="UEFA Champions League · 25 November 2025 · Stamford Bridge",
+ L("n01", V(.5, "bar_unseen", 74.0, CH("ONE", "THE QUESTION"), face=False, move="in"), V(.5, "bar_unseen", 25.5, face=False, move="in"), music=("beat", 0.75)),
+ L("n02", V(.42, "bar_unseen", 259.0, O("date", 0.1, None, text="55' · ESTÊVÃO PAST BALDE · FILMED FROM THE STANDS"), face=False, move="in", safe=(0.72, 0.72, 0.2, 0.0)), V(.24, "bar_unseen", 264.8, face=False), PL(.34, "scorecard", sfx="hit", photo=ph("est_cele10"), pos="50% 25%", kicker="UEFA Champions League · 25 November 2025 · Stamford Bridge",
                          home="Chelsea", score="3–0", away="Barcelona", c1="#034694", c2="#A3133F", scorers="Koundé (o.g.) · Estêvão 55' · Delap &nbsp;—&nbsp; Araújo sent off 44'")),
- L("n03", P(.55, "th_finger", grade="bw", amp=0.05), V(.45, CBS, 268.6, style="talk")),
+ L("n03", V(.55, CBS, 172.2, style="talk"), P(.45, "est_ucl2", amp=0.07)),
  H2,
  L("n04", V(.45, CBS, 152.6, style="talk"), P(.55, "est_head", amp=0.07)),
  KQ, H3,
- L("n05", P(.4, "th_slide", grade="bw", amp=0.05), V(.2, CBS, 137.6, style="talk"), P(.4, "est_close6", amp=0.06)),
+ L("n05", V(.17, CBS, 251.3, style="talk"), P(.33, "est_close6", amp=0.06), V(.25, CBS, 137.6, style="talk"), V(.25, "bar_unseen", 54.2, face=False, move="in")),
  H4, C1,
- L("n06", P(.6, "th_14", grade="bw", amp=0.05), V(.4, CBS, 241.0, style="talk")),
+ L("n06", P(.6, "dou", O("date", 0.2, None, text="PARIS 2024 · FRANCE U23 · HENRY AS HEAD COACH"), amp=0.06), V(.4, CBS, 241.0, style="talk")),
  H5a, H5b,
  L("n07", P(.5, "est_palbw", grade="bw", amp=0.06), P(.5, "xa_close", O("date", 0.3, None, text="JULY 2026 · CHELSEA"), amp=0.06)),
  # CHAPTER TWO — the warning before the warning (Madrid)

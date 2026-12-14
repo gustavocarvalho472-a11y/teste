@@ -2,6 +2,7 @@
 """Full audio mix: approved preview opening + narration/soundbites from build/audio.json + music by atmosphere + chapter booms.
 Writes build/full_audio.wav (-15 LUFS, -1.5 dBTP)."""
 import json, os, subprocess
+MUS = float(os.environ.get('MUSIC', '1')); PT = os.environ.get('PT') == '1'; OUTF = os.environ.get('OUT', 'build/full_audio.wav')
 ROOT = os.path.dirname(os.path.abspath(__file__)); os.chdir(ROOT)
 A = json.load(open('build/audio.json')); END = A['END']
 M = '../assets/music/'
@@ -10,6 +11,21 @@ if not os.path.exists('build/boom.wav'):
 ev = [dict(f='assets/vo/HAAL.wav', at=0.0, kind='nat'), dict(f='assets/vo/pre/A01.mp3', at=4.1, kind='vo'), dict(f='assets/vo/pre/A02.mp3', at=10.0, kind='vo'),
       dict(f='assets/vo/FLICK.wav', at=15.95, kind='nat'), dict(f='assets/vo/pre/A03.mp3', at=20.95, kind='vo'), dict(f='assets/vo/pre/A05.mp3', at=28.45, kind='vo'),
       dict(f='assets/vo/pre/A04.mp3', at=31.0, kind='vo')] + A['events']
+ev.sort(key=lambda e: e['at'])
+if PT:   # replace each line by its Portuguese version, fitted into the English slot
+    starts = [e['at'] for e in ev if e['kind'] != 'sfx'] + [END]
+    new = []
+    for e in ev:
+        if e['kind'] == 'sfx': new.append(e); continue
+        b = os.path.basename(e['f']); key = os.path.splitext(b)[0]; key = ('pre_' + key) if '/pre/' in e['f'] else key
+        pf = f'pt/vo/{key}.wav'
+        nxt = min(x for x in starts if x > e['at'] + 0.01); slot = nxt - e['at'] - 0.15
+        d = float(subprocess.check_output(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', pf]))
+        tempo = min(1.35, max(1.0, d / slot)); fit = f'build/pt_{key}.wav'
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', pf, '-af', f'atempo={tempo:.3f},aresample=48000', fit], check=True)
+        if e['kind'] == 'nat': new.append(dict(f=e['f'], at=e['at'], kind='natlow'))
+        new.append(dict(f=fit, at=e['at'], kind='vo'))
+    ev = new
 ch = A['chapters']   # chapter starts (seconds)
 # music by atmosphere: (track, track_offset, start, end, gain)
 mus = [('drone.wav', 0, 0, 20.65, .22), ('beat.wav', 0, 20.9, ch[0], .16),        # opening tension
@@ -24,14 +40,14 @@ ins, fl, vo_lbl, mu_lbl = [], [], [], []
 for i, e in enumerate(ev):
     f = 'build/boom.wav' if e['f'] == 'sfx:boom' else e['f']
     ins += ['-i', f]; ms = int(e['at'] * 1000)
-    g = 1.5 if e['kind'] == 'nat' else .55 if e['kind'] == 'sfx' else 1.0
+    g = 1.5 if e['kind'] == 'nat' else .25 if e['kind'] == 'natlow' else .35 if e['kind'] == 'sfx' else 1.0
     fl.append(f'[{i}:a]aformat=sample_rates=48000:channel_layouts=stereo,volume={g},adelay={ms}|{ms}[e{i}]')
     (mu_lbl if e['kind'] == 'sfx' else vo_lbl).append(f'[e{i}]')
 n = len(ev)
 for j, (trk, off, a, b, g) in enumerate(mus):
     d = b - a
     ins += ['-stream_loop', '-1', '-i', M + trk]; k = n + j; ms = int(a * 1000)
-    fl.append(f'[{k}:a]aformat=sample_rates=48000:channel_layouts=stereo,atrim={off}:{off + d},asetpts=N/SR/TB,volume={g},afade=t=in:d=0.8,afade=t=out:st={max(0, d - 1.2)}:d=1.2,adelay={ms}|{ms}[m{j}]')
+    fl.append(f'[{k}:a]aformat=sample_rates=48000:channel_layouts=stereo,atrim={off}:{off + d},asetpts=N/SR/TB,volume={g * MUS},afade=t=in:d=0.8,afade=t=out:st={max(0, d - 1.2)}:d=1.2,adelay={ms}|{ms}[m{j}]')
     mu_lbl.append(f'[m{j}]')
 fl.append(f"{''.join(vo_lbl)}amix=inputs={len(vo_lbl)}:normalize=0,apad=whole_dur={END}[vo]")
 fl.append('[vo]asplit=2[vo1][key]')
@@ -39,5 +55,5 @@ fl.append(f"{''.join(mu_lbl)}amix=inputs={len(mu_lbl)}:normalize=0,apad=whole_du
 fl.append('[mus][key]sidechaincompress=threshold=0.03:ratio=6:attack=40:release=450[duck]')
 fl.append(f'[vo1][duck]amix=inputs=2:normalize=0,atrim=0:{END},loudnorm=I=-15:TP=-1.5:LRA=11[out]')
 open('build/mix.txt', 'w').write(';\n'.join(fl))
-subprocess.run(['ffmpeg', '-v', 'error', '-y', *ins, '-filter_complex_script', 'build/mix.txt', '-map', '[out]', '-ar', '48000', 'build/full_audio.wav'], check=True)
+subprocess.run(['ffmpeg', '-v', 'error', '-y', *ins, '-filter_complex_script', 'build/mix.txt', '-map', '[out]', '-ar', '48000', OUTF], check=True)
 print('audio ok', END)

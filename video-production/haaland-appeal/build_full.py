@@ -4,10 +4,11 @@ The approved 0:00-0:38.5 opening is the preview (stage.html, frames in build/ani
 import json, os, subprocess, hashlib
 ROOT = os.path.dirname(os.path.abspath(__file__)); os.chdir(ROOT)
 DUR = json.load(open('assets/vo/durations.json'))
-SRC = {'FILM': 'assets/real/contract_film.mp4', 'INT': 'assets/real/contract_interview.mp4', 'MAR': 'assets/real/maresca_1412.mp4', 'FL': 'assets/real/flick_astv.mp4'}
-CROP = {'FILM': None, 'INT': '1280:720:0:0', 'MAR': '1280:720:420:0', 'FL': '1152:648:424:40'}
+SRC = {'FILM': 'assets/real/contract_film.mp4', 'INT': 'assets/real/contract_interview.mp4', 'MAR': 'assets/real/maresca_1412.mp4', 'FL': 'assets/real/flick_astv.mp4', 'TR': 'assets/real/train_micd.mp4'}
+CROP = {'FILM': None, 'INT': '1280:720:0:0', 'MAR': '1280:720:420:0', 'FL': '1152:648:424:40', 'TR': None}
 # contract film: only the clean windows (no Premier League / Champions League inserts)
 FILM_OK = [(0, 10.9), (12.5, 15.9), (18.5, 20.4), (23.5, 28.4), (31, 32.9), (36.5, 43.4), (47.5, 53.4), (55, 66.9)]
+TR_OK = [(208, 212.6), (214.5, 220.6), (222, 224.9), (225, 230.6), (231, 234.9), (246, 248.6), (259, 262.9), (269, 271), (281, 283.9)]   # Man City training (club film), Haaland close-ups
 INT_OK = [(40, 52), (140, 150), (280, 292), (300, 310), (360, 372)]           # studio close-ups only
 BANNED_SOURCES = ['sky_appeal', 'match footage', 'flick_rodri video']        # rights plan: never used as picture
 
@@ -21,7 +22,7 @@ t = T0
 
 def seq_for(sp, d):
     src, ss = sp['src'], sp['ss']
-    ok = FILM_OK if src == 'FILM' else INT_OK if src == 'INT' else [(0, 1e9)]
+    ok = FILM_OK if src == 'FILM' else INT_OK if src == 'INT' else TR_OK if src == 'TR' else [(0, 1e9)]
     win = next((w for w in ok if w[0] <= ss < w[1]), None)
     assert win, f'{src} {ss} outside clean windows'
     n_s = min(d + .1, win[1] - ss)
@@ -69,7 +70,7 @@ def HOLD(spec, d):
     place(spec, t, t + d); t += d
 
 # ===================================================================== STORYBOARD
-B('A06', [(1, Pp('hcel_11.jpg', f=[50, 22], s=[1.12, 1.02], pos='50% 15%')), (1, Pp('lon_17.jpg', pos='50% 40%', slate='London · Monday 14 December 2026', acc='risk', s=[1, 1.1], f=[50, 30]))])
+B('A06', [(1, V('TR', 208.0, s=[1.0, 1.06], f=[50, 35], label='Manchester City training')), (1, Pp('lon_17.jpg', pos='50% 40%', slate='London · Monday 14 December 2026', acc='risk', s=[1, 1.1], f=[50, 30]))])
 
 CH('CHAPTER 1 · THE CONTRACT', 'THE CONTRACT', 'The deal that was supposed to settle everything', 'sign_still.jpg', 'city')
 B('B01', [(1, V('FILM', 0.2, slate='17 January 2025 · Manchester', acc='city', s=[1.0, 1.08], f=[50, 40])), (1, V('FILM', 23.6, s=[1.06, 1.0], f=[45, 40]))])
@@ -92,7 +93,7 @@ B('C04', [(1, G('doc', head='MANCHESTER CITY · CLUB STATEMENT', date='6 DEC 202
 B('C05', [(1, G('calendar', title='The process', items=[['1 OCT', 'City lodge appeal'], ['6 DEC', '958-page decision published'], ['14 DEC', 'Hearing begins', 'var(--risk)'], ['BY 24 DEC', 'Hearing must end'], ['≤ 30 DAYS', 'Appeal decision']], at=[.2, 2.2, 5.6, 8.4, 10.2], src='Sources: Premier League rules, Sky Sports'))])
 B('C06', [(1, G('statement', text='POINTS DEDUCTION?<br><span style="color:var(--risk)">NOT DECIDED.</span>'))])
 B('C07', [(1, G('quote', img='lon_15.jpg', pos='50% 50%', acc='risk', kicker='Sanctions', text='A separate hearing with the independent commission will determine sanctions.', who='Sky Sports', src='Appeal explainer · 14 Dec 2026'))])
-B('C08', [(1, Pp('hcel_05.jpg', f=[50, 25], pos='50% 25%')), (1, Pp('nou_15.jpg', pos='50% 55%', slate='Barcelona', acc='barca'))])
+B('C08', [(1, V('TR', 231.0, s=[1.04, 1.0], f=[50, 35])), (1, Pp('nou_15.jpg', pos='50% 55%', slate='Barcelona', acc='barca'))])
 
 CH('THE SCENARIOS', 'WHAT COULD<br>HAPPEN?', '', 'ucl_14.jpg', 'risk')
 B('D01', [(1, G('scenarios', all=True))])
@@ -100,7 +101,7 @@ B('D02', [(1, G('scenarios', hi=0))])
 B('D03', [(1, G('scenarios', hi=1))])
 B('D04', [(1, G('scenarios', hi=2)), (1.4, G('table', rows=[['Club', '—'], ['Club', '—'], ['Man City', '—', 1], ['Club', '—'], ['Club', '—'], ['Club', '—'], ['Club', '—'], ['Club', '—'], ['Club', '—'], ['Club', '—'], ['Club', '—']], to=9, minus='− ? PTS', after='—'))])
 B('D05', [(1, G('scenarios', hi=3))])
-B('D06', [(1, Pp('ucl_15.jpg', f=[50, 22], pos='50% 20%', label='2023 Champions League final · file photo'))])
+B('D06', [(1, V('TR', 225.0, s=[1.0, 1.04], f=[50, 50])), (1, Pp('ucl_15.jpg', f=[50, 22], pos='50% 20%', label='2023 Champions League final · file photo'))])
 B('D07', [(1, Pp('ucl_14.jpg', f=[50, 30], s=[1.08, 1.0])), (1, Pp('ucl_19.jpg', panel='right', pos='50% 20%', label='File photo'))])
 
 CH('THE COUNTERPOINT', 'WHY CITY<br>MIGHT NOT SELL', '', 'hcel_06.jpg', 'city')
@@ -109,17 +110,17 @@ SB('assets/vo/mar1.wav', V('MAR', 229.6, s=[1.0, 1.04], f=[50, 35], punch=4.2), 
 B('E02', [(1, V('MAR', 300.0, s=[1.0, 1.05]))])
 SB('assets/vo/mar2a.wav', V('MAR', 253.6, s=[1.0, 1.04], f=[50, 35], punch=4.0), [[0, 3.6, '“If Erling scores in the last minute the other day…'], [3.6, 9, 'if <span style="color:var(--lime)">Khusanov’s post against Barcelona</span> goes inside…']])
 SB('assets/vo/mar2b.wav', V('MAR', 269.8, s=[1.04, 1.0], f=[50, 35], punch=5.0), [[0, 5.0, 'I think no one of you is asking: is there any impact on the players?'], [5.0, 10.5, 'I understand the question, I respect the question, but personally <span style="color:var(--lime)">I don’t think so.</span>”']])
-B('E03', [(1, Pp('hcel_20.jpg', panel='left', pos='50% 20%', label='File photo')), (1, Pp('hcel_18.jpg', panel='right', pos='50% 25%'))])
+B('E03', [(1, V('TR', 214.5, s=[1.0, 1.05], f=[50, 50])), (1, V('TR', 259.0, s=[1.05, 1.0], f=[50, 35])), (1, Pp('hcel_18.jpg', panel='right', pos='50% 25%'))])
 B('E04', [(1, G('statement', text='CITY MAY NEED HIM<br><span style="color:var(--city)">EVEN MORE.</span>'))])
 B('E05', [(1, G('number', n='13', kicker='Premier League goals · 2026-27', acc='city', cap='MOST IN THE LEAGUE', img='hcel_09.jpg', pos='50% 20%', src='Source: ESPN, 14 Dec 2026'))])
-B('E06', [(1, Pp('hcel_16.jpg', pos='50% 10%', f=[50, 25]))])
+B('E06', [(1, V('TR', 222.0, s=[1.0, 1.05], f=[50, 35])), (1, Pp('hcel_16.jpg', pos='50% 10%', f=[50, 25]))])
 B('E07', [(1, Pp('hcity_23.jpg', panel='center', pos='50% 30%', label='File photo'))])
 
 CH('DECISION 02 · THE PLAYER', 'CAN HE<br>LEAVE?', '', 'hcel_11.jpg', 'city')
 B('F01', [(1, V('INT', 142.0, lt=['Erling Haaland', 'Manchester City striker'], acc='city')),
           (1.2, G('quote', img='hcel_27.jpg', pos='50% 20%', acc='city', kicker='Haaland on the case', text='It’s a legal battle between the Premier League and Manchester City. It’s a matter that will have to be resolved by a commission.', who='Erling Haaland', src='TV 2 (Norway) · Nov 2026', note='Translated · via SPORT'))])
 B('F02', [(1, G('contract'))])
-B('F03', [(1, V('INT', 282.0, s=[1.0, 1.05])), (1, Pp('hcel_11.jpg', f=[50, 22], s=[1.0, 1.08]))])
+B('F03', [(1, V('INT', 282.0, s=[1.0, 1.05])), (1, V('TR', 246.0, s=[1.0, 1.06], f=[50, 35]))])
 B('F04', [(1, G('split', limg='hcel_06.jpg', rimg='desk_still.jpg', lk='Wanting to leave', lt='DESIRE', rk='Being entitled to leave', rt='RIGHT', lacc='city', racc='risk', center='hcel_27_cut.png', band='TWO VERY DIFFERENT THINGS'))])
 B('F05', [(1, G('statement', text='NO VERIFIED<br>RELEASE CLAUSE<br><span style="color:var(--risk);font-size:60px">IN THE EVENT OF SANCTIONS</span>'))])
 B('F06', [(1, V('FILM', 12.6, s=[1.0, 1.06])), (1, V('FILM', 47.6, s=[1.06, 1.0]))])
@@ -146,7 +147,7 @@ B('H05', [(1, G('split', limg='lap_00.jpg', lpos='60% 30%', rimg='flo_01.jpg', r
 B('H06', [(1.2, G('quote', img='hcel_06.jpg', pos='50% 25%', acc='rma', kicker='Opinion · not a report', text='I’m absolutely certain he’ll be in a Real Madrid shirt in the next eighteen months.', who='Gary Neville', src='Stick to Football · 26 Nov 2026')), (1, Pp('flo_12.jpg', pos='50% 40%', label='Real Madrid · file photo'))])
 
 CH('WHAT TO WATCH', 'THE WINDOW<br>MAY CLOSE', '', 'lon_19.jpg' if os.path.exists('assets/photos/lon_19.jpg') else 'lon_15.jpg', 'lime')
-B('I01', [(1, Pp('hcel_06.jpg', pos='50% 25%', f=[50, 25])), (1, Pp('nou_15.jpg', pos='50% 45%', s=[1.08, 1.0]))])
+B('I01', [(1, V('TR', 269.0, s=[1.0, 1.05], f=[50, 35])), (1, Pp('nou_15.jpg', pos='50% 45%', s=[1.08, 1.0]))])
 B('I02', [(1, G('calendar', title='What happens next', items=[['14 DEC', 'Hearing begins', 'var(--risk)'], ['BY 24 DEC', 'Hearing ends'], ['EARLY 2027', 'Appeal decision'], ['IF IT FAILS', 'Sanctions hearing'], ['?', 'Sanction (if any)', 'var(--risk)']], src='Sources: Premier League, Sky Sports · no sanction has been decided'))])
 B('I03', [(1, Pp('hcity_25.jpg', pos='50% 30%', f=[45, 35], s=[1.08, 1.0]))])
 B('I04', [(1, G('cards', title='Three decisions', cs=.1))])
@@ -157,7 +158,7 @@ CH('THE YEARS HE CANNOT GET BACK', 'HIS PRIME', '', 'hcel_16.jpg', 'lime')
 B('J01', [(1, V('FILM', 60.4, s=[1.0, 1.08], f=[55, 55])), (1, V('INT', 300.0, s=[1.0, 1.04]))])
 B('J02', [(1, Pp('treb_03.jpg', pos='50% 40%', label='2023 · treble parade')), (1, Pp('ucl_18.jpg', panel='right', pos='50% 20%'))])
 B('J03', [(1, Pp('lon_15.jpg', pos='50% 50%', s=[1.0, 1.08], f=[60, 40]))])
-B('J04', [(1, Pp('hcel_11.jpg', pos='50% 15%', f=[50, 22], s=[1.1, 1.0], bw=True)), (1, Pp('treb_13.jpg', pos='50% 40%'))])
+B('J04', [(1, V('TR', 281.0, s=[1.05, 1.0], f=[50, 35], bw=True)), (1, Pp('treb_13.jpg', pos='50% 40%'))])
 B('J05', [(1, Pp('lap_00.jpg', pos='60% 30%', s=[1.0, 1.06], f=[70, 35], tint='rgba(140,36,68,.2)')), (1, Pp('flick_24.jpg', pos='50% 25%', f=[50, 28]))])
 B('J06', [(1, V('FILM', 62.5, s=[1.08, 1.0], f=[50, 45]))], gap=.6)
 B('J07', [(1, G('split', limg='sign_still.jpg', rimg='lon_17.jpg', rpos='50% 40%', lk='The contract', lt='UNTIL 2034', rk='The appeal', rt='UNDERWAY', lacc='city', racc='risk', band='SANCTIONS NOT YET DECIDED')), (1, Pp('lon_26.jpg', pos='50% 45%', s=[1.0, 1.1], f=[60, 35]))], gap=1.2)

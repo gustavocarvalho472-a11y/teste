@@ -1,0 +1,74 @@
+HAAL|F|E eu espero ficar lá por muito tempo.
+pre/A01|N|Isso foi em janeiro de dois mil e vinte e cinco, quando o Manchester City o prendeu ao clube até dois mil e trinta e quatro.
+pre/A02|N|Na terça passada, ele marcou no Camp Nou, um dia depois de o técnico do Barcelona ser perguntado sobre treiná-lo.
+FLICK|F|Sim, sim, sim. Três vezes sim.
+pre/A03|N|Hoje, o City começou o recurso contra a decisão que o considerou culpado de cento e catorze infrações às regras da Premier League.
+pre/A05|N|Então, o que seria preciso para o City deixá-lo sair?
+pre/A04|N|Nenhuma punição foi decidida, e o City nega qualquer irregularidade. Mas três decisões estão no caminho.
+A06|N|Um processo que nada tem a ver com contratar um centroavante pode acabar mudando as circunstâncias em que esse centroavante fica disponível. E a primeira dessas decisões está sendo tomada em Londres.
+B01|N|Em dezessete de janeiro de dois mil e vinte e cinco, o clima em Manchester não podia ser mais diferente. Haaland tinha aceitado passar o auge da carreira no clube onde ganhou a tríplice coroa.
+B02|N|A duração do contrato foi uma declaração forte dos dois lados. O City se comprometia com um goleador para montar várias versões do time, e o Haaland abria mão de chegar ao fim do contrato antigo, em dois mil e vinte e sete.
+B03|N|Pense na vantagem de negociação que isso lhe daria. Com um ano de contrato, clubes da Europa inteira poderiam preparar propostas, e o City teria uma decisão muito mais difícil.
+B04|N|Em vez disso, garantiu o futuro dele com anos de antecedência.
+B05|N|Por isso a data naquele papel importa tanto para o Barcelona. Um jogador pode ser admirado por todos os técnicos da Europa e ainda ser praticamente impossível de comprar.
+B06|N|Para isso mudar, algo teria de alterar os interesses de quem assinou o acordo.
+C01|N|A primeira decisão diz respeito ao clube, não ao jogador.
+C02|N|A Premier League abriu o caso em fevereiro de dois mil e vinte e três. Em vinte e nove de setembro deste ano, uma comissão independente anunciou as conclusões: o City foi considerado culpado em cento e catorze das cento e quinze acusações, oitenta delas financeiras.
+C03|N|Entre outras coisas, concluiu que acordos com parceiros comerciais inflaram as receitas declaradas do clube.
+C04|N|O clube contesta. Diz que parte do dinheiro dos patrocínios veio do governo de Abu Dhabi, o que seria totalmente permitido, e que a comissão rejeitou suas provas de forma errada.
+C05|N|O City recorreu em primeiro de outubro. Em seis de dezembro, a liga publicou a decisão completa, de novecentas e cinquenta e oito páginas, e hoje de manhã começou a audiência do recurso. Ela pode durar cinco dias, e a junta tem trinta dias depois do fim da audiência para decidir.
+C06|N|Repare no que não aconteceu. Ninguém anunciou perda de pontos, e ninguém anunciou que o Manchester City vai jogar em outra divisão.
+C07|N|Só se o recurso fracassar haverá uma audiência de sanções, diante das mesmas três pessoas da decisão original, e os dois lados ainda poderiam recorrer dela.
+C08|N|Para o torcedor que lê manchetes de transferência, essa diferença é enorme. O Barcelona não pode planejar uma contratação em torno de uma punição que não foi decidida, e o Haaland não sabe o que isso significa para a carreira dele até o processo andar muito mais.
+D01|N|Dá, porém, para examinar as consequências esportivas sem fingir saber qual delas vai acontecer.
+D02|N|Imagine o City vencendo o recurso e derrubando as conclusões mais importantes. A posição do clube numa negociação pelo Haaland continuaria muito forte.
+D03|N|Agora pense numa multa sem grande sanção esportiva. Doeria no clube, mas não mudaria automaticamente a competição em que o Haaland joga.
+D04|N|Uma perda grande de pontos seria outra história. Dependendo do tamanho e da posição do City na tabela, poderia dificultar muito a vaga europeia, ou até ameaçar a permanência na Premier League.
+D05|N|A expulsão é outra sanção discutida na cobertura do caso, mas não é o mesmo que rebaixamento: um clube expulso teria de pedir para voltar à pirâmide do futebol, e ninguém sabe em que nível.
+D06|N|Nenhum desses resultados é certo. O que importa para o Haaland é quanto uma decisão poderia afetar o futebol que ele pode jogar.
+D07|N|Ficar fora de uma Champions é muito diferente de passar várias temporadas sem competir no mais alto nível.
+E01|N|O Enzo Maresca foi perguntado sobre o recurso hoje de manhã.
+mar1|F|Pensar nisso, para mim, é desperdício de energia, porque eu não tenho ideia.
+E02|N|E quando perguntaram se o caso estava afetando os jogadores, ele apontou as margens finas.
+mar2a|F|Se o Erling marca no último minuto do outro dia, se a bola do Khusanov na trave contra o Barcelona entra...
+mar2b|F|Acho que ninguém estaria perguntando se há impacto nos jogadores. Eu entendo a pergunta, respeito a pergunta, mas pessoalmente acho que não.
+E03|N|É um contraponto importante à ideia de que tudo em campo tem a ver com o que acontece fora dele. O City venceu dois dos últimos doze jogos no tempo normal, mas uma chance no fim entra, uma cabeçada volta da trave, uma decisão vai para o outro lado, e uma fase difícil de repente parece outra.
+E04|N|O City também tem um motivo para manter o centroavante que quase nunca aparece nas discussões de transferência.
+E05|N|Se o clube sofrer uma punição esportiva, os gols dele podem valer ainda mais. O Haaland já tem treze na Premier League nesta temporada, mais do que qualquer outro.
+E06|N|Um clube tentando recuperar pontos ou voltar às competições europeias precisa de gols garantidos. Vender quem os garante tornaria essa tarefa bem mais difícil.
+E07|N|Então nem um resultado ruim no recurso deixaria o Haaland necessariamente mais barato. Poderia deixar o City ainda mais decidido a mantê-lo.
+F01|N|Isso nos leva à segunda decisão, e ela pertence em parte ao próprio Haaland. Quando perguntaram a ele sobre o caso no mês passado, ele não se comprometeu.
+F02|N|O mais interessante de um contrato até dois mil e trinta e quatro é que ele protege o clube sem resolver todas as questões esportivas que podem surgir até lá.
+F03|N|Se o Haaland continuar feliz em Manchester e acreditar que o City pode se recuperar, não há razão para supor que ele vá pedir para sair. Se as circunstâncias mudassem muito, ele e os representantes poderiam reavaliar o projeto.
+F04|N|Mas um jogador querer sair e ter o direito de sair são coisas muito diferentes.
+F05|N|Perder pontos não cancela automaticamente um contrato de trabalho, e não há prova pública verificada de uma cláusula que liberaria o Haaland em caso de sanções.
+F06|N|Qualquer disputa contratual dependeria dos termos e das regras. Uma saída negociada também exigiria que o City visse vantagem em concordar.
+F07|N|Para o Barcelona, o sonho só vira proposta séria quando a situação esportiva e o caminho contratual tornam a transferência realista.
+G01|N|O que nos leva de volta à Espanha, na semana passada. Na véspera do jogo, o Rodri, que dividiu vestiário com o Haaland por anos, foi perguntado sobre o ex-companheiro.
+rod1|F|Dividi vestiário com o Erling por muitos anos. É uma máquina de gols: praticamente tudo o que ele toca na área entra.
+rod2|F|Logicamente, o Erling encaixaria em qualquer time do mundo.
+G02|N|Depois o Hansi Flick foi perguntado se concordava, e se se imaginava treinando-o. Você ouviu a resposta no começo.
+G03|N|Aí o jogo deu uma boa ilustração. O Haaland empatou de cabeça aos setenta e três minutos, e o Raphinha fez o gol da vitória do Barcelona cinco minutos depois.
+G04|N|Depois, o Raphinha contou que o Haaland o parabenizou, e quando perguntaram sobre jogar ao lado dele, não escondeu o entusiasmo.
+G05|N|Isso importa porque o Barcelona já tem um ataque produtivo. A atração do Haaland seria o problema a mais que ele cria para os adversários, não salvar um time que não marca.
+G06|N|Coloque-o na área com jogadores criativos chegando em volta, e os zagueiros precisam decidir qual ameaça priorizar.
+G07|N|O entusiasmo do Flick é compreensível. Mas não prova que o Barcelona fez uma proposta, e ninguém noticiou uma.
+H01|N|A terceira decisão, portanto, é do Barcelona. Mesmo que o City aceitasse discutir uma venda, a transferência teria de fechar financeiramente.
+H02|N|Há a taxa, o salário, a duração do contrato e o custo de inscrever o jogador dentro dos controles financeiros do futebol espanhol.
+H03|N|E há outro custo que o torcedor costuma esquecer: o que o Barcelona deixaria de fazer no resto do elenco se uma grande parte dos recursos fosse para uma só contratação.
+H04|N|Um grande centroavante pode melhorar um ataque e ainda ser o investimento errado num dado momento. O clube teria de pesar os gols do Haaland contra manter os jogadores atuais, reforçar outras posições e ter um elenco capaz de brigar em várias frentes.
+H05|N|O Real Madrid, enquanto isso, continua sendo outro destino no debate sobre o futuro dele.
+H06|N|É opinião, não notícia. Mas lembra que uma brecha em Manchester não seria só do Barcelona. Poderia colocar o clube catalão numa disputa com outros compradores que têm suas próprias vantagens esportivas e financeiras.
+I01|N|Há uma possibilidade mais sutil aqui. Suponha que o City aceitasse discutir a saída do Haaland, mas o Barcelona não pudesse pagar.
+I02|N|Ainda poderia valer a pena esperar em vez de contratar já outro centroavante caro, embora esperar tenha riscos. Outro clube poderia se mexer primeiro, ou o City poderia resolver a situação jurídica e eliminar justamente as circunstâncias que tornavam o negócio possível.
+I03|N|Do ponto de vista de Manchester, não há razão para oferecer condições favoráveis só porque um rival viu uma oportunidade. As partes teriam de concordar num preço, ou encontrar outro caminho válido para o jogador sair.
+I04|N|Então a forma mais útil de acompanhar essa história não é contar as notícias que ligam o Haaland à Espanha.
+I05|N|Acompanhe o resultado do recurso, esperado para o começo do ano; a natureza de qualquer sanção que venha depois; o que o próprio jogador disser; e a capacidade do Barcelona de pagar.
+I06|N|Cada um é uma prova separada. Até que apontem na mesma direção, a especulação continua sendo só isso.
+J01|N|O Haaland assinou até dois mil e trinta e quatro porque o City lhe ofereceu um lugar para passar os melhores anos da carreira.
+J02|N|Esse projeto pode sobreviver inteiro ao caso, e ele pode ficar em Manchester tempo suficiente para desafiar os maiores recordes do clube. Seria um erro tratar a saída dele como consequência inevitável do que acontece em Londres.
+J03|N|Mas o que torna esse recurso tão importante é o alcance das consequências para pessoas que não foram responsáveis pelos acordos financeiros originais.
+J04|N|Jogadores têm pouco tempo no auge, e as competições disponíveis importam. Uma sanção esportiva severa poderia obrigar clubes e jogadores a considerar escolhas que antes pareciam desnecessárias.
+J05|N|O Barcelona ainda teria de negociar, achar o dinheiro e convencer o Haaland de que o projeto deles oferece algo que Manchester não oferece.
+J06|N|Por enquanto, ele é o camisa nove do City.
+J07|N|E o próximo acontecimento que realmente importa para o Barcelona pode não vir de um empresário nem de um jornalista de transferências. Pode vir de uma junta de recurso em Londres.

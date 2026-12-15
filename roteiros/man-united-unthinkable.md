@@ -1,192 +1,213 @@
-# The Unthinkable Is Happening to Manchester United — roteiro v1 (15/12/2026)
+# The Unthinkable Is Happening to Manchester United — roteiro v2 (15/12/2026)
 
 **Thumb:** GOING / DOWN?
-**Personagens:** Jamie Carragher (autoridade da frase de abertura), Mauricio Pochettino (o técnico que pede para encarar a realidade) e Sir Alex Ferguson (a grandeza que hoje atrapalha a leitura).
-**Tese:** a grandeza histórica do United pode estar impedindo parte dos torcedores, e talvez do próprio clube, de reconhecer a gravidade da situação esportiva.
-**Emoção:** choque → decadência → nostalgia.
-**Duração-alvo:** ~10 min (≈1.350 palavras de narração + ~70 s de falas reais).
-**Status:** aguardando validação do dono. Nada de narração ou edição antes disso.
+**Personagens:** Jamie Carragher (a frase do escudo), Gary Neville e Roy Keane (os ídolos que descrevem um time rebaixável e não dizem a palavra), Mauricio Pochettino (o técnico que pede para encarar a realidade), Sir Alex Ferguson (a grandeza que hoje atrapalha a leitura).
+**Tese:** a grandeza histórica do United está impedindo torcedores, ídolos e o próprio clube de dizer em voz alta o que os números já dizem.
+**Emoção:** choque → negação → decadência → nostalgia → veredito.
+**Mudanças da v1:** mais provocativo; novo bloco "A NEGAÇÃO" com a discussão real no estúdio da Sky (Carragher, Neville, Keane) e o bloco "UM FIM DE SEMANA NORMAL" (Brentford 4–0, Keane). 11 falas reais.
+**Duração-alvo:** ~10–11 min (≈1.300 palavras de narração + ~2 min de falas).
 
-## Fatos e fontes (data de referência 15/12/2026)
+## Fatos e fontes (15/12/2026)
 
 | Fato | Fonte | Situação |
 |---|---|---|
-| Crystal Palace 2–1 Man United, dom. 13/12, Selhurst Park: Mateta 35' e 59', Mbeumo 81' | TNT Sports, ESPN, eplmatches | ✅ |
-| United em 19º com 11 pontos em 15 jogos (2V 5E 8D, saldo −13), empatado em pontos com o lanterna Palace | relatórios do jogo, Football Muse | ✅ |
-| Único time da Premier League sem vitória fora de casa na temporada | Sky Sports, 14/12 | ✅ |
-| Próximo jogo: Arsenal fora, domingo | Sky Sports, Caughtoffside | ✅ |
-| 88% dos times que estavam em último no Natal caíram | Sky Sports, 14/12 (dado histórico citado pela Sky) | ✅ (atribuir à Sky) |
-| O United chegou à lanterna pela 1ª vez desde abril de 1974, a última vez em que foi rebaixado | The Analyst e outros | ✅ (várias reportagens) |
-| 8 pontos após 13 jogos: o pior início do clube desde que a vitória passou a valer 3 pontos (1981-82) | The Analyst | ✅ |
-| Carrick demitido em 12/11 com o time em 18º; Pochettino assume em 18/11 | AP, projeto Ferguson/Pochettino | ✅ |
-| Pochettino: primeiro técnico do United desde John Chapman (1921) a perder os três primeiros jogos | SI, Shaw/Football365 | ✅ |
-| Estreia: Liverpool 4–0 em Anfield; depois outro 4–0 em Old Trafford; Newcastle 2–1 (02/12) | SI, Football365 | ✅ — o 2º 4–0 é citado como Brentford (SI) e Bournemouth (F365): **não citar o adversário** |
-| Coventry 3–1 (05/12): 1ª vitória do Pochettino, fim de 11 jogos sem vencer; jogo atrasado ~95 min por protesto que bloqueou o ônibus em Carrington | 101 Great Goals, Sky, Flashscore | ✅ |
-| Protestos: torcedores pedem a saída dos Glazers e de Ratcliffe e são contra trocar Old Trafford por um estádio de 100 mil lugares; faixa "One down, four to go" após a saída de Jason Wilcox | Goal, Independent, IBTimes | ✅ |
-| Carragher (Sky, 02/12, após Newcastle): "If that shirt… didn't have a Manchester United badge on… we'd be saying this team is nailed on to go down." Também disse que muita gente, talvez ele, ainda acredita que o United não cai | Football365 (transcrição) | ✅ texto · **achar o vídeo** |
-| Carragher (Monday Night Football, 14/12): "They're a big team in name… you can't keep playing like a top team"; "Forget the three-year plan. You've got to stay in the league."; zagueiros "not good enough for the Premier League"; acha que estarão em último no Natal, mas que vão se salvar | Sky Sports, 14/12 | ✅ texto · **achar o vídeo** |
-| Pochettino (coletiva pré-Coventry, 04/12): "If we don't know where we are, in which place we are, who we are, it's difficult to take the right decision." / "the history of this badge is massive" | Football Muse / Livescore | ✅ texto · **achar o vídeo** (MUTV/coletiva do clube) |
-| Pochettino (pós-Palace, 13/12): "For me? Yes… I think we have enough quality… If we don't believe, we should give up." | Football Muse | ✅ texto · **achar o vídeo** |
-| Luke Shaw após Newcastle: instruções defensivas não foram seguidas; "not doing enough" | SI, Football365 | ✅ (paráfrase) |
-| Mbeumo após Palace: "We're too nice" | Football Muse (manchete) | ⚠️ conferir a fala inteira |
-| Ferguson chega em 06/11/1986 com o United em 21º de 22; perde a estreia por 2–0 em Oxford; termina a temporada em 11º | história documentada | ✅ |
-| Discurso de Ferguson, 12/05/2013: "When we had bad times here, the club stood by me… your job now is to stand by our new manager" | já verificado no vídeo do Ferguson | ✅ — **usar áudio de vídeo de torcedor** (a versão da transmissão foi bloqueada pela Premier League) |
-| United campeão europeu em 1968 e rebaixado em 1974, seis anos depois; o gol de calcanhar de Denis Law pelo City (27/04/1974) não decidiu a queda: os outros resultados já rebaixavam o United | história documentada | ✅ |
-| **Descartado:** falas recentes do Ferguson sobre o rebaixamento (só em posts do X, sem veículo) e um alerta do Gerrard sobre rebaixamento (não confirmado) | — | ❌ não usar |
+| Palace 2–1 United (13/12): Mateta 35' e 59', Mbeumo 81'; United 19º, 11 pts em 15 jogos, empatado com o lanterna | TNT, ESPN, Football Muse | ✅ |
+| Único time da liga sem vitória fora; Arsenal fora em 20/12; 88% dos lanternas no Natal caíram | Sky Sports 14/12, Free Malaysia Today | ✅ |
+| Pochettino assume em 18/11 (Carrick demitido em 12/11, time em 18º) | AP | ✅ |
+| Liverpool 4–0 United em Anfield (22/11), Yoro expulso aos 8' (cartão depois anulado) | ESPN, SI, AOL | ✅ |
+| Brentford 4–0 United em Old Trafford (29/11): 1ª vitória do Brentford em Old Trafford desde 1937; vaias e o canto "you're not fit to wear the shirt" | The Independent (via Livescore), SI | ✅ (o F365 diz Bournemouth por engano; 2 fontes dizem Brentford) |
+| Newcastle 2–1 United (02/12); Pochettino é o 1º técnico do United desde 1921 a perder os três primeiros jogos | SI, F365 | ✅ |
+| Coventry 3–1 (05/12), jogo atrasado ~95 min por protesto que bloqueou o ônibus em Carrington | 101 Great Goals, Sky | ✅ |
+| 1ª vez na lanterna desde abril de 1974; pior campanha do clube desde 1981-82 (3 pontos) | The Analyst | ✅ |
+| **Estúdio da Sky, 22/11 (após Anfield):** Carragher: "If the name wasn't Man Utd and you're watching their performances, you'd say they are a team in a relegation fight." / "I don't think they'll go down, but this idea that they haven't got a scrap on their hands, they have." | Sky Sports, 23/11 | ✅ texto · achar vídeo |
+| Neville, mesmo dia: "You wonder how low it can get. It's embarrassing. I don't believe they're in a relegation fight, they'll get out of this, but this is the worst Man Utd have been in 53 years." | Sky Sports, 23/11 (a ESPN cita "55 years") | ✅ · **confirmar o número pelo áudio** |
+| Keane, mesmo dia: "We're blaming the board, blaming ownership, blaming managers. When do the players take responsibility…? … everyone's coming off the pitch saying four is not too bad? I feel like swearing." / "I don't see United in a relegation battle." | AOL/Independent, ESPN | ✅ texto · achar vídeo |
+| Keane após Brentford (29/11): "A 4-0 at home defeat just seems like a normal weekend now." / "Just when you sit here saying it can't get any worse, then it does." | The Independent | ✅ |
+| Carragher após Newcastle (02/12): "If that shirt… didn't have a Manchester United badge on… we'd be saying this team is nailed on to go down." | Football365 | ✅ |
+| Pochettino, 04/12: "If we don't know where we are, in which place we are, who we are, it's difficult to take the right decision." / "the history of this badge is massive" | Football Muse / Livescore | ✅ |
+| Neville (Sky, dez/2026): "Manchester United have become a circus… They are in the relegation zone… It is unbelievable, considering the money invested and the size of the club." | Sports Mole, 08/12 | ✅ |
+| Carragher, Monday Night Football 14/12: "They're a big team in name… Forget the three-year plan. You've got to stay in the league." | Sky Sports | ✅ |
+| Pochettino, 13/12: "For me? Yes… I think we have enough quality… If we don't believe, we should give up." | Football Muse | ✅ |
+| Ten Hag (nov/2026) disse que é "certainly possible" o United entrar numa briga contra o rebaixamento | Yahoo / Manchester Evening News | ✅ (citação curta) |
+| United campeão europeu em 1968 e rebaixado em 1974; calcanhar de Denis Law (27/04/1974) não decidiu a queda | história | ✅ |
+| Ferguson chega em 06/11/1986 com o United em 21º de 22; perde a estreia por 2–0 em Oxford; termina em 11º | história | ✅ |
+| Discurso de Ferguson, 12/05/2013: "your job now is to stand by our new manager" | projeto Ferguson | ✅ — áudio de vídeo de torcedor |
+| **Descartado:** falas recentes do Ferguson (só posts do X), alerta do Gerrard (não confirmado), "too nice" do Mbeumo (não achado), probabilidades de supercomputador | — | ❌ |
 
-## Falas reais a buscar (ordem de prioridade)
-1. Carragher, Sky Sports, 02/12: a frase do escudo ("nailed on to go down"). É a abertura. Áudio curto + foto se o vídeo for da Sky.
-2. Pochettino, coletiva de 04/12: "If we don't know where we are… who we are…" (canal do clube, fundo do United).
-3. Pochettino, pós-Palace, 13/12: "For me? Yes… If we don't believe, we should give up."
-4. Carragher, Monday Night Football, 14/12: "big team in name" + "forget the three-year plan".
-5. Ferguson, 12/05/2013, vídeo de torcedor: "your job now is to stand by our new manager". Reaproveitar do projeto `video-production/ferguson/`.
-
-Direitos: nada de lance de jogo da Premier League. Imagem de jogo só em foto; treinos do United (canal do clube), coletivas, protestos (reportagem) e arquivo de 1974/1986 em foto.
+## Falas reais a buscar
+1. Carragher, Sky, 02/12: "nailed on to go down" (segundo 0).
+2. **Estúdio da Sky, 22/11:** Carragher "if the name wasn't Man Utd…", Neville "embarrassing… worst in 53 years", Keane "I feel like swearing". É uma conversa de verdade entre os três: o coração do vídeo.
+3. Keane, 29/11: "normal weekend… it can't get any worse, then it does".
+4. Pochettino, 04/12 e 13/12 (canal do clube).
+5. Neville, "circus" (Sky, dez).
+6. Carragher, MNF 14/12: "forget the three-year plan".
+7. Ferguson 2013 (vídeo de torcedor, já temos).
+Direitos: estúdio da Sky = áudio curto + foto ou close (sem placar nem lance de jogo da PL). Nada de lance de jogo.
 
 ---
 
 ## SCRIPT (EN, British)
 
-**COLD OPEN (0:00–0:45)**
+**COLD OPEN (0:00–0:50)**
 [CARRAGHER, Sky Sports, 2 Dec: "If that shirt those players are wearing didn't have a Manchester United badge on… we'd be saying this team is nailed on to go down."]
-Fifteen games into the season, Manchester United have eleven points. They are nineteenth in the Premier League, level on points with the team at the very bottom, and the only side in the division without an away win.
-On Sunday they lost two-one at Crystal Palace. Next Sunday they go to Arsenal, the league leaders.
-And according to Sky Sports, eighty-eight per cent of the teams that have been bottom of the Premier League on Christmas Day went down.
-The numbers are no longer ambiguous. What is still unclear is whether the people who love this club are ready to read them, because the badge on that shirt has spent fifty years telling them it could never happen here.
+Fifteen games. Eleven points. Nineteenth in the Premier League, level with the club at the very bottom, and the only team in the division that has not won a single game away from home.
+On Sunday, they lost at Crystal Palace. Next Sunday, they go to Arsenal, the leaders.
+Sky Sports has a statistic for teams in this position: eighty-eight per cent of the clubs that were bottom of the Premier League on Christmas Day went down.
+Every one of those numbers belongs to a relegation side. And yet almost nobody will say the word out loud, because the badge on that shirt has spent fifty-two years convincing everyone that it simply cannot happen at Manchester United.
+It can. And the people who know the club best are the ones struggling most to admit it.
 
-**1 — THE LAST TIME (0:45–2:00)**
-It did happen here once.
-In May 1968, Manchester United became the first English club to win the European Cup. Six years later, in April 1974, they were relegated.
-Most supporters remember that season for one moment: Denis Law, a United legend, back-heeling the ball into his old club's net for Manchester City at Old Trafford. Law barely celebrated. But the goal did not relegate United. Results elsewhere had already done it.
-That detail matters, because it shows how a great club tells the story of its own fall. It remembers the cruel, symbolic moment and forgets the months of decline that made it possible.
-Earlier this month, United dropped to the bottom of the table for the first time since April 1974.
-And the man brought in to stop the slide had just started, with a sentence nobody at Old Trafford wanted to hear.
+**1 — THE DENIAL (0:50–2:30)**
+Sunday the twenty-second of November. Anfield. Mauricio Pochettino's first game in charge ends four-nil, and in the Sky Sports studio three men who built their careers on brutal honesty sit down to judge what they have just seen.
+Jamie Carragher goes first.
+[CARRAGHER, Sky, 22 Nov: "If the name wasn't Man Utd and you're watching their performances, you'd say they are a team in a relegation fight."]
+Gary Neville, a United captain for years, goes further than he ever has about his own club.
+[NEVILLE, Sky, 22 Nov: "You wonder how low it can get. It's embarrassing… this is the worst Man Utd have been in 53 years."]
+And Roy Keane, the most feared captain in the club's history, is furious.
+[KEANE, Sky, 22 Nov: "We're blaming the board, blaming ownership, blaming managers. When do the players take responsibility?… I feel like swearing."]
+Now listen to how each of them finishes the thought. Neville says he does not believe United are in a relegation fight. Keane says he does not see United in a relegation battle. Carragher says he does not think they will go down.
+Three of the sharpest voices in English football describe a relegation team in detail, and then all three stop one word short.
+That is not a failure of analysis. It is the power of the badge. And over the following week, it was tested again.
 
-**2 — THE MANAGER WHO SAID IT (2:00–3:20)**
-Mauricio Pochettino replaced Michael Carrick on the eighteenth of November, with the team eighteenth.
-He lost at Anfield four-nil. He lost his next game by the same score. Then he lost two-one at Newcastle, and became the first United manager since 1921 to lose his first three matches.
-Before his fourth, at home to Coventry, he was asked whether this was a relegation fight.
+**2 — A NORMAL WEEKEND (2:30–3:40)**
+Saturday the twenty-ninth of November. Old Trafford. Brentford win four-nil, their first win at the ground since 1937.
+The stadium boos, and part of the crowd sings that the players are not fit to wear the shirt.
+In the studio, Keane no longer sounds angry. He sounds resigned.
+[KEANE, Sky, 29 Nov: "A 4-0 at home defeat just seems like a normal weekend now… Just when you sit here saying it can't get any worse, then it does."]
+Four days later, United lose two-one at Newcastle, and Pochettino becomes the first United manager since 1921 to lose his first three games.
+A four-nil defeat at home has become normal. And the man hired to fix it is about to say what the legends would not.
+
+**3 — THE MAN WHO SAID IT (3:40–4:50)**
+Before his fourth match, against Coventry, Pochettino is asked the question everybody else has been dancing around.
 [POCHETTINO, 4 Dec: "I am realistic because we need to see the reality. If we don't know where we are, in which place we are, who we are, it's difficult to take the right decision."]
-In the same press conference, he reminded everyone that the history of this badge is massive.
-Both things are true. And that is exactly the problem: the history is the reason United feel safe, and the reality is the reason they are not.
+In the same press conference, he adds that the history of this badge is massive.
+Think about those two sentences together. The reality is the reason United should be afraid. The history is the reason nobody is.
+And the last time those two things collided, it ended in the Second Division.
 
-**3 — WHAT THE NUMBERS SAY (3:20–4:40)**
-Look at the season without the crest.
-After thirteen games, United had eight points, the fewest the club has ever had at that stage since a win became worth three points in 1981.
-They went eleven matches without a win.
-After the defeat at Newcastle, Luke Shaw said the players were not doing enough, and that defensive instructions were not being followed.
-And on Monday Night Football, Jamie Carragher went further than any United player could.
-[CARRAGHER, Sky, 14 Dec: "They're a big team in name, Man Utd, but you can't keep playing like a top team… Forget the three-year plan. You've got to stay in the league."]
-That is the paradox in one sentence. The team still defends like a club that expects to be at the top, with a high line and space behind it, while the table says it is fighting to stay up.
+**4 — THE LAST TIME (4:50–6:00)**
+May 1968. Manchester United become the first English club to win the European Cup.
+April 1974. Six years later, they are relegated.
+Ask most supporters about that season and they will tell you about one moment: Denis Law, a United legend, back-heeling the ball into his old club's net for Manchester City at Old Trafford, and barely celebrating.
+It is the perfect tragic image. It is also misleading. Law's goal did not send United down. Results elsewhere had already done it.
+A great club remembers the cruel moment and forgets the months of decline that made it possible.
+Earlier this month, United were bottom of the table for the first time since April 1974.
+And the club's own history holds the answer to what comes next, because the greatest era United ever had began near the bottom of the table.
 
-**4 — THE MAN WHO STARTED AT THE BOTTOM (4:40–6:10)**
-There is a reason United supporters find it so hard to believe the worst. For twenty-six years, the worst never came.
-On the sixth of November 1986, Alex Ferguson arrived at a club that was twenty-first out of twenty-two in the old First Division. Two days later he lost his first game, two-nil at Oxford.
-He did not promise a dynasty that season. He kept United up, finished eleventh, and only then started to build.
-Thirty-eight trophies later, his last message from the Old Trafford pitch was about patience.
+**5 — THE MAN WHO STARTED AT THE BOTTOM (6:00–7:30)**
+On the sixth of November 1986, Alex Ferguson arrived at a Manchester United side that was twenty-first out of twenty-two. Two days later, he lost his first game, two-nil at Oxford.
+He did not promise a dynasty. He kept United up, finished eleventh, and only then started to build.
+Twenty-six years and thirty-eight trophies later, his final message from the Old Trafford pitch was about patience.
 [FERGUSON, 12 May 2013: "When we had bad times here, the club stood by me… your job now is to stand by our new manager."]
-Since that day, United have changed manager eight times.
-And the habit Ferguson left behind, the belief that United always find a way, has quietly become something else: a reason not to panic when panic would be the rational response.
-Ferguson's own first season says the opposite. Survival came first, and the club that recognised it was in trouble was the one that recovered.
+Since that speech, United have changed manager eight times.
+And the faith Ferguson left behind, the certainty that United always find a way, has turned into something dangerous. It is the reason a four-nil defeat feels like bad luck instead of a warning.
+Ferguson's own first season says the opposite. He looked at the table, accepted where the club was, and survived first.
 
-**5 — THE ANGER IN THE STANDS (6:10–7:20)**
-To be fair to the supporters, many of them can see that something has gone badly wrong.
-On the fifth of December, protesters stopped the team bus from leaving the training ground, and the match against Coventry kicked off around ninety-five minutes late.
-Their anger is aimed at the owners, at the Glazers and Sir Jim Ratcliffe, and at plans to leave Old Trafford for a new hundred-thousand-seat stadium.
-That afternoon, United won three-one, and moved out of the bottom two.
-For a few days, it felt as if the badge had done its job again.
-Eight days later they lost at Selhurst Park, and were back level with the bottom club.
-Anger at the owners is not the same as accepting the table. A supporter can protest about the future of the stadium and still believe, deep down, that a club this size cannot possibly be playing in the Championship next season.
+**6 — THE CIRCUS (7:30–8:40)**
+To be fair, the supporters can see that something is badly wrong. They just point at different culprits.
+On the fifth of December, protesters stopped the team bus from leaving the training ground, and the match against Coventry kicked off around ninety-five minutes late. Their anger was aimed at the Glazers, at Sir Jim Ratcliffe, and at plans to leave Old Trafford for a new hundred-thousand-seat stadium.
+Gary Neville summed up the mood.
+[NEVILLE, Sky, Dec: "Manchester United have become a circus… They are in the relegation zone… It is unbelievable, considering the money invested and the size of the club."]
+That afternoon, United beat Coventry three-one. For a week, it felt as if the badge had rescued them again.
+Then they lost at Selhurst Park, and were back level with the bottom club.
+Anger at the owners is not the same as accepting the table. You can protest about the future of the stadium and still believe, deep down, that a club this size cannot possibly be in the Championship next season.
 
-**6 — THE CASE FOR STAYING UP (7:20–8:30)**
-There is a genuine case that United will survive.
-They are only two points from safety, with more than half the season to play.
-Carragher himself admitted that many people, and maybe he is one of them, still believe United will not go down.
-And after the defeat at Palace, Pochettino was asked if this squad could stay up.
-[POCHETTINO, 13 Dec: "For me? Yes… I think we have enough quality. Now it is about working hard, and to keep believing. If we don't believe, we should give up."]
-He is probably right that the quality exists. Players like Bruno Fernandes, Matheus Cunha and Bryan Mbeumo should not be in the bottom three.
-But that is the same reasoning every relegated club with a good squad has used. Quality protects you only when the team plays like it knows where it is.
+**7 — THE LAST LINE OF DEFENCE (8:40–9:50)**
+There is a real case for survival. United are two points from safety, with more than half the season left, and a squad with Bruno Fernandes, Matheus Cunha and Bryan Mbeumo should not be in the bottom three.
+Pochettino believes it.
+[POCHETTINO, 13 Dec: "For me? Yes… I think we have enough quality… If we don't believe, we should give up."]
+But on Monday night, Carragher explained why quality is not enough.
+[CARRAGHER, Sky, 14 Dec: "They're a big team in name, Man Utd, but you can't keep playing like a top team… Forget the three-year plan. You've got to stay in the league."]
+That is the badge again, this time on the pitch. A team defending with a high line and space behind it, the way big clubs do, while the table says it is fighting to survive.
+Even Erik ten Hag, sacked two years ago, has said a relegation battle is certainly possible.
 
-**7 — THE UNTHINKABLE (8:30–9:40)**
-So here is the uncomfortable conclusion.
-Relegation is still not the most likely outcome for Manchester United. But it is no longer unthinkable, and the biggest risk might be continuing to treat it as if it were.
-The players have to defend like a team at the bottom. The manager has to win ugly before he builds anything beautiful. And the supporters have to accept that a fifty-two-year-old memory is not a guarantee.
-In 1974, the club found out too late.
-In 1986, Ferguson's first job was simply to keep them up.
-This time, the warning is on the table in black and white: eleven points, fifteen games, nineteenth place, and Arsenal away next.
-Take the badge off the shirt, and the answer is obvious.
+**8 — THE UNTHINKABLE (9:50–10:50)**
+So here is the uncomfortable truth.
+Relegation is still not the most likely outcome. But Manchester United are no longer protected by their size, and the biggest danger is the belief that they are.
+The players have to defend like a team at the bottom. The manager has to win ugly before he builds anything beautiful. The legends have to finish their sentences. And the supporters have to accept that a fifty-two-year-old memory is not a guarantee.
+In 1974, the club found out too late. In 1986, Ferguson's first job was simply to keep them up.
+Eleven points. Fifteen games. Nineteenth. Arsenal away.
+Take the badge off the shirt, and nobody would hesitate.
 The unthinkable is happening to Manchester United.
 
 ---
 
 ## ROTEIRO (PT — só para validação)
 
-**ABERTURA (0:00–0:45)**
-[CARRAGHER, Sky Sports, 2/12: "Se a camisa que esses jogadores vestem não tivesse o escudo do Manchester United… a gente estaria dizendo que esse time vai cair com certeza."]
-Quinze jogos na temporada, e o Manchester United tem onze pontos. Está em 19º na Premier League, empatado em pontos com o lanterna, e é o único time da liga sem vitória fora de casa.
-No domingo, perdeu por 2 a 1 para o Crystal Palace. No próximo domingo, visita o Arsenal, o líder.
-E, segundo a Sky Sports, 88% dos times que estavam em último na Premier League no dia de Natal foram rebaixados.
-Os números já não deixam dúvida. O que ainda não está claro é se quem ama esse clube está pronto para lê-los, porque o escudo naquela camisa passou cinquenta anos dizendo que isso nunca aconteceria aqui.
+**ABERTURA (0:00–0:50)**
+[CARRAGHER, Sky, 2/12: "Se a camisa que esses jogadores vestem não tivesse o escudo do Manchester United… a gente estaria dizendo que esse time vai cair com certeza."]
+Quinze jogos. Onze pontos. 19º na Premier League, empatado com o lanterna, e o único time da liga que não venceu nenhum jogo fora de casa.
+No domingo, perdeu para o Crystal Palace. No próximo domingo, visita o Arsenal, o líder.
+A Sky Sports tem uma estatística para times nessa situação: 88% dos clubes que estavam em último no dia de Natal foram rebaixados.
+Todos esses números são de time rebaixado. E mesmo assim quase ninguém fala a palavra em voz alta, porque o escudo naquela camisa passou cinquenta e dois anos convencendo todo mundo de que isso simplesmente não pode acontecer com o Manchester United.
+Pode. E quem conhece o clube melhor é justamente quem mais tem dificuldade de admitir.
 
-**1 — A ÚLTIMA VEZ (0:45–2:00)**
-Já aconteceu aqui uma vez.
-Em maio de 1968, o United foi o primeiro clube inglês a ganhar a Copa dos Campeões. Seis anos depois, em abril de 1974, foi rebaixado.
-A maioria dos torcedores lembra daquela temporada por um momento: Denis Law, ídolo do United, fazendo de calcanhar o gol do City em Old Trafford contra o ex-clube. Law quase não comemorou. Mas o gol não rebaixou o United. Os outros resultados já tinham feito isso.
-Esse detalhe importa, porque mostra como um clube gigante conta a história da própria queda. Lembra do momento cruel e simbólico, e esquece os meses de decadência que tornaram tudo possível.
-No começo deste mês, o United caiu para a lanterna pela primeira vez desde abril de 1974.
-E o homem contratado para parar a queda tinha acabado de chegar, com uma frase que ninguém em Old Trafford queria ouvir.
+**1 — A NEGAÇÃO (0:50–2:30)**
+Domingo, 22 de novembro. Anfield. O primeiro jogo do Pochettino termina 4 a 0, e no estúdio da Sky três homens que construíram a carreira na honestidade brutal sentam para julgar o que acabaram de ver.
+O Carragher fala primeiro.
+[CARRAGHER, Sky, 22/11: "Se o nome não fosse Man United e você visse essas atuações, diria que é um time brigando contra o rebaixamento."]
+O Gary Neville, capitão do United por anos, vai mais longe do que jamais foi sobre o próprio clube.
+[NEVILLE, Sky, 22/11: "Você se pergunta até onde isso pode descer. É vergonhoso… esse é o pior Man United em 53 anos."]
+E o Roy Keane, o capitão mais temido da história do clube, está furioso.
+[KEANE, Sky, 22/11: "Estamos culpando a diretoria, os donos, os técnicos. Quando é que os jogadores vão assumir a responsabilidade?… Dá vontade de xingar."]
+Agora repare como cada um termina o raciocínio. O Neville diz que não acredita que o United esteja brigando contra o rebaixamento. O Keane diz que não vê o United numa briga contra o rebaixamento. O Carragher diz que não acha que eles vão cair.
+Três das vozes mais afiadas do futebol inglês descrevem um time rebaixável em detalhes, e os três param a uma palavra do fim.
+Isso não é erro de análise. É o poder do escudo. E na semana seguinte ele foi testado de novo.
 
-**2 — O TÉCNICO QUE DISSE (2:00–3:20)**
-Mauricio Pochettino substituiu Michael Carrick em 18 de novembro, com o time em 18º.
-Perdeu de 4 a 0 em Anfield. Perdeu o jogo seguinte pelo mesmo placar. Depois perdeu de 2 a 1 em Newcastle e virou o primeiro técnico do United desde 1921 a perder os três primeiros jogos.
-Antes do quarto, contra o Coventry em casa, perguntaram se aquilo era briga contra o rebaixamento.
+**2 — UM FIM DE SEMANA NORMAL (2:30–3:40)**
+Sábado, 29 de novembro. Old Trafford. O Brentford ganha de 4 a 0, a primeira vitória deles no estádio desde 1937.
+O estádio vaia, e parte da torcida canta que os jogadores não merecem vestir a camisa.
+No estúdio, o Keane já não parece bravo. Parece resignado.
+[KEANE, Sky, 29/11: "Perder de 4 a 0 em casa já parece um fim de semana normal… Quando você acha que não pode piorar, piora."]
+Quatro dias depois, o United perde de 2 a 1 em Newcastle, e o Pochettino vira o primeiro técnico do United desde 1921 a perder os três primeiros jogos.
+Um 4 a 0 em casa virou normal. E o homem contratado para consertar isso está prestes a dizer o que os ídolos não disseram.
+
+**3 — O HOMEM QUE DISSE (3:40–4:50)**
+Antes do quarto jogo, contra o Coventry, perguntam ao Pochettino o que todo mundo estava evitando.
 [POCHETTINO, 4/12: "Sou realista, porque precisamos ver a realidade. Se a gente não sabe onde está, em que lugar está, quem a gente é, fica difícil tomar a decisão certa."]
-Na mesma coletiva, ele lembrou que a história desse escudo é enorme.
-As duas coisas são verdade. E esse é exatamente o problema: a história é o motivo de o United se sentir seguro, e a realidade é o motivo de não estar.
+Na mesma coletiva, ele acrescenta que a história desse escudo é enorme.
+Pense nessas duas frases juntas. A realidade é o motivo para o United ter medo. A história é o motivo para ninguém ter.
+E a última vez que essas duas coisas se chocaram, terminou na Segunda Divisão.
 
-**3 — O QUE OS NÚMEROS DIZEM (3:20–4:40)**
-Olhe a temporada sem o escudo.
-Depois de treze jogos, o United tinha oito pontos, o menor número do clube nessa altura desde que a vitória passou a valer três pontos, em 1981.
-Ficou onze jogos sem vencer.
-Depois da derrota em Newcastle, o Luke Shaw disse que os jogadores não estavam fazendo o suficiente e que instruções defensivas não estavam sendo seguidas.
-E no Monday Night Football, o Jamie Carragher foi mais longe do que qualquer jogador do United poderia ir.
-[CARRAGHER, Sky, 14/12: "Eles são um time grande no nome, o Man United, mas não dá para continuar jogando como time de cima… Esqueça o plano de três anos. Você tem que ficar na liga."]
-Esse é o paradoxo numa frase só. O time ainda defende como um clube que espera estar no topo, com linha alta e espaço nas costas, enquanto a tabela diz que ele está brigando para não cair.
+**4 — A ÚLTIMA VEZ (4:50–6:00)**
+Maio de 1968. O Manchester United é o primeiro clube inglês a ganhar a Copa dos Campeões.
+Abril de 1974. Seis anos depois, é rebaixado.
+Pergunte à maioria dos torcedores sobre aquela temporada e eles vão falar de um momento: Denis Law, ídolo do United, fazendo de calcanhar o gol do City em Old Trafford, quase sem comemorar.
+É a imagem trágica perfeita. E também é enganosa. O gol do Law não rebaixou o United. Os outros resultados já tinham feito isso.
+Um clube gigante lembra do momento cruel e esquece os meses de decadência que tornaram tudo possível.
+No começo deste mês, o United ficou na lanterna pela primeira vez desde abril de 1974.
+E a própria história do clube mostra o que vem depois, porque a maior era do United começou perto da lanterna.
 
-**4 — O HOMEM QUE COMEÇOU LÁ EMBAIXO (4:40–6:10)**
-Há um motivo para o torcedor do United ter tanta dificuldade de acreditar no pior. Durante vinte e seis anos, o pior nunca veio.
-Em 6 de novembro de 1986, Alex Ferguson chegou a um clube que estava em 21º de 22 na antiga Primeira Divisão. Dois dias depois, perdeu a estreia por 2 a 0 em Oxford.
-Ele não prometeu uma dinastia naquela temporada. Manteve o United na divisão, terminou em 11º, e só depois começou a construir.
-Trinta e oito títulos depois, a última mensagem dele no gramado de Old Trafford foi sobre paciência.
+**5 — O HOMEM QUE COMEÇOU LÁ EMBAIXO (6:00–7:30)**
+Em 6 de novembro de 1986, Alex Ferguson chegou a um United que estava em 21º de 22. Dois dias depois, perdeu a estreia por 2 a 0 em Oxford.
+Ele não prometeu dinastia. Manteve o United na divisão, terminou em 11º, e só depois começou a construir.
+Vinte e seis anos e trinta e oito títulos depois, a última mensagem dele no gramado de Old Trafford foi sobre paciência.
 [FERGUSON, 12/05/2013: "Quando tivemos tempos ruins aqui, o clube ficou do meu lado… agora o trabalho de vocês é ficar do lado do nosso novo técnico."]
-Desde aquele dia, o United trocou de técnico oito vezes.
-E o hábito que o Ferguson deixou, a crença de que o United sempre dá um jeito, virou outra coisa sem ninguém perceber: um motivo para não entrar em pânico quando o pânico seria a reação racional.
-A primeira temporada do próprio Ferguson diz o contrário. Primeiro veio a sobrevivência, e o clube que reconheceu que estava em apuros foi o que se recuperou.
+Desde aquele discurso, o United trocou de técnico oito vezes.
+E a fé que o Ferguson deixou, a certeza de que o United sempre dá um jeito, virou algo perigoso. É o motivo de um 4 a 0 parecer azar em vez de aviso.
+A primeira temporada do próprio Ferguson diz o contrário. Ele olhou para a tabela, aceitou onde o clube estava e se salvou primeiro.
 
-**5 — A RAIVA NAS ARQUIBANCADAS (6:10–7:20)**
-É justo dizer que muitos torcedores enxergam que algo deu muito errado.
-Em 5 de dezembro, manifestantes impediram o ônibus do time de sair do centro de treinamento, e o jogo contra o Coventry começou cerca de noventa e cinco minutos atrasado.
-A raiva é contra os donos, os Glazers e Sir Jim Ratcliffe, e contra o plano de trocar Old Trafford por um estádio novo de cem mil lugares.
-Naquela tarde, o United venceu por 3 a 1 e saiu das duas últimas posições.
-Por alguns dias, pareceu que o escudo tinha feito o trabalho de novo.
-Oito dias depois, perdeu em Selhurst Park e voltou a empatar em pontos com o lanterna.
-Raiva dos donos não é o mesmo que aceitar a tabela. Um torcedor pode protestar pelo futuro do estádio e ainda acreditar, lá no fundo, que um clube desse tamanho não tem como estar jogando a Championship na próxima temporada.
+**6 — O CIRCO (7:30–8:40)**
+É justo dizer que os torcedores enxergam que algo está muito errado. Só apontam culpados diferentes.
+Em 5 de dezembro, manifestantes impediram o ônibus do time de sair do CT, e o jogo contra o Coventry começou cerca de noventa e cinco minutos atrasado. A raiva era contra os Glazers, contra Sir Jim Ratcliffe e contra o plano de trocar Old Trafford por um estádio novo de cem mil lugares.
+O Gary Neville resumiu o clima.
+[NEVILLE, Sky, dez/2026: "O Manchester United virou um circo… Estão na zona de rebaixamento… É inacreditável, com o dinheiro investido e o tamanho do clube."]
+Naquela tarde, o United ganhou do Coventry por 3 a 1. Por uma semana, pareceu que o escudo tinha salvado o time de novo.
+Depois perdeu em Selhurst Park e voltou a empatar com o lanterna.
+Raiva dos donos não é o mesmo que aceitar a tabela. Dá para protestar pelo futuro do estádio e ainda acreditar, lá no fundo, que um clube desse tamanho não tem como estar na Championship na próxima temporada.
 
-**6 — OS MOTIVOS PARA ACREDITAR (7:20–8:30)**
-Existe um argumento sério de que o United vai se salvar.
-Está só dois pontos atrás da zona segura, com mais da metade da temporada pela frente.
-O próprio Carragher admitiu que muita gente, talvez ele também, ainda acredita que o United não cai.
-E depois da derrota para o Palace, perguntaram ao Pochettino se esse elenco pode se salvar.
-[POCHETTINO, 13/12: "Para mim? Sim… Acho que temos qualidade suficiente. Agora é trabalhar duro e continuar acreditando. Se a gente não acreditar, é melhor desistir."]
-Ele provavelmente tem razão quanto à qualidade. Jogadores como Bruno Fernandes, Matheus Cunha e Bryan Mbeumo não deveriam estar entre os três últimos.
-Mas esse é o mesmo raciocínio que todo time rebaixado com bom elenco já usou. Qualidade só protege quando o time joga sabendo onde está.
+**7 — A ÚLTIMA LINHA DE DEFESA (8:40–9:50)**
+Existe um argumento real para a salvação. O United está dois pontos atrás da zona segura, com mais da metade da temporada pela frente, e um elenco com Bruno Fernandes, Matheus Cunha e Bryan Mbeumo não deveria estar entre os três últimos.
+O Pochettino acredita.
+[POCHETTINO, 13/12: "Para mim? Sim… Acho que temos qualidade suficiente… Se a gente não acreditar, é melhor desistir."]
+Mas na segunda à noite, o Carragher explicou por que qualidade não basta.
+[CARRAGHER, Sky, 14/12: "Eles são um time grande no nome, mas não dá para continuar jogando como time de cima… Esqueça o plano de três anos. Você tem que ficar na liga."]
+É o escudo de novo, agora dentro de campo. Um time defendendo com linha alta e espaço nas costas, como os grandes fazem, enquanto a tabela diz que ele luta para sobreviver.
+Até o Erik ten Hag, demitido há dois anos, disse que uma briga contra o rebaixamento é perfeitamente possível.
 
-**7 — O IMPENSÁVEL (8:30–9:40)**
-Então, a conclusão desconfortável.
-O rebaixamento ainda não é o resultado mais provável para o Manchester United. Mas deixou de ser impensável, e o maior risco talvez seja continuar tratando como se fosse.
-Os jogadores precisam defender como um time lá de baixo. O técnico precisa ganhar feio antes de construir qualquer coisa bonita. E os torcedores precisam aceitar que uma lembrança de cinquenta e dois anos não é garantia.
-Em 1974, o clube descobriu tarde demais.
-Em 1986, o primeiro trabalho do Ferguson foi simplesmente manter o time na divisão.
-Desta vez, o aviso está na tabela, preto no branco: onze pontos, quinze jogos, 19º lugar, e o Arsenal fora de casa no próximo jogo.
-Tire o escudo da camisa, e a resposta é óbvia.
+**8 — O IMPENSÁVEL (9:50–10:50)**
+Então, a verdade desconfortável.
+O rebaixamento ainda não é o resultado mais provável. Mas o Manchester United não está mais protegido pelo próprio tamanho, e o maior perigo é acreditar que está.
+Os jogadores precisam defender como time lá de baixo. O técnico precisa ganhar feio antes de construir algo bonito. Os ídolos precisam terminar as frases. E o torcedor precisa aceitar que uma lembrança de cinquenta e dois anos não é garantia.
+Em 1974, o clube descobriu tarde demais. Em 1986, o primeiro trabalho do Ferguson foi só manter o time na divisão.
+Onze pontos. Quinze jogos. 19º. Arsenal fora.
+Tire o escudo da camisa, e ninguém hesitaria.
 O impensável está acontecendo com o Manchester United.

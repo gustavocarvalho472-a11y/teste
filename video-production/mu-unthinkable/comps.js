@@ -183,3 +183,27 @@ C.monitor = p => [`<div class="abs" style="inset:0;background:radial-gradient(el
     ${p.lt ? H('LT', 'left:250px;top:770px;opacity:0;background:rgba(10,10,12,.85);padding:16px 26px', `<div style="font:700 40px Inter">${p.lt[0]}</div><div class="src" style="margin-top:4px">${p.lt[1]}</div>`) : ''}
     ${(p.subs || []).map((x, i) => H('sub SB' + i, 'opacity:0;bottom:40px', x[2])).join('')}${GRAIN}`,
   (el, t, pr) => { const f = q(el, '.L'); f.src = SEQ(p.seq, 1 + Math.min(p.n - 1, Math.floor(t * 30))); const m = q(el, '.MON'); m.style.transform = `scale(${1 + .04 * io(pr)})`; ovUpd(el, t, pr, p.subs); }];
+// ---- results run + counters (motion stats) ----------------------------------------------------------
+C.results = p => { const R = p.rows; const bg = p.img ? `<img class="cover L" src="${P(p.img)}" style="filter:grayscale(1) brightness(.28)">` : '';
+  return [`<div class="abs" style="inset:0;background:#0b0c0f"></div>${bg}<div class="abs" style="inset:0;background:linear-gradient(90deg,rgba(11,12,15,.96) 0%,rgba(11,12,15,.75) 55%,rgba(11,12,15,.92))"></div>
+    ${slate(p.kicker, 'risk')}
+    <div class="abs" style="left:96px;top:150px;width:860px">${R.map((r, i) => `<div class="RW R${i}" style="position:relative;display:flex;align-items:center;height:132px;margin-bottom:18px;background:rgba(23,26,31,.92);border-left:10px solid ${r[3] === 'W' ? '#3DBE6A' : 'var(--risk)'};opacity:0">
+        <div style="width:150px;font:700 30px Inter;letter-spacing:.14em;color:#9aa0a7;padding-left:30px">${r[0]}</div>
+        <div style="flex:1;font:800 46px Inter">${r[1]}</div>
+        <div style="width:190px;font:700 84px/1 Barlow;text-align:right;padding-right:30px">${r[2]}</div>
+        <div class="ST" style="position:absolute;right:-118px;top:22px;width:88px;height:88px;border-radius:50%;border:5px solid ${r[3] === 'W' ? '#3DBE6A' : 'var(--risk)'};color:${r[3] === 'W' ? '#3DBE6A' : 'var(--risk)'};font:800 50px/78px Barlow;text-align:center;transform:rotate(-12deg) scale(1.6);opacity:0;background:rgba(11,12,15,.9)">${r[3]}</div></div>`).join('')}</div>
+    ${(p.counters || []).map((c, i) => H('K' + i, `right:96px;top:${150 + i * 330}px;width:700px;text-align:right;opacity:0`, `<div class="KN" style="font:700 210px/0.9 Barlow;color:${c[2] || '#fff'}">0</div><div style="font:800 30px Inter;letter-spacing:.08em;margin-top:8px;white-space:nowrap">${c[1]}</div>`)).join('')}
+    ${p.final ? H('FN', 'left:0;right:0;bottom:64px;text-align:center;font:800 64px Inter;letter-spacing:-.01em;opacity:0', p.final) : ''}
+    ${label(p.src || '', 'left:96px;bottom:24px')}${GRAIN}`,
+  (el, t, pr) => { const L = q(el, '.L'); if (L) cam(L, pr, 1, 1.08);
+    R.forEach((r, i) => { const t0 = .15 + i * (p.step || .75); const e = q(el, '.R' + i), rr = rise(t, t0, .25); e.style.opacity = rr; e.style.transform = `translateX(${(1 - rr) * -60}px)`;
+      const s = q(e, '.ST'), sr = rise(t, t0 + .3, .15); s.style.opacity = sr; s.style.transform = `rotate(-12deg) scale(${1.6 - .6 * sr})`; });
+    const c0 = (p.cstart ?? 4.2); (p.counters || []).forEach((c, i) => { const e = q(el, '.K' + i); const r = rise(t, c0 + i * .5, .3); e.style.opacity = r;
+      const v = c[0] * io((t - c0 - i * .5) / 1.2); q(e, '.KN').textContent = (c[3] || '') + Math.round(v) + (c[4] || ''); });
+    const f = q(el, '.FN'); if (f) { const r = rise(t, p.fstart ?? 7.6, .3); f.style.opacity = r; f.style.transform = `translateY(${(1 - r) * 16}px)`; } ovUpd(el, t, pr); }];
+};
+// ---- statement with photo background and line-by-line reveal --------------------------------------------
+C.statement2 = p => [`<img class="cover L" src="${P(p.img)}" style="object-position:${p.pos || '50% 40%'};filter:grayscale(1) brightness(.3) contrast(1.1)">
+    <div class="abs" style="inset:0;background:linear-gradient(90deg,rgba(7,8,10,.9) 30%,rgba(7,8,10,.35))"></div>
+    ${p.lines.map((l, i) => H('SL' + i, `left:96px;top:${(1080 - p.lines.length * 132) / 2 + i * 132}px;font:800 118px/1.05 Inter;letter-spacing:-.02em;opacity:0;white-space:nowrap`, l)).join('')}${GRAIN}`,
+  (el, t, pr) => { cam(q(el, '.L'), pr, 1.0, 1.1, ...(p.f || [60, 40])); p.lines.forEach((l, i) => { const e = q(el, '.SL' + i), r = rise(t, .15 + i * (p.gap || .5), .35); e.style.opacity = r; e.style.transform = `translateY(${(1 - r) * 24}px)`; }); }];

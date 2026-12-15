@@ -48,8 +48,11 @@ SB('assets/vo/CAR1.wav', [(1, P('ot_05.jpg', pos='50% 60%', s=[1.0, 1.1], f=[50,
    (1.1, P('car_06.jpg', panel='left', pos='50% 30%', lt=['Jamie Carragher', 'Sky Sports · after Newcastle 2–1 Man Utd · 2 Dec 2026'], acc='risk', label='Audio · Sky Sports')),
    (1, P('ot_14.jpg', pos='50% 40%', s=[1.08, 1.0], f=[50, 30]))],
    [[0, 6.2, '“If that shirt those players are wearing didn’t have a Manchester United badge on,'], [6.2, 9.6, 'and had another badge… let’s say a promoted team,'], [9.6, 15, 'we’d be saying this team is <span style="color:var(--lime)">nailed on to go down</span>.”']])
-B('M01', [(1.3, G('number', n='11', kicker='Premier League · after 15 games', acc='risk', cap='POINTS. 19TH. LEVEL WITH THE BOTTOM CLUB.', sub='The only side in the division without an away win', img='ot_20.jpg', pos='50% 50%', src='Source: Premier League table, 14 Dec 2026')), (1, P('ot_12.jpg', pos='50% 50%', f=[50, 40], s=[1.0, 1.08]))])
-B('M02', [(1, G('statement', text='SO WHY WON’T ANYONE<br><span style="color:var(--risk)">SAY THE WORD?</span>'))])
+B('M01', [(1, G('results', kicker='Pochettino’s five Premier League games', img='ot_20.jpg', step=.7, cstart=3.9, fstart=7.4,
+    rows=[['22 NOV', 'Liverpool (A)', '4–0', 'L'], ['29 NOV', 'Brentford (H)', '0–4', 'L'], ['2 DEC', 'Newcastle (A)', '2–1', 'L'], ['5 DEC', 'Coventry (H)', '3–1', 'W'], ['13 DEC', 'Crystal Palace (A)', '2–1', 'L']],
+    counters=[[32, 'GOALS CONCEDED IN 15 GAMES', 'var(--risk)'], [8, 'DEFEATS · 0 AWAY WINS', '#fff']],
+    final='11 POINTS · <span style="color:var(--risk)">19TH</span> · LEVEL WITH THE BOTTOM CLUB', src='Source: Premier League, 14 Dec 2026 · scores shown home–away'))])
+B('M02', [(1, G('statement2', img='ot_19.jpg', pos='50% 60%', gap=.45, lines=['SO WHY WON’T', 'ANYONE', '<span style="color:var(--risk)">SAY THE WORD?</span>']))])
 B('M03', [(1, MON('SLAP', 9.0))])
 SB('assets/vo/CAR2.wav', MON('DEB', 920.4, lt=['Jamie Carragher', 'Liverpool 4–0 Man Utd · Sky Sports']), [[0, 3.2, '“No one believes they are. <span style="color:var(--lime)">No one will say they are.</span>”']])
 SB('assets/vo/NEV1a.wav', MON('DEB', 1223.3), [[0, 2.2, '“You wonder how low it can get…”']], tail=.1)
@@ -58,7 +61,7 @@ SB('assets/vo/KEA.wav', MON('SLAP', 6.1, lt=['Roy Keane', 'Former Manchester Uni
 SB('assets/vo/WAKE.wav', MON('SLAP', 21.9), [[0, 4, '“Wake up. Wake up. <span style="color:var(--lime)">You play for Man United.</span>”']])
 B('M04', [(1, P('nev_27.jpg', pos='50% 30%', f=[45, 35], s=[1.0, 1.08]))])
 SB('assets/vo/NEVDENY.wav', MON('DEB', 1073.0), [[0, 3.3, '“I don’t believe they’re in a <span style="color:var(--lime)">relegation fight</span>, Dave.”']], tail=.4)
-B('M05', [(1, G('statement', text='THREE LEGENDS.<br><span style="color:var(--risk)">ONE MISSING WORD.</span>'))])
+B('M05', [(1, G('statement2', img='car_07.jpg', pos='50% 30%', gap=.9, lines=['THREE LEGENDS.', '<span style="color:var(--risk)">ONE MISSING WORD.</span>']))])
 B('M06', [(1, P('ot_23.jpg', pos='50% 50%', s=[1.0, 1.08], f=[40, 50], slate='Old Trafford', acc='risk'))])
 B('M07', [(1.4, G('number', n='88%', kicker='Bottom of the Premier League on Christmas Day', acc='risk', cap='WERE RELEGATED', sub='Next: Arsenal (A), Sunday 20 December', img='ot_18.jpg', pos='50% 50%', src='Source: Sky Sports, 14 Dec 2026')), (1, P('ot_19.jpg', pos='50% 60%', s=[1.0, 1.1], f=[50, 60]))])
 

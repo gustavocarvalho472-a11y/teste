@@ -211,3 +211,33 @@ C.statement2 = p => [`<img class="cover L" src="${P(p.img)}" style="object-posit
     <div class="abs" style="inset:0;background:linear-gradient(90deg,rgba(7,8,10,.9) 30%,rgba(7,8,10,.35))"></div>
     ${p.lines.map((l, i) => H('SL' + i, `left:96px;top:${(1080 - p.lines.length * 132) / 2 + i * 132}px;font:800 118px/1.05 Inter;letter-spacing:-.02em;opacity:0;white-space:nowrap`, l)).join('')}${GRAIN}`,
   (el, t, pr) => { cam(q(el, '.L'), pr, 1.0, 1.1, ...(p.f || [60, 40])); p.lines.forEach((l, i) => { const e = q(el, '.SL' + i), r = rise(t, .15 + i * (p.gap || .5), .35); e.style.opacity = r; e.style.transform = `translateY(${(1 - r) * 24}px)`; }); }];
+
+// ---- match card: two crests, score, date, stamp ------------------------------------------------------
+const CR = k => `assets/photos/crest/${k}.svg`;
+C.match = p => [`<div class="abs" style="inset:0;background:#0a0b0d"></div>${p.img ? `<img class="cover L" src="${P(p.img)}" style="object-position:${p.pos || '50% 50%'};filter:grayscale(.6) brightness(.32) contrast(1.1)">` : ''}
+    <div class="abs" style="inset:0;background:radial-gradient(ellipse at 50% 50%,rgba(10,11,13,.35),rgba(10,11,13,.9) 75%)"></div>
+    ${H('KK', 'left:0;right:0;top:120px;text-align:center;opacity:0', `<span class="lbl" style="color:${ACC[p.acc || 'risk']};font-size:26px">${p.kicker || ''}</span>`)}
+    <img class="abs HA" src="${CR(p.home)}" style="left:${p.score ? 250 : 420}px;top:300px;height:380px;width:380px;object-fit:contain;opacity:0;filter:drop-shadow(0 20px 40px rgba(0,0,0,.6))">
+    <img class="abs AW" src="${CR(p.away)}" style="right:${p.score ? 250 : 420}px;top:300px;height:380px;width:380px;object-fit:contain;opacity:0;filter:drop-shadow(0 20px 40px rgba(0,0,0,.6))">
+    ${p.score ? H('SC', 'left:0;right:0;top:330px;text-align:center;font:700 300px/1 Barlow;letter-spacing:.02em;opacity:0', p.score) : H('SC', 'left:0;right:0;top:400px;text-align:center;font:700 130px/1 Barlow;opacity:0;color:#8a9098', 'v')}
+    ${H('NM', 'left:0;right:0;top:720px;text-align:center;font:800 44px Inter;letter-spacing:.04em;opacity:0', p.names || '')}
+    ${p.stamp ? H('STP', `left:50%;top:820px;transform:translateX(-50%) rotate(-3deg);border:5px solid ${ACC[p.acc || 'risk']};color:${ACC[p.acc || 'risk']};padding:12px 30px;font:800 40px Inter;letter-spacing:.08em;white-space:nowrap;opacity:0;background:rgba(10,11,13,.8)`, p.stamp) : ''}
+    ${p.src ? label(p.src, 'left:96px;bottom:40px') : ''}${subsHtml(p.subs)}${GRAIN}`,
+  (el, t, pr) => { const L = q(el, '.L'); if (L) cam(L, pr, 1, 1.08); q(el, '.KK').style.opacity = rise(t, .05, .3);
+    const a = rise(t, .15, .4), b = rise(t, .3, .4); const HA = q(el, '.HA'), AW = q(el, '.AW');
+    HA.style.opacity = a; HA.style.transform = `translateX(${(1 - a) * -80}px) scale(${1 + .04 * io(pr)})`; AW.style.opacity = b; AW.style.transform = `translateX(${(1 - b) * 80}px) scale(${1 + .04 * io(pr)})`;
+    const sc = q(el, '.SC'), r = rise(t, .55, .25); sc.style.opacity = r; sc.style.transform = `scale(${1.3 - .3 * r})`; q(el, '.NM').style.opacity = rise(t, .8);
+    const st = q(el, '.STP'); if (st) { const s = rise(t, p.stampAt ?? 1.4, .18); st.style.opacity = s; st.style.transform = `translateX(-50%) rotate(-3deg) scale(${1.5 - .5 * s})`; } ovUpd(el, t, pr, p.subs); }];
+// ---- printed photo (low-res / archive): tilted print on dark paper, caption -----------------------------
+C.print = p => [`<img class="cover BG" src="${P(p.img)}" style="filter:blur(30px) brightness(.28) saturate(.6);transform:scale(1.2)">
+    <div class="abs PR" style="left:50%;top:50%;width:${p.w || 1180}px;padding:22px 22px ${p.cap ? 96 : 22}px;background:#f1ede4;box-shadow:0 40px 90px rgba(0,0,0,.7);transform:translate(-50%,-50%) rotate(${p.rot ?? -2}deg)">
+      <img src="${P(p.img)}" style="display:block;width:100%;height:${p.h || 700}px;object-fit:cover;object-position:${p.pos || '50% 40%'};${p.bw ? 'filter:grayscale(1) contrast(1.1)' : ''}">
+      ${p.cap ? `<div style="position:absolute;left:30px;bottom:26px;font:700 36px Inter;color:#14161a">${p.cap}</div><div style="position:absolute;right:30px;bottom:32px;font:600 22px 'IBM Plex Mono',monospace;color:#6a6e74;letter-spacing:.08em">${p.year || ''}</div>` : ''}</div>
+    ${p.slate ? slate(p.slate, p.acc) : ''}${p.label ? label(p.label) : ''}${subsHtml(p.subs)}${GRAIN}`,
+  (el, t, pr) => { const e = q(el, '.PR'), r = rise(t, .05, .4); e.style.transform = `translate(-50%,-50%) rotate(${(p.rot ?? -2) * (1.6 - .6 * r)}deg) scale(${(.94 + .06 * r) * (1 + .05 * io(pr))})`; e.style.opacity = r; ovUpd(el, t, pr, p.subs); }];
+// ---- duo: two portraits side by side with names ------------------------------------------------------
+C.duo = p => [`<div class="abs" style="inset:0;background:#0b0c0f"></div>${p.items.map((x, i) => `<div class="abs D${i}" style="left:${i ? 980 : 0}px;top:0;width:940px;height:1080px;overflow:hidden;opacity:0">
+      <img class="cover" src="${P(x[0])}" style="object-position:${x[3] || '50% 25%'};filter:saturate(.9) brightness(.8)"><div class="abs" style="inset:0;background:linear-gradient(transparent 55%,rgba(10,11,13,.92))"></div>
+      <div style="position:absolute;left:60px;bottom:70px"><div style="font:800 54px Inter">${x[1]}</div><div class="src" style="margin-top:6px">${x[2] || ''}</div></div></div>`).join('')}
+    ${p.slate ? slate(p.slate, p.acc) : ''}${GRAIN}`,
+  (el, t, pr) => { p.items.forEach((x, i) => { const e = q(el, '.D' + i), r = rise(t, .1 + i * .35, .4); e.style.opacity = r; const im = q(e, 'img'); cam(im, pr, 1.04, 1.12, 50, 25); e.style.transform = `translateY(${(1 - r) * 30}px)`; }); ovUpd(el, t, pr); }];

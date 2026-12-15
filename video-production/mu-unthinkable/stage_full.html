@@ -32,9 +32,9 @@ html,body{width:1920px;height:1080px;overflow:hidden;background:var(--ink);color
 <script src="timeline.js"></script>
 <script>
 const root = document.getElementById('root'); const built = {}; let cur = -1;
-function el4(i) { if (built[i]) return built[i]; const s = TL.shots[i]; const [html, upd] = C[s.type](s); const e = document.createElement('div'); e.className = 'shot'; e.innerHTML = html; root.appendChild(e); built[i] = { e, upd }; return built[i]; }
+function el4(i) { if (built[i]) return built[i]; const s = TL.shots[i]; const [html, upd] = C[s.type](s); const e = document.createElement('div'); e.className = 'shot'; e.innerHTML = html + (s.crest ? `<div class="abs CRB" style="right:${s.crestx ?? 96}px;top:${s.cresty ?? 46}px;display:flex;gap:22px;align-items:center;opacity:0;filter:drop-shadow(0 10px 24px rgba(0,0,0,.65))">${[].concat(s.crest).map(c => `<img src="assets/photos/crest/${c}.svg" style="height:${s.crests || 130}px">`).join('<div style="font:700 40px Barlow;color:#fff">v</div>')}</div>` : ''); root.appendChild(e); built[i] = { e, upd }; return built[i]; }
 window.DUR = TL.END; window.T0 = TL.T0;
 window.render = async T => { const i = TL.shots.findIndex(s => T >= s.a && T < s.b); if (i < 0) return; const b = el4(i);
   if (i !== cur) { if (cur >= 0 && built[cur]) { built[cur].e.remove(); delete built[cur]; } b.e.style.display = 'block'; cur = i; }
-  const s = TL.shots[i]; b.upd(b.e, T - s.a, (T - s.a) / (s.b - s.a)); await Promise.all([...b.e.querySelectorAll('img')].map(x => x.decode().catch(() => {}))); };
+  const s = TL.shots[i]; b.upd(b.e, T - s.a, (T - s.a) / (s.b - s.a)); const cb = b.e.querySelector('.CRB'); if (cb) { const t = T - s.a, r = rise(t, .2, .45); cb.style.opacity = r; cb.style.transform = `translateY(${(1 - r) * -14}px) scale(${.92 + .08 * r})`; } await Promise.all([...b.e.querySelectorAll('img')].map(x => x.decode().catch(() => {}))); };
 </script></body></html>

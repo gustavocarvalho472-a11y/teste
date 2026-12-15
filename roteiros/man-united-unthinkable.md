@@ -202,3 +202,15 @@ Em 1974, o clube descobriu tarde demais. Em 1986, o primeiro trabalho do Ferguso
 Onze pontos. Quinze jogos. 19º. Arsenal fora.
 Tire o escudo da camisa, e ninguém hesitaria.
 O impensável está acontecendo com o Manchester United.
+
+---
+
+## v5 — montagem do vídeo completo (15/12/2026)
+Narração final = `video-production/mu-unthinkable/lines.txt` (M01–M07 abertura aprovada; N/P/H/F/C/D/V capítulos 1–7). Mudanças em relação ao v4, todas com fala real localizada:
+- **Cap. 2:** a frase "the history of this badge is massive" virou o take real da coletiva (MUTV, 04/12): "That is Manchester United. And the history is massive… it's not enough."
+- **Cap. 3:** nova fala da Sky Sports News: United lanterna no Natal só em 1930 e 1936, rebaixado nas duas vezes (+ card "2 / 2").
+- **Cap. 4:** "Since that speech, United have changed manager eight times" → "the club has gone through manager after manager" (contagem depende de interinos).
+- **Cap. 5:** Neville "circus" com o take real (Sky, 06/12); Tim Sherwood (Sky, The Premier League Show): "that group of players cannot get relegated. Impossible." + "That is not analysis. That is the badge talking."
+- **Cap. 6:** Pochettino pós-Palace ("For me, yes… enough quality… if we don't believe, we can give up"); Carragher MNF 14/12 em dois takes ("big team in name…" / "forget the three-year plan"). "Two points from safety" → "safety is within reach" (não confirmado).
+- **Keane 29/11 ("normal weekend"):** vídeo não encontrado; entra como card de citação lido pelo narrador.
+- Escudos dos clubes em todos os cards de jogo e no canto da tela quando o assunto é o clube.

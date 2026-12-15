@@ -6,3 +6,44 @@ M05|Three of the sharpest voices in English football described a relegation team
 M06|That is the power of the badge. It has spent fifty-two years convincing everyone that this cannot happen at Manchester United.
 M07|And according to Sky Sports, eighty-eight per cent of the teams that were bottom of the Premier League on Christmas Day went down. Next Sunday, United go to Arsenal.
 N01|Saturday the twenty-ninth of November. Old Trafford. Brentford win four-nil, their first win at the ground since 1937.
+N02|The stadium boos. Part of the crowd sings that the players are not fit to wear the shirt.
+N03|In the Sky studio that evening, Roy Keane no longer sounds angry. He sounds resigned.
+N04|A four-nil defeat at home, he says, just seems like a normal weekend now. And just when you think it cannot get any worse, it does.
+N05|Four days later, United lose two-one at Newcastle. Pochettino becomes the first Manchester United manager since nineteen twenty-one to lose his first three games.
+N06|A four-nil home defeat has become normal. And the man hired to fix it is about to say what the legends would not.
+P01|The day before the Coventry game, Pochettino is asked the question everybody else has been dancing around.
+P02|Then he goes further, and says the one thing nobody at this club is supposed to say.
+P03|Think about those two ideas together. The reality is the reason United should be afraid. The history is the reason nobody is.
+P04|And the last time those two things collided, it ended in the Second Division.
+H01|May, nineteen sixty-eight. Manchester United become the first English club to win the European Cup.
+H02|April, nineteen seventy-four. Six years later, they are relegated.
+H03|Ask most supporters about that season, and they will tell you about one moment. Denis Law, a United legend, back-heeling the ball into United's net for Manchester City, at Old Trafford, and barely celebrating.
+H04|It is the perfect tragic image. It is also misleading. Law's goal did not send United down. Results elsewhere had already done it.
+H05|A great club remembers the cruel moment, and forgets the months of decline that made it possible.
+H06|This month, United were bottom of the table for the first time since April, nineteen seventy-four. And on Sky Sports News, the history got even darker.
+H07|And yet the club's own history also holds the answer. Because the greatest era United ever had began near the bottom of the table.
+F01|On the sixth of November, nineteen eighty-six, Alex Ferguson arrived at a Manchester United side that was twenty-first out of twenty-two. Two days later, he lost his first game, two-nil, at Oxford.
+F02|He did not promise a dynasty. He kept United up, finished eleventh, and only then started to build.
+F03|Twenty-six years and thirty-eight trophies later, his final message from the Old Trafford pitch was about patience.
+F04|Since that speech, the club has gone through manager after manager.
+F05|And the faith Ferguson left behind, the certainty that United always find a way, has turned into something dangerous. It is the reason a four-nil defeat feels like bad luck, instead of a warning.
+F06|Ferguson's own first season says the opposite. He looked at the table, accepted where the club was, and survived first.
+C01|To be fair, the supporters can see that something is badly wrong. They just point at different culprits.
+C02|On the fifth of December, protesters stop the team bus from leaving the training ground. The match against Coventry kicks off around ninety-five minutes late.
+C03|Their anger is aimed at the Glazers, at Sir Jim Ratcliffe, and at plans to leave Old Trafford for a new, hundred-thousand-seat stadium.
+C04|When the game finally starts, United win three-one. The next day, Gary Neville sums up the mood.
+C05|For a week, it feels as if the badge has rescued them again. Then they lose at Selhurst Park, and they are back level with the bottom club.
+C06|Anger at the owners is not the same as accepting the table. You can protest about the future of the stadium, and still believe, deep down, that a club this size cannot possibly go down.
+C07|That is not analysis. That is the badge talking.
+D01|There is a real case for survival. More than half the season is left, safety is within reach, and a squad with Bruno Fernandes, Matheus Cunha and Bryan Mbeumo should not be in the bottom three.
+D02|After Selhurst Park, Pochettino is asked whether these players are good enough.
+D03|But on Monday Night Football, Jamie Carragher explains why quality is not enough.
+D04|That is the badge again, this time on the pitch. A team defending with a high line and space in behind, the way big clubs do, while the table says it is fighting for survival.
+D05|Even Erik ten Hag, sacked two years ago, has said that a relegation battle is certainly possible.
+V01|So here is the uncomfortable truth.
+V02|Relegation is still not the most likely outcome. But Manchester United are no longer protected by their size. And the biggest danger is the belief that they are.
+V03|The players have to defend like a team at the bottom. The manager has to win ugly before he builds anything beautiful. The legends have to finish their sentences. And the supporters have to accept that a fifty-two-year-old memory is not a guarantee.
+V04|In nineteen seventy-four, the club found out too late. In nineteen eighty-six, Ferguson's first job was simply to keep them up.
+V05|Eleven points. Fifteen games. Nineteenth. Arsenal, away.
+V06|Take the badge off the shirt, and nobody would hesitate.
+V07|The unthinkable is happening to Manchester United.

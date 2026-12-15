@@ -46,9 +46,9 @@ MON = lambda src, ss, **k: dict(type='monitor', vsrc=src, ss=ss, kicker='Sky Spo
 # ============================================================ COLD OPEN
 SB('assets/vo/CAR1.wav', [(1, P('ot_05.jpg', pos='50% 60%', s=[1.0, 1.1], f=[50, 55])),
    (1.1, P('car_06.jpg', panel='left', pos='50% 30%', lt=['Jamie Carragher', 'Sky Sports · after Newcastle 2–1 Man Utd · 2 Dec 2026'], acc='risk', label='Audio · Sky Sports')),
-   (1, P('poch_pp_a.jpg', pos='50% 30%', s=[1.08, 1.0], f=[50, 30]))],
+   (1, P('ot_14.jpg', pos='50% 40%', s=[1.08, 1.0], f=[50, 30]))],
    [[0, 6.2, '“If that shirt those players are wearing didn’t have a Manchester United badge on,'], [6.2, 9.6, 'and had another badge… let’s say a promoted team,'], [9.6, 15, 'we’d be saying this team is <span style="color:var(--lime)">nailed on to go down</span>.”']])
-B('M01', [(1.3, G('number', n='11', kicker='Premier League · after 15 games', acc='risk', cap='POINTS. 19TH. LEVEL WITH THE BOTTOM CLUB.', sub='The only side in the division without an away win', img='ot_20.jpg', pos='50% 50%', src='Source: Premier League table, 14 Dec 2026')), (1, P('poch_pp_b.jpg', pos='50% 30%', f=[50, 30], s=[1.0, 1.08]))])
+B('M01', [(1.3, G('number', n='11', kicker='Premier League · after 15 games', acc='risk', cap='POINTS. 19TH. LEVEL WITH THE BOTTOM CLUB.', sub='The only side in the division without an away win', img='ot_20.jpg', pos='50% 50%', src='Source: Premier League table, 14 Dec 2026')), (1, P('ot_12.jpg', pos='50% 50%', f=[50, 40], s=[1.0, 1.08]))])
 B('M02', [(1, G('statement', text='SO WHY WON’T ANYONE<br><span style="color:var(--risk)">SAY THE WORD?</span>'))])
 B('M03', [(1, MON('SLAP', 9.0))])
 SB('assets/vo/CAR2.wav', MON('DEB', 920.4, lt=['Jamie Carragher', 'Liverpool 4–0 Man Utd · Sky Sports']), [[0, 3.2, '“No one believes they are. <span style="color:var(--lime)">No one will say they are.</span>”']])

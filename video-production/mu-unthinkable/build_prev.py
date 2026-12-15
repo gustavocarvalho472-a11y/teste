@@ -6,7 +6,7 @@ DUR = json.load(open('assets/vo/durations.json'))
 SRC = {'DEB': 'assets/real/debate.mp4', 'SLAP': 'assets/real/slap.mp4', 'CN': 'assets/real/carra_new.mp4'}
 CROP = {'DEB': '576:324:32:0', 'SLAP': '960:540:120:650', 'CN': None}     # crops remove score bug / fan-repost captions
 # Sky Super Sunday studio close-ups only; no match footage (Premier League) from these uploads
-OK = {'DEB': [(330, 340), (918, 926), (1070, 1078), (1220, 1228), (1235, 1243)], 'SLAP': [(5.5, 8.9), (9, 15), (21, 26.5)], 'CN': []}
+OK = {'DEB': [(330, 340), (918, 926), (1070, 1078), (1220, 1228), (1235, 1243)], 'SLAP': [(5.5, 8.9), (9, 15), (21, 26.5)], 'CN': [(1167, 1183)]}
 
 shots, audio, used = [], [], set()
 t = 0.0
@@ -41,14 +41,12 @@ def CH(kicker, title, img, acc='lime', d=2.4):
     audio.append(dict(f='sfx:boom', at=round(t, 3), kind='sfx')); place(dict(type='chapter', kicker=kicker, title=title, img=img, acc=acc), t, t + d); t += d
 P = lambda img, **k: dict(type='photo', img=img, **k)
 G = lambda ty, **k: dict(type=ty, **k)
-MON = lambda src, ss, **k: dict(type='monitor', vsrc=src, ss=ss, kicker='Sky Sports · Super Sunday · 22 Nov 2026', acc='risk', **k)
+MON = lambda src, ss, **k: dict(dict(type='monitor', vsrc=src, ss=ss, kicker='Sky Sports · Super Sunday · 22 Nov 2026', acc='risk'), **k)
 
 # ============================================================ COLD OPEN
-SB('assets/vo/CAR1.wav', [(1, P('ot_05.jpg', pos='50% 60%', s=[1.0, 1.1], f=[50, 55])),
-   (1.1, P('car_06.jpg', panel='left', pos='50% 30%', lt=['Jamie Carragher', 'Sky Sports · after Newcastle 2–1 Man Utd · 2 Dec 2026'], acc='risk', label='Audio · Sky Sports')),
-   (1, P('ot_14.jpg', pos='50% 40%', s=[1.08, 1.0], f=[50, 30]))],
+SB('assets/vo/CAR1.wav', MON('CN', 1167.6, kicker='Broadcast audio · Sky Sports · Newcastle 2–1 Man Utd · 2 Dec 2026', lt=['Jamie Carragher', 'Sky Sports co-commentary · live, 2 Dec 2026']),
    [[0, 6.2, '“If that shirt those players are wearing didn’t have a Manchester United badge on,'], [6.2, 9.6, 'and had another badge… let’s say a promoted team,'], [9.6, 15, 'we’d be saying this team is <span style="color:var(--lime)">nailed on to go down</span>.”']])
-B('M01', [(1, G('results', kicker='Pochettino’s five Premier League games', img='ot_20.jpg', step=.7, cstart=3.9, fstart=7.4,
+B('M01', [(1, G('results', kicker='Pochettino’s five Premier League games', img='ot_16.jpg', pos='50% 60%', crest='mu_crest.svg', step=.7, cstart=3.9, fstart=7.4,
     rows=[['22 NOV', 'Liverpool (A)', '4–0', 'L'], ['29 NOV', 'Brentford (H)', '0–4', 'L'], ['2 DEC', 'Newcastle (A)', '2–1', 'L'], ['5 DEC', 'Coventry (H)', '3–1', 'W'], ['13 DEC', 'Crystal Palace (A)', '2–1', 'L']],
     counters=[[32, 'GOALS CONCEDED IN 15 GAMES', 'var(--risk)'], [8, 'DEFEATS · 0 AWAY WINS', '#fff']],
     final='11 POINTS · <span style="color:var(--risk)">19TH</span> · LEVEL WITH THE BOTTOM CLUB', src='Source: Premier League, 14 Dec 2026 · scores shown home–away'))])

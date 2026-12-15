@@ -184,10 +184,14 @@ C.monitor = p => [`<div class="abs" style="inset:0;background:radial-gradient(el
     ${(p.subs || []).map((x, i) => H('sub SB' + i, 'opacity:0;bottom:40px', x[2])).join('')}${GRAIN}`,
   (el, t, pr) => { const f = q(el, '.L'); f.src = SEQ(p.seq, 1 + Math.min(p.n - 1, Math.floor(t * 30))); const m = q(el, '.MON'); m.style.transform = `scale(${1 + .04 * io(pr)})`; ovUpd(el, t, pr, p.subs); }];
 // ---- results run + counters (motion stats) ----------------------------------------------------------
-C.results = p => { const R = p.rows; const bg = p.img ? `<img class="cover L" src="${P(p.img)}" style="filter:grayscale(1) brightness(.28)">` : '';
-  return [`<div class="abs" style="inset:0;background:#0b0c0f"></div>${bg}<div class="abs" style="inset:0;background:linear-gradient(90deg,rgba(11,12,15,.96) 0%,rgba(11,12,15,.75) 55%,rgba(11,12,15,.92))"></div>
-    ${slate(p.kicker, 'risk')}
-    <div class="abs" style="left:96px;top:150px;width:860px">${R.map((r, i) => `<div class="RW R${i}" style="position:relative;display:flex;align-items:center;height:132px;margin-bottom:18px;background:rgba(23,26,31,.92);border-left:10px solid ${r[3] === 'W' ? '#3DBE6A' : 'var(--risk)'};opacity:0">
+C.results = p => { const R = p.rows; const bg = p.img ? `<img class="cover L" src="${P(p.img)}" style="object-position:${p.pos || '50% 50%'};filter:saturate(1.15) brightness(.55) contrast(1.1)">` : '';
+  return [`<div class="abs" style="inset:0;background:#0b0c0f"></div>${bg}
+    <div class="abs" style="inset:0;background:linear-gradient(90deg,rgba(11,12,15,.93) 0%,rgba(11,12,15,.6) 50%,rgba(60,6,4,.55) 75%,rgba(11,12,15,.85)),linear-gradient(0deg,rgba(11,12,15,.9),transparent 40%)"></div>
+    ${p.crest ? `<img class="abs CR" src="${P(p.crest)}" style="right:120px;top:120px;height:820px;opacity:0;filter:grayscale(.2) drop-shadow(0 30px 60px rgba(0,0,0,.6))">` : ''}
+    <div class="abs" style="left:0;top:0;width:100%;height:12px;background:linear-gradient(90deg,#DA291C 0 70%,#FBE122 70% 74%,#000 74%)"></div>
+    ${p.crest ? `<img class="abs" src="${P(p.crest)}" style="left:96px;top:44px;height:64px">` : ''}
+    ${p.crest ? H('', 'left:180px;top:52px;font:800 22px Inter;letter-spacing:.2em;color:#fff', 'MANCHESTER UNITED') + H('', 'left:180px;top:82px', `<span class="lbl" style="color:#FBE122">${p.kicker}</span>`) : slate(p.kicker, 'risk')}
+    <div class="abs" style="left:96px;top:150px;width:860px">${R.map((r, i) => `<div class="RW R${i}" style="position:relative;display:flex;align-items:center;height:132px;margin-bottom:18px;background:rgba(18,19,23,.88);backdrop-filter:blur(6px);border-left:10px solid ${r[3] === 'W' ? '#3DBE6A' : 'var(--risk)'};opacity:0">
         <div style="width:150px;font:700 30px Inter;letter-spacing:.14em;color:#9aa0a7;padding-left:30px">${r[0]}</div>
         <div style="flex:1;font:800 46px Inter">${r[1]}</div>
         <div style="width:190px;font:700 84px/1 Barlow;text-align:right;padding-right:30px">${r[2]}</div>
@@ -195,7 +199,7 @@ C.results = p => { const R = p.rows; const bg = p.img ? `<img class="cover L" sr
     ${(p.counters || []).map((c, i) => H('K' + i, `right:96px;top:${150 + i * 330}px;width:700px;text-align:right;opacity:0`, `<div class="KN" style="font:700 210px/0.9 Barlow;color:${c[2] || '#fff'}">0</div><div style="font:800 30px Inter;letter-spacing:.08em;margin-top:8px;white-space:nowrap">${c[1]}</div>`)).join('')}
     ${p.final ? H('FN', 'left:0;right:0;bottom:64px;text-align:center;font:800 64px Inter;letter-spacing:-.01em;opacity:0', p.final) : ''}
     ${label(p.src || '', 'left:96px;bottom:24px')}${GRAIN}`,
-  (el, t, pr) => { const L = q(el, '.L'); if (L) cam(L, pr, 1, 1.08);
+  (el, t, pr) => { const L = q(el, '.L'); if (L) cam(L, pr, 1, 1.1, 50, 45); const cr = q(el, '.CR'); if (cr) { const r = rise(t, .1, .6); cr.style.opacity = .16 * r * (1 - .45 * rise(t, (p.cstart ?? 4.2) - .3, .5)); cr.style.transform = `scale(${1.08 - .08 * io(pr)}) rotate(${-4 + 4 * io(pr)}deg)`; }
     R.forEach((r, i) => { const t0 = .15 + i * (p.step || .75); const e = q(el, '.R' + i), rr = rise(t, t0, .25); e.style.opacity = rr; e.style.transform = `translateX(${(1 - rr) * -60}px)`;
       const s = q(e, '.ST'), sr = rise(t, t0 + .3, .15); s.style.opacity = sr; s.style.transform = `rotate(-12deg) scale(${1.6 - .6 * sr})`; });
     const c0 = (p.cstart ?? 4.2); (p.counters || []).forEach((c, i) => { const e = q(el, '.K' + i); const r = rise(t, c0 + i * .5, .3); e.style.opacity = r;

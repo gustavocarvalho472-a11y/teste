@@ -1,4 +1,4 @@
-# The Unthinkable Is Happening to Manchester United — roteiro v3 (15/12/2026)
+# The Unthinkable Is Happening to Manchester United — roteiro v4 (15/12/2026)
 
 **Thumb:** GOING / DOWN?
 **Personagens:** Jamie Carragher (a frase do escudo), Gary Neville e Roy Keane (os ídolos que descrevem um time rebaixável e não dizem a palavra), Mauricio Pochettino (o técnico que pede para encarar a realidade), Sir Alex Ferguson (a grandeza que hoje atrapalha a leitura).
@@ -49,16 +49,20 @@ Direitos: estúdio da Sky = áudio curto + foto ou close (sem placar nem lance d
 
 ## SCRIPT (EN, British)
 
-**COLD OPEN (0:00–1:15) — as duas falas na introdução**
-[CARRAGHER, Sky Sports, 2 Dec: "If that shirt those players are wearing didn't have a Manchester United badge on… we'd be saying this team is nailed on to go down."]
-Fifteen games. Eleven points. Nineteenth in the Premier League, level with the club at the very bottom, and the only team in the division without an away win. So why will almost nobody who loves this club say the word?
-Ten days before that, after a four-nil defeat at Anfield, three men who built their careers on brutal honesty sat in the Sky Sports studio and tried.
-[CARRAGHER, Sky, 22 Nov: "If the name wasn't Man Utd and you're watching their performances, you'd say they are a team in a relegation fight."]
-[NEVILLE, Sky, 22 Nov: "You wonder how low it can get. It's embarrassing… this is the worst Man Utd have been in 53 years."]
-[KEANE, Sky, 22 Nov: "We're blaming the board, blaming ownership, blaming managers. When do the players take responsibility?… I feel like swearing."]
-And then, one by one, they stopped. Neville said he does not believe United are in a relegation fight. Keane said he does not see a relegation battle. Carragher said he does not think they will go down.
-Three of the sharpest voices in English football described a relegation team in detail, and all three stopped one word short.
-That is the power of the badge. It has spent fifty-two years convincing everyone that it cannot happen at Manchester United. And according to Sky Sports, eighty-eight per cent of the teams bottom of the Premier League on Christmas Day went down. Next Sunday, United go to Arsenal.
+**COLD OPEN (0:00–1:30) — v4, com as falas reais localizadas**
+[CARRAGHER, Sky Sports, 2 Dec (audio): "If that shirt those players are wearing didn't have a Manchester United badge on, and had another badge… let's say a promoted team… we'd be saying this team is nailed on to go down."]
+Fifteen games. Eleven points. Nineteenth in the Premier League, level with the club at the very bottom, and the only team in the division without an away win.
+So why will almost nobody who loves this club say the word?
+Ten days earlier, after a four-nil defeat at Anfield, three men who built their careers on brutal honesty sat in the Sky Sports studio.
+[CARRAGHER, Sky, 22 Nov: "No one believes they are. No one will say they are."]
+[NEVILLE, Sky, 22 Nov: "You wonder how low it can get… This is actually the worst Manchester United have ever been in 53 years. It's a fact."]
+[KEANE, Sky, 22 Nov: "Take responsibility for your decisions."]
+[NEVILLE, Sky, 22 Nov: "Wake up. Wake up. You play for Man United."]
+And yet, when the question was finally put to him directly, Gary Neville gave the same answer as everyone else.
+[NEVILLE, Sky, 22 Nov: "I don't believe they're in a relegation fight, Dave."]
+Three of the sharpest voices in English football described a relegation team in detail, and then stopped one word short.
+That is the power of the badge. It has spent fifty-two years convincing everyone that this cannot happen at Manchester United.
+And according to Sky Sports, eighty-eight per cent of the teams that were bottom of the Premier League on Christmas Day went down. Next Sunday, United go to Arsenal.
 
 **1 — A NORMAL WEEKEND (1:15–2:25)**
 Saturday the twenty-ninth of November. Old Trafford. Brentford win four-nil, their first win at the ground since 1937.
@@ -124,16 +128,20 @@ The unthinkable is happening to Manchester United.
 
 ## ROTEIRO (PT — só para validação)
 
-**ABERTURA (0:00–1:15) — as duas falas na introdução**
-[CARRAGHER, Sky, 2/12: "Se a camisa que esses jogadores vestem não tivesse o escudo do Manchester United… a gente estaria dizendo que esse time vai cair com certeza."]
-Quinze jogos. Onze pontos. 19º na Premier League, empatado com o lanterna, e o único time da liga sem vitória fora de casa. Então por que quase ninguém que ama esse clube fala a palavra?
-Dez dias antes, depois de um 4 a 0 em Anfield, três homens que construíram a carreira na honestidade brutal sentaram no estúdio da Sky e tentaram.
-[CARRAGHER, Sky, 22/11: "Se o nome não fosse Man United e você visse essas atuações, diria que é um time brigando contra o rebaixamento."]
-[NEVILLE, Sky, 22/11: "Você se pergunta até onde isso pode descer. É vergonhoso… esse é o pior Man United em 53 anos."]
-[KEANE, Sky, 22/11: "Estamos culpando a diretoria, os donos, os técnicos. Quando é que os jogadores vão assumir a responsabilidade?… Dá vontade de xingar."]
-E aí, um por um, eles pararam. O Neville disse que não acredita que o United esteja brigando contra o rebaixamento. O Keane disse que não vê essa briga. O Carragher disse que não acha que eles vão cair.
-Três das vozes mais afiadas do futebol inglês descreveram um time rebaixável em detalhes, e os três pararam a uma palavra do fim.
-Esse é o poder do escudo. Ele passou cinquenta e dois anos convencendo todo mundo de que isso não pode acontecer com o Manchester United. E, segundo a Sky Sports, 88% dos times que estavam em último no Natal foram rebaixados. No próximo domingo, o United visita o Arsenal.
+**ABERTURA (0:00–1:30) — v4, com as falas reais localizadas**
+[CARRAGHER, Sky, 2/12 (áudio): "Se a camisa que esses jogadores vestem não tivesse o escudo do Manchester United, e tivesse outro escudo… digamos, de um time recém-promovido… a gente estaria dizendo que esse time vai cair com certeza."]
+Quinze jogos. Onze pontos. 19º na Premier League, empatado com o lanterna, e o único time da liga sem vitória fora de casa.
+Então por que quase ninguém que ama esse clube fala a palavra?
+Dez dias antes, depois de um 4 a 0 em Anfield, três homens que construíram a carreira na honestidade brutal sentaram no estúdio da Sky.
+[CARRAGHER, Sky, 22/11: "Ninguém acredita que eles estão. Ninguém vai dizer que estão."]
+[NEVILLE, Sky, 22/11: "Você se pergunta até onde isso pode descer… Esse é, de fato, o pior Manchester United em 53 anos. É um fato."]
+[KEANE, Sky, 22/11: "Assumam a responsabilidade pelas suas decisões."]
+[NEVILLE, Sky, 22/11: "Acordem. Acordem. Vocês jogam no Manchester United."]
+E mesmo assim, quando finalmente perguntaram direto, o Gary Neville deu a mesma resposta de todo mundo.
+[NEVILLE, Sky, 22/11: "Eu não acredito que eles estejam numa briga contra o rebaixamento, Dave."]
+Três das vozes mais afiadas do futebol inglês descreveram um time rebaixável em detalhes, e pararam a uma palavra do fim.
+Esse é o poder do escudo. Ele passou cinquenta e dois anos convencendo todo mundo de que isso não pode acontecer com o Manchester United.
+E, segundo a Sky Sports, 88% dos times que estavam em último na Premier League no dia de Natal foram rebaixados. No próximo domingo, o United visita o Arsenal.
 
 **1 — UM FIM DE SEMANA NORMAL (1:15–2:25)**
 Sábado, 29 de novembro. Old Trafford. O Brentford ganha de 4 a 0, a primeira vitória deles no estádio desde 1937.

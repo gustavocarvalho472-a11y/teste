@@ -1,6 +1,20 @@
 # Where Was Jesus for Three Days? — roteiro (EN)
 
-Versículos: KJV. Entre colchetes, o que aparece na tela. ⏱ ≈ 16 min.
+Versículos: KJV. Entre colchetes, o que aparece na tela. Duração ≈ 15 min 20 s (narração pronta e revisada).
+
+## Ganchos (escolha um)
+
+**A · Montagem de mistério (recomendado, é o que está no roteiro abaixo, beats 000–021).**
+Cruz → "It is finished" → túmulo vazio → "< 40 horas de silêncio" → "Where was He?" → credo ("hell?") → ladrão ("paradise?") → "three nights" que não fecham a conta.
+Três contradições em ~50 s, uma surpresa a cada 5–8 s, e as cenas de filme dão movimento logo no início.
+
+**B · O ladrão.**
+> One of the last people Jesus spoke to before He died was a criminal. A man nailed to the cross next to His. And Jesus made him a promise: "To day shalt thou be with me in paradise." Today. Friday. But on Sunday morning, the risen Jesus tells Mary: "I am not yet ascended to my Father." So if He didn't go up… where did He take that thief? And why does an ancient creed say He descended into *hell*?
+(segue do beat 013: "three days and three nights")
+
+**C · O credo.**
+> Every Sunday, millions of Christians stand up and say a sentence almost none of them can explain: "He descended into hell." Did Jesus really go to hell? Then why did He tell a dying thief, "To day shalt thou be with me in paradise"? And why did He promise three days and three nights in the heart of the earth, when Friday to Sunday has only two nights?
+(segue do beat 004: "Sunday. Before dawn.")
 
 ## Abertura (gancho A)
 
@@ -10,7 +24,7 @@ Versículos: KJV. Entre colchetes, o que aparece na tela. ⏱ ≈ 16 min.
 003. Then He bows His head. And dies.
 004. Sunday. Before dawn. [REF: SUNDAY · BEFORE DAWN]
 005. The stone has been rolled away. The tomb is *empty*.
-006. Between those two moments: less than forty hours. And not one Gospel tells us what happened in them. [NUMBER: < 40 · HOURS NO GOSPEL DESCRIBES]
+006. Between those two moments: less than forty hours. And not one Gospel tells us what *He* did in them. [NUMBER: < 40 · HOURS OF SILENCE]
 007. *Where was He?* [PUNCH: WHERE WAS HE?]
 008. Every Sunday, millions of Christians stand up and recite an ancient creed that says:
 009. “He descended into *hell*.” [VERSE: He descended into hell. · THE APOSTLES' CREED]
@@ -46,7 +60,7 @@ Versículos: KJV. Entre colchetes, o que aparece na tela. ⏱ ≈ 16 min.
 036. He wraps it in clean linen, lays it in a new tomb cut into the rock, and rolls a great stone over the door.
 037. Seven centuries earlier, Isaiah had written: “he made his grave with the wicked, and with the *rich* in his death.” [VERSE: And he made his grave with the wicked, and with the rich in his death. · ISAIAH 53:9]
 038. Executed between criminals. Buried by a *rich man*.
-039. If you like studying the Bible with its history and its original languages, *subscribe* to the channel. It really helps a channel like this one grow. [SUBSCRIBE: ]
+039. If you like studying the Bible with its history and its original languages, *subscribe* to the channel. It really helps a channel like this one grow.
 
 ## Three days and three nights?
 
@@ -169,13 +183,13 @@ Versículos: KJV. Entre colchetes, o que aparece na tela. ⏱ ≈ 16 min.
 141. And if you have buried someone you love, this is what those three days mean for you:
 142. The place where they went is not unknown territory to Jesus. He has *been* there. And He holds the keys.
 143. That's why Paul can mock death itself: “O death, where is thy sting? O grave, where is thy *victory*?” [VERSE: O death, where is thy sting? O grave, where is thy victory? · 1 CORINTHIANS 15:55]
-144. And the first person to walk through the open gate of paradise wasn't an apostle. It was a *thief* who asked to be remembered.
+144. And the first person Jesus took with Him through the open gate of paradise wasn't an apostle. It was a *thief* who asked to be remembered.
 
 ## Remember me
 
 145. So, where was Jesus for three days?
 146. Doing what He came to do. Going down to the lowest place there is, to bring us *up*.
-147. Here's the invitation. This week, read Luke 23, from verse 39, to Luke 24, verse 12, in one sitting. Then Acts 2, verses 22 to 32. And finish in Revelation 1, verses 17 and 18. [CHALLENGE: ]
+147. Here's the invitation. This week, read Luke 23, from verse 39, to Luke 24, verse 12, in one sitting. Then Acts 2, verses 22 to 32. And finish in Revelation 1, verses 17 and 18. [DESAFIO: Luke 23:39 – 24:12 · Acts 2:22-32 · Revelation 1:17-18]
 148. And when you reach the thief's words, “*remember me*,” read them as your own prayer.
 149. If you're taking that challenge, comment the word “*KEYS*.” [PUNCH: COMMENT “KEYS”]
-150. And if you want to know who the spirits in prison were, our study on Genesis 6 is right here. *Subscribe*, and keep your Bible open. [ENDSCREEN: ]
+150. And if you want to know who the spirits in prison were, our study on Genesis 6 is right here. *Subscribe*, and keep your Bible open. [TELA FINAL: "WATCH NEXT" + Gênesis 6]

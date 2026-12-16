@@ -69,7 +69,7 @@ A = {
 
     # ── sexta-feira: cruz, morte, sepultura ──
     "gerome_shadows": dict(f="img/gerome.jpg", fx=0.5, fy=0.5, m="lr", amp=0.10),
-    "holbein_dead": dict(f="img/holbein.jpg", crop=(0.0, 0.0, 1.0, 0.47), m="lr", amp=0.14, zr=(1.25, 1.35)),
+    "holbein_dead": dict(f="img/holbein.jpg", crop=(0.03, 0.41, 0.97, 0.86), fr=True),   # painel 4,5:1: mostrar o túmulo inteiro
     "holbein_face": dict(f="img/holbein_face.jpg", fx=0.35, fy=0.45, m="in"),
     "mantegna": dict(f="img/mantegna.jpg", fy=0.45, m="in"),
     "rubens_lance": dict(f="img/rubens_lance.jpg", crop=(0.0, 0.05, 1.0, 0.65), fy=0.4, m="up"),

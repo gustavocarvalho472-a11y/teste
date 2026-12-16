@@ -1,9 +1,9 @@
 """Busca no Wikimedia Commons (arquivos bitmap) com licença; gera folhas de contato para escolher."""
 import json, sys, time, urllib.parse, urllib.request, os, io, re
-UA = {"User-Agent": "BibleDocBot/1.0 (educational video research)"}
+UA = {"User-Agent": "ClaudeCode-media-fetch/1.0 (https://claude.ai/code; educational video research) python-urllib/3"}
 API = "https://commons.wikimedia.org/w/api.php"
 
-def get(url, tries=6):
+def get(url, tries=int(os.environ.get("TRIES", 6))):
     for i in range(tries):
         if i: print("  ...retry", i, url[:80], flush=True)
         try:

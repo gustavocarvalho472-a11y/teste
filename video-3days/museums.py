@@ -1,6 +1,6 @@
 """Busca em acervos CC0: Cleveland Museum of Art e Art Institute of Chicago. museums.py queries.json out.json"""
 import json, sys, os, time, urllib.parse, urllib.request
-UA = {"User-Agent": "BibleDocBot/1.0 (educational video research)"}
+UA = {"User-Agent": "ClaudeCode-media-fetch/1.0 (https://claude.ai/code; educational video research) python-urllib/3"}
 def get(url):
     return urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=40).read()
 def cma(q, n=6):

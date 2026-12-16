@@ -15,15 +15,21 @@ for name, ref in pick.items():
     c = SRC[src][key][int(idx)]
     out = f"{W}/img/{name}.jpg"
     url = c["url"]
-    if src.startswith("C") and c.get("thumb") and c["w"] > 4000:
-        url = re.sub(r"/\d+px-", "/3840px-", c["thumb"])
+    alt = None
+    if src.startswith("C") and c.get("thumb"):
+        # miniaturas em larguras-padrão vêm do cache; o arquivo original costuma dar 429
+        std = [w for w in (3840, 1920, 1280, 960) if w <= c["w"]]
+        if std:
+            url = re.sub(r"/\d+px-", f"/{std[0]}px-", c["thumb"])
+        else:
+            alt = re.sub(r"/\d+px-", "/500px-", c["thumb"])      # original pequeno; se falhar, 500 px
     elif c.get("src") == "AIC":
         url = url.replace("/full/1686,/", "/full/3000,/")
     credits[name] = dict(title=c["title"], artist=c.get("artist", ""), license=c["license"],
                          source=c.get("descurl"), via=("Wikimedia Commons" if src.startswith("C") else c.get("src")))
     if os.path.exists(out) and os.path.getsize(out) > 20000:
         continue
-    for attempt in range(3):
+    for attempt in range(2):
         try:
             data = get(url)
             if len(data) < 5000 and c.get("src") == "AIC":
@@ -33,6 +39,8 @@ for name, ref in pick.items():
             print("retry", name, e)
             if c.get("src") == "AIC":
                 url = c["url"]
+            elif alt:
+                url = alt
             time.sleep(2)
     print(name, os.path.getsize(out) if os.path.exists(out) else "FAIL", flush=True)
     time.sleep(0.4)

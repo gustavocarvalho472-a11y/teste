@@ -30,7 +30,8 @@ def b(t, v, card=None, p=0.35, say=None, fx=None, ch=None):
 b("Friday. Three in the afternoon.", ["k_golgotha", "k_cross_sky"], ("ref", "FRIDAY · 3 PM"), p=0.4, fx="hit")
 b("On a Roman cross outside Jerusalem, Jesus lifts His head and says:", ["k_cross_face", "gerome_shadows"], p=0.15)
 b("“It is finished.”", "k_cross_face2",
-  ("verse", "It is finished: and he bowed his head, and gave up the ghost.", "JOHN 19:30"), p=0.6)
+  ("verse", "It is finished: and he bowed his head, and gave up the ghost.", "JOHN 19:30"), p=0.6,
+  say="Itt is finished.")   # "It is finished." sozinho sai "Air is finished" (QA Whisper)
 b("Then He bows His head. And dies.", "k_death", p=0.5, fx="drop")
 b("Sunday. Before dawn.", ["k_tomb_dawn", "dawn_v"], ("ref", "SUNDAY · BEFORE DAWN"), p=0.3, fx="whoosh")
 b("The stone has been rolled away. The tomb is *empty*.", ["k_tomb_open", "burnand_run"], p=0.4)
@@ -156,7 +157,7 @@ b("Not the belly of the fish. The belly of hell. In Hebrew: *Sheol*.", "dore_lim
 b("A few verses later: “I went down to the bottoms of the mountains; the earth with her *bars* was about me for ever: yet hast thou brought up my life from corruption.”",
   ["sea_deep_v", "jonah_lastman"],
   ("verse", "I went down to the bottoms of the mountains; the earth with her bars was about me for ever: yet hast thou brought up my life from corruption…", "JONAH 2:6"),
-  p=0.5)
+  p=0.5, say="A few verses later: I went down to the bottoms of the mountains; the earth with her bars was about me for ever: yet hass thou brought up my life from corruption.")
 b("Bars. A *prison* under the earth. Jonah describes his three days as a trip down to the realm of the dead. And back.",
   ["bars_v", "catacomb_jonah"])
 b("That's why the first Christians painted Jonah on their *tombs*, in the catacombs of Rome, more than almost any other Old Testament story.",
@@ -171,7 +172,8 @@ b("In the Greek of the New Testament, the same place has another name: *Hades*."
 b("And the King James Bible translates both, again and again, with a single English word: *hell*.", "kjv_1611",
   ("number", "31×", "SHEOL TRANSLATED AS “HELL” IN THE KJV"))
 b("But when Jesus speaks of the fire of judgment, He uses a different word: *Gehenna*. And Gehenna is never where the Bible places Jesus after His death.",
-  ["embers_v", "gehenna_valley"], ("word", "γέεννα", "Gehenna", "the place of judgment"))
+  ["embers_v", "gehenna_valley"], ("word", "γέεννα", "Gehenna", "the place of judgment"),
+  say="But when Jesus speaks of the fire of judgment, He uses a different word: Gheh-henna. And Gheh-henna is never where the Bible places Jesus after His death.")
 b("So when the creed says “He descended into hell,” its Latin says *ad inferos*: to those below. To the *dead*.",
   "creed_ms", ("word", "ad inferos", "descendit ad inferos", "“he descended to those below”"))
 b("By the way, that line isn't in the oldest form of the creed. It was added later, in the fourth century.",
@@ -310,7 +312,7 @@ b("That's why Hebrews says He died “that through death he might destroy him th
   ("verse", "…that through death he might destroy him that had the power of death… and deliver them who through fear of death were all their lifetime subject to bondage.", "HEBREWS 2:14-15"),
   p=0.5)
 b("*Fear of death.* The oldest prison in the world. Older than Rome. Older than Sheol.", "cemetery_v2",
-  say="Fear of death. The oldest prison in the world. Older than Rome. Older than Sheh-OLE.", p=0.4)
+  p=0.4)
 b("And if you have buried someone you love, this is what those three days mean for you:", "candle_v", p=0.3)
 b("The place where they went is not unknown territory to Jesus. He has *been* there. And He holds the keys.",
   ["k_magdalene", "dawn_v"], p=0.8, fx="heart")

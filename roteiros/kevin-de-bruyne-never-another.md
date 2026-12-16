@@ -30,3 +30,9 @@
 3. Cap. 7: "nineteen trophies, by the club's own count"; acrescenta o 1º retorno (set/2025, 25 minutos) antes do retorno de nov/2026.
 4. Cap. 8: lesão e PSV com datas ("an ankle injury against Milan", "PSV coach Peter Bosz confirming he has spoken to him").
 5. Cap. 5: sem o gol contra o Brasil na Copa 2018 (FIFA).
+
+## v2 (16/12) — tom fluido aprovado na abertura; abertura v5 aprovada ("Bora")
+- Relato do abandono: não existe gravado; entra como documento na tela (Players' Tribune 2019, "Let Me Talk"): "They said you're too quiet." / "You threw me in the garbage. Now I'm doing well and you want me back?" / "In the end, I should have just said thank you. That experience was the fuel for my career."
+- Mourinho, podcast do John Obi Mikel (Obi One Podcast): "They were just kids who couldn't wait, and their careers say they were right, but it wasn't down to me." → achar o vídeo original (o mou_kids importado é matéria narrada, inútil).
+- Imports úteis: pep_sad_day (coletiva 20/05/2025, 1080p, 12:38). kdb_farewell_b é comentário de canal, inútil. kdb_farewell_a falhou.
+- Fatos novos usados: De Bruyne cresceu em Drongen (perto de Gent), ~170 km de Genk; final de 2021: nariz quebrado e fratura na órbita; final 2023: saiu aos 36' (posterior da coxa), gol do Rodri aos 68'; Jogador do Ano da Bundesliga 2014–15.

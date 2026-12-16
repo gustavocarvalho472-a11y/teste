@@ -604,6 +604,9 @@ def build_overlays(tl, fw, fh):
             typ = card[0]
             if typ == "chapter":
                 t0, t1 = bt["start"] - 0.6, bt["start"] + 3.6
+                nxt = [b2 for b2 in tl["beats"][bt["i"] + 1:bt["i"] + 4] if b2["card"]]
+                if nxt:                                  # não sobrepor ao card seguinte (versículo etc.)
+                    t1 = min(t1, nxt[0]["start"] - 0.45)
             elif typ == "ref":
                 t0, t1 = bt["start"], bt["start"] + 3.5
             elif typ == "subscribe":

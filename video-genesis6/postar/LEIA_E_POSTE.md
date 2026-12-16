@@ -13,7 +13,8 @@ Arquivos nesta pasta:
 | `genesis6_en.srt` / `genesis6_short_en.srt` | legendas |
 | `CREDITOS.md` | créditos completos de cada imagem e vídeo |
 
-A versão `genesis6_en_preview.mp4` (720p, menos de 30 MB) é só para assistir no celular. Não é para postar.
+A versão `genesis6_en_preview.mp4` (540p, menos de 30 MB, enviada pelo chat) é só para assistir no celular. Não é para postar.
+O arquivo para postar (`genesis6_en_1080p.mp4`, 99 MB, HEVC/H.265) está no branch `claude/stoic-babbage-lticur` do repositório `teste`, pasta `video-genesis6/postar/`: no GitHub, abra o arquivo e clique em "Download raw file".
 
 ---
 

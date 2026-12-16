@@ -37,7 +37,7 @@ Os arquivos de trabalho (imagens, filmes, narração, áudio, renders) ficam em 
 | conferência | `python3 render.py frames grade.jpg 10 60 120 …` (`--short` para 9:16) | grade de quadros |
 | trilha | `python3 music.py` | `music.wav`, `sfx.wav`, `mix.wav` |
 | vídeo | `nohup python3 render.py video /root/j3/out/threedays_raw.mp4 --workers 4 &` | mp4 sem áudio |
-| final | `bash finalize.sh` (áudio −15 LUFS, HQ <100 MB, preview <30 MB, Short `T0=0 T1=66.9`) | `postar/` |
+| final | `bash finalize.sh` (áudio −15 LUFS, HQ <100 MB, preview <30 MB, Short opcional: `T0=0 T1=66.9 bash finalize.sh short`) | `postar/` |
 | legendas | `python3 srt.py postar/threedays_en.srt [t0:t1]` | `.srt` |
 | créditos | `python3 credits_md.py` | `postar/CREDITOS.md` |
 | thumbnail | `python3 thumb.py` | `/root/j3/thumb.png` |

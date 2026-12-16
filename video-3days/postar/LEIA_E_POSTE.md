@@ -9,9 +9,9 @@ Arquivos nesta pasta:
 | arquivo | o que é |
 |---|---|
 | `threedays_en_1080p.mp4` | vídeo 16:9 para subir no YouTube (1080p, 15 min 20 s) |
-| `threedays_en_short.mp4` | Short 9:16 (67 s: o gancho de abertura) |
 | `threedays_thumb.png` | thumbnail 1280×720 |
-| `threedays_en.srt` / `threedays_short_en.srt` | legendas |
+| `threedays_en.srt` | legenda do vídeo |
+| `threedays_short_en.srt` | legenda do Short, se ele for feito depois |
 | `CREDITOS.md` | créditos de cada imagem, take de filme e vídeo de apoio |
 
 A versão `threedays_en_preview.mp4` (540p, menos de 30 MB, enviada pelo chat) é só para assistir no celular. Não é para postar.
@@ -87,13 +87,15 @@ Hell, the tomb, or the conqueror: which answer did you grow up hearing about tho
 And if you're taking this week's challenge (Luke 23:39 → 24:12, Acts 2:22-32, Revelation 1:17-18), comment "KEYS." I'll be reading with you. ✝️
 ```
 
-## Short: título
+## Short (opcional): título
+
+O Short não foi renderizado neste pacote. Se quiser fazer depois, ele é o gancho de abertura (0:00–1:07) em 9:16: `T0=0 T1=66.9 bash finalize.sh short`.
 
 ```
 ✝️ Where Was Jesus for 3 Days? #shorts
 ```
 
-## Short: descrição
+## Short (opcional): descrição
 
 ```
 ✝️ A Christian message. Friday: "It is finished." Sunday: an empty tomb. In between, less than forty hours no Gospel describes. The creed says hell. Jesus said paradise. The answer is in the Bible itself. Full study on the channel.

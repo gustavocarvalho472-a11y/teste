@@ -279,6 +279,8 @@ class VideoReader:
     def close(self):
         try:
             self.p.kill()
+            self.p.stdout.close()
+            self.p.wait(timeout=5)
         except Exception:
             pass
 
@@ -752,6 +754,10 @@ class Compositor:
         fw, fh = self.fw, self.fh
         k = self.shot_at(t)
         cur = self.shots[k]
+        # fecha os leitores ffmpeg de cenas que já passaram (antes ficavam abertos e o render ficava sem memória)
+        live = {self.shots[k]["n"]} | ({self.shots[k - 1]["n"]} if k > 0 else set())
+        for n_ in [n_ for n_ in _VR if n_ not in live]:
+            _VR.pop(n_).close()
         img = render_shot(cur, t, fw, fh)
         if k > 0 and not cur["hard"] and t < cur["t0"] + XF:
             prev = self.shots[k - 1]

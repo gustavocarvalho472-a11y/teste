@@ -27,46 +27,44 @@ def cover(im, w, h, fx=0.5, fy=0.5):
 
 
 def main(out="/root/j3/thumb.png"):
-    # fundo: dilúvio de Doré em duotone azul-petróleo
-    bg = Image.open(f"{IMG}/deluge_dore.jpg").convert("L")
-    bg = cover(bg, W, H, 0.5, 0.42)
+    # fundo: portal do Inferno de Doré em duotone azul-petróleo (o "mundo dos mortos")
+    bg = Image.open(f"{IMG}/dore_gate.jpg").convert("L")
+    bw, bh = bg.size
+    bg = cover(bg.crop((int(0.03 * bw), int(0.04 * bh), int(0.97 * bw), int(0.90 * bh))), W, H, 0.5, 0.5)
     g = np.asarray(bg).astype(np.float32) / 255
-    dark, light = np.array([8, 14, 20], np.float32), np.array([78, 102, 112], np.float32)
+    dark, light = np.array([8, 12, 18], np.float32), np.array([70, 92, 104], np.float32)
     bga = dark * (1 - g[..., None]) + light * g[..., None]
     base = Image.fromarray(bga.astype(np.uint8))
-    # anjo segurando a mão (recorte sem nudez), à direita
-    ang = Image.open(f"{IMG}/sons_god.jpg").convert("RGB")
-    iw, ih = ang.size
-    ang = ang.crop((int(0.40 * iw), int(0.02 * ih), int(0.86 * iw), int(0.36 * ih)))
-    ang = ImageEnhance.Brightness(ang).enhance(2.1)
-    ang = ImageEnhance.Contrast(ang).enhance(1.15)
-    ang = cover(ang, 760, H, 0.45, 0.4)
-    mask = np.ones((H, 760), np.float32)
-    ramp = np.clip(np.linspace(0.0, 3.0, 760), 0, 1) ** 1.2
-    mask *= ramp[None, :]
-    base.paste(ang, (W - 760, 0), Image.fromarray((mask * 255).astype(np.uint8)))
-    # vinheta + escurecer à esquerda para o texto
+    # Anastasis de Chora (Cristo arrombando as portas do Hades), à direita, em cor
+    ana = Image.open(f"{IMG}/anastasis_chora.jpg").convert("RGB")
+    iw, ih = ana.size
+    ana = ana.crop((int(0.27 * iw), int(0.02 * ih), int(0.73 * iw), int(0.80 * ih)))
+    ana = ImageEnhance.Contrast(ana).enhance(1.12)
+    ana = ImageEnhance.Color(ana).enhance(1.10)
+    ana = cover(ana, 700, H, 0.5, 0.35)
+    ramp = np.clip(np.linspace(0.0, 3.2, 700), 0, 1) ** 1.3
+    mask = np.repeat(ramp[None, :], H, 0)
+    base.paste(ana, (W - 700, 0), Image.fromarray((mask * 255).astype(np.uint8)))
     yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
-    r = np.sqrt(((xx - W * 0.6) / W) ** 2 + ((yy - H / 2) / H) ** 2)
-    vig = np.clip(1 - 0.9 * np.clip(r - 0.35, 0, 1), 0.25, 1)
-    left = np.clip(1 - 0.55 * np.clip((W * 0.55 - xx) / (W * 0.55), 0, 1), 0, 1)
+    r = np.sqrt(((xx - W * 0.62) / W) ** 2 + ((yy - H / 2) / H) ** 2)
+    vig = np.clip(1 - 0.9 * np.clip(r - 0.38, 0, 1), 0.25, 1)
+    left = np.clip(1 - 0.5 * np.clip((W * 0.55 - xx) / (W * 0.55), 0, 1), 0, 1)
     arr = np.asarray(base).astype(np.float32) * (vig * left)[..., None]
     base = Image.fromarray(arr.clip(0, 255).astype(np.uint8))
     d = ImageDraw.Draw(base)
-    # texto
     x0 = 58
     fr = font("Oswald.ttf", 34, "Medium")
     xx_ = x0
-    for c in "GENESIS 6:4":
+    for c in "FRIDAY – SUNDAY":
         d.text((xx_, 70), c, font=fr, fill=GOLD)
-        xx_ += d.textlength(c, font=fr) + 9
+        xx_ += d.textlength(c, font=fr) + 7
     d.line([(x0, 124), (x0 + 90, 124)], fill=GOLD, width=4)
     big = font("Oswald.ttf", 150, "Bold")
-    lines = [("ANGELS", CREAM), ("MARRIED", CREAM), ("WOMEN?", GOLD)]
+    lines = [("DID JESUS", CREAM), ("GO TO", CREAM), ("HELL?", GOLD)]
     y = 140
     for txt, col in lines:
         sh = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-        ImageDraw.Draw(sh).text((x0 + 4, y + 6), txt, font=big, fill=(0, 0, 0, 200))
+        ImageDraw.Draw(sh).text((x0 + 4, y + 6), txt, font=big, fill=(0, 0, 0, 210))
         sh = sh.filter(ImageFilter.GaussianBlur(6))
         base = Image.alpha_composite(base.convert("RGBA"), sh).convert("RGB")
         d = ImageDraw.Draw(base)

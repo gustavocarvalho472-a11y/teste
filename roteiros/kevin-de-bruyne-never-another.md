@@ -1,0 +1,32 @@
+# Football Will Never See Another Kevin De Bruyne — roteiro v1 (16/12/2026)
+
+**Thumb:** ABANDONED. BETRAYED. GLORIFIED.
+**Brief:** do dono do canal (16/12/2026). Narração dele, com os ajustes de checagem abaixo.
+**Decisões do dono (16/12):** nada do canal da FIFA nem da Champions/UEFA; lances de outros canais ou gravações amadoras; sem música (som da torcida e dos takes). Duração do brief: ~12 min.
+
+## Checagem (16/12/2026)
+| Fato | Situação |
+|---|---|
+| Despedida 20/05/2025, City 3–1 Bournemouth, estátua anunciada | ✅ PL / Man City |
+| 19 títulos | ⚠️ contagem do clube (presidente); Al Jazeera diz 16 → "by the club's own count" |
+| Retorno 24/11/2026: City 2–2 Napoli (UCL), aplauso de pé, faixa "King Kev", "Oh, Kevin De Bruyne" | ✅ mancity.com, Goal |
+| 1º retorno 18/09/2025: substituído aos 25 min após expulsão de Di Lorenzo | ✅ ESPN/CBS |
+| Técnico do Napoli em nov/2026: Massimiliano Allegri | ✅ Goal |
+| Lesão no tornozelo vs Milan (início de dez/2026) | ✅ TMW / Sosfanta / Sky Italia 15/12 |
+| PSV: Bosz confirma conversas (13/12); Napoli recusou 1ª oferta (~€2M) | ✅ Flashscore/DH — especulação |
+| "Correção" do Guardian 2022 sobre a família anfitriã | ❓ não localizada; usar a versão dele (Players' Tribune 2019), atribuída |
+| Mourinho: "kids who did not want to wait" | ✅ vídeo localizado |
+
+## Fontes importadas (vidIQ, grátis)
+- mou_kids (lhXp1Wa5jno) job_22dad0ba-8c16-4cc2-867d-f25f83811975
+- pep_sad_day (1DVgxMyzwuA) job_c1ece325-2b4a-48d1-971e-be78ef129f34
+- kdb_farewell_a (Su8jhcj5hEk) job_5c6803ad-1fee-4e0e-b55c-2ac328314165
+- kdb_farewell_b (1ZLooD99f14) job_ed34a2de-2e24-47f1-bf22-d00b7709e106
+- mou_walkout2 (k5wDtvMBbqk) job_73652035-b355-4b3a-acd3-e543787dd79a
+
+## Mudanças na narração em relação ao brief
+1. Segundo 0: voz real do De Bruyne no discurso de despedida (gravação da arquibancada), antes da narração.
+2. Cap. 3: entra a fala real do Mourinho ("kids who did not want to wait") depois de "Mourinho would later question his attitude".
+3. Cap. 7: "nineteen trophies, by the club's own count"; acrescenta o 1º retorno (set/2025, 25 minutos) antes do retorno de nov/2026.
+4. Cap. 8: lesão e PSV com datas ("an ankle injury against Milan", "PSV coach Peter Bosz confirming he has spoken to him").
+5. Cap. 5: sem o gol contra o Brasil na Copa 2018 (FIFA).

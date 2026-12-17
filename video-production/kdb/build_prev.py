@@ -5,8 +5,10 @@ ROOT = os.path.dirname(os.path.abspath(__file__)); os.chdir(ROOT)
 DUR = json.load(open('assets/vo/durations.json'))
 SRC = {'FC': 'assets/real/farewell_complete.mp4', 'FB': 'assets/real/farewell_bids.mp4', 'R26': 'assets/real/kdb_returns_2026.mp4'}
 CROP = {'FC': '1568:882:96:96', 'FB': '1600:900:120:68', 'R26': None}   # FC: fan-channel logo + label; FB: NBC bug + PL ticker
-OK = {'FC': [(41.0, 44.5), (66.8, 72.0), (180.0, 186.0), (188.0, 194.0), (230.5, 236.0), (239.0, 245.0), (272.6, 277.0), (362.0, 366.0), (414.3, 418.8)],
-      'FB': [(6.5, 14.0), (218.7, 229.0), (229.0, 231.6), (232.2, 234.6), (235.0, 238.5)], 'R26': [(0, 84)]}
+OK = {'FC': [(17.6, 21.0), (22.5, 26.5), (41.0, 44.5), (66.8, 72.0), (97.0, 104.0), (104.5, 110.0), (154.0, 162.0), (180.0, 186.0), (188.0, 194.0), (230.5, 236.0), (239.0, 245.0), (272.6, 277.0),
+             (290.6, 295.0), (296.5, 303.0), (362.0, 366.0), (370.0, 376.5), (414.3, 418.8), (420.0, 427.0)],
+      'FB': [(0.0, 5.3), (6.5, 14.0), (33.0, 40.0), (82.0, 84.8), (85.5, 88.0), (105.5, 108.5), (109.0, 113.8), (218.7, 229.0), (229.0, 231.6), (232.2, 234.6), (235.0, 238.5),
+             (243.0, 246.0), (247.6, 250.0), (250.0, 253.0), (253.4, 256.0)], 'R26': [(0, 84)]}
 shots, audio, used = [], [], set(); t = 0.0
 def seq(src, ss, d):
     w = next((w for w in OK[src] if w[0] <= ss < w[1]), None); assert w, f'{src} {ss} not a checked single-shot window'
@@ -51,16 +53,18 @@ BED = cut('BED', 'FB', 229.5, 9.0, fi=1.5, fo=2.0)      # low crowd bed under th
 
 # ================================================================ OPENING
 AMB(BED, 0.0, 17.8)
-B('O01', [(1.1, V('FB', 232.2, slate='Etihad Stadium · 20 May 2025', acc='sky', s=[1.0, 1.06])), (1, V('FC', 41.0, s=[1.02, 1.08])),
-          (1.1, V('FC', 188.0, s=[1.0, 1.08], f=[45, 45])), (1.3, V('FC', 362.0, s=[1.0, 1.05], f=[35, 45])), (1, V('FC', 230.5, s=[1.0, 1.05], f=[55, 35]))], lead=1.2)
-SB(KDB1, [(1, V('FB', 219.35, s=[1.0, 1.04], f=[60, 35], lt=['Kevin De Bruyne', 'Farewell speech · Etihad Stadium'], acc='sky'))],
+B('O01', [(1.0, V('FB', 232.2, slate='Etihad Stadium · 20 May 2025', acc='sky', s=[1.0, 1.05])), (.9, V('FC', 41.0, s=[1.02, 1.07])), (.9, V('FB', 247.6, s=[1.0, 1.05])),
+          (1.1, V('FC', 188.0, s=[1.0, 1.07], f=[45, 45])), (.9, V('FC', 296.5, s=[1.0, 1.05], f=[60, 40])), (1.0, V('FC', 272.6, s=[1.0, 1.05], f=[45, 40])),
+          (1.2, V('FC', 362.0, s=[1.0, 1.05], f=[35, 45])), (1.0, V('FC', 99.0, s=[1.0, 1.05], f=[50, 35]))], lead=1.2)
+SB(KDB1, [(1.1, V('FB', 219.35, s=[1.0, 1.04], f=[60, 35], lt=['Kevin De Bruyne', 'Farewell speech · Etihad Stadium'], acc='sky')), (.8, V('FB', 82.0, s=[1.0, 1.05])),
+          (.8, V('FB', 109.0, s=[1.0, 1.04])), (.8, V('FB', 105.5, s=[1.0, 1.04]))],
    [[0, 3.0, '“Who can have 50,000 people'], [3.0, 6.0, 'just waiting for you to say goodbye?'], [6.0, 9.8, 'You know, it’s ' + LM % 'indescribable' + '. Thank you very much.”']], tail=.0)
-SB(ROAR, [(1, V('FB', 229.0)), (1.1, V('FB', 235.0, s=[1.0, 1.05]))], tail=-2.2)
-B('O02', [(1, V('FC', 239.0, s=[1.0, 1.06], f=[60, 35])), (1.15, P('kid_gent.jpg', pos='50% 30%', s=[1.0, 1.1], f=[50, 35], bw=1, slate='Ghent · Belgium'))], gap=.6)
-B('O03', [(1.2, G('duo', items=[['genk_a.jpg', '', '', '50% 20%'], ['genk_c.jpg', '', '', '50% 20%'], ['genk_b.jpg', '', '', '40% 25%']], slate='KRC Genk · academy', crest='gnk', crests=110, bw=1)),
-          (1, P('young_blue.jpg', pos='50% 35%', s=[1.02, 1.12], f=[50, 35], bw=1))])
+SB(ROAR, [(1, V('FB', 229.0)), (1, V('FB', 235.0, s=[1.0, 1.05])), (1, V('FC', 420.0, s=[1.0, 1.05]))], tail=-2.2)
+B('O02', [(.9, V('FC', 159.4, s=[1.0, 1.05], f=[60, 35])), (.8, V('FC', 370.0, s=[1.0, 1.05], f=[50, 35])), (1.4, P('kid_gent.jpg', pos='50% 30%', s=[1.0, 1.1], f=[50, 35], bw=1, slate='Ghent · Belgium'))], gap=.6)
+B('O03', [(1.1, G('duo', items=[['genk_a.jpg', '', '', '50% 20%'], ['genk_c.jpg', '', '', '50% 20%'], ['genk_b.jpg', '', '', '40% 25%']], slate='KRC Genk · academy', crest='gnk', crests=110, bw=1)),
+          (.9, P('genk_white.jpg', pos='45% 30%', s=[1.03, 1.12], f=[45, 30], bw=1)), (1, P('young_blue.jpg', pos='50% 35%', s=[1.02, 1.12], f=[50, 35], bw=1))])
 B('O04', [(1, G('doc', lines=['“They said you’re too quiet.”'], hl=.25, hs=1.1, zoom=.12, label='Kevin De Bruyne · The Players’ Tribune · 2019'))], gap=.9)
-B('O05', [(1, P('genk_b.jpg', pos='45% 25%', s=[1.05, 1.16], f=[45, 25], bw=1))], gap=.5)
+B('O05', [(1, P('genk_b.jpg', pos='45% 25%', s=[1.08, 1.18], f=[45, 25], bw=1))], gap=.5)
 B('O06', [(1, G('print', img='che_sign.jpg', cap='Chelsea · January 2012', year='AGE 20', w=1100, h=670, pos='50% 30%', rot=-1.5, crest='che', crests=110)),
           (1.1, P('che_bench.jpg', pos='70% 35%', s=[1.04, 1.14], f=[72, 35])), (1.4, G('clips'))])
 B('O07', [(1, G('word', img='bw_portrait.jpg', pos='50% 30%', word='ABANDONED.', f=[50, 30])),

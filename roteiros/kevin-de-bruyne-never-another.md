@@ -36,3 +36,10 @@
 - Mourinho, podcast do John Obi Mikel (Obi One Podcast): "They were just kids who couldn't wait, and their careers say they were right, but it wasn't down to me." → achar o vídeo original (o mou_kids importado é matéria narrada, inútil).
 - Imports úteis: pep_sad_day (coletiva 20/05/2025, 1080p, 12:38). kdb_farewell_b é comentário de canal, inútil. kdb_farewell_a falhou.
 - Fatos novos usados: De Bruyne cresceu em Drongen (perto de Gent), ~170 km de Genk; final de 2021: nariz quebrado e fratura na órbita; final 2023: saiu aos 36' (posterior da coxa), gol do Rodri aos 68'; Jogador do Ano da Bundesliga 2014–15.
+
+## Prévia v1 (17/12/2026)
+- Narração completa gerada (Kokoro bm_george, speed 1.06): 11:19 só de narração → vídeo final ~13 min com as falas.
+- Falas reais da prévia: De Bruyne no discurso (NBC/PL, 20/05/2025, 219.35+9.65 s: "Who can have 50,000 people just waiting for you to say goodbye… indescribable. Thank you very much.") + resposta da torcida (228.9+9.4 s) + fogos com canto (farewell_complete 66.8+5 s).
+- Fala para o cap. 7: "Manchester is home. Manchester is where these little kids are born." (farewell_bids 21.8–28.6); estátua: "I will always be part of this club" (~262–285).
+- Fontes de vídeo: farewell_bids (KVbQYHPAsv4, NBC, recorte 1600:900:120:68 tira o logo e o ticker da PL); farewell_complete (ERIecCynEi8, canal de fã, recorte 1568:882:96:96 tira o logo e o letreiro); kdb_returns_2026 (n_JbzpR4eRY, torcedor na arquibancada, nov/2026); mou_explains (prmKHuU-wyg: só fotos, narração de terceiro); chant_roar (4uca7V8hOWg: compilação com marca d'água "City clips", evitar).
+- Mourinho em áudio original ainda não localizado.

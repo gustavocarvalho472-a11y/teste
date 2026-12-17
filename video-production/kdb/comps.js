@@ -12,9 +12,9 @@ function cam(el, p, s0, s1, fx = 50, fy = 40) { const s = s0 + (s1 - s0) * io(p)
 const GRAIN = '<div class="grain"></div>', VIG = '<div class="vig"></div>';
 const TOPSHADE = '<div class="abs" style="left:0;right:0;top:0;height:300px;background:linear-gradient(rgba(0,0,0,.72),transparent)"></div>';
 const BOTSHADE = '<div class="abs" style="left:0;right:0;bottom:0;height:420px;background:linear-gradient(transparent,rgba(0,0,0,.75))"></div>';
-const ACC = { city: 'var(--city)', barca: 'var(--barca)', risk: 'var(--risk)', lime: 'var(--lime)', rma: '#E9E6DF' };
+const ACC = { sky: 'var(--sky)', gold: 'var(--gold)', city: 'var(--city)', barca: 'var(--barca)', risk: 'var(--risk)', lime: 'var(--lime)', rma: '#E9E6DF' };
 const slate = (txt, acc = 'lime') => H('slate', 'opacity:0', `<i style="background:${ACC[acc]}"></i><span class="lbl">${txt}</span>`);
-const lt = (name, role, acc = 'lime') => H('LT', 'left:96px;top:54px;opacity:0', `<div style="font:700 44px Inter">${name}</div><div class="src" style="margin-top:6px">${role}</div><div style="width:120px;height:4px;background:${ACC[acc]};margin-top:14px"></div>`);
+const lt = (name, role, acc = 'lime') => H('LT', 'left:96px;top:54px;opacity:0', `<div style="font:400 64px/1 Serif">${name}</div><div class="src" style="margin-top:6px">${role}</div><div style="width:120px;height:4px;background:${ACC[acc]};margin-top:14px"></div>`);
 const label = (txt, pos = 'right:96px;bottom:54px') => H('src LB', pos, txt);
 function ovUpd(el, t, p, subs) {   // shared overlay behaviour: slate / lower third fade in, subtitles by time
   const s = q(el, '.slate'); if (s) { const r = rise(t, .25); s.style.opacity = r; s.style.transform = `translateY(${(1 - r) * 12}px)`; }
@@ -236,8 +236,84 @@ C.print = p => [`<img class="cover BG" src="${P(p.img)}" style="filter:blur(30px
     ${p.slate ? slate(p.slate, p.acc) : ''}${p.label ? label(p.label) : ''}${subsHtml(p.subs)}${GRAIN}`,
   (el, t, pr) => { const e = q(el, '.PR'), r = rise(t, .05, .4); e.style.transform = `translate(-50%,-50%) rotate(${(p.rot ?? -2) * (1.6 - .6 * r)}deg) scale(${(.94 + .06 * r) * (1 + .05 * io(pr))})`; e.style.opacity = r; ovUpd(el, t, pr, p.subs); }];
 // ---- duo: two portraits side by side with names ------------------------------------------------------
-C.duo = p => [`<div class="abs" style="inset:0;background:#0b0c0f"></div>${p.items.map((x, i) => `<div class="abs D${i}" style="left:${i ? 980 : 0}px;top:0;width:940px;height:1080px;overflow:hidden;opacity:0">
-      <img class="cover" src="${P(x[0])}" style="object-position:${x[3] || '50% 25%'};filter:saturate(.9) brightness(.8)"><div class="abs" style="inset:0;background:linear-gradient(transparent 55%,rgba(10,11,13,.92))"></div>
-      <div style="position:absolute;left:60px;bottom:70px"><div style="font:800 54px Inter">${x[1]}</div><div class="src" style="margin-top:6px">${x[2] || ''}</div></div></div>`).join('')}
+C.duo = p => { const n = p.items.length, gw = 16, w = (1920 - gw * (n - 1)) / n;
+  return [`<div class="abs" style="inset:0;background:#0b0c0f"></div>${p.items.map((x, i) => `<div class="abs D${i}" style="left:${i * (w + gw)}px;top:0;width:${w}px;height:1080px;overflow:hidden;opacity:0">
+      <img class="cover" src="${P(x[0])}" style="object-position:${x[3] || '50% 25%'};filter:${p.bw ? 'grayscale(1) contrast(1.1) brightness(.78)' : 'saturate(.9) brightness(.8)'}"><div class="abs" style="inset:0;background:linear-gradient(transparent 55%,rgba(10,11,13,.92))"></div>
+      ${x[1] ? `<div style="position:absolute;left:60px;bottom:70px"><div style="font:400 60px/1 Serif">${x[1]}</div><div class="src" style="margin-top:8px">${x[2] || ''}</div></div>` : ''}</div>`).join('')}
     ${p.slate ? slate(p.slate, p.acc) : ''}${GRAIN}`,
-  (el, t, pr) => { p.items.forEach((x, i) => { const e = q(el, '.D' + i), r = rise(t, .1 + i * .35, .4); e.style.opacity = r; const im = q(e, 'img'); cam(im, pr, 1.04, 1.12, 50, 25); e.style.transform = `translateY(${(1 - r) * 30}px)`; }); ovUpd(el, t, pr); }];
+  (el, t, pr) => { p.items.forEach((x, i) => { const e = q(el, '.D' + i), r = rise(t, .1 + i * .35, .4); e.style.opacity = r; const im = q(e, 'img'); cam(im, pr, 1.04, 1.12, 50, 25); e.style.transform = `translateY(${(1 - r) * 30}px)`; }); ovUpd(el, t, pr); }]; };
+
+// =================================================================== KDB components
+// ---- Belgium map: Drongen -> Genk (cold archive look) --------------------------------------------
+const MAPB = { top: 51.56, bottom: 49.45, left: 2.50, right: 6.45 };   // calibrated on the location map
+C.map = p => { const W = 980, Hh = W * 988 / 1136, L = 600, T = 110;
+  const pt = (lat, lon) => [L + W * (lon - MAPB.left) / (MAPB.right - MAPB.left), T + Hh * (MAPB.top - lat) / (MAPB.top - MAPB.bottom)];
+  const pts = p.pts.map(x => ({ ...x, xy: pt(x.lat, x.lon) })); const [a, b] = [pts[0].xy, pts[1].xy];
+  const len = Math.hypot(b[0] - a[0], b[1] - a[1]);
+  return [`<div class="abs" style="inset:0;background:radial-gradient(ellipse at 60% 50%,#1d2228,#0a0c0e 70%)"></div>
+    ${p.img ? `<img class="cover BG" src="${P(p.img)}" style="filter:grayscale(1) brightness(.18) blur(2px)">` : ''}
+    <img class="abs MP" src="${P('crest/map.svg')}" style="left:${L}px;top:${T}px;width:${W}px;height:${Hh}px;filter:grayscale(1) invert(1) brightness(.6) contrast(1.4);mix-blend-mode:screen;opacity:0">
+    <svg class="abs" style="left:0;top:0" width="1920" height="1080"><line class="LN" x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}" stroke="var(--lime)" stroke-width="4" stroke-dasharray="${len}" stroke-dashoffset="${len}"/></svg>
+    ${pts.map((x, i) => `<div class="abs PT${i}" style="left:${x.xy[0] - 11}px;top:${x.xy[1] - 11}px;width:22px;height:22px;border-radius:50%;background:${i ? 'var(--lime)' : '#fff'};box-shadow:0 0 0 8px rgba(198,255,0,.15);opacity:0"></div>
+      <div class="abs PL${i}" style="left:${x.xy[0] + (x.dx ?? 30)}px;top:${x.xy[1] + (x.dy ?? -30)}px;opacity:0;white-space:nowrap"><div class="serif" style="font-size:64px;line-height:1">${x.name}</div><div class="src" style="margin-top:4px">${x.sub || ''}</div></div>`).join('')}
+    ${p.dist ? H('DS', `left:${(a[0] + b[0]) / 2 - 120}px;top:${(a[1] + b[1]) / 2 + 26}px;width:240px;text-align:center;opacity:0`, `<span class="lbl" style="color:var(--lime)">${p.dist}</span>`) : ''}
+    ${p.kicker ? H('', 'left:96px;top:54px', `<span class="lbl" style="color:#cfd3d8">${p.kicker}</span>`) : ''}${p.label ? label(p.label) : ''}${subsHtml(p.subs)}${GRAIN}`,
+  (el, t, pr) => { const m = q(el, '.MP'); m.style.opacity = .9 * rise(t, 0, .6); m.style.transform = `scale(${1.04 - .04 * io(pr)})`;
+    const t0 = p.t0 ?? .5; pts.forEach((x, i) => { const r = rise(t, t0 + i * (p.dt ?? 1.6), .3); q(el, '.PT' + i).style.opacity = r; const l = q(el, '.PL' + i); l.style.opacity = rise(t, t0 + .15 + i * (p.dt ?? 1.6), .4); l.style.transform = `translateY(${(1 - r) * 12}px)`; });
+    q(el, '.LN').style.strokeDashoffset = len * (1 - io((t - t0 - .3) / ((p.dt ?? 1.6) - .3)));
+    const d = q(el, '.DS'); if (d) d.style.opacity = rise(t, t0 + (p.dt ?? 1.6) + .3, .4); ovUpd(el, t, pr, p.subs); }]; };
+// ---- document page (first-person essay) with highlighted real lines -------------------------------
+C.doc = p => [`<div class="abs" style="inset:0;background:#0c0d0f"></div>${p.img ? `<img class="cover BG" src="${P(p.img)}" style="filter:grayscale(1) brightness(.22) blur(3px);transform:scale(1.1)">` : ''}
+    <div class="abs PG paper" style="left:${p.x ?? 430}px;top:${p.y ?? 70}px;width:1060px;padding:70px 84px;box-shadow:0 40px 90px rgba(0,0,0,.65);transform-origin:50% 40%">
+      <div style="display:flex;justify-content:space-between;font:500 18px Mono;letter-spacing:.2em;color:#6c6f74"><span>${p.pub || 'THE PLAYERS\u2019 TRIBUNE'}</span><span>${p.date || 'APRIL 2019'}</span></div>
+      <div class="serif" style="font-size:92px;line-height:1;margin-top:26px;color:#111">${p.title || 'Let Me Talk'}</div>
+      <div style="font:500 20px Mono;letter-spacing:.16em;color:#6c6f74;margin-top:14px">${p.by || 'BY KEVIN DE BRUYNE'}</div>
+      ${(p.before || [96, 88, 92]).map(w => `<div style="height:13px;background:#d3cdbf;margin-top:22px;width:${w}%"></div>`).join('')}
+      ${p.lines.map((l, i) => `<div class="serif QL QL${i}" style="font-style:italic;font-size:${p.fs || 58}px;line-height:1.18;margin-top:${i ? 14 : 34}px;color:#111"><span class="mk HL${i}" style="background-size:0% 100%">${l}</span></div>`).join('')}
+      ${(p.after || [90, 70]).map(w => `<div style="height:13px;background:#d3cdbf;margin-top:22px;width:${w}%"></div>`).join('')}
+    </div>${p.label ? label(p.label, 'left:96px;bottom:54px') : ''}${GRAIN}`,
+  (el, t, pr) => { const g = q(el, '.PG'), r = rise(t, 0, .5); g.style.opacity = r; g.style.transform = `translateY(${(1 - r) * 30}px) rotate(${p.rot ?? -1.2}deg) scale(${1 + (p.zoom ?? .1) * io(pr)})`;
+    p.lines.forEach((l, i) => { const h = q(el, '.HL' + i); h.style.backgroundSize = `${100 * io((t - (p.hl ?? .8) - i * (p.hd ?? .9)) / (p.hs ?? .9))}% 100%`; }); }];
+// ---- newspaper clippings, blurred (we suggest, we do not show) --------------------------------------
+C.clips = p => [`<div class="abs" style="inset:0;background:radial-gradient(ellipse at 50% 45%,#2a0d0e,#070607 75%)"></div>
+    ${[[-6, 260, 160, 760], [4, 880, 120, 700], [-2, 560, 470, 820]].map((c, i) => `<div class="abs CP CP${i} paper" style="left:${c[1]}px;top:${c[2]}px;width:${c[3]}px;padding:34px 40px;transform:rotate(${c[0]}deg);opacity:0;box-shadow:0 30px 60px rgba(0,0,0,.6)">
+      <div style="font:500 16px Mono;letter-spacing:.18em;color:#8a2b2b">${['BELGIË', 'SPORT', 'RODE DUIVELS'][i]} · 2014</div>
+      <div style="font:800 ${[58, 50, 54][i]}px/1.05 Inter;margin-top:14px;color:#111;filter:blur(${p.blur ?? 7}px)">${['Xxxxxxx xxx xxxxx xx xxxxxxx xxxxx', 'Xxxx xxxxx: xxxx xxx xxxxxxx', 'Xxxxxxxx xx xxxxx xxx xxxxxxxxx'][i]}</div>
+      ${[92, 80, 88, 60].map(w => `<div style="height:11px;background:#cfc8b8;margin-top:16px;width:${w}%;filter:blur(2px)"></div>`).join('')}</div>`).join('')}
+    <div class="abs" style="inset:0;background:rgba(120,10,12,.18);mix-blend-mode:multiply"></div>
+    ${H('', 'left:96px;top:54px', `<span class="lbl" style="color:var(--risk)">${p.kicker || 'Belgian press · 2014'}</span>`)}${GRAIN}`,
+  (el, t, pr) => { [0, 1, 2].forEach(i => { const e = q(el, '.CP' + i), r = rise(t, .1 + i * .45, .3); e.style.opacity = r; e.style.transform = `rotate(${[-6, 4, -2][i]}deg) translateY(${(1 - r) * -40}px) scale(${1.02 + .03 * io(pr)})`; }); }];
+// ---- single word over photo (ABANDONED / BETRAYED / GLORIFIED) ----------------------------------------
+C.word = p => [`<img class="cover L" src="${P(p.img)}" style="object-position:${p.pos || '50% 30%'};filter:${p.filter || 'grayscale(1) brightness(.5) contrast(1.15)'}">
+    ${p.tint ? `<div class="abs" style="inset:0;background:${p.tint};mix-blend-mode:${p.blend || 'multiply'}"></div>` : ''}
+    <div class="abs" style="inset:0;background:linear-gradient(90deg,rgba(8,9,11,.85) 25%,rgba(8,9,11,.1) 75%)"></div>
+    ${H('W', 'left:110px;top:400px;font:800 190px/0.9 Barlow;letter-spacing:.01em;opacity:0;color:' + (p.color || '#fff'), p.word)}
+    ${p.sub ? H('WS', 'left:118px;top:590px;width:900px;font-size:44px;line-height:1.2;opacity:0', `<span class="serif" style="font-style:italic">${p.sub}</span>`) : ''}${GRAIN}`,
+  (el, t, pr) => { cam(q(el, '.L'), pr, 1.0, 1.08, ...(p.f || [60, 35])); const w = q(el, '.W'), r = rise(t, .1, .35); w.style.opacity = r; w.style.transform = `translateY(${(1 - r) * 20}px)`; const s = q(el, '.WS'); if (s) s.style.opacity = rise(t, .5, .4); }];
+// ---- film title -----------------------------------------------------------------------------------------
+C.title2 = p => [`<img class="cover L" src="${P(p.img)}" style="object-position:${p.pos || '50% 30%'};filter:saturate(.8) brightness(.42)">
+    <div class="abs" style="inset:0;background:linear-gradient(0deg,rgba(8,9,11,.9),rgba(8,9,11,.15) 60%)"></div>
+    ${H('T1', 'left:0;right:0;top:560px;text-align:center;font-size:66px;opacity:0', '<span class="serif" style="font-style:italic">Football will never see another</span>')}
+    ${H('T2', 'left:0;right:0;top:640px;text-align:center;font:800 200px/0.92 Barlow;letter-spacing:.01em;opacity:0', 'KEVIN DE BRUYNE')}
+    <div class="abs U" style="left:50%;top:850px;height:6px;width:0;background:var(--sky);transform:translateX(-50%)"></div>${GRAIN}`,
+  (el, t, pr) => { cam(q(el, '.L'), pr, 1.04, 1.12, 50, 30); q(el, '.T1').style.opacity = rise(t, .2, .6); const t2 = q(el, '.T2'), r = rise(t, .8, .5); t2.style.opacity = r; t2.style.letterSpacing = `${.08 - .07 * r}em`; q(el, '.U').style.width = 520 * rise(t, 1.3, .6) + 'px'; }];
+// ---- transfer comparison: two crests, two years, two fees -------------------------------------------------
+C.transfer = p => [`<div class="abs" style="inset:0;background:#0b0c0f"></div>${p.img ? `<img class="cover L" src="${P(p.img)}" style="object-position:${p.pos || '50% 30%'};filter:grayscale(1) brightness(.22)">` : ''}
+    ${p.rows.map((r, i) => `<div class="abs TR TR${i}" style="left:${150 + i * 840}px;top:240px;width:780px;opacity:0">
+      <div style="display:flex;align-items:center;gap:26px"><img src="assets/photos/crest/${r[0]}.svg" style="height:120px"><div style="font:700 44px Barlow;color:#8a9098">→</div><img src="assets/photos/crest/${r[1]}.svg" style="height:120px"></div>
+      <div style="font:500 24px Mono;letter-spacing:.2em;color:#cfd3d8;margin-top:40px">${r[2]}</div>
+      <div class="NB" style="font:800 230px/0.9 Barlow;margin-top:6px;color:${r[4] || '#fff'}">${r[3]}</div>
+      <div class="serif" style="font-size:44px;font-style:italic;margin-top:18px;color:#cfd3d8">${r[5] || ''}</div></div>`).join('')}
+    <div class="abs" style="left:958px;top:250px;width:2px;height:600px;background:rgba(255,255,255,.18)"></div>
+    ${p.src ? label(p.src, 'left:96px;bottom:54px') : ''}${GRAIN}`,
+  (el, t, pr) => { const L = q(el, '.L'); if (L) cam(L, pr, 1, 1.06); p.rows.forEach((r, i) => { const e = q(el, '.TR' + i), k = rise(t, .2 + i * (p.gap || 1.2), .4); e.style.opacity = k; e.style.transform = `translateY(${(1 - k) * 24}px)`; }); }];
+// ---- tactical vision: pass trajectory + defensive line over a still ---------------------------------------
+C.tactic = p => [`<img class="cover L" src="${P(p.img)}" style="object-position:${p.pos || '50% 50%'};filter:saturate(.9) brightness(.72) contrast(1.08)">
+    <svg class="abs" style="left:0;top:0" width="1920" height="1080">
+      <line class="DL" x1="${p.line[0]}" y1="${p.line[1]}" x2="${p.line[2]}" y2="${p.line[3]}" stroke="#fff" stroke-width="3" stroke-dasharray="14 12" opacity="0"/>
+      <path class="PS" d="${p.path}" fill="none" stroke="var(--lime)" stroke-width="6" stroke-linecap="round" stroke-dasharray="3000" stroke-dashoffset="3000"/>
+      <circle class="RZ" cx="${p.zone[0]}" cy="${p.zone[1]}" r="${p.zone[2]}" fill="rgba(198,255,0,.16)" stroke="var(--lime)" stroke-width="3" opacity="0"/></svg>
+    ${H('', 'left:96px;top:54px', `<span class="lbl" style="color:var(--lime)">${p.kicker || ''}</span>`)}
+    ${p.cap ? H('CP', 'left:96px;bottom:70px;font-size:52px;opacity:0', `<span class="serif" style="font-style:italic">${p.cap}</span>`) : ''}${GRAIN}`,
+  (el, t, pr) => { cam(q(el, '.L'), pr, 1.0, 1.05, 50, 50); q(el, '.DL').setAttribute('opacity', .85 * rise(t, .2, .4)); q(el, '.PS').style.strokeDashoffset = 3000 * (1 - io((t - .8) / 1.4));
+    q(el, '.RZ').setAttribute('opacity', rise(t, 2.1, .3)); const c = q(el, '.CP'); if (c) c.style.opacity = rise(t, 2.4, .4); }];

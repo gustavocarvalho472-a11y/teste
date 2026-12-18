@@ -1,7 +1,6 @@
 assets/
 build/
 out/
-node_modules
 pinsrc/
 package-lock.json
 node_modules

@@ -4,7 +4,10 @@ import json, re, os
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
 A = json.load(open('build/audio.json')); D = json.load(open('assets/vo/durations.json')); TL = json.load(open('build/timeline.json'))
 L = dict(l.strip().split('|', 1) for l in open('lines.txt') if '|' in l)
-NUM = {'twenty twenty-five': '2025', 'twenty twenty-six': '2026', 'twenty twenty-one': '2021', 'twenty twenty-three': '2023', 'twenty thirteen': '2013', 'twenty fourteen': '2014', 'twenty fifteen': '2015', 'twenty eighteen': '2018', 'sixty-eighth': '68th', 'thirty-five': '35', 'fifty-five million': '55 million', 'eighteen million': '18 million', 'nineteen trophies': '19 trophies', 'one hundred points': '100 points', 'twenty assists': '20 assists', 'twenty-five minutes': '25 minutes', 'fourteen': '14'}
+NUM = {'twenty twenty-four': '2024', 'twenty twenty-five': '2025', 'twenty twenty-six': '2026', 'twenty thirteen': '2013', 'twenty fourteen': '2014', 'twenty fifteen': '2015', 'twenty thirty': '2030',
+       'twenty-four hours': '24 hours', 'seventeen years and two hundred and forty-six days': '17 years and 246 days', 'seventeen-year-old': '17-year-old', 'twenty-year-old': '20-year-old',
+       'two hundred and sixty minutes': '260 minutes', 'ninety-nine minutes': '99 minutes', 'Twenty-one games': '21 games', 'Eight goals': '8 goals', 'Eight assists': '8 assists', 'seven goals': '7 goals',
+       'ten league goals': '10 league goals', 'Six Premier League titles': 'Six Premier League titles', 'three-one': '3-1', 'Four-three': '4-3', 'One-nil': '1-0', 'Eighty minutes': '80 minutes'}
 cues = []
 for e in A['events']:
     if e['kind'] != 'vo': continue
@@ -26,6 +29,6 @@ for a, b, p in cues:
     else: out.append((a, b, p))
 fmt = lambda s: f'{int(s // 3600):02d}:{int(s % 3600 // 60):02d}:{int(s % 60):02d},{int(round((s % 1) * 1000)) % 1000:03d}'
 os.makedirs('out', exist_ok=True)
-with open('out/kdb-never-another-EN.srt', 'w') as f:
+with open('out/endrick-same-mistake-EN.srt', 'w') as f:
     for n, (a, b, p) in enumerate(out, 1): f.write(f'{n}\n{fmt(a)} --> {fmt(b)}\n{p}\n\n')
 print(len(out), 'cues')

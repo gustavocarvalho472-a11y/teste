@@ -1,0 +1,41 @@
+O01|Less than twenty-four hours separate those two sentences.
+O02|On Wednesday, the sixteenth of December, José Mourinho says Endrick is staying. On Thursday, Endrick beats Real Ávila three-one in the Copa del Rey, stops in front of the microphones, and asks to leave.
+O03|Anyone who follows the Premier League has seen this film before. In January twenty fourteen, a young Belgian leaves Mourinho's Chelsea because he is not playing. Kevin De Bruyne.
+O04|That same month, an Egyptian arrives who will also get tired of waiting. Mohamed Salah. Both become legends, far away from Mourinho. And years later, Mourinho himself admits it.
+O05|But Endrick has something De Bruyne and Salah never had. He has already tested what happens when he leaves. And the man who told him to go was Carlo Ancelotti.
+O06|At the time, it looked like a step backwards. Five months later, he is in the World Cup squad.
+A01|The twenty-third of March, twenty twenty-four. Wembley is full. England against Brazil. On the Brazilian bench sits a seventeen-year-old who has never played outside Brazil.
+A02|Eighty minutes in, Jordan Pickford saves from Vinícius, and the rebound falls to him. One-nil.
+A03|At seventeen years and two hundred and forty-six days, Endrick becomes the youngest man ever to score for a national team at Wembley.
+A04|He has not even moved to Madrid, and he is already making history in London. In July twenty twenty-four, he arrives at the Bernabéu. That same summer, Kylian Mbappé arrives too. And that is when the numbers stop adding up.
+B01|In his first season, under Carlo Ancelotti, he scores seven goals, almost always from the bench.
+B02|In twenty twenty-five, Ancelotti leaves to take over Brazil, and Xabi Alonso arrives. Then comes an injury. In half a season, Endrick plays ninety-nine minutes. The World Cup is six months away.
+B03|In January, in Lyon, he reveals what his old coach told him.
+B04|In Madrid, he watches Mbappé solve the problem. In Lyon, he has to solve it himself. Miss, try again, carry the pressure every single week. No training session teaches that. And Ancelotti's advice is about to be tested.
+C01|In France, Endrick plays. Every week.
+C02|Twenty-one games. Eight goals. Eight assists.
+C03|On the eighteenth of May, twenty twenty-six, Ancelotti names his squad for the World Cup. Endrick's name is on the list.
+C04|Five months earlier, he could only dream of going back to the national team. Now he returns to Madrid with a different question, because his new coach is José Mourinho. And Mourinho wants him to stay.
+D01|The fourteenth of October, twenty twenty-six. The Stadio Olimpico. Roma lead Real Madrid three-one, and Endrick comes on in the second half.
+D02|He helps create the second goal. Then he scores the equaliser himself. Antonio Rüdiger completes the comeback. Four-three. Endrick is man of the match.
+D03|Mourinho explains that sending Endrick on against tired defenders was the plan. And it works. But that is exactly the problem.
+D04|Mourinho has found a player who changes games from the bench. Endrick wants to be the player who starts them. And over the following weeks, that gap only grows.
+E01|The tenth of November. Brazil are in Singapore, and Endrick is already being asked about his future.
+E02|He respects Mbappé. He respects Mourinho. But he remembers what happened the last time.
+E03|By the seventeenth of December, he has started two games, and played around two hundred and sixty minutes all season. Less than three full matches.
+E04|His agent complains on Instagram. And Mourinho answers him.
+E05|It is not an absurd argument. But the Premier League has already seen where it ends.
+F01|Summer, twenty thirteen. De Bruyne returns to Chelsea after a loan at Werder Bremen, with ten league goals. And Mourinho decides to keep him.
+F02|He starts the first Premier League game of the season. Then he disappears. In January twenty fourteen, he joins Wolfsburg. In twenty fifteen, Manchester City. Six Premier League titles follow.
+F03|That same January, Salah arrives from Basel.
+F04|Then come Fiorentina, Roma, and Liverpool.
+F05|At the time, it looked like neither of them could handle the pressure. They could. They just refused to wait. And Mourinho says so himself.
+F06|But he finishes with a warning.
+F07|That is his bet with Endrick.
+G01|From Madrid's side, it makes sense. Mbappé is untouchable, and one injury changes everything. Mourinho calls Endrick important for the present and the future.
+G02|But what is good for Real Madrid over the next six months may not be good for Endrick over the next six years. A club can wait. A twenty-year-old, not so much.
+G03|Milan want him. Real Madrid will not let him go. His contract runs until twenty thirty.
+H01|Eleven months ago, Ancelotti told him to leave, to play, to be happy. He left. He played. He went to the World Cup. Now he is asking again.
+H02|And the man who can say no is the same man who admitted that De Bruyne and Salah were right.
+H03|Endrick does not need to become De Bruyne. Or Salah. He just needs to find out how far he can go.
+H04|The question is whether Mourinho has learned from the past. Or whether he is making the same mistake with Endrick.

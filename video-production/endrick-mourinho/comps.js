@@ -317,3 +317,22 @@ C.tactic = p => [`<img class="cover L" src="${P(p.img)}" style="object-position:
     ${p.cap ? H('CP', 'left:96px;bottom:70px;font-size:52px;opacity:0', `<span class="serif" style="font-style:italic">${p.cap}</span>`) : ''}${GRAIN}`,
   (el, t, pr) => { cam(q(el, '.L'), pr, 1.0, 1.05, 50, 50); q(el, '.DL').setAttribute('opacity', .85 * rise(t, .2, .4)); q(el, '.PS').style.strokeDashoffset = 3000 * (1 - io((t - .8) / 1.4));
     q(el, '.RZ').setAttribute('opacity', rise(t, 2.1, .3)); const c = q(el, '.CP'); if (c) c.style.opacity = rise(t, 2.4, .4); }];
+
+// =================================================================== ENDRICK components
+// ---- portrait phone video (zona mista): sharp vertical panel over its own blurred copy -------------------
+C.vpanel = p => [`<img class="cover BG" src="${SEQ(p.seq, 1)}" style="filter:blur(34px) brightness(.32) saturate(.7);transform:scale(1.25)">
+    <div class="abs PN" style="left:${p.x ?? 679}px;top:40px;width:562px;height:1000px;overflow:hidden;box-shadow:0 40px 90px rgba(0,0,0,.7);border:8px solid #f4f1ea">
+      <img class="L" src="${SEQ(p.seq, 1)}" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:${p.pos || '50% 30%'}"></div>
+    ${p.slate ? slate(p.slate, p.acc) : ''}${p.lt ? lt(p.lt[0], p.lt[1], p.acc) : ''}${p.label ? label(p.label) : ''}
+    ${(p.subs || []).map((x, i) => H('sub SB' + i, 'opacity:0;bottom:70px;padding:0 120px', x[2])).join('')}${GRAIN}`,
+  (el, t, pr) => { const n = 1 + Math.min(p.n - 1, Math.floor(t * 30)); const f = q(el, '.L'), b = q(el, '.BG'); f.src = SEQ(p.seq, n); b.src = f.src;
+    cam(f, pr, (p.s || [1, 1.06])[0], (p.s || [1, 1.06])[1], ...(p.f || [50, 35])); ovUpd(el, t, pr, p.subs); }];
+// ---- film title: "Mourinho is making / THE SAME MISTAKE / with Endrick" ------------------------------------
+C.title3 = p => [`<img class="cover L" src="${P(p.img)}" style="object-position:${p.pos || '50% 30%'};filter:grayscale(.5) brightness(.38)">
+    <div class="abs" style="inset:0;background:linear-gradient(0deg,rgba(8,9,11,.92),rgba(8,9,11,.2) 65%)"></div>
+    ${H('T1', 'left:0;right:0;top:500px;text-align:center;font-size:70px;opacity:0', '<span class="serif" style="font-style:italic">Mourinho is making</span>')}
+    ${H('T2', 'left:0;right:0;top:590px;text-align:center;font:800 210px/0.92 Barlow;letter-spacing:.01em;opacity:0', 'THE SAME MISTAKE')}
+    ${H('T3', 'left:0;right:0;top:800px;text-align:center;font-size:70px;opacity:0', '<span class="serif" style="font-style:italic">with <span style="color:var(--lime)">Endrick</span></span>')}
+    <div class="abs U" style="left:50%;top:905px;height:6px;width:0;background:var(--lime);transform:translateX(-50%)"></div>${GRAIN}`,
+  (el, t, pr) => { cam(q(el, '.L'), pr, 1.04, 1.12, 50, 30); q(el, '.T1').style.opacity = rise(t, .2, .6); const t2 = q(el, '.T2'), r = rise(t, .8, .5); t2.style.opacity = r; t2.style.letterSpacing = `${.08 - .07 * r}em`;
+    q(el, '.T3').style.opacity = rise(t, 1.5, .5); q(el, '.U').style.width = 420 * rise(t, 1.9, .6) + 'px'; }];

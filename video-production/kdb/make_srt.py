@@ -10,7 +10,13 @@ for e in A['events']:
     if e['kind'] != 'vo': continue
     i = os.path.splitext(os.path.basename(e['f']))[0]; txt = L[i]
     for a, b in NUM.items(): txt = txt.replace(a, b)
-    parts = [s for s in re.split(r'(?<=[.?!])\s+', txt) if s]; tot = sum(len(p) for p in parts); t = e['at']
+    parts = [s for s in re.split(r'(?<=[.?!])\s+', txt) if s]
+    def split(p):
+        if len(p) <= 84: return [p]
+        cs = [m.end() for m in re.finditer(r', ', p)]
+        if not cs: return [p]
+        k = min(cs, key=lambda c: abs(c - len(p) / 2)); return split(p[:k].strip()) + split(p[k:].strip())
+    parts = [q for p in parts for q in split(p)]; tot = sum(len(p) for p in parts); t = e['at']
     for p in parts: dd = D[i] * len(p) / tot; cues.append((t, t + dd, p)); t += dd
 for s in TL['shots']:
     for x, y, z in s.get('subs', []): cues.append((s['a'] + max(0, x), min(s['b'], s['a'] + y), re.sub(r'<[^>]+>', '', z)))

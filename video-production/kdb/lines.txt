@@ -26,6 +26,7 @@ B07|And while his private life was being picked apart in public, his career was 
 C01|In the summer of twenty thirteen, José Mourinho came back to Stamford Bridge. De Bruyne had just lit up the Bundesliga with Werder Bremen, and by his own account, Jürgen Klopp wanted him at Borussia Dortmund. But Mourinho asked him to stay, and for a young player, being wanted by Mourinho felt like a promise.
 C02|It did not last. Within months, he was watching from the bench, then from the stands, and the press conferences started to fill with questions about him.
 C03|Years later, Mourinho's verdict was blunt.
+C03b|They were just kids, he said, who couldn't wait. And their careers say they were right. But it wasn't down to me.
 C04|De Bruyne saw it differently. He needed to play, and he has admitted that he did not handle the situation as well as he could have. Two proud men, two versions of the same story, and neither of them could see the future.
 C05|But the future arrived quickly. In January twenty fourteen, Chelsea sold him to Wolfsburg for around eighteen million pounds. Nineteen months later, Manchester City paid around fifty-five million to bring him back to England.
 C06|The player Chelsea could not find room for was about to become the heartbeat of the greatest team the Premier League had ever seen. But first, he had to convince a country that had already made up its mind about him.

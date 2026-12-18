@@ -43,3 +43,9 @@
 - Fala para o cap. 7: "Manchester is home. Manchester is where these little kids are born." (farewell_bids 21.8–28.6); estátua: "I will always be part of this club" (~262–285).
 - Fontes de vídeo: farewell_bids (KVbQYHPAsv4, NBC, recorte 1600:900:120:68 tira o logo e o ticker da PL); farewell_complete (ERIecCynEi8, canal de fã, recorte 1568:882:96:96 tira o logo e o letreiro); kdb_returns_2026 (n_JbzpR4eRY, torcedor na arquibancada, nov/2026); mou_explains (prmKHuU-wyg: só fotos, narração de terceiro); chant_roar (4uca7V8hOWg: compilação com marca d'água "City clips", evitar).
 - Mourinho em áudio original ainda não localizado.
+
+## Vídeo completo (18/12/2026) — build_full.py, 13:45, 170 planos
+- Novas falas reais: Mourinho 30/09/2013 (coletiva pré-Steaua, painel UEFA → só áudio + foto): "With Kevin it's the same… I didn't like the match he played against Swindon and I didn't like the way he was training."; Henry (CBS): "…you're not on his level. But I think he's the most clever player I've seen in my life."; Pep (coletiva abr/2025): "Always we had a special relation. Kevin is a special person, a special player."; KDB na despedida: "Manchester is home…" e "…I will always be here."; torcida no retorno 24/11/2026 (vídeo de torcedor).
+- "Kids who couldn't wait" (Mourinho, Obi One Podcast): o vídeo original não foi achado; entra como card de citação lido pelo narrador (linha C03b).
+- Lances: canal da Premier League (assistências), canal do City (100 assistências), BT Sport e Wölfe TV (Wolfsburg). Nada de canal da FIFA/UEFA; a Champions entra só com fotos.
+- Fotos ilustrativas de campos vazios marcadas "Illustrative".

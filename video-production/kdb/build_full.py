@@ -110,7 +110,7 @@ B('B01', [(1, G('print', img='svw_sign.jpg', cap='Werder Bremen · loan', year='
 B('B02', [(1, P('courtois_che.jpg', pos='50% 30%', s=[1.02, 1.12], f=[50, 30], lt=['Thibaut Courtois', 'Chelsea · on loan at Atlético Madrid'], acc='risk', crest='che', crests=100)),
           (1.2, G('split', limg='bel_portrait.jpg', lpos='50% 25%', lk='CHELSEA', lt='DE BRUYNE', lacc='sky', rimg='courtois_b.jpg', rpos='50% 30%', rk='CHELSEA', rt='COURTOIS', racc='risk', fs=80))])
 B('B03', [(1, G('clips', kicker='Belgian press · 2014')), (1.3, G('print', img='kdb_courtois.jpg', cap='Belgium · 2014', year='TWO VERSIONS', w=1100, h=770, rot=1.2, bw=1))])
-B('B04', [(1, G('print', img='book.jpg', cap='“Keep It Simple” · autobiography', year='KDB', w=620, h=860, rot=-2)), (1.1, P('wilmots.jpg', pos='50% 35%', s=[1.02, 1.12], f=[50, 35], lt=['Marc Wilmots', 'Belgium head coach · 2012–2016'], acc='risk', crest='bel', crests=100))])
+B('B04', [(1, G('print', img='book.jpg', cap='“Keep It Simple”', year='AUTOBIOGRAPHY', w=620, h=860, rot=-2)), (1.1, P('wilmots.jpg', pos='50% 35%', s=[1.02, 1.12], f=[50, 35], lt=['Marc Wilmots', 'Belgium head coach · 2012–2016'], acc='risk', crest='bel', crests=100))])
 B('B05', [(1, P('bel_selfie.jpg', pos='50% 40%', s=[1.0, 1.08], f=[50, 40])), (1, P('bel_squad.jpg', pos='50% 40%', s=[1.08, 1.0], f=[50, 40], tint='rgba(120,10,12,.25)'))])
 B('B06', [(1, G('statement2', img='bel_squad.jpg', pos='30% 40%', gap=.5, lines=['A DRESSING ROOM', 'IS A FAMILY.', '<span style="color:var(--risk)">SOMETIMES.</span>']))])
 B('B07', [(1, P('che_point.jpg', pos='50% 30%', s=[1.0, 1.1], f=[50, 30], crest='che', crests=100)), (1, P('che_cele.jpg', pos='50% 30%', s=[1.1, 1.0], f=[50, 30], bw=1))])
@@ -153,7 +153,7 @@ B('E06', [(1, P('haaland_trophy.jpg', pos='50% 30%', s=[1.0, 1.08], f=[50, 30]))
 # ================================================================ 6 · THE ONE TROPHY THAT WAS MISSING
 CH('CHAPTER SIX', 'THE ONE TROPHY<br>THAT WAS MISSING', 'ucl_bw.jpg', acc='gold')
 B('F01', [(1, P('pep_clap.jpg', pos='50% 30%', s=[1.0, 1.08], f=[50, 30], bw=1))])
-B('F02', [(1, G('print', img='kdb_injured_finals.jpg', cap='Porto, 29 May 2021 · Istanbul, 10 June 2023', year='TWO FINALS', w=900, h=1000, pos='50% 40%', rot=-1.2)), (1, P('che_cele.jpg', pos='60% 30%', s=[1.2, 1.28], f=[60, 30], bw=1, tint='rgba(120,10,12,.35)'))])
+B('F02', [(1, G('print', img='kdb_injured_finals.jpg', cap='Porto 2021 · Istanbul 2023', year='TWO FINALS', w=900, h=820, pos='50% 40%', rot=-1.2)), (1, P('che_cele.jpg', pos='60% 30%', s=[1.2, 1.28], f=[60, 30], bw=1, tint='rgba(120,10,12,.35)'))])
 B('F03', [(1, P('bernabeu.jpg', pos='50% 50%', s=[1.0, 1.1], f=[50, 50], slate='Bernabéu · May 2022', acc='risk'))])
 B('F04', [(1, P('ist_bosphorus.jpg', pos='50% 50%', s=[1.0, 1.08], f=[50, 50], slate='Istanbul · 10 June 2023', acc='gold')), (1, P('kdb_ucl_pitch.jpg', pos='50% 30%', s=[1.0, 1.08], f=[50, 30], bw=1)), (1.2, P('pep_face.jpg', pos='50% 30%', s=[1.15, 1.22], f=[50, 30], bw=1))])
 B('F05', [(1, P('rodri_goal.jpg', pos='50% 12%', s=[1.0, 1.1], f=[50, 20], slate='68′ · Istanbul', acc='sky'))], gap=.8)
@@ -166,7 +166,7 @@ B('G01', [(1, V('FC', 17.6, slate='Etihad Stadium · 20 May 2025', acc='sky', s=
 B('G02', [(1, V('FB', 33.0, s=[1.0, 1.04])), (1, V('FB', 250.0, s=[1.0, 1.05])), (1, V('FC', 180.0, s=[1.0, 1.05])), (1, V('FB', 243.0, s=[1.0, 1.05]))])
 SB('assets/vo/KDB2.wav', [(1, V('FB', 21.8, s=[1.0, 1.04])), (1.4, V('FB', 6.5, s=[1.0, 1.04], f=[55, 35]))], [[0, 3.0, '“Manchester is home.'], [3.0, 7.0, 'Manchester is where ' + LM % 'these little kids are born' + '.”']], tail=.3)
 SB('assets/vo/PEP1.wav', [(1, V('PEPP', 456.9, lt=['Pep Guardiola', 'Press conference · April 2025'], acc='sky', s=[1.02, 1.08], f=[50, 35]))], [[0, 2.4, '“Always we had a special relation.'], [2.4, 5.6, 'Kevin is ' + LM % 'a special person, a special player' + '.”']], tail=.3)
-B('G03', [(1, V('FC', 104.5, s=[1.0, 1.05])), (1.2, G('print', img='fw_chest.jpg', cap='A statue, outside the Etihad', year='ANNOUNCED 20 MAY 2025', w=780, h=900, pos='50% 25%', rot=1.5))])
+B('G03', [(1, V('FC', 104.5, s=[1.0, 1.05])), (1.2, G('print', img='fw_chest.jpg', cap='A statue, outside the Etihad', year='MAY 2025', w=780, h=900, pos='50% 25%', rot=1.5))])
 SB('assets/vo/KDB3.wav', [(1, V('FB', 276.5, s=[1.0, 1.04], f=[55, 35]))], [[0, 4.4, '“Whenever I come back with these guys, with family and friends,'], [4.4, 8.0, 'I will be able to see myself standing around the stadium.'], [8.0, 10.8, 'So ' + LM % 'I will always be here' + '.”']], tail=.3)
 B('G04', [(1, P('napoli_run.jpg', pos='50% 30%', s=[1.0, 1.08], f=[50, 30], slate='Napoli · September 2025', acc='sky', crest='nap', crests=100)), (1, P('napoli_a.jpg', pos='50% 30%', s=[1.08, 1.0], f=[50, 30])),
           (1.2, V('R26', 2.0, slate='Etihad Stadium · 24 November 2026', acc='sky', s=[1.0, 1.06]))])

@@ -266,11 +266,13 @@ class VideoReader:
                                    "-"], stdout=subprocess.PIPE, bufsize=10 ** 8, stdin=subprocess.DEVNULL)
         self.idx = int(round(start_local * FPS))
         self.last = None
+        self.eof = False
 
     def read(self):
         sw, sh = self.size
         buf = self.p.stdout.read(sw * sh * 3)
         if len(buf) < sw * sh * 3:
+            self.eof = True            # fim do arquivo: segura o último quadro
             return self.last
         self.last = np.frombuffer(buf, np.uint8).reshape(sh, sw, 3)
         self.idx += 1
@@ -298,7 +300,7 @@ def render_video_shot(shot, t, fw, fh):
         vr = VideoReader(shot["key"], max(0.0, local), fw, fh)
         _VR[shot["n"]] = vr
     fr = None
-    while vr.idx <= fi:
+    while vr.idx <= fi and not vr.eof:
         fr = vr.read()
         if fr is None:
             break

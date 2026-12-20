@@ -47,7 +47,7 @@ A = {
     "k_pilate": film("k_pilate", 1.6),
     "k_caiaphas": film("k_caiaphas", 1.25),
     "k_pharisees": film("k_pharisees", 1.0),
-    "k_pharisees2": film("k_pharisees2", 3.9, speed=0.75),
+    "k_pharisees2": film("k_pharisees2b", 0.35, speed=0.75),   # recorte mais longo: a cena vai de 0.2 a 4.5 s
     "k_jesus_teach": film("k_jesus_teach", 1.0),
     "k_jesus_face": film("k_jesus_face", 1.1),
     "k_disciples": film("k_disciples", 1.0),

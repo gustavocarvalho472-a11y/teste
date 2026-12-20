@@ -27,49 +27,49 @@ def cover(im, w, h, fx=0.5, fy=0.5):
 
 
 def main(out="/root/wj/thumb.png"):
-    # fundo: portal do Inferno de Doré em duotone azul-petróleo (o "mundo dos mortos")
-    bg = Image.open(f"{IMG}/dore_gate.jpg").convert("L")
-    bw, bh = bg.size
-    bg = cover(bg.crop((int(0.03 * bw), int(0.04 * bh), int(0.97 * bw), int(0.90 * bh))), W, H, 0.5, 0.5)
+    # fundo: folha do Corão Azul (ouro sobre azul) em duotone escuro, quase invisível — as três tradições
+    bg = Image.open(f"{IMG}/quran_blue.jpg").convert("L")
+    bg = cover(bg, W, H, 0.5, 0.5)
     g = np.asarray(bg).astype(np.float32) / 255
-    dark, light = np.array([8, 12, 18], np.float32), np.array([70, 92, 104], np.float32)
+    dark, light = np.array([7, 10, 16], np.float32), np.array([40, 52, 66], np.float32)
     bga = dark * (1 - g[..., None]) + light * g[..., None]
     base = Image.fromarray(bga.astype(np.uint8))
-    # Anastasis de Chora (Cristo arrombando as portas do Hades), à direita, em cor
-    ana = Image.open(f"{IMG}/anastasis_chora.jpg").convert("RGB")
-    iw, ih = ana.size
-    ana = ana.crop((int(0.27 * iw), int(0.02 * ih), int(0.73 * iw), int(0.80 * ih)))
-    ana = ImageEnhance.Contrast(ana).enhance(1.12)
-    ana = ImageEnhance.Color(ana).enhance(1.10)
-    ana = cover(ana, 700, H, 0.5, 0.35)
-    ramp = np.clip(np.linspace(0.0, 3.2, 700), 0, 1) ** 1.3
+    # Cristo Pantocrator do Sinai (séc. VI), à direita, em cor
+    pan = Image.open(f"{IMG}/pantocrator.jpg").convert("RGB")
+    iw, ih = pan.size
+    pan = pan.crop((int(0.10 * iw), int(0.06 * ih), int(0.90 * iw), int(0.46 * ih)))
+    pan = ImageEnhance.Contrast(pan).enhance(1.15)
+    pan = ImageEnhance.Color(pan).enhance(1.05)
+    pw = 720
+    pan = cover(pan, pw, H, 0.5, 0.45)
+    ramp = np.clip(np.linspace(0.0, 3.0, pw), 0, 1) ** 1.4
     mask = np.repeat(ramp[None, :], H, 0)
-    base.paste(ana, (W - 700, 0), Image.fromarray((mask * 255).astype(np.uint8)))
+    base.paste(pan, (W - pw, 0), Image.fromarray((mask * 255).astype(np.uint8)))
     yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
-    r = np.sqrt(((xx - W * 0.62) / W) ** 2 + ((yy - H / 2) / H) ** 2)
-    vig = np.clip(1 - 0.9 * np.clip(r - 0.38, 0, 1), 0.25, 1)
-    left = np.clip(1 - 0.5 * np.clip((W * 0.55 - xx) / (W * 0.55), 0, 1), 0, 1)
+    r = np.sqrt(((xx - W * 0.70) / W) ** 2 + ((yy - H * 0.45) / H) ** 2)
+    vig = np.clip(1 - 0.9 * np.clip(r - 0.40, 0, 1), 0.25, 1)
+    left = np.clip(1 - 0.55 * np.clip((W * 0.55 - xx) / (W * 0.55), 0, 1), 0, 1)
     arr = np.asarray(base).astype(np.float32) * (vig * left)[..., None]
     base = Image.fromarray(arr.clip(0, 255).astype(np.uint8))
     d = ImageDraw.Draw(base)
     x0 = 58
-    fr = font("Oswald.ttf", 34, "Medium")
+    fr = font("Oswald.ttf", 36, "Medium")
     xx_ = x0
-    for c in "FRIDAY – SUNDAY":
-        d.text((xx_, 70), c, font=fr, fill=GOLD)
+    for c in "WHO IS JESUS?":
+        d.text((xx_, 62), c, font=fr, fill=GOLD)
         xx_ += d.textlength(c, font=fr) + 7
-    d.line([(x0, 124), (x0 + 90, 124)], fill=GOLD, width=4)
+    d.line([(x0, 118), (x0 + 90, 118)], fill=GOLD, width=4)
     big = font("Oswald.ttf", 150, "Bold")
-    lines = [("DID JESUS", CREAM), ("GO TO", CREAM), ("HELL?", GOLD)]
-    y = 140
+    lines = [("PROPHET?", CREAM), ("MESSIAH?", CREAM), ("GOD?", GOLD)]
+    y = 134
     for txt, col in lines:
         sh = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-        ImageDraw.Draw(sh).text((x0 + 4, y + 6), txt, font=big, fill=(0, 0, 0, 210))
+        ImageDraw.Draw(sh).text((x0 + 4, y + 6), txt, font=big, fill=(0, 0, 0, 220))
         sh = sh.filter(ImageFilter.GaussianBlur(6))
         base = Image.alpha_composite(base.convert("RGBA"), sh).convert("RGB")
         d = ImageDraw.Draw(base)
         d.text((x0, y), txt, font=big, fill=col)
-        y += 168
+        y += 170
     base.save(out)
     print("OK", out)
 

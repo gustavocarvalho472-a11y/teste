@@ -20,9 +20,9 @@ for name, ref in pick.items():
         # miniaturas em larguras-padrão vêm do cache; o arquivo original costuma dar 429
         std = [w for w in (3840, 1920, 1280, 960) if w <= c["w"]]
         if std:
-            url = re.sub(r"/\d+px-", f"/{std[0]}px-", c["thumb"])
+            url = re.sub(r"([/-])\d+px-", lambda m_: f"{m_.group(1)}{std[0]}px-", c["thumb"])
         else:
-            alt = re.sub(r"/\d+px-", "/500px-", c["thumb"])      # original pequeno; se falhar, 500 px
+            alt = re.sub(r"([/-])\d+px-", lambda m_: f"{m_.group(1)}500px-", c["thumb"])      # original pequeno; se falhar, 500 px
     elif c.get("src") == "AIC":
         url = url.replace("/full/1686,/", "/full/3000,/")
     credits[name] = dict(title=c["title"], artist=c.get("artist", ""), license=c["license"],

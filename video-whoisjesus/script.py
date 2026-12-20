@@ -177,7 +177,7 @@ b("And this is the Gospel with the *most human* Jesus.", "k_jesus_face", p=0.6)
 # ── IV · WHAT ONLY GOD DOES ───────────────────────────────────────────────────────────────────────
 b("Two chapters later, Jesus is asleep in a boat.", "rembrandt_storm", ("chapter", "IV", "WHAT ONLY GOD DOES"),
   ch="What only God does")
-b("A storm hits the Sea of Galilee. The boat is filling with water. And the disciples wake Him: “carest thou not that we *perish*?”",
+b("A storm hits the Sea of Galilee. The boat is filling with water. And the disciples wake Him: “Master, carest thou not that we *perish*?”",
   ["storm_v", "rembrandt_storm_d"],
   ("verse", "…Master, carest thou not that we perish?", "MARK 4:38"))
 b("He stands up and says to the sea: “Peace, be still.” And “there was a great *calm*.”", ["calm_sea_v", "delacroix_boat"],
@@ -193,7 +193,7 @@ b("That's why they weren't relieved. They were *terrified*: “What manner of ma
 b("Two chapters later, He walks to them on the water. And Mark adds a detail almost everyone skips: He “would have *passed by* them.”",
   ["sea_night_v", "aivazovsky_walk"],
   ("verse", "…he cometh unto them, walking upon the sea, and would have passed by them.", "MARK 6:48"))
-b("Passed by? Why would He *pass by*?", "sea_night_v", p=0.3)
+b("Pass them by? Why would He *pass by*?", "sea_night_v", p=0.3)
 b("Because in Exodus, when God shows His glory to Moses, He says: “while my glory *passeth by*… I will put thee in a clift of the rock.”",
   "moses_rock",
   ("verse", "And it shall come to pass, while my glory passeth by, that I will put thee in a clift of the rock, and will cover thee with my hand while I pass by.",
@@ -339,6 +339,42 @@ b("And if you want to know where Jesus was in the three days after the cross, th
 
 
 # ── takes de filme: no máximo 2,8 s cada (render.FILM_MAX); onde o beat é longo, uma pintura completa o tempo ──
-VIS = {}
+VIS = {
+    2: ["k_cross_sky", "quran_ms3"],
+    6: ["k_crowd2", "k_jesus_teach"],
+    18: ["k_pharisees", "k_healing"],
+    19: ["k_pharisees2", "tissot_annas"],
+    20: ["talmud_munich", "talmud_page"],
+    26: ["clay_birds"],
+    27: ["codex_greek", "clay_birds_d"],
+    33: ["maimonides", "maimonides_ms", "codex_greek2", "quran_ms"],
+    42: ["crowd_v", "k_jesus_teach"],
+    47: ["k_mats", "tissot_roof2"],
+    52: ["k_pharisees2", "rabbi"],
+    55: ["k_jesus_face", "vandyck_d"],
+    57: ["k_jesus_teach", "tissot_roof"],
+    59: ["k_healed", "k_mats", "vandyck_d"],
+    61: ["k_crowd2", "capernaum"],
+    66: ["k_jesus_face", "mark_portrait"],
+    72: ["sea_night_v", "aivazovsky_walk"],
+    73: ["walk_etching"],
+    74: ["moses_rock", "torah_scroll"],
+    80: ["k_pharisees", "abraham_stars"],
+    81: ["k_temple", "k_jesus_face"],
+    86: ["k_pharisees2", "temple_model"],
+    89: ["stones_v", "tissot_annas"],
+    90: ["k_jesus_teach", "temple_model", "k_stones"],
+    91: ["k_pharisees", "rabbi"],
+    95: ["k_caiaphas", "durer_caiaphas"],
+    101: ["daniel_drost", "christ_pantocrator"],
+    103: ["k_sanhedrin", "durer_caiaphas"],
+    105: ["k_cross_sky", "k_cross_wide"],
+    112: ["isaiah_scroll", "sky_rays_v"],
+    116: ["alexamenos_photo", "alexamenos"],
+    121: ["k_jesus_teach", "bible_v"],
+    125: ["k_disciples", "galilee_v"],
+    127: ["tissot_healed", "tissot_roof"],
+    129: ["k_mats", "tissot_roof2"],
+}
 for _i, _v in VIS.items():
     B[_i]["v"] = _v

@@ -1,8 +1,9 @@
-"""Trilha + sound design + mixagem de "Where Was Jesus for Three Days?".
+"""Trilha + sound design + mixagem de "Who Is Jesus? Prophet, Messiah or God".
   python3 music.py            → /root/wj/music.wav, /root/wj/sfx.wav, /root/wj/mix.wav
-Usa o sintetizador do toolkit (synth.py). Arco: luto (Dm) → contagem (relógio) → o fundo (drone em Dó grave)
-→ três respostas (mistério) → paraíso (primeira luz em Fá maior) → a pedra se move (silêncio + coro)
-→ as chaves (esperança, Bb/F) → final calmo.
+Usa o sintetizador do toolkit (synth.py). Arco: mistério (Dm) → investigação (historiadores, relógio)
+→ três respostas (solene) → o telhado (calor humano, Fá maior) → a tempestade e a calma (drone + silêncio)
+→ EU SOU (sarça: coro, tensão das pedras) → o veredito (tímpano lento, silêncio antes do "I am")
+→ os primeiros adoradores (esperança, melodia) → final calmo e quente.
 """
 import json, os, sys, wave
 import numpy as np
@@ -20,6 +21,14 @@ C, Cs, D, Eb, E, F, G, A, Bb, B = 0, 1, 2, 3, 4, 5, 7, 9, 10, 11
 
 def st(i):
     return BEATS[i]["start"]
+
+
+def idx(s):
+    """índice do beat cujo texto contém s (o roteiro muda; os números não)."""
+    for bt in BEATS:
+        if s in bt["text"]:
+            return bt["i"]
+    raise KeyError(s)
 
 
 # fronteiras de seção = início dos capítulos
@@ -92,58 +101,86 @@ HOPE = [(Bb, "M"), (F, "M"), (G, "m"), (Eb, "M"), (Bb, "M"), (F, "M"), (C, "M"),
 
 def build_music():
     synth.setup(TOTAL)
-    b = bounds          # b[1]=I sexta · b[2]=II a conta · b[3]=III Jonas · b[4]=IV três respostas
-    #                     b[5]=V paraíso · b[6]=VI a resposta · b[7]=VII as chaves · b[8]=VIII final
+    b = bounds          # b[1]=I historiadores · b[2]=II três respostas · b[3]=III o telhado · b[4]=IV só Deus
+    #                     b[5]=V EU SOU · b[6]=VI o veredito · b[7]=VII primeiros adoradores · b[8]=VIII final
     # 0 · abertura fria — drone grave + pulso; cresce até o título
-    title = st(21)
+    title = st(idx("Let's start with what all three agree on"))
     add(bowed(26, title + 2, 0.8, 0.2, 0.4), 0.0, 0.55)                       # D1 drone
-    pads(0.0, title, DM, 8.0, bright=0.28, gain=0.72)
-    pulse(st(5), title - 1, 4.0, 50, 0.22)
+    pads(0.0, title, MYST, 8.0, bright=0.30, gain=0.72)
+    pulse(st(idx("They disagree on one question")), title - 1, 4.0, 50, 0.22)
     add(pad_chord(D, "m", 6.0, bright=0.7, gain=1.4), title, 0.6)               # acorde do título
     add(choir([62, 65, 69], 6.0), title, 0.35)
-    # I · sexta-feira, 15h — luto: piano esparso, quase nada por baixo
-    pads(b[1], b[2], DM, 8.0, bright=0.22, gain=0.52)
-    sparse_piano(b[1] + 2, b[2], [62, 65, 69, 67, 65, 64, 62, 57], 2.4, 0.32)
-    # II · a conta dos três dias — relógio + ostinato investigativo (é uma contagem)
+    # I · o que todos concordam — investigação: ostinato + relógio
     INV = [(D, "m"), (Bb, "M"), (F, "M"), (C, "M")]
-    pads(b[2], b[3], INV, 8.0, bright=0.30, gain=0.50)
-    piano_line(b[2] + 2, b[3] - 3, INV, 8.0, 0.42, 0.30, gain=0.55)
-    tick(b[2] + 0.5, b[3] - 3, 1.0, 0.16)
-    # III · o ventre do inferno — fundo: drone mais grave, pulsos lentos, coro baixo
-    add(bowed(24, b[4] - b[3], 0.7, 0.2, 0.4), b[3], 0.45)                     # C1
-    pads(b[3], b[4], DARK, 8.0, bright=0.22, gain=0.70, choir_g=0.12, breath=0.4)
-    pulse(b[3] + 1, b[4] - 2, 4.5, 40, 0.24)
-    # IV · três respostas — mistério; a 3ª resposta (a mais antiga) abre um pouco a cor
-    third = st(94)
-    pads(b[4], third, MYST, 8.0, bright=0.32, gain=0.62, choir_g=0.08)
-    pulse(b[4] + 1, third - 1, 3.5, 46, 0.20)
-    pads(third, b[5], [(Bb, "M"), (F, "M"), (G, "m"), (D, "m")], 7.0, bright=0.45, gain=0.60, choir_g=0.16)
-    # V · hoje, no paraíso — a primeira luz: Fá maior, piano agudo
-    pads(b[5], b[6], GRACE, 7.0, bright=0.45, gain=0.58)
-    sparse_piano(b[5] + 3, st(110), [72, 69, 65, 67, 69, 72, 74, 72], 2.0, 0.28)
-    pads(st(110), b[6], MYST, 7.0, bright=0.35, gain=0.50, choir_g=0.10)       # Pedro / o terremoto
-    pulse(st(116), b[6] - 1, 3.0, 44, 0.22)
-    # VI · a resposta — cresce até "a pedra se moveu": silêncio curto, depois Fá maior com coro
-    stone = st(129)
-    pads(b[6], stone, DM, 7.0, bright=0.42, gain=0.66, choir_g=0.10)
-    pulse(b[6] + 1, stone - 1, 3.5, 48, 0.22)
-    add(pad_chord(F, "M", 7.0, bright=0.7, gain=1.25), stone + 0.3, 0.55)
-    add(choir([65, 69, 72], 7.0), stone + 0.3, 0.32)
-    pads(stone + 6.5, b[7], GRACE, 7.0, bright=0.52, gain=0.62)
-    # VII · as chaves — esperança, melodia
-    pads(b[7], b[8], HOPE, 6.0, bright=0.6, gain=0.70, choir_g=0.16)
-    for k, t in enumerate(np.arange(b[7] + 6, b[8] - 6, 12.0)):
-        synth.melody(HOPE[(k * 2) % len(HOPE)][0], "M", t, 6.0, "A" if k % 2 == 0 else "C", 0.45, 0, 0.5, ens=2, gain=0.5)
+    pads(b[1], b[2], INV, 8.0, bright=0.30, gain=0.50)
+    piano_line(b[1] + 2, b[2] - 3, INV, 8.0, 0.42, 0.30, gain=0.55)
+    tick(b[1] + 0.5, st(idx("Six centuries after Jesus")) - 1, 1.0, 0.14)
+    # II · três respostas — solene, coro baixo
+    pads(b[2], b[3], DM, 8.0, bright=0.30, gain=0.62, choir_g=0.08)
+    pulse(b[2] + 1, b[3] - 2, 4.0, 46, 0.20)
+    # III · o telhado — calor humano: Fá maior, piano esparso; coro no perdão e na cura
+    forgive = st(idx("Son, thy sins be"))
+    arise = st(idx("power on earth to forgive"))
+    pads(b[3], forgive, GRACE, 7.0, bright=0.42, gain=0.56)
+    sparse_piano(b[3] + 3, forgive, [69, 65, 72, 67, 69, 65, 64, 60], 2.2, 0.28)
+    add(pad_chord(F, "M", 7.0, bright=0.65, gain=1.2), forgive + 0.2, 0.5)
+    add(choir([65, 69, 72], 7.0), forgive + 0.2, 0.28)
+    pads(forgive + 6.5, arise, MYST, 7.0, bright=0.34, gain=0.55)
+    pulse(st(idx("the scribes are *right*")) + 0.5, arise - 1, 3.5, 46, 0.18)
+    add(pad_chord(F, "M", 7.0, bright=0.7, gain=1.25), arise + 0.2, 0.55)
+    add(choir([65, 69, 72, 77], 7.0), arise + 0.2, 0.32)
+    pads(arise + 6.5, b[4], GRACE, 7.0, bright=0.48, gain=0.58)
+    sparse_piano(arise + 8, b[4] - 2, [72, 69, 65, 67, 69, 72, 74, 72], 2.0, 0.26)
+    # IV · o que só Deus faz — a tempestade (drone + pulsos), a calma (silêncio, Fá), "passou ao lado" (mistério)
+    calm = st(idx("Peace, be still"))
+    add(bowed(24, calm - b[4] + 1, 0.8, 0.2, 0.5), b[4], 0.5)                  # C1
+    pads(b[4], calm, DARK, 6.0, bright=0.26, gain=0.72, choir_g=0.10, breath=0.5)
+    pulse(b[4] + 1, calm - 0.5, 2.5, 42, 0.28)
+    add(pad_chord(F, "M", 8.0, bright=0.4, gain=0.9), calm + 1.2, 0.45)
+    walk = st(idx("He walks to them on the water"))
+    pads(calm + 7, walk, GRACE, 8.0, bright=0.36, gain=0.48)
+    pads(walk, b[5], MYST, 8.0, bright=0.34, gain=0.58, choir_g=0.12, breath=0.3)
+    # V · EU SOU — tensão crescente; acorde com coro no "Before Abraham was"; sarça (coro); pedras (pulsos)
+    iam = st(idx("Before Abraham was, *I am*"))
+    pads(b[5], iam, DM, 7.0, bright=0.36, gain=0.62)
+    pulse(b[5] + 1, iam - 0.8, 3.5, 48, 0.20)
+    add(pad_chord(D, "M", 8.0, bright=0.7, gain=1.3), iam + 0.2, 0.55)
+    add(choir([62, 66, 69, 74], 8.0), iam + 0.2, 0.36)
+    bush = st(idx("A bush that burned"))
+    pads(iam + 7.5, bush, MYST, 7.0, bright=0.36, gain=0.54)
+    pads(bush, st(idx("Now watch their reaction")), [(D, "M"), (G, "M"), (A, "M"), (D, "M")], 7.0, bright=0.5,
+         gain=0.60, choir_g=0.18, breath=0.2)
+    stones = st(idx("Now watch their reaction"))
+    pads(stones, b[6], DARK, 6.0, bright=0.30, gain=0.66)
+    pulse(stones + 1, b[6] - 1, 2.6, 46, 0.24)
+    # VI · o veredito — tímpano lento; silêncio antes do "I am"; Daniel sobe; a condenação; fim quieto
+    no = st(idx("One word could have saved"))
+    iam2 = st(idx("And Jesus said, *I am*"))
+    add(bowed(26, no - b[6] + 1, 0.7, 0.2, 0.4), b[6], 0.45)
+    pads(b[6], no, DARK, 8.0, bright=0.24, gain=0.62)
+    pulse(b[6] + 1, no - 0.5, 4.0, 40, 0.26)
+    add(pad_chord(D, "M", 8.0, bright=0.75, gain=1.35), iam2 + 0.2, 0.58)
+    add(choir([62, 66, 69, 74], 8.0), iam2 + 0.2, 0.38)
+    rent = st(idx("Then the high priest rent"))
+    pads(iam2 + 7.5, rent, [(Bb, "M"), (F, "M"), (G, "m"), (D, "M")], 7.0, bright=0.5, gain=0.60, choir_g=0.16)
+    pads(rent, b[7], DM, 7.0, bright=0.26, gain=0.58)
+    pulse(rent + 0.5, st(idx("And He could have stopped it")), 3.0, 40, 0.24)
+    # VII · os primeiros adoradores — esperança, melodia
+    pads(b[7], b[8], HOPE, 6.0, bright=0.58, gain=0.66, choir_g=0.14)
+    for k, t in enumerate(np.arange(b[7] + 8, b[8] - 6, 12.0)):
+        synth.melody(HOPE[(k * 2) % len(HOPE)][0], "M", t, 6.0, "A" if k % 2 == 0 else "C", 0.42, 0, 0.5, ens=2, gain=0.45)
     # VIII · final — calmo e quente
     pads(b[8], TOTAL, GRACE, 8.0, bright=0.45, gain=0.55)
     piano_line(b[8] + 4, TOTAL - 4, GRACE, 8.0, 0.55, 0.30, gain=0.55)
     add(pad_chord(F, "M", 8.0, bright=0.5, gain=1.0), TOTAL - 8.5, 0.5)
     # silêncios dramáticos
-    dip(st(3) - 0.05, st(4) - 0.2, 0.05)       # "And dies."
-    dip(st(7) - 0.05, st(7) + 1.8)             # "Where was He?"
-    dip(st(23) - 0.05, st(24) - 0.2, 0.10)     # "Dead."
-    dip(st(58) - 0.05, st(59) - 0.3, 0.06)     # "The heart of the earth."
-    dip(stone - 0.6, stone + 0.3, 0.04)        # respiração antes da pedra
+    q = st(idx("A prophet? The Messiah? Or *God*?"))
+    dip(q - 0.05, q + 2.6, 0.10)                                               # a pergunta
+    dip(st(idx("the scribes are *right*")) - 0.05, st(idx("If you hurt me")) - 0.2, 0.06)
+    dip(calm - 0.05, calm + 1.2, 0.04)                                         # "Peace, be still"
+    dip(iam - 0.6, iam + 0.2, 0.05)                                            # respiração antes do "I am"
+    dip(no - 0.05, iam2 + 0.2, 0.05)                                           # "No." … "I am"
+    dip(st(idx("His enemies said it")) - 0.05, b[6] - 0.3, 0.10)
     synth.master(os.path.join(WORK, "music.wav"))
 
 

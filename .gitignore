@@ -28,3 +28,6 @@ node_modules/.cache
 
 # secrets
 .env
+
+# python
+__pycache__/

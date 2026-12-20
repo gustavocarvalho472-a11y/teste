@@ -19,7 +19,7 @@ São 134 falas e cerca de 2329 palavras, uns 15 minutos. Versículos da KJV; o C
 - Em Filipenses 2, Paulo pega uma frase que Deus diz sobre si mesmo ("diante de mim se dobrará todo joelho", Isaías 45:23) e a aplica a Jesus, uns 25 anos depois da cruz.
 - Por volta do ano 112, o governador romano Plínio relata que os cristãos cantavam "a Cristo, como a um deus". E o grafite de Alexâmeno, em Roma, zomba de um cristão que adora um crucificado. Tudo isso muito antes de Niceia.
 
-## Ganchos (escolha um)
+## Ganchos (foi escolhido o gancho C)
 
 **A: as três religiões**
 
@@ -124,12 +124,12 @@ O judaísmo e o islã são apresentados pelas próprias fontes (Maimônides, o C
 ### IV · What Only God Does
 
 - Two chapters later, Jesus is asleep in a boat.
-- A storm hits the Sea of Galilee. The boat is filling with water. And the disciples wake Him: “carest thou not that we *perish*?”  _(Mark 4:38)_
+- A storm hits the Sea of Galilee. The boat is filling with water. And the disciples wake Him: “Master, carest thou not that we *perish*?”  _(Mark 4:38)_
 - He stands up and says to the sea: “Peace, be still.” And “there was a great *calm*.”  _(Mark 4:39)_
 - The disciples were Jews. They knew the Psalms by heart. And Psalm 107 says this about *God*: “He maketh the storm a calm, so that the waves thereof are still.”  _(Psalm 107:29)_
 - That's why they weren't relieved. They were *terrified*: “What manner of man is this, that even the wind and the sea obey him?”  _(Mark 4:41)_
 - Two chapters later, He walks to them on the water. And Mark adds a detail almost everyone skips: He “would have *passed by* them.”  _(Mark 6:48)_
-- Passed by? Why would He *pass by*?
+- Pass them by? Why would He *pass by*?
 - Because in Exodus, when God shows His glory to Moses, He says: “while my glory *passeth by*… I will put thee in a clift of the rock.”  _(Exodus 33:22)_
 - And Job says that God alone “treadeth upon the waves of the sea… he *passeth on* also.”  _(Job 9:8, 11)_
 - Walking on the sea. Passing by. And then He says to them, in Greek: *egō eimi*. “It is I.” Literally: “*I am*.”

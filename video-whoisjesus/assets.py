@@ -10,194 +10,152 @@ keyw  True → fundo branco do objeto (museu) vira escuro
 duo   força (True) ou proíbe (False) o duotone azul-marinho/creme; None = automático (gravuras P&B)
 vcrop recorte do vídeo (x0, y0, x1, y1); gain brilho extra do vídeo; ss início em s; speed
 
-Takes de filme (film=True): The King of Kings (1927, C. B. DeMille) e Christus (1916), ambos em domínio
-público. Cada arquivo em vid/film/ começa 1 s antes do ponto escolhido e dura 6 s; ss pula cortes internos.
-P&B → duotone do canal; color=True → Technicolor original (sequência da ressurreição). Máximo de 2,8 s na tela.
+Takes de filme (film=True): The King of Kings (1927, C. B. DeMille), domínio público. Cada arquivo em vid/film/
+começa 1 s antes do ponto escolhido e dura 6 s (pontos em /root/wj/takes.txt); ss pula cortes internos.
+Máximo de 2,8 s na tela (render.FILM_MAX).
 """
 
 F = dict(film=True, speed=0.85)
 
 
-def film(name, ss=1.0, color=False, **kw):
+def film(name, ss=1.0, **kw):
     d = dict(F, f=f"vid/film/{name}.mp4", ss=ss)
-    if color:
-        d.update(color=True, desat=0.30)
     d.update(kw)
     return d
 
 
+def img(name, **kw):
+    return dict(f=f"img/{name}.jpg", **kw)
+
+
 A = {
-    # ── takes de filme: sexta-feira (P&B) ──
-    "k_golgotha": film("k_golgotha", 1.0),
+    # ── takes de filme (King of Kings, 1927) ──
+    "k_crowd": film("k_crowd"),                 # multidão diante da casa (o filme cita Marcos 2:1-2)
+    "k_mats": film("k_mats"),                   # doentes trazidos em macas
+    "k_crowd2": film("k_crowd2"),               # multidão com palmas
+    "k_healing": film("k_healing"),             # a menina cega começa a ver
+    "k_healed": film("k_healed"),               # Jesus visto na luz (o olhar de quem foi curado)
+    "k_temple": film("k_temple", 0.5),          # pátio do templo (corte interno em ~3 s)
+    "k_stones": film("k_stones"),               # fariseu com a pedra na mão
+    "k_stones2": film("k_stones2"),             # Jesus no meio da multidão, pedras no chão
+    "k_arrest": film("k_arrest"),               # prisão no Getsêmani
+    "k_caiaphas2": film("k_caiaphas2"),         # Jesus diante do sumo sacerdote e da guarda
+    "k_sanhedrin": film("k_sanhedrin", 0.9),    # Jesus de pé no meio do conselho
     "k_cross_sky": film("k_cross_sky", 1.4),
     "k_cross_face": film("k_cross_face", 1.0),
-    "k_cross_face2": film("k_cross_face2", 1.7),
-    "k_death": film("k_death", 1.4, speed=0.9),
     "k_cross_wide": film("k_cross_wide", 1.2),
-    "k_cross_dark": film("k_cross_dark", 1.2),
-    "k_cross_light": film("k_cross_light", 0.6),
-    "k_thieves": film("k_thieves", 1.0),
-    "k_thief_good": film("k_thief_good", 1.0),
-    "k_soldiers": film("k_soldiers", 1.0),
     "k_pilate": film("k_pilate", 1.6),
-    "k_pilate2": film("k_pilate2", 1.35),
     "k_caiaphas": film("k_caiaphas", 1.25),
     "k_pharisees": film("k_pharisees", 1.0),
     "k_pharisees2": film("k_pharisees2", 3.9, speed=0.75),
     "k_jesus_teach": film("k_jesus_teach", 1.0),
     "k_jesus_face": film("k_jesus_face", 1.1),
-    "k_quake": film("k_quake", 1.5),
-    "k_quake2": film("k_quake2", 1.9),
-    "k_veil": film("k_veil", 0.8, speed=1.0),
-    "k_entomb": film("c_entomb", 1.0),
-    "c_guards": film("c_guards", 1.0),
     "k_disciples": film("k_disciples", 1.0),
-    "k_disciple_fear": film("k_risen", 0.8, speed=0.7),
     "k_risen": film("k_risen2", 0.7),
-    # ── takes de filme: domingo (Technicolor) ──
-    "k_tomb_dawn": film("k_tomb_dawn", 1.6, color=True),
-    "k_tomb_jesus": film("k_tomb_dawn", 0.0, color=True, speed=0.55),
-    "k_tomb_closed": film("k_tomb_closed", 1.0, color=True),
-    "k_tomb_open": film("k_tomb_empty", 1.15, color=True),
-    "k_women": film("k_tomb_open", 1.6, color=True),
-    "k_guards": film("k_guards", 1.0, color=True),
-    "k_seal": film("k_seal", 1.9, color=True),
-    "k_stone": film("k_stone", 1.0, color=True),
-    "k_resurrection": film("k_resurrection", 1.0, color=True),
-    "k_resurrection2": film("k_resurrection2", 1.0, color=True),
-    "k_magdalene": film("k_magdalene", 1.0, color=True),
+    "stones_v": film("k_stones2", 1.6),
 
-    # ── sexta-feira: cruz, morte, sepultura ──
-    "gerome_shadows": dict(f="img/gerome.jpg", fx=0.5, fy=0.5, m="lr", amp=0.10),
-    "holbein_dead": dict(f="img/holbein.jpg", crop=(0.03, 0.41, 0.97, 0.86), fr=True),   # painel 4,5:1: mostrar o túmulo inteiro
-    "holbein_face": dict(f="img/holbein_face.jpg", fx=0.35, fy=0.45, m="in"),
-    "mantegna": dict(f="img/mantegna.jpg", fy=0.45, m="in"),
-    "rubens_lance": dict(f="img/rubens_lance.jpg", crop=(0.0, 0.05, 1.0, 0.65), fy=0.4, m="up"),
-    "lance_engr": dict(f="img/lance_engr.jpg", crop=(0.05, 0.08, 0.95, 0.62), fy=0.4, m="in"),
-    "crucifixion_zurb": dict(f="img/crucifixion_gold.jpg", crop=(0.05, 0.05, 0.95, 0.62), fy=0.35, m="in"),
-    "velazquez_cross": dict(f="img/crucifixion.jpg", crop=(0.0, 0.0, 1.0, 0.70), fr=True, duo=False),
-    "crucifixion_crowd": dict(f="img/crucifixion_crowd.jpg", crop=(0.0, 0.25, 1.0, 0.85), m="lr"),
-    "three_crosses": dict(f="img/three_crosses.jpg", crop=(0.05, 0.03, 0.95, 0.80), fy=0.3, m="in", duo=True),
-    "three_crosses2": dict(f="img/three_crosses2.jpg", crop=(0.05, 0.03, 0.95, 0.75), fy=0.3, m="out", duo=True),
-    "munkacsy_pilate": dict(f="img/pilate_engr.jpg", crop=(0.05, 0.10, 0.95, 0.70), fy=0.4, m="in"),
-    "pilate_hands": dict(f="img/pilate_hands.jpg", fx=0.3, m="lr"),
-    "tissot_joseph": dict(f="img/tissot_joseph.jpg", fx=0.4, fy=0.5, m="in"),
-    "ciseri_tomb": dict(f="img/joseph_arimathea.jpg", fx=0.45, fy=0.5, m="lr"),
-    "caravaggio_entomb": dict(f="img/lamentation_paint.jpg", crop=(0.0, 0.25, 1.0, 1.0), fy=0.6, m="rl"),
-    "entomb_durer": dict(f="img/entomb_durer.jpg", crop=(0.05, 0.25, 0.95, 0.85), m="in"),
-    "deposition_durer": dict(f="img/deposition_durer.jpg", crop=(0.05, 0.05, 0.95, 0.60), m="down"),
-    "tissot_finished": dict(f="img/crucifixion2.jpg", crop=(0.15, 0.0, 0.85, 0.55), fy=0.35, m="in"),
-    "isaiah_scroll": dict(f="img/dss_rolled.jpg", fr=True),
-    "angels_christ": dict(f="img/angels_christ.jpg", crop=(0.0, 0.05, 1.0, 0.60), fy=0.4, m="in"),
-
-    # ── o mundo dos mortos ──
-    "dore_gate": dict(f="img/dore_gate.jpg", crop=(0.03, 0.04, 0.97, 0.90), fy=0.5, m="in", zr=(1.0, 1.15)),
-    "dore_limbo": dict(f="img/dore_limbo.jpg", crop=(0.02, 0.03, 0.98, 0.95), fx=0.6, fy=0.6, m="rl"),
-    "dore_limbo2": dict(f="img/dore_limbo2.jpg", crop=(0.05, 0.30, 0.95, 0.92), fy=0.6, m="in"),
-    "dore_abyss": dict(f="img/dore_charon.jpg", crop=(0.08, 0.06, 0.92, 0.62), fy=0.5, m="in"),
-    "dore_inferno": dict(f="img/dore_demons.jpg", crop=(0.03, 0.03, 0.97, 0.84), fy=0.45, m="lr"),
-    "dore_inferno2": dict(f="img/dore_satan.jpg", crop=(0.03, 0.03, 0.97, 0.80), fy=0.4, m="in"),
-    "bars_v": dict(f="img/dore_prison.jpg", crop=(0.10, 0.05, 0.90, 0.55), fy=0.3, m="down"),
-    "lazarus_gate": dict(f="img/lazarus_rich.jpg", fx=0.25, fy=0.7, m="lr"),
-    "lazarus_dives": dict(f="img/lazarus_dives.jpg", fx=0.6, m="rl"),
-    "abraham_bosom": dict(f="img/lazarus_feast.jpg", fx=0.5, fy=0.4, m="in"),
-    "gehenna_valley": dict(f="vid/embers_v.mp4", ss=3.0),
-
-    # ── a descida / Anastasis ──
-    "harrowing_durer": dict(f="img/harrowing.jpg", crop=(0.05, 0.05, 0.95, 0.65), fy=0.45, m="in"),
-    "harrowing_angelico": dict(f="img/harrowing_mantegna.jpg", crop=(0.05, 0.08, 0.95, 0.70), fy=0.5, m="in"),
-    "harrowing_duccio": dict(f="img/harrowing_small.jpg", crop=(0.05, 0.05, 0.95, 0.68), fy=0.45, m="up"),
-    "christ_limbo_engr": dict(f="img/christ_limbo_engr.jpg", crop=(0.05, 0.05, 0.95, 0.65), fy=0.4, m="in"),
-    "limbo_durer": dict(f="img/limbo_durer.jpg", crop=(0.05, 0.10, 0.95, 0.70), fy=0.45, m="in"),
-    "anastasis": dict(f="img/anastasis_chora.jpg", crop=(0.10, 0.05, 0.90, 0.90), fy=0.45, m="in", duo=False),
-    "anastasis_feet": dict(f="img/anastasis_chora.jpg", crop=(0.30, 0.45, 0.72, 0.92), fy=0.6, m="down", duo=False),
-    "anastasis_hands": dict(f="img/anastasis_chora.jpg", crop=(0.12, 0.15, 0.88, 0.75), fx=0.5, fy=0.5, m="lr", duo=False),
-    "anastasis2": dict(f="img/anastasis_arakos.jpg", crop=(0.20, 0.0, 0.80, 0.70), fy=0.4, m="in", duo=False),
-
-    # ── Jonas ──
-    "jonah_lastman": dict(f="img/lastman_jonah.jpg", fx=0.5, fy=0.5, m="in"),
-    "jonah_dore": dict(f="img/jonah_cast_engr.jpg", crop=(0.10, 0.08, 0.90, 0.92), fx=0.45, m="in"),
-    "jonah_dore2": dict(f="img/jonah_spit_engr.jpg", crop=(0.05, 0.05, 0.95, 0.70), fy=0.45, m="in"),
-    "jonah_michelangelo": dict(f="img/jonah_cast_drawing.jpg", crop=(0.05, 0.10, 0.95, 0.90), m="lr"),
-    "jonah_brueghel": dict(f="img/jonah_cast_drawing.jpg", crop=(0.25, 0.20, 0.95, 0.85), m="rl"),
-    "catacomb_jonah": dict(f="img/catacomb_jonah.jpg", fr=True, duo=False),
-    "catacomb_jonah2": dict(f="img/catacomb_jonah2.jpg", fr=True, duo=False),
-    "catacomb_ceiling": dict(f="img/catacomb_ceiling.jpg", fy=0.5, m="in", duo=False),
-    "sarcophagus_jonah": dict(f="img/jonah_marble_cast.jpg", crop=(0.05, 0.12, 0.95, 0.85), fy=0.45, m="in", keyw=True, duo=False),
-    "jonah_marble": dict(f="img/jonah_swallowed.jpg", crop=(0.05, 0.10, 0.95, 0.85), fy=0.45, m="up", keyw=True, duo=False),
-    "sea_deep_v": dict(f="vid/sea_v.mp4", ss=5.0, gain=0.8),
-
-    # ── a conta dos três dias ──
-    "esther_long": dict(f="img/esther_paint.jpg", fx=0.35, fy=0.5, m="lr"),
-    "esther_tissot": dict(f="img/esther_engr.jpg", crop=(0.05, 0.05, 0.95, 0.90), fx=0.6, m="rl"),
-    "esther_feast": dict(f="img/esther_paint.jpg", crop=(0.30, 0.10, 1.0, 0.85), fx=0.5, m="in"),
-    "rabbi": dict(f="img/rabbi.jpg", crop=(0.08, 0.06, 0.92, 0.70), fy=0.35, m="in"),
-    "talmud_page": dict(f="img/synagogue.jpg", fx=0.5, fy=0.45, m="in"),
-    "torah_scroll": dict(f="img/synagogue.jpg", crop=(0.25, 0.10, 0.85, 0.75), m="lr"),
-    "tissot_guard": dict(f="img/resurrection_paint.jpg", crop=(0.0, 0.55, 1.0, 1.0), fy=0.5, m="lr"),
-    "zund_emmaus": dict(f="img/zund_emmaus.jpg", fx=0.6, fy=0.6, m="in"),
-    "emmaus_paint": dict(f="img/emmaus_paint.jpg", fx=0.35, fy=0.45, m="lr"),
-
-    # ── palavras e manuscritos ──
-    "creed_ms": dict(f="img/hours_open.jpg", fx=0.5, fy=0.5, m="in"),
-    "codex_latin": dict(f="img/hours_print.jpg", fx=0.65, fy=0.45, m="in"),
-    "codex_greek": dict(f="img/greek_ms.jpg", crop=(0.1, 0.1, 0.9, 0.6), m="up"),
-    "codex_greek2": dict(f="img/sinaiticus_open.jpg", fy=0.5, m="in", duo=False),
-    "kjv_1611": dict(f="img/latin_bible.jpg", crop=(0.05, 0.05, 0.95, 0.55), m="up"),
-    "jacob_mourning": dict(f="img/old_man.jpg", crop=(0.1, 0.05, 0.9, 0.6), fy=0.4, m="in"),
-    "job": dict(f="img/blake_job1.jpg", crop=(0.15, 0.08, 0.85, 0.48), fy=0.5, m="in"),
-    "herald": dict(f="img/angels_trumpets.jpg", crop=(0.05, 0.05, 0.95, 0.60), fy=0.4, m="in"),
-
-    # ── paraíso ──
-    "eden_paint": dict(f="img/eden_cole.jpg", fx=0.55, fy=0.45, m="in", duo=False),
-    "eden_paint2": dict(f="img/paradise_garden.jpg", fx=0.5, fy=0.5, m="lr", duo=False),
-    "persian_garden": dict(f="img/paradise_persian.jpg", crop=(0.10, 0.05, 0.90, 0.75), fy=0.4, m="down", duo=False),
-    "expulsion_cole": dict(f="img/cole_expulsion.jpg", fx=0.4, fy=0.45, m="in", duo=False),
-    "tissot_thief": dict(f="img/three_crosses2.jpg", crop=(0.25, 0.05, 0.80, 0.55), fy=0.4, m="in", duo=True),
-
-    # ── Mateus 27: os mortos que andaram ──
-    "tissot_dead_rise": dict(f="img/tissot_dead_temple.jpg", crop=(0.0, 0.0, 0.70, 1.0), fx=0.4, m="lr"),
-    "tissot_dead_temple": dict(f="img/tissot_dead_temple.jpg", crop=(0.3, 0.0, 1.0, 1.0), fx=0.6, m="in"),
-
-    # ── domingo e depois ──
-    "burnand_run": dict(f="img/tanner_tomb.jpg", crop=(0.0, 0.05, 1.0, 0.72), fy=0.4, m="in"),
-    "marys_tomb": dict(f="img/marys_tomb.jpg", crop=(0.05, 0.05, 0.95, 0.65), fy=0.45, m="in"),
-    "noli_paint": dict(f="img/noli_paint.jpg", fx=0.5, fy=0.5, m="lr"),
-    "grunewald_res": dict(f="img/grunewald.jpg", crop=(0.0, 0.0, 1.0, 0.60), fy=0.35, m="down", duo=False),
-    "bloch_res": dict(f="img/resurrection_paint.jpg", crop=(0.0, 0.0, 1.0, 0.55), fy=0.35, m="in"),
-    "resurrection_dark": dict(f="img/resurrection_dark.jpg", crop=(0.0, 0.0, 1.0, 0.60), fy=0.3, m="in"),
-    "pentecost": dict(f="img/pentecost_paint.jpg", crop=(0.0, 0.0, 1.0, 0.60), fy=0.35, m="in"),
-    "peter": dict(f="img/peter.jpg", crop=(0.0, 0.0, 1.0, 0.62), fx=0.45, fy=0.35, m="in"),
-    "paul_rembrandt": dict(f="img/paul_athens.jpg", fx=0.4, fy=0.45, m="lr"),
-    "nativity": dict(f="img/nativity.jpg", fx=0.45, fy=0.55, m="in"),
-    "fallen_bruegel": dict(f="img/bruegel_angels.jpg", fy=0.42),
-    "deluge_dore": dict(f="img/deluge_dore.jpg", fy=0.42, m="up", amp=0.10),
-    "patmos_bosch": dict(f="img/patmos_engr.jpg", crop=(0.05, 0.25, 0.95, 0.85), fy=0.5, m="in"),
-    "patmos_velazquez": dict(f="img/patmos_poussin.jpg", fx=0.6, fy=0.7, m="in"),
-    "durer_candlesticks": dict(f="img/candlesticks_durer.jpg", crop=(0.05, 0.05, 0.95, 0.70), fy=0.4, m="in"),
-    "durer_candlesticks2": dict(f="img/candlesticks_engr.jpg", crop=(0.08, 0.30, 0.92, 0.85), fy=0.5, m="in"),
-    "keys_v": dict(f="img/keys.jpg", crop=(0.0, 0.08, 1.0, 0.62), fy=0.45, m="in"),
-    "mater_dolorosa": dict(f="img/mater_dolorosa.jpg", crop=(0.0, 0.05, 1.0, 0.60), fy=0.4, m="in", duo=False),
-    "mourning_sampler": dict(f="img/mourning_sampler.jpg", fy=0.5, m="in", duo=False),
-    "sepulchre_church": dict(f="img/sepulchre_church.jpg", fx=0.4, fy=0.5, m="lr"),
-    "title_bg": dict(f="img/dore_gate.jpg", crop=(0.03, 0.04, 0.97, 0.90), fy=0.5, m="in", zr=(1.05, 1.15)),
+    # ── abertura / Corão / Talmude ──
+    "quran_ms": img("quran_blue", fx=0.5, fy=0.5, m="lr", amp=0.10),
+    "quran_ms2": img("quran_birmingham", fx=0.3, fy=0.5, m="in"),
+    "quran_ms3": img("quran_gold", fx=0.5, fy=0.5, m="in", duo=False),
+    "quran_folio": img("quran_folio", crop=(0.08, 0.10, 0.92, 0.70), m="up", duo=False),
+    "nativity": img("nativity", fx=0.45, fy=0.55, m="in"),
+    "nativity_kneel": img("nativity", crop=(0.25, 0.25, 0.95, 0.95), fx=0.5, fy=0.5, m="lr"),
+    "talmud_page": img("talmud_vilna", crop=(0.0, 0.10, 1.0, 0.70), m="up"),
+    "talmud_munich": img("talmud_munich", crop=(0.05, 0.05, 0.95, 0.60), m="down"),
+    "christ_pantocrator": img("pantocrator", crop=(0.0, 0.03, 1.0, 0.52), fx=0.5, fy=0.42, m="in", duo=False),
+    "pantocrator_full": img("pantocrator", fr=True, duo=False),
+    "nicaea_icon": img("nicaea_icon", fr=True, duo=False),
+    "title_bg": img("pantocrator", crop=(0.05, 0.03, 0.95, 0.50), fy=0.45, m="in", zr=(1.05, 1.15), gain=0.75,
+                    duo=False),
     "endscreen_bg": dict(f="vid/candle_v.mp4", ss=2.0, gain=0.7),
 
-    # ── b-roll (Pexels, reaproveitado do Gênesis 6; substituível pelos clipes novos) ──
+    # ── I · historiadores ──
+    "josephus": img("josephus", crop=(0.06, 0.03, 0.94, 0.66), fy=0.4, m="in"),
+    "josephus_ms": img("josephus_ms", crop=(0.05, 0.04, 0.95, 0.50), m="up"),
+    "tacitus_ms": img("tacitus_ms", crop=(0.02, 0.02, 0.98, 0.65), m="up"),
+    "tacitus_chrestianos": img("tacitus_chrestianos", fr=True),
+    "clay_birds": img("clay_birds", fr=True, duo=False),
+    "clay_birds_d": img("clay_birds", crop=(0.0, 0.0, 1.0, 0.45), fx=0.5, fy=0.5, m="in", duo=False),
+    "codex_greek": img("greek_ms", crop=(0.1, 0.1, 0.9, 0.6), m="up"),
+    "codex_greek2": img("sinaiticus_open", fy=0.5, m="in", duo=False),
+
+    # ── II · três respostas ──
+    "synagogue": img("synagogue", fx=0.5, fy=0.45, m="in"),
+    "temple_destruction": img("hayez_temple", fx=0.5, fy=0.5, m="lr", amp=0.10),
+    "jerusalem_roberts": img("roberts_jerusalem", fx=0.5, fy=0.55, m="rl"),
+    "maimonides": img("maimonides", fx=0.5, fy=0.5, m="in"),
+    "maimonides_ms": img("maimonides_ms", crop=(0.04, 0.04, 0.96, 0.62), m="up", duo=False),
+    "john_ms": img("p66", fx=0.5, fy=0.5, m="in", duo=False),
+    "mark_ms": img("mark_opening", fr=True, duo=False),
+    "mark_portrait": img("mark_portrait", fr=True, duo=False),
     "candle_v2": dict(f="vid/candle_v.mp4", ss=8.0),
-    "bible_v2": dict(f="vid/bible2_v.mp4", ss=14.0),
-    "cemetery_v2": dict(f="vid/cemetery_v.mp4", ss=10.0),
-    "dawn_v": dict(f="vid/sky_rays_v.mp4", ss=8.0),
-    "tomb_dark_v": dict(f="vid/candle_v.mp4", ss=4.0, gain=0.8),
     "church_v": dict(f="vid/candle_v.mp4", ss=12.0),
-    "tomb_rock_v": dict(f="img/sepulchre_church.jpg", fx=0.4, fy=0.5, m="in"),
-    "road_v": dict(f="vid/desert_v.mp4", ss=3.0),
-    "tv_preacher_v": dict(f="vid/city_night_v.mp4", ss=2.0, gain=0.8),
-    "patmos_sea_v": dict(f="vid/sea_v.mp4", ss=12.0),
+    "crowd_v": dict(f="vid/city_night_v.mp4", ss=2.0, gain=0.85),
+
+    # ── III · o telhado ──
+    "capernaum": img("capernaum", fx=0.5, fy=0.5, m="lr"),
+    "galilee_v": img("galilee_shore", fx=0.4, fy=0.5, m="lr", amp=0.12),
+    "tissot_roof": img("tissot_roof", fr=True, duo=False),
+    "tissot_roof2": img("vandyck_paralytic", fx=0.45, fy=0.35, m="in"),
+    "vandyck_d": img("vandyck_paralytic", crop=(0.25, 0.0, 0.85, 0.55), fx=0.5, fy=0.4, m="in"),
+    "tissot_healed": img("paralytic_bed", crop=(0.0, 0.0, 1.0, 0.80), fx=0.5, fy=0.35, m="up"),
+    "paralytic_bed_d": img("paralytic_bed", crop=(0.10, 0.02, 0.90, 0.50), fx=0.5, fy=0.5, m="in"),
+    "dust_light_v": dict(f="vid/sky_rays_v.mp4", ss=4.0),
+    "wedding_paint": img("israels_wedding", fx=0.55, fy=0.45, m="in", gain=1.4),
+    "isaiah_scroll": img("isaiah_scroll", fx=0.5, fy=0.4, m="up"),
+    "torah_scroll": img("torah_scroll", crop=(0.08, 0.04, 0.92, 0.66), m="up"),
+
+    # ── IV · o que só Deus faz ──
+    "rembrandt_storm": img("rembrandt_storm", crop=(0.0, 0.0, 1.0, 0.80), fx=0.5, fy=0.4, m="in", duo=False, gain=1.3),
+    "rembrandt_storm_d": img("rembrandt_storm", crop=(0.30, 0.42, 1.0, 0.82), fx=0.5, fy=0.5, m="lr", duo=False, gain=1.35),
+    "delacroix_boat": img("delacroix_boat", fx=0.45, fy=0.55, m="in"),
+    "calm_sea_v": dict(f="vid/sea_v.mp4", ss=2.0, gain=0.9),
+    "psalter_ms": img("hours_open", fx=0.5, fy=0.5, m="in"),
+    "sea_night_v": img("galilee_night", crop=(0.07, 0.13, 0.93, 0.70), fx=0.6, fy=0.5, m="lr", amp=0.10),
+    "aivazovsky_walk": img("aivazovsky_walk", fr=True, duo=False),
+    "walk_etching": img("walk_etching", fx=0.5, fy=0.5, m="rl"),
+    "moses_rock": dict(f="vid/desert_v.mp4", ss=3.0),
+    "job": img("blake_job1", crop=(0.15, 0.08, 0.85, 0.48), fy=0.5, m="in"),
+
+    # ── V · EU SOU ──
+    "temple_model": img("temple_model", fx=0.5, fy=0.6, m="in"),
+    "abraham_stars": img("abraham_covenant", crop=(0.0, 0.0, 1.0, 0.88), fx=0.35, fy=0.45, m="in"),
+    "burning_bush": img("burning_bush", crop=(0.0, 0.0, 1.0, 0.80), fx=0.6, fy=0.35, m="in", duo=False),
+
+    # ── VI · o veredito ──
+    "tissot_caiaphas": img("tissot_judgment", fr=True, duo=False),
+    "tissot_annas": img("tissot_annas", fr=True, duo=False),
+    "durer_caiaphas": img("durer_caiaphas", crop=(0.04, 0.03, 0.96, 0.62), fx=0.5, fy=0.4, m="in"),
+    "night_v": dict(f="vid/stars_v.mp4", ss=2.0),
+    "daniel_vision": img("daniel_engr", fx=0.5, fy=0.4, m="in"),
+    "daniel_drost": img("daniel_drost", fr=True, duo=False),
+    "daniel_ms": img("aleppo_codex", crop=(0.03, 0.03, 0.97, 0.90), fx=0.5, fy=0.5, m="in", duo=False),
+    "rabbi": img("rabbi", crop=(0.08, 0.06, 0.92, 0.70), fy=0.35, m="in"),
+    "gerome_shadows": img("gerome", fx=0.5, fy=0.5, m="lr", amp=0.10),
+
+    # ── VII · os primeiros adoradores ──
+    "caravaggio_thomas": img("caravaggio_thomas", fx=0.45, fy=0.5, m="in", duo=False),
+    "caravaggio_thomas_d": img("caravaggio_thomas", crop=(0.20, 0.25, 0.70, 0.80), fx=0.5, fy=0.5, m="in",
+                               duo=False),
+    "paul_rembrandt": img("rembrandt_paul", crop=(0.0, 0.0, 1.0, 0.75), fx=0.5, fy=0.35, m="in", duo=False),
+    "kneel_v": img("nativity", crop=(0.25, 0.25, 0.95, 0.95), fx=0.5, fy=0.5, m="lr", gain=1.3),
+    "trajan_bust": img("trajan", crop=(0.0, 0.02, 1.0, 0.92), fr=True),
+    "pliny_ms": img("pliny_statue", crop=(0.15, 0.18, 0.85, 0.75), fx=0.5, fy=0.5, m="in"),
+    "alexamenos": img("alexamenos_drawing", fr=True, duo=True),
+    "alexamenos_d": img("alexamenos_drawing", crop=(0.0, 0.40, 1.0, 1.0), fx=0.5, fy=0.5, m="lr", duo=True),
+    "alexamenos_photo": img("alexamenos_photo", crop=(0.05, 0.05, 0.95, 0.75), fx=0.5, fy=0.4, m="in",
+                            gain=1.35, duo=True),
+
+    # ── VIII · quem dizeis ──
+    "sermon_mount": img("bloch_sermon", crop=(0.0, 0.0, 1.0, 0.75), fx=0.6, fy=0.35, m="in", duo=False),
+    "dawn_v": dict(f="vid/sky_rays_v.mp4", ss=8.0),
+    "storm_v": dict(f="vid/storm_v.mp4", gain=1.25),
+    "clouds_v": dict(f="vid/clouds_v.mp4", gain=1.2),
 }
 
-VIDEO_KEYS = ["bible2_v", "bible_v", "candle_v", "cemetery_v", "city_night_v", "clouds_v", "desert_v", "embers_v",
-              "field_v", "hourglass_v", "lightning_v", "rain_v", "sea_v", "sky_rays_v", "storm_v"]
+VIDEO_KEYS = ["bible2_v", "bible_v", "candle_v", "city_night_v", "clouds_v", "desert_v", "embers_v",
+              "field_v", "sea_v", "sky_rays_v", "stars_v", "storm_v"]
 for _k in VIDEO_KEYS:
     A.setdefault(_k, dict(f=f"vid/{_k}.mp4"))
 

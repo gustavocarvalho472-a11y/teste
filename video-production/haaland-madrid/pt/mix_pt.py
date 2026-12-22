@@ -9,4 +9,4 @@ for s in json.load(open('pt/slots.json')):
     w = np.tanh(w * 10 ** (-19.5 / 20) / np.sqrt(np.mean(act ** 2))); f = s['f'][:-4] + '_n.wav'; sf.write(f, w, sr); ev.append(dict(f=f, at=s['at'], kind='vo'))
 json.dump(dict(END=A['END'], events=ev, chapters=A['chapters']), open('build/audio_pt.json', 'w'))
 subprocess.run(['python3', 'mix_music.py'], check=True, env=dict(os.environ, AUDIO='build/audio_pt.json', FINAL='build/final_pt.wav'))
-if os.environ.get('MUX', '1') == '1': subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', 'build/video3.mp4', '-i', 'build/final_pt.wav', '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', 'out/haaland-bench-v3-PT.mp4'], check=True)
+if os.environ.get('MUX', '1') == '1': subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', 'build/video3.mp4', '-i', 'build/final_pt.wav', '-map', '0:v', '-map', '1:a', '-vf', 'scale=1280:720', '-c:v', 'libx264', '-preset', 'fast', '-crf', '23', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '160k', '-shortest', '-movflags', '+faststart', 'out/haaland-bench-v3-PT.mp4'], check=True)

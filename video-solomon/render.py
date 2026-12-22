@@ -26,6 +26,7 @@ NARR = os.path.join(WORK, "narr")
 FPS = 30
 W, H = 1920, 1080
 XF = 0.45            # crossfade
+LONG_XF = {("ai_young_face", "ai_old_face2"): 1.9, ("ai_hill_dusk", "ai_hill_night2"): 2.1}      # transformações
 FONT = "/root/fonts"
 CREAM = (240, 230, 208)
 GOLD = (214, 168, 74)
@@ -534,8 +535,11 @@ def hill_layers(stage, fw, fh, dur):
         a_, b_ = k_ / nseg, (k_ + 0.5) / nseg
         d.line([(x0 + (x1 - x0) * a_, y0 + (y1 - y0) * a_), (x0 + (x1 - x0) * b_, y0 + (y1 - y0) * b_)], fill=CREAM + (230,), width=int(3 * u))
     sight = out(im)
-    if night:
-        return first + [(valley, 0.0, 0.0), (hill, 0.0, 0.0)]
+    if night:                                            # o mapa do pôr do sol volta e anoitece diante do espectador
+        day = hill_layers(1, fw, fh, 0.0)[:3]
+        full = Image.alpha_composite(Image.alpha_composite(Image.fromarray(first[0][0], "RGBA"), Image.fromarray(valley, "RGBA")),
+                                     Image.fromarray(hill, "RGBA"))
+        return [(a_, 0.0, sc_) for a_, _, sc_ in day] + [(np.asarray(full), 1.15, 0.0)]
     return first + [(valley, dur * 0.20, 0.0), (hill, dur * 0.45, 0.0), (sight, dur * 0.68, 0.0)]
 
 
@@ -596,7 +600,7 @@ def card_layers(card, fw, fh, dur):
                    CREAM + (235,), 0.3, "m")
         layers.append((np.asarray(im), 0.0, 0.5))
     elif typ == "wave":                                  # só escurece; a onda é desenhada no Compositor
-        layers.append((np.zeros((fh, fw, 4), np.uint8), 0.0, 0.80))
+        layers.append((np.zeros((fh, fw, 4), np.uint8), 0.0, card[1] if len(card) > 1 else 0.72))
     elif typ == "pair":
         _, r1, t1_, r2, t2_ = card
         size = int(62 * sc)
@@ -897,7 +901,7 @@ def build_overlays(tl, fw, fh, near=None):
                     t0 += 0.32
             for arr, rel, scrim in card_layers(card, fw, fh, dur):
                 ovs.append(dict(t0=t0 + rel, t1=t1, ov=crop_rgba(arr), scrim=scrim if rel == 0 else 0.0,
-                                fade=0.35, beat=bt["i"]))
+                                fade=0.75 if typ == "hill" and rel > 0 else 0.35, beat=bt["i"]))
         if not card or card[0] not in NO_CAPTION:
             chunks = caption_chunks(bt["text"])
             total_c = sum(sum(len(w_) + 1 for w_, _ in c) for c in chunks)
@@ -1025,9 +1029,10 @@ class Compositor:
         for n_ in [n_ for n_ in _VR if n_ not in live]:
             _VR.pop(n_).close()
         img = render_shot(cur, t, fw, fh)
-        if k > 0 and not cur["hard"] and t < cur["t0"] + XF:
+        xf = LONG_XF.get((self.shots[k - 1]["key"], cur["key"]), XF) if k > 0 else XF
+        if k > 0 and not cur["hard"] and t < cur["t0"] + xf:
             prev = self.shots[k - 1]
-            a = (t - cur["t0"]) / XF
+            a = (t - cur["t0"]) / xf
             a = a * a * (3 - 2 * a)
             pimg = render_shot(prev, t, fw, fh)
             img = cv2.addWeighted(pimg, 1 - a, img, a, 0)

@@ -1,12 +1,13 @@
-"""Thumbnail 1280x720 → /root/so/thumb.png. Dois rostos (o menino de 12, o homem de 30) e o vazio entre eles.
-  python3 thumb.py [saida.png] [--b]     --b = variante só com o menino
+"""Thumbnail 1280x720 → /root/so/thumb.png. O rosto do rei velho e o altar aceso ("WARNED TWICE").
+  python3 thumb.py [saida.png] [--b]     --b = variante para teste A/B: o jovem e o velho, "WHAT DID HE LOSE?"
+As duas usam as cenas de IA geradas para o vídeo (pasta ia/).
 """
 import os, sys
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageEnhance
 
 W, H = 1280, 720
-IMG = "/root/so/img"
+IMG = os.path.join(os.path.dirname(os.path.abspath(__file__)), "ia")
 F = "/root/fonts"
 CREAM = (244, 234, 212)
 GOLD = (232, 180, 70)
@@ -43,29 +44,53 @@ def text(base, xy, txt, f, col, anchor="mm", blur=10):
     return base
 
 
+def crop(name, x0, y0, w, size, bright=1.1, contrast=1.12, color=1.12):
+    im = Image.open(f"{IMG}/{name}.jpg").convert("RGB")
+    iw, ih = im.size
+    h = w * iw * size[1] / size[0] / ih
+    im = im.crop((round(x0 * iw), round(y0 * ih), round((x0 + w) * iw), round((y0 + h) * ih))).resize(size, Image.LANCZOS)
+    im = im.filter(ImageFilter.UnsharpMask(2, 45, 2))
+    for E, v in ((ImageEnhance.Brightness, bright), (ImageEnhance.Contrast, contrast), (ImageEnhance.Color, color)):
+        im = E(im).enhance(v)
+    return im
+
+
+def ellipse_mask(size, soft):
+    m = Image.new("L", size, 0)
+    ImageDraw.Draw(m).ellipse([soft, soft, size[0] - soft, size[1] - soft], fill=255)
+    return m.filter(ImageFilter.GaussianBlur(soft / 2.2))
+
+
 def main(out="/root/so/thumb.png", variant="a"):
-    base = Image.new("RGB", (W, H), (8, 10, 15))
     if variant == "a":
-        pw = 500
-        left = face("hunt_temple", 0.6700, 0.3300, 0.190, pw, H, 1.12)
-        right = face("bloch_sermon", 0.690, 0.262, 0.185, pw, H, 0.98)
-        ramp = np.clip(np.linspace(0, 1, pw) * 2.7, 0, 1) ** 1.3           # 0 no centro do quadro → 1 na borda
+        base = Image.new("RGB", (W, H), (9, 7, 8))
+        fw = 1172                                                                     # a foto acaba antes da borda: o resto é fundo escuro
+        base.paste(crop("ai_old_face", 0.205, 0.0, 0.795, (fw, H), 1.22), (0, 0))
+        dark = np.clip((np.linspace(0, 1, W) - 0.49) / 0.12, 0, 1)                    # escurece o fundo da direita
+        base = Image.composite(Image.new("RGB", (W, H), (9, 7, 8)), base,
+                               Image.fromarray((np.repeat(dark[None, :], H, 0) * 235).astype(np.uint8)))
+        fire = crop("ai_hill_dusk", 0.565, 0.265, 0.33, (640, 430), 1.18, 1.10, 1.2)
+        m = ellipse_mask(fire.size, 74)
+        base.paste(fire, (668, 322), m)
+        base = text(base, (970, 130), "WARNED", font("Oswald.ttf", 166, "Bold"), CREAM)
+        base = text(base, (970, 308), "TWICE", font("Oswald.ttf", 208, "Bold"), GOLD)
+    else:
+        base = Image.new("RGB", (W, H), (8, 7, 8))
+        pw = 690
+        left = crop("ai_young_face", 0.36, 0.03, 0.50, (pw, H), 1.25)
+        right = crop("ai_old_face", 0.16, 0.0, 0.54, (pw, H), 1.2)
+        ramp = np.clip(np.linspace(0, 1, pw) * 5.0, 0, 1) ** 1.2
         base.paste(left, (0, 0), Image.fromarray((np.repeat(ramp[None, ::-1], H, 0) * 255).astype(np.uint8)))
         base.paste(right, (W - pw, 0), Image.fromarray((np.repeat(ramp[None, :], H, 0) * 255).astype(np.uint8)))
-        base = text(base, (W / 2, 250), "18", font("Oswald.ttf", 330, "Bold"), GOLD)
-        base = text(base, (W / 2, 478), "YEARS", font("Oswald.ttf", 118, "Bold"), CREAM)
-        base = text(base, (W / 2, 602), "MISSING", font("Oswald.ttf", 118, "Bold"), CREAM)
-        f = font("Oswald.ttf", 74, "SemiBold")
-        base = text(base, (34, H - 92), "AGE 12", f, CREAM, "ls")
-        base = text(base, (W - 34, H - 92), "AGE 30", f, CREAM, "rs")
-    else:
-        pw = 760
-        p = face("hunt_temple", 0.672, 0.300, 0.262, pw, H)
-        ramp = np.clip(np.linspace(0, 1, pw) * 2.6, 0, 1) ** 1.3
-        base.paste(p, (W - pw, 0), Image.fromarray((np.repeat(ramp[None, :], H, 0) * 255).astype(np.uint8)))
-        base = text(base, (56, 210), "18 YEARS", font("Oswald.ttf", 190, "Bold"), GOLD, "lm")
-        base = text(base, (56, 420), "NOBODY", font("Oswald.ttf", 150, "Bold"), CREAM, "lm")
-        base = text(base, (56, 590), "EXPLAINS", font("Oswald.ttf", 150, "Bold"), CREAM, "lm")
+        low = np.clip((np.linspace(0, 1, H) - 0.55) / 0.30, 0, 1)
+        base = Image.composite(Image.new("RGB", (W, H), (6, 5, 6)), base,
+                               Image.fromarray((np.repeat(low[:, None], W, 1) * 215).astype(np.uint8)))
+        f = font("Oswald.ttf", 148, "Bold")
+        d = ImageDraw.Draw(base)
+        w1, w2 = d.textlength("WHAT DID HE ", font=f), d.textlength("LOSE?", font=f)
+        x = (W - w1 - w2) / 2
+        base = text(base, (x, 598), "WHAT DID HE ", f, CREAM, "lm")
+        base = text(base, (x + w1, 598), "LOSE?", f, GOLD, "lm")
     base.save(out)
     print("OK", out)
 

@@ -1,0 +1,443 @@
+{
+ "ai_blank_scroll": {
+  "title": "Rolo em branco",
+  "artist": "Imagem gerada por IA para o canal",
+  "date": "2026",
+  "license": "do canal",
+  "source": "ia/ai_blank_scroll.jpg"
+ },
+ "ai_hill_dusk": {
+  "title": "Monte das Oliveiras ao entardecer, com altar",
+  "artist": "Imagem gerada por IA para o canal",
+  "date": "2026",
+  "license": "do canal",
+  "source": "ia/ai_hill_dusk.jpg"
+ },
+ "ai_hill_night": {
+  "title": "Monte das Oliveiras à noite (minarete e cúpula removidos na edição)",
+  "artist": "Imagem gerada por IA para o canal",
+  "date": "2026",
+  "license": "do canal",
+  "source": "ia/ai_hill_night.jpg"
+ },
+ "ai_king_writing": {
+  "title": "Mãos do rei escrevendo (o texto foi trocado por Deuteronômio 6:4 em paleo-hebraico)",
+  "artist": "Imagem gerada por IA para o canal",
+  "date": "2026",
+  "license": "do canal",
+  "source": "ia/ai_king_writing.jpg"
+ },
+ "ai_old_face": {
+  "title": "Solomon idoso, close",
+  "artist": "Imagem gerada por IA para o canal",
+  "date": "2026",
+  "license": "do canal",
+  "source": "ia/ai_old_face.jpg"
+ },
+ "ai_old_king": {
+  "title": "Solomon idoso no trono",
+  "artist": "Imagem gerada por IA para o canal",
+  "date": "2026",
+  "license": "do canal",
+  "source": "ia/ai_old_king.jpg"
+ },
+ "ai_young_face": {
+  "title": "Solomon jovem, acordado à noite",
+  "artist": "Imagem gerada por IA para o canal",
+  "date": "2026",
+  "license": "do canal",
+  "source": "ia/ai_young_face.jpg"
+ },
+ "aleppo_codex": {
+  "title": "Aleppo Codex, The Ten Commandments in Deuteronomy.tif",
+  "artist": "J. Segall",
+  "date": "",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Aleppo_Codex,_The_Ten_Commandments_in_Deuteronomy.tif"
+ },
+ "cedars_photo": {
+  "title": "[Cedars of Lebanon]",
+  "artist": "—",
+  "date": "1898-01-01",
+  "license": "No known restrictions (LoC)",
+  "source": "https://www.loc.gov/item/2019701748/"
+ },
+ "chariot_egypt": {
+  "title": "Hunting from a Chariot, Tomb of Userhat",
+  "artist": "Charles K. Wilkinson",
+  "date": "1922; original ca. 1427–1396 BCE",
+  "license": "CC0 / Public domain",
+  "source": "https://www.metmuseum.org/art/collection/search/548561"
+ },
+ "cradle": {
+  "title": "The Holy Family, with the Christ child asleep in the Virgin's lap",
+  "artist": "Raphael Morghen",
+  "date": "1786",
+  "license": "CC0 / Public domain",
+  "source": "https://www.metmuseum.org/art/collection/search/817294"
+ },
+ "crucifixion": {
+  "title": "The Crucifixion",
+  "artist": "Francisco de Zurbarán (Spanish, 1598–1664)",
+  "date": "",
+  "license": "CC0 (Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/80084"
+ },
+ "david_head": {
+  "title": "Head of King David",
+  "artist": "—",
+  "date": "",
+  "license": "CC0 (The Met)",
+  "source": "https://www.metmuseum.org/art/collection/search/467647"
+ },
+ "david_prayer": {
+  "title": "King David in Prayer in an Initial B",
+  "artist": "Zanobi Strozzi",
+  "date": "ca. 1450",
+  "license": "CC0 / Public domain",
+  "source": "https://www.metmuseum.org/art/collection/search/461447"
+ },
+ "door_light": {
+  "title": "Porta com luz por trás",
+  "artist": "Desenho em código, feito para o vídeo",
+  "date": "2026",
+  "license": "do canal",
+  "source": ""
+ },
+ "dore_029": {
+  "title": "Boaz and Ruth",
+  "artist": "Gustave Doré",
+  "date": "1866",
+  "license": "Public domain",
+  "source": "https://www.gutenberg.org/ebooks/8710"
+ },
+ "dore_035": {
+  "title": "David Mourning the Death of Absalom",
+  "artist": "Gustave Doré",
+  "date": "1866",
+  "license": "Public domain",
+  "source": "https://www.gutenberg.org/ebooks/8710"
+ },
+ "dore_036": {
+  "title": "Solomon",
+  "artist": "Gustave Doré",
+  "date": "1866",
+  "license": "Public domain",
+  "source": "https://www.gutenberg.org/ebooks/8710"
+ },
+ "dore_037": {
+  "title": "The Judgment of Solomon",
+  "artist": "Gustave Doré",
+  "date": "1866",
+  "license": "Public domain",
+  "source": "https://www.gutenberg.org/ebooks/8710"
+ },
+ "dore_038": {
+  "title": "Cutting Down Cedars for the Construction of the Temple",
+  "artist": "Gustave Doré",
+  "date": "1866",
+  "license": "Public domain",
+  "source": "https://www.gutenberg.org/ebooks/8710"
+ },
+ "dore_044": {
+  "title": "Isaiah",
+  "artist": "Gustave Doré",
+  "date": "1866",
+  "license": "Public domain",
+  "source": "https://www.gutenberg.org/ebooks/8710"
+ },
+ "dore_069": {
+  "title": "Entry of Jesus into Jerusalem",
+  "artist": "Gustave Doré",
+  "date": "1866",
+  "license": "Public domain",
+  "source": "https://www.gutenberg.org/ebooks/8710"
+ },
+ "dore_083": {
+  "title": "The Agony in the Garden",
+  "artist": "Gustave Doré",
+  "date": "1866",
+  "license": "Public domain",
+  "source": "https://www.gutenberg.org/ebooks/8710"
+ },
+ "dore_084": {
+  "title": "Jesus in the Garden of Olives",
+  "artist": "Gustave Doré",
+  "date": "1866",
+  "license": "Public domain",
+  "source": "https://www.gutenberg.org/ebooks/8710"
+ },
+ "gibeon": {
+  "title": "El-Jib Gibeon (good typical native village) \"City build on a hill\"",
+  "artist": "american colony (jerusalem). photo department",
+  "date": "1934-01-01",
+  "license": "No known restrictions (LoC)",
+  "source": "https://www.loc.gov/item/2019709764/"
+ },
+ "hayez_temple": {
+  "title": "Francesco Hayez - Distruzione des tempio di Gerusalemme",
+  "artist": "M0tty",
+  "date": "",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Francesco_Hayez_-_Distruzione_des_tempio_di_Gerusalemme.jpg"
+ },
+ "heb_bible": {
+  "title": "Hebrew Bible",
+  "artist": "—",
+  "date": "1300–1350 (before 1366)",
+  "license": "CC0 / Public domain",
+  "source": "https://www.metmuseum.org/art/collection/search/773026"
+ },
+ "idol_cma": {
+  "title": "Solomon's Idolatry",
+  "artist": "Lucas van Leyden (Netherlandish, 1494–about 1533)",
+  "date": "1516–1519",
+  "license": "CC0 (Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1960.156"
+ },
+ "idol_leyden": {
+  "title": "Solomon's Idolatry",
+  "artist": "Albrecht Altdorfer",
+  "date": "",
+  "license": "CC0 (The Met)",
+  "source": "https://www.metmuseum.org/art/collection/search/336302"
+ },
+ "idol_master": {
+  "title": "Solomon Worshipping Idols",
+  "artist": "Master MZ (German, active c. 1500)",
+  "date": "1501",
+  "license": "CC0 (Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1922.474"
+ },
+ "idol_worship0": {
+  "title": "The Idolatry of Solomon",
+  "artist": "Pietro da Cortona (Italian, 1596–1669)",
+  "date": "1622–23",
+  "license": "CC0 (Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1987.142"
+ },
+ "isaiah_scroll": {
+  "title": "Great Isaiah Scroll Ch53",
+  "artist": "Photography by Ardon Bar Hama (see [2], author of original document is unknown.",
+  "date": "",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Great_Isaiah_Scroll_Ch53.jpg"
+ },
+ "josiah": {
+  "title": "The Destruction of the Temple of Ashtoreth, Chemosh, and Milcom",
+  "artist": "Claes Jansz. Visscher",
+  "date": "published 1643/1646",
+  "license": "CC0 / Public domain",
+  "source": "https://www.metmuseum.org/art/collection/search/900494"
+ },
+ "judg_bramer": {
+  "title": "The Judgment of Solomon",
+  "artist": "Leonaert Bramer",
+  "date": "1640s",
+  "license": "CC0 (The Met)",
+  "source": "https://www.metmuseum.org/art/collection/search/435769"
+ },
+ "judg_rembr": {
+  "title": "The Judgment of Solomon",
+  "artist": "Constantijn Daniel van Renesse",
+  "date": "1649–50",
+  "license": "CC0 (The Met)",
+  "source": "https://www.metmuseum.org/art/collection/search/459329"
+ },
+ "judg_rubens": {
+  "title": "The Judgment of Solomon",
+  "artist": "Boetius Adams Bolswert",
+  "date": "1595–1633",
+  "license": "CC0 (The Met)",
+  "source": "https://www.metmuseum.org/art/collection/search/377045"
+ },
+ "judg_wide": {
+  "title": "The Judgment of Solomon",
+  "artist": "Master B. M. (German)",
+  "date": "c. 1480–1500",
+  "license": "CC0 (Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1941.44"
+ },
+ "kidron_old": {
+  "title": "Jérusalem, Enceinte du Temple, Piscine probatique, 1",
+  "artist": "Auguste Salzmann",
+  "date": "1854",
+  "license": "CC0 / Public domain",
+  "source": "https://www.metmuseum.org/art/collection/search/286920"
+ },
+ "kidron_photo2": {
+  "title": "Jerusalem from south Kedron [i.e., Kidron] Valley",
+  "artist": "—",
+  "date": "1898-01-01",
+  "license": "No known restrictions (LoC)",
+  "source": "https://www.loc.gov/item/2019700348/"
+ },
+ "map_tribes": {
+  "title": "La Palestine, les tribus, et Jerusalem",
+  "artist": "remondini (firm), anville, jean baptiste bourguignon d, santini, p.",
+  "date": "1783",
+  "license": "Public domain (LoC maps)",
+  "source": "https://www.loc.gov/item/99446187/"
+ },
+ "nathan_remb": {
+  "title": "Nathan Admonishing David",
+  "artist": "Rembrandt (Rembrandt van Rijn)",
+  "date": "1650–55",
+  "license": "CC0 (The Met)",
+  "source": "https://www.metmuseum.org/art/collection/search/347895"
+ },
+ "night_sky": {
+  "title": "Céu estrelado",
+  "artist": "Desenho em código, feito para o vídeo",
+  "date": "2026",
+  "license": "do canal",
+  "source": ""
+ },
+ "olive_tree": {
+  "title": "Mount of Olives and Gethsemane. The olive trees of Gethsemane. \"Into the woods my Master went\"",
+  "artist": "american colony (jerusalem). photo department",
+  "date": "1920-01-01",
+  "license": "No known restrictions (LoC)",
+  "source": "https://www.loc.gov/item/2019712815/"
+ },
+ "olive_tree2": {
+  "title": "Ancient olive trees cared for by Franciscan monks, Palestine, Jerusalem, Garden of Gethsemane",
+  "artist": "american colony (jerusalem). photo department",
+  "date": "1900-01-01",
+  "license": "No known restrictions (LoC)",
+  "source": "https://www.loc.gov/item/2007675856/"
+ },
+ "olives_photo": {
+  "title": "[Mount of Olives and Gethsemane, general view, Jerusalem]",
+  "artist": "—",
+  "date": "1890-01-01",
+  "license": "Library of Congress (no known restrictions)",
+  "source": "https://www.loc.gov/item/2002725021/"
+ },
+ "paradise_garden": {
+  "title": "The Garden of Paradise",
+  "artist": "Workshop of Hieronymus Bosch (Netherlandish, c. 1450–1516)",
+  "date": "",
+  "license": "CC0 (Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/22857"
+ },
+ "roberts_jerusalem": {
+  "title": "David Roberts - Jerusalem from the North - 1927.136 - Cleveland Museum of Art.tif",
+  "artist": "David Roberts",
+  "date": "",
+  "license": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:David_Roberts_-_Jerusalem_from_the_North_-_1927.136_-_Cleveland_Museum_of_Art.tif"
+ },
+ "scribe": {
+  "title": "Orthodox Jewish scribe writing the Torah on parchment",
+  "artist": "american colony (jerusalem). photo department",
+  "date": "1934-01-01",
+  "license": "No known restrictions (LoC)",
+  "source": "https://www.loc.gov/item/2019713332/"
+ },
+ "sheba_camel": {
+  "title": "The Queen of Sheba",
+  "artist": "Edmund Dulac (British, 1882–1953)",
+  "date": "1911",
+  "license": "CC0",
+  "source": "https://clevelandart.org/art/1940.738"
+ },
+ "sheba_panel": {
+  "title": "King Solomon and the Queen of Sheba",
+  "artist": "Master of Lecceto",
+  "date": "",
+  "license": "CC0 (The Met)",
+  "source": "https://www.metmuseum.org/art/collection/search/437012"
+ },
+ "sheba_print9": {
+  "title": "Solomon and the Queen of Sheba",
+  "artist": "Dirck Volckertsz Coornhert",
+  "date": "1549",
+  "license": "CC0 (The Met)",
+  "source": "https://www.metmuseum.org/art/collection/search/385661"
+ },
+ "sol_glass": {
+  "title": "The Judgment of Solomon",
+  "artist": "Dirk Vellert (Netherlandish, 1480/85–1547)",
+  "date": "c. 1530",
+  "license": "CC0 (Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1968.188.1"
+ },
+ "sol_initial": {
+  "title": "Initial D[omine] from a Choral Book: King Solomon",
+  "artist": "Guglielmo Giraldi del Magri [or del Magro] (Italian)",
+  "date": "c. 1470–1480",
+  "license": "CC0 (Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1951.548"
+ },
+ "temple_aerial": {
+  "title": "The Temple of Solomon: aerial view, with flames billowing from the sacrificial altar. Wood engraving.",
+  "artist": "—",
+  "date": "",
+  "license": "Public Domain Mark (Wellcome Collection)",
+  "source": "https://wellcomecollection.org/works/qbbxnpmf"
+ },
+ "temple_build": {
+  "title": "Solomon Building the Temple, from \"The Story of Solomon\"",
+  "artist": "Maarten van Heemskerck",
+  "date": "1554",
+  "license": "CC0 (The Met)",
+  "source": "https://www.metmuseum.org/art/collection/search/385595"
+ },
+ "temple_color": {
+  "title": "The temple of Solomon at Jerusalem. Coloured engraving, ca. 1804-1811.",
+  "artist": "—",
+  "date": "",
+  "license": "Public Domain Mark (Wellcome Collection)",
+  "source": "https://wellcomecollection.org/works/u53cn8k7"
+ },
+ "temple_w1": {
+  "title": "The ark of the covenant guarded by angels in the Temple of Solomon. Engraving.",
+  "artist": "—",
+  "date": "",
+  "license": "Public Domain Mark (Wellcome Collection)",
+  "source": "https://wellcomecollection.org/works/c45kxj53"
+ },
+ "temple_w3": {
+  "title": "The bustling courtyard of the temple of Solomon. Etching by J. Danckerts.",
+  "artist": "—",
+  "date": "",
+  "license": "Public Domain Mark (Wellcome Collection)",
+  "source": "https://wellcomecollection.org/works/g9bgdwm4"
+ },
+ "temple_w5": {
+  "title": "The temple of Solomon at Jerusalem: interior. Coloured engraving, ca. 1804-1811.",
+  "artist": "—",
+  "date": "",
+  "license": "Public Domain Mark (Wellcome Collection)",
+  "source": "https://wellcomecollection.org/works/t4gqpdpu"
+ },
+ "throne_print": {
+  "title": "Solomon and the Queen of Sheba",
+  "artist": "Wenceslaus Hollar",
+  "date": "1642",
+  "license": "CC0 / Public domain",
+  "source": "https://www.metmuseum.org/art/collection/search/361589"
+ },
+ "torah_scroll": {
+  "title": "Czech memorial scroll at Hobart Synagogue",
+  "artist": "CutOffTies",
+  "date": "",
+  "license": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Czech_memorial_scroll_at_Hobart_Synagogue.jpg"
+ },
+ "transf2": {
+  "title": "The Fall and Redemption of Man:  The Transfiguration",
+  "artist": "Albrecht Altdorfer (German, c. 1480–1538)",
+  "date": "c. 1515",
+  "license": "CC0",
+  "source": "https://clevelandart.org/art/1932.330.15"
+ },
+ "transf_print": {
+  "title": "The Transfiguration with Christ flanked by two saints and with the Apostles below",
+  "artist": "Cherubino Alberti (Zaccaria Mattia)",
+  "date": "1570–1615",
+  "license": "CC0 (The Met)",
+  "source": "https://www.metmuseum.org/art/collection/search/652242"
+ }
+}

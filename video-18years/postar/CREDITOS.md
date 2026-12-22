@@ -7,7 +7,7 @@
 | 1 | Text, folio 120 (verso), from a Gospel Book with Commentaries | — | CC0 (Cleveland Museum of Art) | https://clevelandart.org/art/1942.152.120.b |
 | 2 | [The River Jordan, Holy Land] | — | No known restrictions (Library of Congress) | http://www.loc.gov/item/2002725029/ |
 | 3 | Andrea del Verrocchio, Leonardo da Vinci - Baptism of Christ - Uffizi.jpg | Andrea del Verrocchio / Leonardo da Vinci | Public domain | https://commons.wikimedia.org/wiki/File:Andrea_del_Verrocchio,_Leonardo_da_Vinci_-_Baptism_of_Christ_-_Uffizi.jpg |
-| 4 | M. Notovitch on the march (engraving), in The Unknown Life of Jesus Christ (Chicago, 1907) | Nicolas Notovitch (ed. G. L. Christie) | Public domain (published 1907) | https://archive.org/details/the-unknown-life-of-jesus-christ.-from-an-ancient-manuscript-recently-discovered |
+| 4 | M. Notovitch on the march (engraving), in The Unknown Life of Jesus Christ (Chicago: Indo-American Book Co., 1907) | Nicolas Notovitch (tr. Virchand R. Gandhi, rev. G. L. Christie) | Public domain (published 1907) | https://archive.org/details/the-unknown-life-of-jesus-christ.-from-an-ancient-manuscript-recently-discovered |
 | 5 | Branch Hill Pond, Hampstead | John Constable (British, 1776–1837) | CC0 (Cleveland Museum of Art) | https://clevelandart.org/art/1972.48 |
 | 6 | Beautiful Hemis Monastery.jpg | Shashank Mehendale | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Beautiful_Hemis_Monastery.jpg |
 | 7 | Temptation of Christ | Dirk Vellert (Netherlandish, 1480/85–1547) | CC0 (Cleveland Museum of Art) | https://clevelandart.org/art/1923.756 |
@@ -23,12 +23,12 @@
 | 17 | John Everett Millais - Christ in the House of His Parents (`The Carpenter's Shop') - Google Art Project.jpg | John Everett Millais | Public domain | https://commons.wikimedia.org/wiki/File:John_Everett_Millais_-_Christ_in_the_House_of_His_Parents_(%60The_Carpenter%27s_Shop%27)_-_Google_Art_Project.jpg |
 | 18 | [Place of the baptism, River Jordan, Holy Land] | — | No known restrictions (Library of Congress) | http://www.loc.gov/item/2002725030/ |
 | 19 | NNotovich150.jpg | Unknown | Public domain | https://commons.wikimedia.org/wiki/File:NNotovich150.jpg |
-| 20 | Cover, in The Unknown Life of Jesus Christ (Chicago, 1907) | Nicolas Notovitch (ed. G. L. Christie) | Public domain (published 1907) | https://archive.org/details/the-unknown-life-of-jesus-christ.-from-an-ancient-manuscript-recently-discovered |
-| 21 | The Himis Monastery (engraving), in The Unknown Life of Jesus Christ (Chicago, 1907) | Nicolas Notovitch (ed. G. L. Christie) | Public domain (published 1907) | https://archive.org/details/the-unknown-life-of-jesus-christ.-from-an-ancient-manuscript-recently-discovered |
+| 20 | Cover, in The Unknown Life of Jesus Christ (Chicago: Indo-American Book Co., 1907) | Nicolas Notovitch (tr. Virchand R. Gandhi, rev. G. L. Christie) | Public domain (published 1907) | https://archive.org/details/the-unknown-life-of-jesus-christ.-from-an-ancient-manuscript-recently-discovered |
+| 21 | The Himis Monastery (engraving), in The Unknown Life of Jesus Christ (Chicago: Indo-American Book Co., 1907) | Nicolas Notovitch (tr. Virchand R. Gandhi, rev. G. L. Christie) | Public domain (published 1907) | https://archive.org/details/the-unknown-life-of-jesus-christ.-from-an-ancient-manuscript-recently-discovered |
 | 22 | Fragmentary Leaf from an Ashtasahasrika Prajnaparamita Sutra | Unidentified | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/838011 |
-| 23 | Inscription of the Himis Monastery, in The Unknown Life of Jesus Christ (Chicago, 1907) | Nicolas Notovitch (ed. G. L. Christie) | Public domain (published 1907) | https://archive.org/details/the-unknown-life-of-jesus-christ.-from-an-ancient-manuscript-recently-discovered |
-| 24 | Title page, in The Unknown Life of Jesus Christ (Chicago, 1907) | Nicolas Notovitch (ed. G. L. Christie) | Public domain (published 1907) | https://archive.org/details/the-unknown-life-of-jesus-christ.-from-an-ancient-manuscript-recently-discovered |
-| 25 | The carriers of M. Notovitch (engraving), in The Unknown Life of Jesus Christ (Chicago, 1907) | Nicolas Notovitch (ed. G. L. Christie) | Public domain (published 1907) | https://archive.org/details/the-unknown-life-of-jesus-christ.-from-an-ancient-manuscript-recently-discovered |
+| 23 | Inscription of the Himis Monastery, in The Unknown Life of Jesus Christ (Chicago: Indo-American Book Co., 1907) | Nicolas Notovitch (tr. Virchand R. Gandhi, rev. G. L. Christie) | Public domain (published 1907) | https://archive.org/details/the-unknown-life-of-jesus-christ.-from-an-ancient-manuscript-recently-discovered |
+| 24 | Title page, in The Unknown Life of Jesus Christ (Chicago: Indo-American Book Co., 1907) | Nicolas Notovitch (tr. Virchand R. Gandhi, rev. G. L. Christie) | Public domain (published 1907) | https://archive.org/details/the-unknown-life-of-jesus-christ.-from-an-ancient-manuscript-recently-discovered |
+| 25 | The carriers of M. Notovitch (engraving), in The Unknown Life of Jesus Christ (Chicago: Indo-American Book Co., 1907) | Nicolas Notovitch (tr. Virchand R. Gandhi, rev. G. L. Christie) | Public domain (published 1907) | https://archive.org/details/the-unknown-life-of-jesus-christ.-from-an-ancient-manuscript-recently-discovered |
 | 26 | Full View of Hemis Monastery.jpg | Dr Prateek Porwal | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Full_View_of_Hemis_Monastery.jpg |
 | 27 | Portrait of the Indian Monk Atisha | — | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/38006 |
 | 28 | Prajnaparamita, Painting from a Prajnaparamita Sutra Manuscript | Unidentified artist | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/821085 |
@@ -83,7 +83,7 @@
 ## Filmes (domínio público, takes de até 2,8 s, sem som)
 
 - **From the Manger to the Cross** (1912), dir. Sidney Olcott, filmado na Palestina e no Egito. Domínio público.
-  Cópia: Internet Archive, https://archive.org/details/from-the-manger-to-the-cross_1912 . Takes: m_road_back, m_boy1, m_caravan2, m_search1, m_road_face, m_caravan1, m_caravan3, m_gate, m_boy2, m_boy3, m_boy4, m_steps1, m_work1, m_work3, m_water, m_road_far, m_beam1, m_road_front, m_work2, m_steps2, m_beam_shadow.
+  Cópia: Internet Archive, https://archive.org/details/from-the-manger-to-the-cross-1912_202605 (Public Domain Mark). Takes: m_road_back, m_boy1, m_caravan2, m_search1, m_road_face, m_caravan1, m_caravan3, m_gate, m_boy2, m_boy3, m_boy4, m_steps1, m_work1, m_work3, m_water, m_road_far, m_beam1, m_road_front, m_work2, m_steps2, m_beam_shadow.
 - **The King of Kings** (1927), dir. Cecil B. DeMille. Domínio público nos EUA desde 2023.
   Cópia: Internet Archive, https://archive.org/details/the-king-of-kings_1927 . Takes: k_healing, k_disciples, k_jesus_teach, k_crowd, k_pharisees, k_pharisees2b, k_cross_wide, k_jesus_face, k_cross_face, k_crowd2, k_cross_sky.
 

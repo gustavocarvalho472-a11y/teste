@@ -32,7 +32,7 @@ for n, k in enumerate(imgs, 1):
     L.append(f"| {n} | {t} | {art} | {c['license']} | {c.get('source') or ''} |")
 L += ["", "## Filmes (domínio público, takes de até 2,8 s, sem som)", "",
       "- **From the Manger to the Cross** (1912), dir. Sidney Olcott, filmado na Palestina e no Egito. Domínio público.",
-      "  Cópia: Internet Archive, https://archive.org/details/from-the-manger-to-the-cross_1912 . Takes: " + ", ".join(f for f in films if f.startswith("m_")) + ".",
+      "  Cópia: Internet Archive, https://archive.org/details/from-the-manger-to-the-cross-1912_202605 (Public Domain Mark). Takes: " + ", ".join(f for f in films if f.startswith("m_")) + ".",
       "- **The King of Kings** (1927), dir. Cecil B. DeMille. Domínio público nos EUA desde 2023.",
       "  Cópia: Internet Archive, https://archive.org/details/the-king-of-kings_1927 . Takes: " + ", ".join(f for f in films if f.startswith("k_")) + ".",
       "", "## Vídeos de apoio", ""]

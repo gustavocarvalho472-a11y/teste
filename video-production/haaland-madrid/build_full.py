@@ -77,7 +77,6 @@ def cut(name, src, segs, fi=.04, fo=.12, gap=.3):
     x = np.tanh(x * (10 ** (-19.5 / 20) / np.sqrt(np.mean(act ** 2))) * 1.0) ; x = np.clip(x, -.95, .95)
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'f32le', '-ar', '48000', '-ac', '1', '-i', '-', '-ac', '2', out], input=x.astype(np.float32).tobytes(), check=True); open(meta, 'w').write(tag); return out
 # ---------------------------------------------------------------- real soundbites (all checked with local Whisper + envelope)
-FLO22 = cut('FLO22', 'F22', [(1214.82, 1217.62), (1224.66, 1227.84)], gap=.22)      # "Nosotros tenemos al mejor delantero centro del mundo […] pero no vamos a traer a Haaland para que se siente en el banquillo"
 FLO22B = cut('FLO22B', 'F22', [(1224.66, 1227.84)])
 ESP1 = cut('ESP1', 'ESP', [(32.60, 37.50), (42.06, 48.68)], gap=.2); ESP2 = cut('ESP2', 'ESP', [(59.97, 71.24)])
 ROM22 = cut('ROM22', 'ROM', [(112.22, 119.10)])
@@ -88,8 +87,8 @@ RIQ26 = cut('RIQ26', 'RIQ', [(1211.24, 1219.88)])
 TALK = cut('TALK', 'TSP', [(327.98, 334.46)]); HAA25 = cut('HAA25', 'H25', [(347.74, 351.55)]); SKYO = cut('SKYO', 'SKY', [(290.36, 298.92)])
 
 # ================================================================ THE NEWS
-SB(FLO22, [(0, P('fs_02', 64, 40, (1.04, 1.1), lt=['Florentino Pérez', 'El Chiringuito · 15 June 2022 · original audio'])), (1.62, P('ben22_23', 50, 2, (1.0, 1.08))), (3.02, G('cutout', cut='assets/photos/cut/haa_pose.png', bg=K('etin_06'), bgpos='50% 40%', x=640, y=40, h=1180)), (4.62, P('h26b_31', 45, 22, (1.0, 1.1), bw=1))],
-   [[0, 2.95, '“We have ' + LM % 'the best striker in the world' + '…'], [2.95, 4.62, '…but we are not going to bring Haaland here'], [4.62, 9, '…but we are not going to bring Haaland here ' + LM % 'to sit on the bench' + '.”']], tail=.5)
+SB(FLO22B, [(0, P('fs_02', 64, 40, (1.04, 1.1), lt=['Florentino Pérez', 'El Chiringuito · 15 June 2022 · original audio'])), (1.6, P('h26b_31', 45, 22, (1.0, 1.1), bw=1))],
+   [[0, 1.6, '“We are not going to bring Haaland here'], [1.6, 6, '“We are not going to bring Haaland here ' + LM % 'to sit on the bench' + '.”']], tail=.52)
 B('O01', [(0, V('IVA', 112.0, s=[1.0, 1.05], f=[52, 40])), (3.88, V('IVA', 139.3, s=[1.0, 1.04], f=[60, 40], slate='June 2022')), (6.0, G('cutout', cut='assets/photos/cut/haa_point.png', bg=K('eti_12'), bgpos='50% 60%', x=900, y=60, h=1110, big='ERLING<br>HAALAND', by=310, bs=205, small='Manchester City', sy=700)),
           (10.03, V('IVA', 124.3, s=[1.0, 1.03], f=[52, 40], bw=1))])
 B('O02', [(0, P('h26b_29', 45, 0, (1.0, 1.08))), (1.48, G('cutout', cut='assets/photos/cut/flo.png', bg=K('bern2_27'), bgpos='50% 60%', x=930, y=60, h=1180, big='REAL MADRID<br>WANT HIM', by=330, bs=165, small='As reported in Spain this week', sy=650, ss=52, bt=.05, st=.4)),
@@ -99,7 +98,7 @@ B('O02', [(0, P('h26b_29', 45, 0, (1.0, 1.08))), (1.48, G('cutout', cut='assets/
 SB(ESP1, [(0, V('ESP', base=32.60, s=[1.0, 1.05], f=[50, 35], lt=['Alex Kirkland', 'ESPN FC · December 2026'])), (2.1, P('campa_17', 50, 45, (1.0, 1.08), crest='bar', crests=120)), (3.5, P('bern_08', 50, 60, (1.0, 1.08), crest='rma', crests=120)), (5.1, V('ESP', base=36.96, s=[1.1, 1.15], f=[50, 33])), (6.3, P('mba26_09', 50, 41, (1.0, 1.08))), (8.4, V('ESP', base=36.96, s=[1.0, 1.05], f=[50, 35]))],
    [[0, 1.75, '“Where’s he going to go if he leaves City?'], [1.75, 3.45, 'It’s going to be a Barcelona,'], [3.45, 5.1, 'it’s going to be ' + LM % 'a Real Madrid' + '. […]'], [5.1, 9.0, 'Mbappé makes it difficult, if not impossible,'], [9.0, 12, 'although ' + LM % 'that’s never stopped Florentino Pérez' + '.”']], tail=.35)
 B('O03', [(0, G('word', img=K('h26b_17'), pos='50% 20%', word='NO DEAL', sub='Romano: nobody is negotiating today.', f=[60, 25])), (4.29, P('eti_10', 50, 45, (1.0, 1.1))), (7.03, P('flo_21', 40, 18, (1.0, 1.08))), (9.6, P('rm24_03', 50, 60, (1.0, 1.12))), (11.43, P('hbvb_29', 50, 25, (1.0, 1.08))),
-          (14.66, V('IVA', 282.0, s=[1.0, 1.05], f=[55, 40])), (18.9, G('number', n='12', kicker='June 2022 – June 2023', acc='lime', cap='MONTHS', img=K('bye1_00'), pos='50% 12%'))], gap=.55)
+          (14.66, V('IVA', 282.0, s=[1.0, 1.05], f=[55, 40])), (18.9, G('number', n='12', kicker='June 2022 – June 2023', acc='lime', cap='MONTHS', img=K('h26b_11'), pos='50% 10%'))], gap=.55)
 place(G('title4', cut='assets/photos/cut/haa_clap.png', bg=K('bern_16'), bgpos='50% 60%', x=705, y=30, h=1190, t1='Real Madrid said he’d', t1s=72, wa='SIT ON', wb='THE BENCH', t3='Now they want him', t3pre='', cx=50), t, t + 4.4); t += 4.5
 
 CHS = []

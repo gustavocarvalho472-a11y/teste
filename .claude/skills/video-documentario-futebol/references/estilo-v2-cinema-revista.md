@@ -174,3 +174,5 @@ Cada pool mistura janelas de vídeo (`V`/`span`) e fotos (`Ph`), e `SAFE` define
 - **ASR em português/espanhol**: `asr_p.py` roda o Whisper small em 4 processos; janelas de 8–14 s; não rode junto com o render.
 - **Foto vertical**: `object-position` com y de 0 a 10% mostra a cabeça inteira; com 20–30% quase sempre corta a testa.
 - **Marca d'água discreta** (site no meio da foto, perfil de fã no pé): só aparece no quadro grande; olhe a folha de contato antes do render.
+- **Roteiro aprovado é para seguir**: na montagem eu acrescentei uma fala e uma foto do Benzema na abertura sem perguntar, e o dono reclamou. Qualquer mudança na abertura, no título ou nas falas depois da aprovação passa por ele antes do render.
+- **Trocar só a abertura**: faça a nova abertura diferir por um número inteiro de quadros e use `remap_shift.py`, que reaproveita os quadros prontos.

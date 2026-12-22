@@ -12,11 +12,11 @@ This is the story of one decision that looked obvious, was out of date in twelve
 Was Pérez wrong in 2022, or would you have made the same call with that Benzema? Tell me in the comments.
 
 0:00 "We are not going to bring Haaland to sit on the bench"
-1:17 Why he said no
-3:00 Twelve months
-4:16 The year he was right
-5:06 The bill
-6:57 Who sits down now
+1:14 Why he said no
+2:57 Twelve months
+4:13 The year he was right
+5:03 The bill
+6:54 Who sits down now
 
 Transfer claims are reported by the media and have not been confirmed by the clubs. Interviews and images are used for commentary and analysis.
 Sources: El Chiringuito, laSexta, Diario AS, Europa Press, El Hormiguero, ESPN FC, Sky Sports News, talkSPORT, CGTN, The Guardian, Rio Ferdinand Presents, FourFourTwo, 90min, GOAL, Madrid Universal, Tribuna.

@@ -5,7 +5,7 @@ os.chdir(os.path.dirname(os.path.abspath(__file__)))
 A = json.load(open('build/audio.json')); END = A['END']; C = A['chapters']
 M = '../assets/music/'
 # (track, start, end) — the film opens dry on Florentino's line, music enters with the first narration
-segs = [('beat', 6.6, C[0]), ('drone', C[0], C[1]), ('beat', C[1], C[2]), ('finale', C[2], C[3]), ('drone', C[3], C[4]), ('finale', C[4], END - 9.0)]
+segs = [('beat', 3.6, C[0]), ('drone', C[0], C[1]), ('beat', C[1], C[2]), ('finale', C[2], C[3]), ('drone', C[3], C[4]), ('finale', C[4], END - 9.0)]
 subprocess.run(['python3', 'mix.py', 'build/voice.wav'], check=True)
 ins, fl = ['-i', 'build/voice.wav'], []
 for i, (tr, a, b) in enumerate(segs):

@@ -904,9 +904,10 @@ def main():
         lst = out + ".txt"
         open(lst, "w").write("".join(f"file '{os.path.abspath(p[2])}'\n" for p in parts))
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", out], check=True)
-        for p in parts:
-            os.remove(p[2])
         os.remove(lst)
+        if "--keep" not in sys.argv:               # --keep guarda os blocos para refazer só alguns depois
+            for p in parts:
+                os.remove(p[2])
         print("OK", out)
 
 

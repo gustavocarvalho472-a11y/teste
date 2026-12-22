@@ -256,7 +256,7 @@ VIS = {
     51: ["k_pharisees2", "monastery_a", "cana_jars", "naz_street"], 52: ["torah_scroll", "synagogue"], 53: ["naz_east"],
     54: ["m_road_far", "naz_cana", "naz_east_in"], 55: ["naz_well", "naz_cana_pan"], 56: ["stars_v"],
     57: ["m_beam1"], 58: ["bread_v", "bread2_v", "candle_v"], 59: ["candle2_v"],
-    60: ["lathe_v"], 61: ["greek_ms2", "millais_d", "beam_in"], 62: ["seph_hill"],
+    60: ["lathe_v"], 61: ["greek_ms2_dark", "millais_d", "beam_in"], 62: ["seph_hill"],
     63: ["seph_village", "seph_1859", "campfire_v"], 64: ["fire_v"], 65: ["m_road_front", "seph_village", "k_cross_wide"],
     66: ["mona_galilee", "seph_theatre", "seph_ruins"], 67: ["latour_d", "seph_1859"],
     68: ["seph_hill", "dionysus", "codex_open"], 69: ["justin", "greek_ms2", "lathe_v"], 70: ["yoke_plow"],

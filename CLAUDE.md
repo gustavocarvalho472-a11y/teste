@@ -12,7 +12,8 @@ Este repositório produz vídeos-documentário de futebol para um canal do YouTu
 - Ele acompanha pelo celular e não abre arquivos: roteiro, títulos e textos para colar vão no chat.
 - Roteiro em PT no chat para validação ANTES de gerar narração. Siga as regras de ângulo e escrita de dez/2026 (`references/manual-de-roteiro.md`, seção 0): narração no presente, frases curtas com datas e números, laços abertos que puxam o próximo bloco, fala real a cada 20–40 s.
 - Autoridade do ângulo tem de ser um nome global; ídolo local entra como complemento.
-- Nenhum vídeo da FIFA (Copas, FIFA TV/FIFA+, The Best) nem imagens de transmissão da Premier League/UEFA: os vídeos do Brasil e do Ferguson foram bloqueados por isso.
+- Nenhum vídeo da FIFA (Copas, FIFA TV/FIFA+, The Best): os vídeos do Brasil e do Ferguson foram bloqueados por FIFA e transmissão da Premier League/UEFA. **Exceção liberada pelo dono em 22/12/2026:** imagem de TV de jogo (gols, comemorações) pode entrar com **até 3 s por lance**, sem o som da transmissão. O risco de reivindicação continua: avisar na entrega.
+- Ele quer **gols e lances do jogador logo na abertura** e no lugar de várias fotos dele, como os outros canais fazem.
 - Fotos: o dono liberou qualquer imagem (Pinterest/Google), não precisa ser livre. O Pinterest funciona neste ambiente; o Commons dá 429. Priorize foto em alta resolução, quase parada, em vez de take ruim; nunca repita take.
 - Abertura muito dinâmica, com a frase-chave do sábio no segundo 0. Sem pedido de inscrição e sem despedida: o vídeo acaba no veredito e corta para a tela final.
 - Créditos vidIQ são limitados: avise antes de gastar.

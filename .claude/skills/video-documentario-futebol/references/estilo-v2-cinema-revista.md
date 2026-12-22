@@ -176,3 +176,10 @@ Cada pool mistura janelas de vídeo (`V`/`span`) e fotos (`Ph`), e `SAFE` define
 - **Marca d'água discreta** (site no meio da foto, perfil de fã no pé): só aparece no quadro grande; olhe a folha de contato antes do render.
 - **Roteiro aprovado é para seguir**: na montagem eu acrescentei uma fala e uma foto do Benzema na abertura sem perguntar, e o dono reclamou. Qualquer mudança na abertura, no título ou nas falas depois da aprovação passa por ele antes do render.
 - **Trocar só a abertura**: faça a nova abertura diferir por um número inteiro de quadros e use `remap_shift.py`, que reaproveita os quadros prontos.
+
+## Gols na abertura (pedido do dono, 22/12/2026)
+- Ele comparou com os outros canais: a abertura precisa de **lances de gol do personagem**, não só entrevista e foto. Colocar um gol já nos primeiros 2 s, dentro da frase-chave, e outros a cada menção do nome dele.
+- Imagem de TV liberada com **até 3 s por lance**, muda. Preferir replay fechado (jogador grande no quadro) a plano aberto, e cortar placar, tarja e botão de inscrição do canal de origem.
+- O lance deve combinar com a frase: "para ficar no banco" com gol dele no próprio Real; "vai ser um Barcelona" com gol no Camp Nou.
+- Fontes boas em Full HD: melhores momentos do canal do clube, que traz replay sem placar. Vídeo de torcedor (arquibancada) serve de reforço e para o som da torcida.
+- Na entrega, mandar também uma **versão com áudio em português** quando ele pedir para entender o vídeo: mesma imagem, `pt/` do projeto Haaland.

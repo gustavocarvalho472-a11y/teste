@@ -32,4 +32,25 @@ ffmpeg -framerate 25 -i build/frames/%05d.jpg -i build/final_audio.wav -c:v libx
 | haa_hayters | YouTube tndFfQYCHos (01/2025) | só áudio (painel da UEFA) |
 | sky_dec | YouTube RQoeYTeMHhI (Sky Sports News, 09/12/2026) | Jamie O'Hara |
 
-Fotos: Pinterest (`assets/pin`). O selo da FIFA foi retirado da camisa no recorte `haa_fist.png`. Nada de FIFA, Premier League ou UEFA em vídeo.
+| tv_bar26 | YouTube 3SaPwy_SGjw (Man City, Barcelona 2-1 City, 08/12/2026) | gol e comemorações do Haaland |
+| tv_rma25 | YouTube -zstdRA01FA (Man City, City 2-3 Real, 11/02/2025) | 2 gols do Haaland, abraço do Mbappé |
+| tv_ber25 | YouTube tFvJoamRBwY (Man City, Real 1-2 City, 10/12/2025) | pênalti do Haaland no Bernabéu |
+| tv_eti26 | YouTube S6b91WjFYB4 (Man City, City 1-2 Real, 17/03/2026) | gol do Haaland, pênalti do Vini, abraço dos dois |
+| tv_4x0 / tv_7x0 | YouTube AbP2_pXLkFE e 5B_ZXp-nil4 (Man City, 2023) | 4-0 no Real; 5 gols no Leipzig |
+| tv_bvb | YouTube IHXXU4L6el8 (Borussia Dortmund, "Alle 86 Tore") | gols no Dortmund |
+| fan_camp1 | YouTube YHgO6FeC09g (Vishwa, vídeos da arquibancada no Camp Nou) | gol do Haaland visto de perto |
+| fan_ber25 | YouTube uQWNDGbr3rY (P. Wilan, arquibancada do Bernabéu) | só o som da torcida |
+
+Fotos: Pinterest (`assets/pin`). O selo da FIFA foi retirado da camisa no recorte `haa_fist.png`. Nada de FIFA em vídeo.
+
+## v3 (gols) e versão com áudio em português
+- O dono liberou imagem de TV com **até 3 s por lance**. `build_full.py` tem `CLIPS` (recorte e janela de cada lance), `M(...)` coloca o lance e `seq()` recusa mais de 3 s. Os lances entram mudos; a torcida vem do vídeo de um torcedor (`crowd`).
+- Material de jogo é 25/50 qps: a sequência é extraída a 25 qps e o componente `video` recebe `r=25` (a 30 qps o movimento engasga).
+- `fine.py NOME a b`: folha com 5 quadros por segundo para achar os cortes (o detector de cena falha em gramado para gramado).
+- `remap3.py ANTIGO.json QUADROS_ANTIGOS QUADROS_NOVOS` + `render_todo.sh QUADROS_NOVOS`: com a mesma duração, renderiza só os planos trocados (1.305 de 13.091 quadros, cerca de 1 min).
+- `pt/`: `lines_pt.txt` (cada frase com o segundo em que a frase inglesa começa), `tts_pt.py` (pm_alex narra, pm_santa dubla as falas reais), `mix_pt.py` (fala original baixinha por baixo). A imagem é a mesma; os letreiros ficam em inglês.
+```bash
+python3 build_full.py && python3 remap3.py build/timeline_v2.json build/frames2 build/frames3 && ./render_todo.sh build/frames3
+python3 mix_music.py && ./enc.sh          # inglês: out/haaland-bench-v3.mp4
+python3 pt/tts_pt.py && python3 pt/mix_pt.py   # português: out/haaland-bench-v3-PT.mp4
+```

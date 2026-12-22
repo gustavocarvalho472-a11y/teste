@@ -26,7 +26,7 @@ const C = {};
 // ---- footage: frame sequence (cropped clip) -------------------------------------------------
 C.video = p => [`<img class="cover grade L" src="${SEQ(p.seq, 1)}" style="${p.bw ? 'filter:grayscale(1) contrast(1.1) brightness(.8)' : ''}">${VIG}${p.lt || p.slate ? TOPSHADE : ''}${p.subs ? BOTSHADE : ''}
     ${p.slate ? slate(p.slate, p.acc) : ''}${p.lt ? lt(p.lt[0], p.lt[1], p.acc) : ''}${p.label ? label(p.label) : ''}${subsHtml(p.subs)}${GRAIN}`,
-  (el, t, pr) => { const f = q(el, '.L'); f.src = SEQ(p.seq, 1 + Math.min(p.n - 1, Math.floor((t + (p.off || 0)) * 30)));
+  (el, t, pr) => { const f = q(el, '.L'); f.src = SEQ(p.seq, 1 + Math.min(p.n - 1, Math.floor((t + (p.off || 0)) * (p.r || 30) + (p.r ? .01 : 0))));
     const z = p.punch != null && t >= p.punch ? (p.z || 1.14) : 1; cam(f, pr, (p.s || [1, 1.05])[0] * z, (p.s || [1, 1.05])[1] * z, ...(p.f || [50, 40])); ovUpd(el, t, pr, p.subs); }];
 // ---- photo, full frame or framed panel for vertical/small photos -----------------------------
 C.photo = p => {

@@ -19,6 +19,7 @@ Was Pérez wrong in 2022, or would you have made the same call with that Benzema
 6:54 Who sits down now
 
 Transfer claims are reported by the media and have not been confirmed by the clubs. Interviews and images are used for commentary and analysis.
+Match clips: Manchester City, Borussia Dortmund, and fan videos by Vishwa and P. Wilan.
 Sources: El Chiringuito, laSexta, Diario AS, Europa Press, El Hormiguero, ESPN FC, Sky Sports News, talkSPORT, CGTN, The Guardian, Rio Ferdinand Presents, FourFourTwo, 90min, GOAL, Madrid Universal, Tribuna.
 
 #Haaland #RealMadrid #ManCity

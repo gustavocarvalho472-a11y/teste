@@ -1,0 +1,45 @@
+# id|voz|inicio@texto ~ inicio@texto ...   (N = narrador pm_alex, F = fala real traduzida em pm_santa, G = segunda voz, pergunta de reporter). Inicio = segundo dentro do beat em ingles.
+FLO22B|F|0@Não vamos trazer o Haaland para ele se sentar no banco.
+O01|N|0@Esse é Florentino Pérez, o presidente do Real Madrid, em junho de dois mil e vinte e dois. ~ 5.4@Acabaram de perguntar por que Erling Haaland joga no Manchester City, e não no time dele.
+O02|N|0@Quatro anos e meio depois, a imprensa diz que o Real o quer de novo. ~ 4.0@Nesta semana, o jornalista Carlos Carpio afirma que Haaland é a primeira opção para o verão de dois mil e vinte e sete, à frente do Michael Olise. ~ 12.77@Fabrizio Romano calcula a operação toda em mais de trezentos milhões de euros. ~ 17.6@Em dois mil e vinte e dois, a cláusula era de sessenta.
+ESP1|F|0@Se ele sair do City, vai para onde? Vai ser um Barcelona, ou um Real Madrid. ~ 5.1@O Mbappé dificulta, se é que não torna impossível, mas isso nunca parou o Florentino Pérez.
+O03|N|0@Não há acordo. ~ 1.14@Romano diz que ninguém negocia hoje, e o City diz que não existe cláusula de saída. ~ 7.03@Mas o Real olha para o que pode ser a contratação mais cara da sua história, por um jogador de quem um dia decidiu que não precisava. ~ 14.66@E o motivo está naquela frase, que parecia bom senso e venceu em doze meses.
+A01|N|0@Março de dois mil e vinte e dois. ~ 1.9@Haaland tem vinte e um anos, faz quase um gol por jogo no Borussia Dortmund, ~ 6.68@e no verão a cláusula deixa ele sair por uma fração do que vale. ~ 11.1@Romano já sabe quem está na mesa.
+ROM22|F|0@Com certeza eles querem o Haaland. O Real Madrid também o quer, mesmo indo atrás do Mbappé.
+A02|N|0@Então o Real queria, sim. ~ 2.22@E foi além de um telefonema.
+ESP2|F|0@Antes de ir para o City, ele foi falar com o Barcelona, e foi falar com o Real Madrid. ~ 7.1@O pessoal dele esteve nas duas cidades, conversando sobre uma possível ida.
+A03|N|0@O problema era o dono da camisa nove. ~ 2.38@Karim Benzema tem trinta e quatro anos e joga o melhor futebol da vida. ~ 6.81@Em abril, uma repórter pede que Carlo Ancelotti se imagine no lugar do Haaland. ~ 11.5@Ele viria para Madri? ~ 13.14@Os dois jogariam juntos? ~ 14.83@Ou ele o mandaria assinar com outro clube? ~ 17.27@Ancelotti ri e cobre o rosto.
+ANC22|F|0@Não, não, não. Sinto muito, não posso responder a isso.
+A04|N|0@A família do Haaland já tinha respondido. ~ 2.69@O pai deu a cada clube uma nota para uma só pergunta. ~ 5.72@Quem precisa de um nove?
+A05|N|0@O Manchester City é dez. ~ 2.34@O Real Madrid é cinco ou seis, por causa de como o Benzema está jogando.
+A06|N|0@O City paga a cláusula em maio. ~ 2.0@No mesmo mês, Benzema ganha a Champions. ~ 5.0@Ele fecha a temporada com quarenta e quatro gols e, em outubro, leva a Bola de Ouro. ~ 10.51@Na época, parecia que o Pérez tinha lido tudo perfeitamente. ~ 14.0@Até o Haaland concordou.
+A07|F|0@Olha o Karim Benzema, no Real Madrid. Ele tem trinta e quatro anos e, de repente, virou um jogador ainda melhor.
+B01|N|0@Trinta e quatro era o número que todo mundo admirava, e também era o problema. ~ 4.74@Em quatro de junho de dois mil e vinte e três, menos de um ano depois daquela entrevista, o Real anuncia que Benzema vai para a Arábia Saudita. ~ 14.01@De graça. ~ 15.6@O próprio técnico soube naquela manhã.
+ANCA|F|0@Foi uma surpresa para todos.
+B02|N|0@Aí perguntam de que tipo de jogador ele precisa agora.
+ANCB|F|0@O que buscamos é um atacante que faça gols, e que combine bem com os outros.
+B02b|N|0@Seis dias depois, o atacante que faz gols ganha a Champions com o Manchester City. ~ 5.7@Haaland fecha a primeira temporada na Inglaterra com cinquenta e dois gols, e com a Premier League e a FA Cup também. ~ 13.2@No caminho, o City fez quatro a zero no Real.
+B03|N|0@Naquele mesmo mês, Pérez sobe ao palco e apresenta o novo camisa nove.
+JOS23|F|0@Hoje também damos as boas-vindas a um goleador. ~ 3.52@Damos as boas-vindas ao Joselu.
+B04|N|0@Joselu tem trinta e três anos. ~ 1.88@Vem emprestado pelo Espanyol, que acabou de ser rebaixado. ~ 5.59@Um ano depois de não haver lugar para o Haaland, o Real começa a temporada com um centroavante emprestado. ~ 11.7@Na época, parecia um clube sem plano.
+C01|N|0@E aí, funciona. ~ 1.13@Maio de dois mil e vinte e quatro. ~ 2.9@O Real perde a semifinal para o Bayern a dois minutos do fim. ~ 7.16@Joselu marca. ~ 8.69@Três minutos depois, marca de novo. ~ 10.94@O Real ganha a décima quinta Champions e, dois dias depois da final, Mbappé chega de graça.
+C02|N|0@Agora parece a decisão mais inteligente da Europa. ~ 3.17@Pérez ficou sem o Haaland, ganhou a Champions com um atacante emprestado, e levou o Mbappé sem pagar a clube nenhum.
+C03|N|0@Ele também vence a discussão em campo. ~ 2.68@O Real elimina o City do Haaland em dois mil e vinte e quatro, em dois mil e vinte e cinco, e de novo em março deste ano. ~ 10.29@Três anos seguidos. ~ 11.83@Então fica uma pergunta para o torcedor do Real: ~ 14.9@se vocês sempre ganham dele, por que o querem agora?
+D01|N|0@Porque eliminar o City não rendeu mais nada. ~ 2.97@O Real passou duas temporadas inteiras sem Liga, sem Copa do Rei e sem Champions, e tinha o Mbappé nas duas. ~ 11.0@Hoje, está oito pontos atrás do Barcelona.
+D02|N|0@Em maio, com eleição chegando, Pérez vai à televisão se defender. ~ 4.86@Lista as estrelas que contratou, de Figo a Cristiano Ronaldo. ~ 9.4@E então, ouve o nome.
+FLO26|F|0@Quando tem um bom, eu vou atrás dele. ~ 4.15@Não sei. ~ 6.35@Sobre isso, eu não opino.
+FLO26q|G|2.24@E o Haaland, é impossível? ~ 5.0@Você gosta dele?
+D03|N|0@Em dois mil e vinte e dois, ele opinava. ~ 2.6@Três semanas depois, o rival dele na eleição, Enrique Riquelme, vai a um dos maiores programas da Espanha com uma camisa branca escrita Haaland, número nove.
+RIQ26|F|0@E o outro é o Haaland. Esse é diferente: ~ 3.5@ele tem uma cláusula, e gostaria de vir para o Real Madrid.
+D04|N|0@O City responde que não há cláusula, nem chance. ~ 3.36@O pai e a agente do Haaland também negam, e Riquelme perde. ~ 8.0@Mas o jogador que não tinha lugar em dois mil e vinte e dois agora era a promessa que se faz para virar presidente do Real Madrid.
+TALK|G|0@Você acredita nessa conversa de que o Haaland vai acabar no Real Madrid em algum momento?
+TALKb|F|5.3@Sim, provavelmente.
+D05|N|0@A essa altura, o preço é outra conversa. ~ 2.94@Em janeiro de dois mil e vinte e cinco, Haaland assinou com o City até dois mil e trinta e quatro. ~ 8.36@Perguntaram se isso fechava a porta para Madri.
+HAA25|F|0@Acabei de assinar por nove anos e meio. O que você quer que eu diga?
+D06|N|0@A conta desta semana começa com cento e cinquenta milhões de euros para o City. ~ 5.46@Some cinco anos de um salário de uns trinta e dois milhões, ~ 9.04@e chega a trezentos e dez, antes das comissões.
+E01|N|0@E desta vez há concorrência. ~ 2.04@O Barcelona o quis em dois mil e vinte e dois e não conseguiu pagar. ~ 5.7@Neste mês, perguntaram ao Hansi Flick se ele gostaria de treiná-lo, e ele disse sim, três vezes. ~ 10.77@Os dois clubes esperam a mesma coisa: a resposta ao recurso do City. ~ 14.68@A audiência acabou nesta semana, em Londres, e a decisão sai em janeiro. ~ 19.0@Na TV inglesa, acham que o Real ainda ganha.
+SKYO|F|0@O Barcelona pode até achar isso, ~ 2.3@mas se o Real Madrid bater na porta, ele só vai para um lugar, na minha opinião. ~ 7.0@Ele iria para o Real, não iria?
+E02|N|0@Mas o Real não pode só colocá-lo neste time. ~ 2.91@A imprensa espanhola diz que teria de vender antes, ~ 5.85@e o nome que mais aparece é o do Vinícius Júnior. ~ 9.38@Ele renovou até dois mil e trinta e dois, em agosto. ~ 12.21@No último jogo antes do Natal, contra o Deportivo, começou no banco.
+E03|N|0@Veja onde isso deixa o Pérez. ~ 1.9@Em dois mil e vinte e dois ele disse não, porque um grande atacante teria de se sentar. ~ 7.2@Se o Haaland vier em dois mil e vinte e sete, alguém ainda vai ter de se sentar. ~ 11.91@Só mudaram o preço e a idade. ~ 15.3@Ele vai fazer vinte e sete anos, não vinte e dois.
+E04|N|0@Pérez tinha razão sobre o Benzema. ~ 2.22@Naquele verão, era o melhor atacante do mundo. ~ 5.05@O erro foi achar que aquilo ia durar, e um clube que planeja dez anos à frente decidiu olhando para uma temporada. ~ 12.1@O Real ganhou mais doze meses de Benzema. ~ 15.6@Pode custar trezentos milhões de euros, e o Vinícius.
+E05|N|0@O Real Madrid disse que o Haaland ia ficar no banco. ~ 3.0@Agora, quer ele.

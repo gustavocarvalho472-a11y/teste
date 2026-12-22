@@ -80,7 +80,7 @@ b("A silence that long doesn't stay empty. People *fill* it.", "manuscript_blank
   ("chapter", "II", "THE THEORIES"), ch="India, England and the clay birds")
 b("In 1894, a Russian traveler named Nicolas *Notovitch* published a book in Paris: The Unknown Life of Jesus Christ.",
   ["notovitch_portrait", "notovitch_book"],
-  say="In eighteen ninety-four, a Russian traveler named Nicolas Notto-vitch published a book in Paris: The Unknown Life of Jesus Christ.")
+  say="In eighteen ninety-four, a Russian traveler named Nicolas Noh-toh-vitch published a book in Paris: The Unknown Life of Jesus Christ.")
 b("He said he had broken his leg in the Himalayas, and been taken in by the monks of *Hemis*.", ["himalaya", "hemis"],
   say="He said he had broken his leg in the Himalayas, and been taken in by the monks of Hemmis.")
 b("And there, he said, a lama read him an ancient manuscript: as a teenager, Jesus had slipped away with a caravan of merchants, and studied in *India*.",
@@ -139,7 +139,7 @@ b("Mark uses one word: *tektōn*. We say “carpenter,” but the word is wider.
 b("And about four miles from His door, there was a city with a *scar*.", "sepphoris_hill", p=0.4)
 b("*Sepphoris*. Around the time Jesus was born, a man broke into its royal armory, armed his followers, and set out to become *king*.",
   ["sepphoris_hill", "embers_v"], ("ref", "JOSEPHUS · ANTIQUITIES 17.271-272"),
-  say="Seh-for-iss. Around the time Jesus was born, a man broke into its royal armory, armed his followers, and set out to become king.")
+  say="Sepphoris. Around the time Jesus was born, a man broke into its royal armory, armed his followers, and set out to become king.")
 b("Rome answered. The city was burned. And its people were made *slaves*.", "embers_v",
   ("verse", "…took Sepphoris, and made its inhabitants slaves, and burnt the city.", "JOSEPHUS · ANTIQUITIES 17.289"), p=0.5, fx="hit")
 b("So while Jesus was growing up, everyone around Him knew exactly what happens to a man in Galilee who says he's a *king*.", ["k_cross_wide", "nazareth_well"], p=0.5)
@@ -233,3 +233,50 @@ b("And read Luke, from chapter two, verse forty, to chapter four, verse *thirty*
 b("When you've done it, don't tell us what it was. Just comment one word: “*BELOVED*.”", "bible_v", ("punch", "BELOVED"), p=0.5)
 b("And if you want to know what happened when He finally said out loud who He was, that study is right here. *Subscribe*, and keep your Bible open.",
   "endscreen_bg", ("endscreen",), p=11.0)
+
+# ── MAPA VISUAL ───────────────────────────────────────────────────────────────────────────────────
+# Imagens definitivas de cada fala (índice → chaves de assets.py); substitui o rascunho de `v` acima.
+VIS = {
+    0: ["m_road_back", "codex_page"], 1: ["arid_v"], 2: ["m_boy1", "bible_v"], 3: ["river_v", "jordan"],
+    4: ["verrocchio"], 5: ["k_healing", "k_disciples", "k_jesus_teach"], 6: ["sky_rays_v"],
+    7: ["noto_march_d", "england"], 8: ["bible2_v", "greek_ms"], 9: ["hemis_photo"], 10: ["embers_v"],
+    11: ["tempt_engr"], 12: ["sadman_v", "window_v", "city_night_v"], 13: ["title_bg"],
+    14: ["m_caravan2", "m_search1"], 15: ["m_road_face", "jerusalem_roberts"],
+    16: ["m_caravan1", "judea_hills", "m_caravan3"], 17: ["m_gate"], 18: ["m_boy2", "boy_doctors"],
+    19: ["hunt", "hunt_d"], 20: ["m_boy3", "tissot_found"], 21: ["boy_face"], 22: ["hunt_face"],
+    23: ["temple_model", "m_boy4"], 24: ["m_steps1", "return_egypt"], 25: ["m_work1", "latour"], 26: ["greek_ms"],
+    27: ["millais"], 28: ["bible3_v", "jordan_place"],
+    29: ["hourglass_v"], 30: ["noto_portrait", "noto_cover"], 31: ["noto_march", "hemis_engr"],
+    32: ["tib_leaf", "hemis_inscr", "camels_v"], 33: ["noto_title"], 34: ["noto_carriers", "hemis_full", "hemis_photo"],
+    35: ["monk_paint", "tib_leaf2"], 36: ["hemis_engr_d"], 37: ["lama_face"], 38: ["england", "blake_portrait"],
+    39: ["blake_poem"], 40: ["codex_page", "clay_birds"], 41: ["clay_birds_d", "storm_v"], 42: ["john_ms"],
+    43: ["veronese", "veronese_d", "cana_jars"], 44: ["cana", "m_work3", "beam"], 45: ["bible2_v", "codex_open"],
+    46: ["naz_well"], 47: ["naz_street", "tissot_unroll"], 48: ["synagogue", "m_water", "millais_d"],
+    49: ["k_crowd", "naz_well_d"], 50: ["k_pharisees", "rabbi"],
+    51: ["k_pharisees2", "monastery_a", "cana_jars", "naz_street"], 52: ["torah_scroll", "synagogue"], 53: ["naz_east"],
+    54: ["m_road_far", "naz_cana", "naz_east_in"], 55: ["naz_well", "naz_cana_pan"], 56: ["stars_v"],
+    57: ["m_beam1"], 58: ["bread_v", "bread2_v", "candle_v"], 59: ["candle2_v"],
+    60: ["lathe_v"], 61: ["greek_ms2", "millais_d", "beam_in"], 62: ["seph_hill"],
+    63: ["seph_village", "seph_1859", "campfire_v"], 64: ["fire_v"], 65: ["m_road_front", "seph_village", "k_cross_wide"],
+    66: ["mona_galilee", "seph_theatre", "seph_ruins"], 67: ["latour_d", "seph_1859"],
+    68: ["seph_hill", "dionysus", "codex_open"], 69: ["justin", "greek_ms2", "lathe_v"], 70: ["yoke_plow"],
+    71: ["yoke_oxen"], 72: ["oxen4_d", "oxen_photo"], 73: ["k_jesus_face"],
+    74: ["k_jesus_teach", "sermon_mount", "oxen4"], 75: ["beam_in", "m_work2"],
+    76: ["latour_d"], 77: ["m_steps2", "cana", "k_cross_wide"], 78: ["k_cross_face", "mater"], 79: ["joseph_death"],
+    80: ["candle_v"], 81: ["m_work1", "flour_v", "m_water"], 82: ["m_beam1", "m_beam_shadow"], 83: ["joseph_death_d"],
+    84: ["bread2_v", "rain_v", "city3_v"], 85: ["kramskoi"],
+    86: ["hourglass_v"], 87: ["greek_ms", "jordan"], 88: ["tab_holman", "tab_consec"], 89: ["jos_honor", "david_head"],
+    90: ["desplat_v"], 91: ["jos_prison", "david_shep"], 92: ["moses_bush"], 93: ["arid2_v", "stars_v"],
+    94: ["field_v"],
+    95: ["river_v"], 96: ["k_crowd", "bapt_wide"], 97: ["sky_rays_v"], 98: ["bapt_cranach", "verrocchio_dove"],
+    99: ["veronese_d", "k_jesus_teach", "k_crowd2"], 100: ["verrocchio_face"],
+    101: ["m_work3", "lathe_v", "bread_v", "candle_v"], 102: ["m_beam1", "sky_rays_v"],
+    103: ["storm_v"], 104: ["mt_tempt", "desert_v", "tempt_schong"], 105: ["tempt_engr"], 106: ["scheffer_d"],
+    107: ["verrocchio", "tempt_schong"], 108: ["kramskoi", "k_jesus_face"], 109: ["window2_v", "city2_v", "sadman2_v"],
+    110: ["window_v"], 111: ["mother_v", "sadman2_v", "church_v"], 112: ["plateau_v", "candle2_v"], 113: ["field2_v"],
+    114: ["naz_east_in", "rain2_v"], 115: ["m_work2", "latour_child", "k_cross_sky"], 116: ["k_cross_face", "three_crosses"],
+    117: ["rays2_v"], 118: ["bread_v", "latour_child"], 119: ["candle_v"], 120: ["bible_v"], 121: ["bible2_v"],
+    122: ["endscreen_bg"],
+}
+for _i, _v in VIS.items():
+    B[_i]["v"] = _v

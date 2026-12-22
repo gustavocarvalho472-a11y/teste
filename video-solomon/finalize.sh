@@ -17,6 +17,8 @@ if has audio; then
   read -r ii itp ilra ith off <<<"$mi"
   ffmpeg -v error -y -i $G/mix.wav -af "loudnorm=I=-15:TP=-1.5:LRA=11:measured_I=$ii:measured_TP=$itp:measured_LRA=$ilra:measured_thresh=$ith:offset=$off:linear=true" \
     -ar 48000 $G/mix_norm.wav
+  # pico real abaixo de -1,5 dB (o AAC sobe um pouco): limita em 192 kHz
+  ffmpeg -v error -y -i $G/mix_norm.wav -af "aresample=192000,alimiter=limit=0.80:attack=3:release=60:level=disabled,aresample=48000" -c:a pcm_s16le $G/mix_lim.wav && mv $G/mix_lim.wav $G/mix_norm.wav
   echo "audio OK ($ii LUFS -> -15)"
 fi
 

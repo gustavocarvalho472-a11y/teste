@@ -1,0 +1,30 @@
+# Publicação — Haaland / Real Madrid (22/12/2026)
+
+**Título (EN):** Real Madrid Said Haaland Would Sit on the Bench… Now They Want Him
+**Título (PT):** O Real Madrid disse que o Haaland ia ficar no banco… Agora quer ele
+**Capa:** `out/haaland-bench-thumb.jpg` (BENCH / HIM?)
+
+## Descrição
+In June 2022, Florentino Pérez explained why Real Madrid did not sign Erling Haaland: "We are not going to bring Haaland here to sit on the bench." Four and a half years later, Haaland is reported to be Real Madrid's first choice for 2027, in an operation that could pass €300 million. In 2022, his release clause was €60 million.
+
+This is the story of one decision that looked obvious, was out of date in twelve months, looked brilliant in 2024, and may now cost Real Madrid a fortune, and maybe Vinícius Júnior too.
+
+Was Pérez wrong in 2022, or would you have made the same call with that Benzema? Tell me in the comments.
+
+0:00 "We are not going to bring Haaland to sit on the bench"
+1:17 Why he said no
+3:00 Twelve months
+4:16 The year he was right
+5:06 The bill
+6:57 Who sits down now
+
+Transfer claims are reported by the media and have not been confirmed by the clubs. Interviews and images are used for commentary and analysis.
+Sources: El Chiringuito, laSexta, Diario AS, Europa Press, El Hormiguero, ESPN FC, Sky Sports News, talkSPORT, CGTN, The Guardian, Rio Ferdinand Presents, FourFourTwo, 90min, GOAL, Madrid Universal, Tribuna.
+
+#Haaland #RealMadrid #ManCity
+
+## Tags
+haaland, erling haaland, haaland real madrid, florentino perez, florentino perez haaland, real madrid transfer news, haaland transfer, benzema, karim benzema, mbappe, vinicius jr, vinicius junior, joselu, manchester city, haaland bench, haaland 2027, haaland barcelona, real madrid documentary, football documentary, beyond success
+
+## Comentário para fixar
+Benzema at 34 or Haaland at 21. It's June 2022 and you are Florentino Pérez. Who do you choose, and why?

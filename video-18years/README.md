@@ -10,7 +10,7 @@ O que mudou em relação ao vídeo anterior:
 
 - **Filme de 1912**: 21 takes de *From the Manger to the Cross*, filmado no Egito e na Palestina (tempos em
   `/root/y18/takes.txt`), mais 11 de *The King of Kings* (1927). `man()` em `assets.py` recorta o 4:3 para 16:9.
-  Em 8:25 a sombra do menino com a viga forma uma cruz no chão; esse take fica emoldurado para a sombra não ser cortada.
+  Em 8:25 a sombra do menino com a viga lembra uma cruz no chão; esse take fica emoldurado para a sombra não ser cortada.
 - **Lugares reais**: Nazaré e o Jordão em fotocromos dos anos 1890 (Library of Congress), Hemis, Séforis e as gravuras
   do livro de Notovitch.
 - **Trilha com tema**: `nazareth()` em `music.py` nasce em Lucas 2:51 e volta em cada cena da vida escondida.

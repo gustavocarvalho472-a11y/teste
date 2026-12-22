@@ -86,7 +86,7 @@ Original score and narration produced for this channel.
 ## Tags
 
 ```
-missing years of jesus, lost years of jesus, jesus 12 to 30, jesus age 12 to 30, what did jesus do before 30, jesus in india, jesus in the himalayas, notovitch, hemis monastery, issa, jesus in england, and did those feet, infancy gospel of thomas, jesus childhood, jesus in nazareth, sepphoris, tekton, jesus the carpenter, justin martyr yokes, my yoke is easy, what happened to joseph, why did jesus wait until 30, baptism of jesus, beloved son, temptation of jesus, feeling behind in life, hidden years, bible study, christian, KJV
+missing years of jesus, lost years of jesus, jesus age 12 to 30, what did jesus do before 30, jesus in india, notovitch, jesus in england, infancy gospel of thomas, jesus childhood, jesus in nazareth, sepphoris, jesus the carpenter, my yoke is easy, what happened to joseph, baptism of jesus, beloved son, temptation of jesus, feeling behind in life, hidden years, bible study, christian, KJV
 ```
 
 ## Comentário fixado

@@ -813,23 +813,30 @@ class Compositor:
         return img
 
 
+_COMP = {}
+
+
 def render_range(args):
     t0, t1, out, short, enc = args
     global SHORT
     SHORT = short
-    tl = timeline()
     fw, fh = (W, H) if short is None else (1080, 1920)
-    comp = Compositor(tl, fw, fh)
+    if (fw, fh) not in _COMP:                      # um compositor por processo (montar as legendas leva ~30 s)
+        _COMP[(fw, fh)] = Compositor(timeline(), fw, fh)
+    comp = _COMP[(fw, fh)]
     n0, n1 = int(round(t0 * FPS)), int(round(t1 * FPS))
     p = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{fw}x{fh}",
-                          "-r", str(FPS), "-i", "-"] + enc + [out], stdin=subprocess.PIPE)
+                          "-r", str(FPS), "-i", "-"] + enc + ["-f", "mp4", out + ".tmp"], stdin=subprocess.PIPE)
     for n in range(n0, n1):
         fr = comp.frame(n / FPS)
         p.stdin.write(fr.tobytes())
         if (n - n0) % 300 == 0:
             print(f"[{out}] {n - n0}/{n1 - n0}", flush=True)
     p.stdin.close()
-    p.wait()
+    if p.wait() != 0:
+        raise RuntimeError(f"ffmpeg falhou em {out}")
+    os.replace(out + ".tmp", out)                  # só aparece com o nome final quando está completo
+    print(f"[{out}] pronto", flush=True)
     return out
 
 
@@ -886,11 +893,14 @@ def main():
             t0, t1 = float(a_), float(b_)
         enc = ["-c:v", "libx264", "-preset", os.environ.get("PRESET", "medium"), "-crf", os.environ.get("CRF", "20"), "-pix_fmt", "yuv420p",
                "-g", "60", "-bf", "2"]
-        bounds = [t0 + (t1 - t0) * j / workers for j in range(workers + 1)]
-        parts = [(bounds[j], bounds[j + 1], f"{out}.part{j}.mp4", short, enc) for j in range(workers)]
+        # blocos de 30 s: se o processo cair, rodar o mesmo comando de novo aproveita os blocos já prontos
+        # (apague OUT.part*.mp4 antes de renderizar depois de mudar roteiro, imagens ou legendas)
+        nb = max(workers, int(np.ceil((t1 - t0) / 30.0)))
+        bounds = [t0 + (t1 - t0) * j / nb for j in range(nb + 1)]
+        parts = [(bounds[j], bounds[j + 1], f"{out}.part{j:03d}.mp4", short, enc) for j in range(nb)]
         from multiprocessing import Pool
         with Pool(workers) as pool:
-            pool.map(render_range, parts)
+            pool.map(render_range, [p for p in parts if not os.path.exists(p[2])], chunksize=1)
         lst = out + ".txt"
         open(lst, "w").write("".join(f"file '{os.path.abspath(p[2])}'\n" for p in parts))
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", out], check=True)

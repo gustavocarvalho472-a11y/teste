@@ -18,6 +18,7 @@ O que mudou em relação ao vídeo anterior:
 - **render.py**: base da imagem escurecida para a legenda ler sobre fundo claro; quadros emoldurados mais altos, fora da
   legenda; fundo suave atrás das referências; `frame_no()` corrige um arredondamento que reabria o clipe a cada quadro
   e deixava o render lento; `PRESET` escolhe a velocidade do x264.
+- **Render retomável**: `render.py video` trabalha em blocos de 30 s (`OUT.partNNN.mp4`); se cair, o mesmo comando continua.
 - **The Chosen**: nenhuma cena da série está no vídeo. Faltam a autorização por escrito e os arquivos. Os pontos de troca
   estão em `postar/LEIA_E_POSTE.md`; para trocar, crie a chave em `assets.py` e mude o beat em `VIS` (fim de `script.py`).
 

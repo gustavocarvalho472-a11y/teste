@@ -78,7 +78,7 @@ A = {
     "f_moloch_crowd": film("f_moloch_crowd", 0.2, 0.10),
     "f_altar_fire": film("f_altar_fire", 1.6, 0.20),
     "f_couch": film("i_couch", 0.9, 0.12),
-    "f_feast": film("i_feast", 0.05, 0.14),
+    "f_feast": film("i_feast", 0.0, 0.14, speed=0.70),
     "f_incense": film("i_incense", 1.0, 0.14),
     "f_tiny": film("t_tiny", 1.6, 0.14, gain=1.35),
     "f_chariots": film("t_chariot", 1.6, 0.20),

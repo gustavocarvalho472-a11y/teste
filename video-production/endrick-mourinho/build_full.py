@@ -104,11 +104,11 @@ def CH(n, title, img, acc='lime', d=3.0, pos='50% 30%'):
     CHS.append(round(t, 3)); place(dict(type='chapter', kicker=n, title=title, img=img, acc=acc, pos=pos), t, t + d); t += d + .25
 
 # ================================================================ 1 · THE BOY WHO SILENCED WEMBLEY
-CH('CHAPTER ONE', 'THE BOY WHO<br>SILENCED WEMBLEY', 'b_19.jpg', pos='50% 20%')
-B('A01', [(1, V('ENG', 320.5, slate='Wembley · 23 March 2024', s=[1.0, 1.05], f=[50, 50])), (1.1, PP('b_ball2.jpg', 'right', pos='50% 25%', lt=['Endrick', 'Brazil · 17 years old'], acc='lime'))])
+CH('CHAPTER ONE', 'THE BOY WHO<br>SILENCED WEMBLEY', 'b_2024.jpg', pos='50% 62%')
+B('A01', [(1, V('ENG', 320.5, slate='Wembley · 23 March 2024', s=[1.0, 1.05], f=[50, 50])), (1.1, PP('b_15.jpg', 'right', pos='50% 25%', lt=['Endrick', 'Brazil · 17 years old'], acc='lime'))])
 SB(GOAL, [(1.1, V('ENG', 297.0, s=[1.0, 1.05], f=[60, 50])), (1, V('ENG', 302.0, s=[1.0, 1.06], f=[50, 35]))], tail=.0)
 B('A02', [(1, V('ENG', 316.0, s=[1.0, 1.06], f=[45, 45], bw=1)), (1, V('ENG', 305.0, s=[1.0, 1.06], f=[50, 35]))])
-B('A03', [(1, G('number', n='17', kicker='Wembley · 23 March 2024', acc='lime', cap='YEARS AND 246 DAYS OLD', sub='Youngest man to score for a national team at Wembley', img='b_blue.jpg', pos='50% 25%'))])
+B('A03', [(1, G('number', n='17', kicker='Wembley · 23 March 2024', acc='lime', cap='YEARS AND 246 DAYS OLD', sub='Youngest man to score for a national team at Wembley', img='b_wembley.jpg', pos='30% 20%'))])
 B('A04', [(1, V('ENG', 334.4, s=[1.0, 1.05], f=[55, 35])), (1, P('e_pres.jpg', pos='50% 30%', s=[1.0, 1.08], f=[50, 30], slate='Bernabéu · July 2024', acc='rma', crest='rma', crests=100)),
           (1.2, G('split', limg='e_rm_smile.jpg', lpos='50% 20%', lk='ARRIVES JULY 2024', lt='ENDRICK', lacc='lime', rimg='mbappe_a.jpg', rpos='50% 20%', rk='ARRIVES JULY 2024', rt='MBAPPÉ', racc='rma', fs=84))])
 
@@ -144,7 +144,7 @@ B('D04', [(1, G('split', limg='e_rm_g.jpg', lpos='50% 25%', lk='WHAT MOURINHO SE
 # ================================================================ 5 · THE WARNING
 CH('CHAPTER FIVE', 'THE WARNING<br>NOBODY HEARD', 'e_back9b.jpg', acc='risk')
 B('E01', [(1, PP('b_small.jpg', 'right', pos='50% 20%', slate='Singapore · 10 November 2026', acc='lime'))], gap=.3)
-SB(NOV1, [(1, PP('b_15.jpg', 'left', pos='50% 20%', s=[1.02, 1.08], lt=None, label='Audio · Brazil press conference'))],
+SB(NOV1, [(1, PP('b_ball2.jpg', 'left', pos='50% 20%', s=[1.02, 1.08], lt=None, label='Audio · Brazil press conference'))],
    [[0, 3.6, '“But to get there,'], [3.6, 8.2, 'we also need to ' + LM % 'do well at our clubs' + ', to be here.”']], tail=.3)
 B('E02', [(1, G('duo', items=[['mbappe_c.jpg', 'Mbappé', 'Real Madrid', '50% 20%'], ['mou_rm.jpg', 'Mourinho', 'Real Madrid', '50% 25%'], ['l_point2.jpg', 'Lyon', '2026', '50% 25%']], bw=1))])
 B('E03', [(1, G('number', n='2', kicker='Endrick · 2026–27 · by 17 December', acc='risk', cap='STARTS · ≈260 MINUTES', sub='Less than three full matches', img='e_walkbag.jpg', pos='50% 25%')), (1, P('e_rm_b.jpg', pos='50% 25%', s=[1.0, 1.08], f=[50, 25], bw=1))])

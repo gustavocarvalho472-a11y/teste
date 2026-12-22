@@ -18,6 +18,8 @@ Referência de assunto e ritmo: GOALATO, "Why Does Barcelona ALWAYS Get Them for
 | PEP2 | Pep, 23/08/2024 | c1rdaUj-II4 | 3:10–3:22 | "He called me… we say yes, immediately" |
 | ARA2 | Araújo no Liverpool, 2026 | V7yXq4N46U8 | ~4:27–4:48 | intérprete em inglês; painel UEFA: só áudio |
 
+**Falas acrescentadas na montagem:** Gündogan, "Hola, culers… muy feliz de fichar por el Barça" (06/2023, depois do A03) e Van Dijk no Beast Mode On (OT6P9u9IRn4, 7:13–7:23, depois do C05): "That day I was emotional, had some tears… You'll Never Walk Alone, in front of the Kop".
+
 Não usar: UuviWeOm1eY (Darren Bent, talkSPORT) é de 2024, com o Van Dijk aos 33. Só em cartela: Van Dijk na Sky (20/11/2026), Iraola, Pep 06/2023, Gündogan ao Sport.
 
 ## Fatos

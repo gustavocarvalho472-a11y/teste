@@ -154,3 +154,13 @@ Cada pool mistura janelas de vídeo (`V`/`span`) e fotos (`Ph`), e `SAFE` define
 - **Fato do briefing corrigido**: "114 financial breaches" → 114 de 115 acusações (80 financeiras + 34 de cooperação). O "three times, yes" do Flick respondia a uma pergunta tripla: mostrar a pergunta na tela.
 - **Cartesia** pode estar sem créditos (402): a narração caiu para Kokoro bm_george 1.12 (abertura aprovada a 1.22, mantida).
 - **Mix**: `mix_full.py` (≈80 entradas num `-filter_complex_script`, música por atmosfera com `sidechaincompress` sob a voz, boom sintetizado nos capítulos, −15 LUFS).
+
+## Lições do vídeo "Liverpool Are Making the Same Mistake With Van Dijk" (dez/2026) — edição no ritmo do GOALATO
+- **Estrutura pedida pelo dono**: a notícia principal primeiro (o jogador pode sair e o clube repete um erro), depois o porquê, o que já causou e o que pode causar. Jornalistas e podcasts falando da possível saída entram como takes.
+- **Cortar no segundo exato**: meça as pausas do MP3 (silêncio ≥ 0,16 s a −42 dB) e entre com cada plano no começo da frase dele. `B(id, [(segundo, plano), ...])` em `vandijk-gundogan/build_full.py`.
+- **Revisar um quadro por plano antes de renderizar** (`stills.sh`, ~20 s): pegou 20 problemas em 127 planos (rosto coberto por texto, cabeça cortada, título estourando a tela).
+- **Texto e rosto não disputam o mesmo lado**: em citação e palavra grande, a foto fica nos 62–64% da direita e o texto sobre preto liso à esquerda (`tquote`, `word`).
+- **Foto vertical alta**: em vez de cortar, desça a câmera (`pan`), do troféu ao rosto, das costas à mala.
+- **Fonte**: não chame uma família de `Serif`; o CSS entende a palavra-chave genérica e usa Times. O nome é `InstSerif`.
+- **Era da foto**: camisa, número e patch dizem o ano. No vídeo do Endrick uma foto da Copa de 2026 saiu com a legenda "17 years old"; confira a legenda contra a camisa.
+- **Duas telas lado a lado**: a que ainda não foi citada fica visível em P&B escuro, nunca preta.

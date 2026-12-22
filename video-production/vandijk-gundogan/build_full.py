@@ -76,21 +76,21 @@ def cut(name, src, segs, fi=.04, fo=.12, gap=.3):
     x = np.tanh(x * (10 ** (-19.5 / 20) / np.sqrt(np.mean(act ** 2))) * 1.0) ; x = np.clip(x, -.95, .95)
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'f32le', '-ar', '48000', '-ac', '1', '-i', '-', '-ac', '2', out], input=x.astype(np.float32).tobytes(), check=True); open(meta, 'w').write(tag); return out
 # ---------------------------------------------------------------- real soundbites (all checked with local Whisper + envelope)
-GER1 = cut('GER1', 'GER', [(2438.32, 2440.66)])            # "So I hope they don't make the same mistake again."
-MQP1 = cut('MQP1', 'MQP', [(0.6, 4.85)])                   # "Ofrecen el fichaje de Virgil van Dijk al Barça" (up to first pause)
+GER1 = cut('GER1', 'GER', [(2438.32, 2440.40)], fo=.05)            # "So I hope they don't make the same mistake again."
+MQP1 = cut('MQP1', 'MQP', [(0.6, 6.2)])                    # "Ofrecen el fichaje de Virgil van Dijk… al Barça"
 HOL1 = cut('HOL1', 'HOL', [(0.72, 3.62)])                  # "¡Hola, culers! Estoy muy feliz de fichar por el Barça"
 GUN1 = cut('GUN1', 'GUN', [(94.12, 108.8)])                # "And of course he took it in kind of a sad way… joining his childhood club"
 TSP1 = cut('TSP1', 'TSP', [(31.12, 45.28)]); TSP2 = cut('TSP2', 'TSP', [(54.75, 59.42)])
-MQPB = cut('MQPB', 'MQP', [(38.52, 44.62)]); MQPC = cut('MQPC', 'MQP', [(49.0, 49.88), (51.02, 54.3)], gap=.35)
+MQPB = cut('MQPB', 'MQP', [(38.52, 46.05)]); MQPC = cut('MQPC', 'MQP', [(49.0, 49.88), (51.02, 54.3)], gap=.35)
 PEP2 = cut('PEP2', 'PEP', [(190.1, 199.72)]); PEP1 = cut('PEP1', 'PEP', [(386.24, 390.46)])
 VVA = cut('VVA', 'VVD', [(433.35, 443.55)])                # Van Dijk on the day they won the league
 GER3 = cut('GER3', 'GER', [(2420.5, 2435.8)]); GER2 = cut('GER2', 'GER', [(2390.88, 2411.2)])
 ARA2 = cut('ARA2', 'ARA', [(269.42, 271.76), (283.45, 285.95)], gap=.35)
-GER1B = cut('GER1B', 'GER', [(2436.46, 2440.66)])          # "Potentially a little bit too early for me. So I hope they don't make the same mistake again."
+GER1B = cut('GER1B', 'GER', [(2436.46, 2440.40)], fo=.05)          # "Potentially a little bit too early for me. So I hope they don't make the same mistake again."
 
 # ================================================================ THE NEWS
 SB(GER1, [(0, V('GER', base=2438.32, s=[1.0, 1.05], f=[40, 35], lt=['Steven Gerrard', 'The Overlap · 14 December 2026'])), (1.75, P('vvc_33', 50, 62, (1.02, 1.1)))],
-   [[0, 2.6, '“So I hope they don’t make ' + LM % 'the same mistake again' + '.”']], tail=.2)
+   [[0, 2.6, '“So I hope they don’t make ' + LM % 'the same mistake again' + '.”']], tail=.46)
 B('O01', [(0, G('cutout', cut='assets/photos/cut/vvd26.png', bg=K('anf_03'), bgpos='50% 82%', x=930, y=40, h=1250, big='VIRGIL<br>VAN DIJK', by=300, bs=230, small='Liverpool captain', sy=730)),
           (2.65, P('vvc_21', pan=[8, 88])),
           (5.25, G('number', n='£0', kicker='Transfer fee · summer 2027', acc='lime', cap='FOR NOTHING', img=K('vvc_30'), pos='50% 20%'))])
@@ -100,7 +100,7 @@ B('O02', [(0, V('VVD', 536.9, s=[1.0, 1.05], f=[50, 35])), (1.75, G('number', n=
 B('O03', [(0, TQ('vvc_02', '“…at this moment of time, I’ve got no idea. […] If it’s getting extended, we will see then…', 'Virgil van Dijk', 'Sky Sports · 20 November 2026', dur=5.6, pos='50% 10%', f=[60, 20])),
           (6.75, TQ('vvc_12', '…if not, then I’m going to *say goodbye in the summer.”*', 'Virgil van Dijk', 'Sky Sports · 20 November 2026', dur=2.2, wt=0, pos='50% 24%', f=[60, 25], fs=92))])
 B('O04', [(0, P('camp_15', 50, 78, (1.0, 1.1))), (2.0, P('campa_17', 50, 45, (1.0, 1.1), crest='bar', crests=120))], gap=.15)
-SB(MQP1, [(0, V('MQP', base=.6, s=[1.0, 1.06], f=[50, 30], lt=['Más que Pelotas', 'Spanish YouTube · December 2026']))], [[0, 9, '“Virgil van Dijk has been offered ' + LM % 'to Barça' + '.”']])
+SB(MQP1, [(0, V('MQP', base=.6, s=[1.0, 1.06], f=[50, 30], lt=['Más que Pelotas', 'Spanish YouTube · December 2026']))], [[0, 4.6, '“Virgil van Dijk has been offered…'], [4.6, 9, '“Virgil van Dijk has been offered… ' + LM % 'to Barça' + '.”']], tail=.26)
 B('O04b', [(0, PP('vvr_13', 'right', 22, slate='Fabrizio Romano · as reported, December 2026')), (3.7, V('VV2', 201.0, s=[1.1, 1.16], f=[78, 30])), (5.9, P('vvr_10', 50, 47, (1.0, 1.08), bw=1))])
 B('O05', [(0, P('treb_03', 50, 44, (1.0, 1.08))), (2.15, P('gunc_08', pan=[38, 82], slate='Istanbul · June 2023', acc='sky', crest='mci', crests=110)), (5.3, P('gunp_00', 50, 4, (1.0, 1.1), crest='bar', crests=110)),
           (7.9, G('word', img=K('gunc_15'), pos='50% 30%', word='+1 YEAR', sub='That was the whole argument.', f=[50, 30], filter='grayscale(1) brightness(.8) contrast(1.1)')), (10.35, P('gunw_12', 50, 12, (1.0, 1.08), slate='August 2024', acc='sky', crest='mci', crests=110)),
@@ -139,7 +139,7 @@ B('B02', [(0, V('VVD', 97.0, s=[1.0, 1.06], f=[50, 35], bw=1)), (3.55, P('kon_29
           (6.5, G('exits', items=[dict(img=K('vvc_17'), pos='50% 45%', name='An expensive veteran', sub='For a club with money', stamp='£350K', ss=150, at=.05, sd=1.3), dict(img=K('vvda_08'), pos='50% 15%', name='The best free transfer in the world', sub='For a club that cannot pay fees', stamp='£0', ss=230, at=3.0, sd=2.6)], fs=52, sb=230))])
 B('B03', [(0, P('campa_11', 50, 50, (1.0, 1.12), crest='bar', crests=130)), (2.6, P('camp_00', 50, 45, (1.0, 1.1))), (5.75, G('word', img=K('campa_07'), pos='50% 85%', word='NO FEE', sub='One of the few doors still open to Barcelona.', f=[60, 60])),
           (10.6, G('print', img=K('gunb_00'), cap='Gündogan & Joan Laporta', year='JULY 2023', w=1240, h=690, pos='50% 40%', rot=-1.5)), (13.05, P('campa_05', 50, 55, (1.0, 1.1), bw=1))])
-SB(MQPB, [(0, V('MQP', base=38.52, s=[1.0, 1.05], f=[50, 30], lt=['Más que Pelotas', 'Spanish YouTube · December 2026']))], [[0, 2.7, '“If Barça accept, they could sign'], [2.7, 6.5, 'the best centre-back in the world for free.']], tail=.2)
+SB(MQPB, [(0, V('MQP', base=38.52, s=[1.0, 1.05], f=[50, 30], lt=['Más que Pelotas', 'Spanish YouTube · December 2026']))], [[0, 2.7, '“If Barça accept, they could sign'], [2.7, 6.45, 'the best centre-back in the world,'], [6.45, 9, 'the best centre-back in the world, ' + LM % 'for free' + '.']], tail=.21)
 SB(MQPC, [(0, V('MQP', 48.98, s=[1.14, 1.16], f=[50, 25])), (1.05, V('MQP', 50.85, s=[1.14, 1.2], f=[50, 25]))], [[0, 6, 'But ' + LM % 'free is not the same as cheap' + '.”']], tail=.4)
 
 # ================================================================ 3 · WHAT IT HAS ALREADY COST
@@ -169,7 +169,7 @@ B('D01', [(0, PP('vvdi_32', 'right', 20)), (2.0, P('anf_38', 50, 70, (1.0, 1.1),
           (7.65, G('games', img=K('vvc_10'), pos='50% 40%', kicker='Liverpool without Van Dijk', acc='risk', rows=[['por', '1–2', 'Champions League'], ['lee', '0–0', 'Premier League']], at=[.55, 2.4])), (11.85, V('GER', 2413.4, s=[1.05, 1.1], f=[40, 35], bw=1))], gap=.2)
 SB(GER2, [(0, V('GER', base=2390.88, s=[1.0, 1.05], f=[40, 35])), (4.4, V('GER', base=2390.88, s=[1.13, 1.18], f=[38, 32])), (8.9, P('vvc_36', pan=[6, 78])), (12.6, V('GER', base=2390.88, s=[1.0, 1.03], f=[40, 35])), (14.15, P('anf_43', 45, 25, (1.0, 1.1), slate='Ronald Araújo · Liverpool’s No. 33')), (17.4, PP('vvdi_31', 'right', 12))],
    [[0, 2.9, '“It wasn’t. But I say that respectfully,'], [2.9, 5.1, 'because he’d be in my starting team all day long,'], [5.1, 7.2, 'because of ' + LM % 'his leadership' + '.'], [7.2, 11.9, 'I still think he’s in a good place. I still think he’s playing well.'], [11.9, 14.9, LM % 'First name on the team sheet' + ', him and the goalkeeper.'], [14.9, 18.4, 'But Araújo moved inside and played centre-back with Jacquet,'], [18.4, 21, 'and the pair of them were outstanding.”']], tail=.35)
-B('D02', [(0, G('games', img=K('anf_15'), pos='50% 60%', kicker='Still without Van Dijk', acc='lime', rows=[['bou', '4–2', 'Carabao Cup', 'var(--lime)'], ['tot', '2–1', 'Premier League', 'var(--lime)']], at=[1.3, 2.2])), (4.8, P('vvda_29', 50, 62, (1.0, 1.1))), (7.3, P('vvc_28', 50, 40, (1.0, 1.1), bw=1)),
+B('D02', [(0, G('games', img=K('anf_15'), pos='50% 60%', kicker='Still without Van Dijk', acc='lime', rows=[['bou', '4–2', 'Carabao Cup', 'var(--lime)'], ['tot', '2–1', 'Premier League', 'var(--lime)']], at=[.55, 2.2])), (4.8, P('vvda_29', 50, 62, (1.0, 1.1))), (7.3, P('vvc_28', 50, 40, (1.0, 1.1), bw=1)),
           (9.75, G('cutout', cut='assets/photos/cut/ara.png', bg=K('campa_16'), x=760, y=50, h=1290, big='RONALD<br>ARAÚJO', by=300, bs=210, bt=1.2)),
           (13.4, G('word', img=K('ara_30'), pos='50% 26%', word='ON LOAN', sub='From Barcelona. His contract there runs until 2031.', f=[60, 25], filter='saturate(.9) brightness(.9)'))], gap=.35)
 SB(ARA2, [(0, P('vvda_17', 50, 22, (1.0, 1.1), slate='Ronald Araújo · 2026 · audio, interpreter’s voice'))], [[0, 2.5, '“It’s very early to talk about these things.'], [2.6, 6, 'I’m really happy, ' + LM % 'really happy to be here' + '.”']], tail=.35)
@@ -180,7 +180,7 @@ B('D05', [(0, V('IRA', 214.0, s=[1.0, 1.06], f=[50, 30], lt=['Andoni Iraola', 'L
 B('D06', [(0, TQ('assets/photos/ira_still.jpg', '“For me, he is *fundamental.* He gives us *leadership.”*', 'Andoni Iraola', 'On Van Dijk · December 2026', dur=2.4, wt=.1, pos='50% 30%', f=[50, 30], fs=96, w=800))], gap=.45)
 B('D07', [(0, P('treb_10', 50, 62, (1.0, 1.14))), (3.2, P('gunk_07', 50, 20, (1.0, 1.1), bw=1)), (4.6, P('vvr_12', 60, 3, (1.0, 1.1))), (8.1, G('number', n='1 JAN', kicker='The deadline that matters', acc='lime', cap='NO SIGNATURE', img=K('vvc_01'), pos='50% 75%')),
           (11.4, G('cutout', cut='assets/photos/cut/vvd_back.png', bg=K('champ_12'), bgpos='50% 100%', bgf='grayscale(.6) brightness(.45) blur(5px)', x=1090, y=60, h=1180, big='THE SAME<br>MISTAKE', by=310, bs=250, bt=.3))], gap=.5)
-SB(GER1B, [(0, V('GER', base=2436.46, s=[1.08, 1.14], f=[40, 33], bw=1)), (1.8, P('vvc_25', 50, 24, (1.0, 1.08)))], [[0, 1.75, '“Potentially a little bit too early for me.'], [1.75, 5, 'So I hope they don’t make ' + LM % 'the same mistake again' + '.”']], tail=1.0)
+SB(GER1B, [(0, V('GER', base=2436.46, s=[1.08, 1.14], f=[40, 33], bw=1)), (1.8, P('vvc_25', 50, 24, (1.0, 1.08)))], [[0, 1.75, '“Potentially a little bit too early for me.'], [1.75, 5, 'So I hope they don’t make ' + LM % 'the same mistake again' + '.”']], tail=1.26)
 place(dict(type='end'), t, t + 10); t += 10
 
 # ---- light sound design: sub hit on titles, air on graphic cards, short hit on stamps

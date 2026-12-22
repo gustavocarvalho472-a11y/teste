@@ -1,6 +1,6 @@
 # Real Madrid Said Haaland Would Sit on the Bench… Now They Want Him
 
-Versão 1 (22/12/2026). **Aguardando aprovação do dono antes de gerar narração.**
+Versão 1 (22/12/2026). **Aprovada pelo dono ("Segue").**
 Critérios do mentor: notícia da semana (Carpio, Romano), nomes gigantes (Real Madrid, Haaland, Florentino), fala real no segundo 0, conclusão igual ao título. O vídeo é sobre o erro do Real, não sobre "para onde ele vai".
 **Tese:** a decisão que parecia óbvia em 2022 valeu por doze meses e pode virar a conta mais cara do Real.
 **Thumb:** BENCH / HIM? (Haaland nítido na frente, Florentino atrás).
@@ -38,8 +38,8 @@ Critérios do mentor: notícia da semana (Carpio, Romano), nomes gigantes (Real 
 | City: "there is no chance of this happening and there is no contractual clause" | ESPN, 06/2026 | lido (resumo) |
 | Vini renovado até 2032 (06/08/2026); banco contra o Deportivo (20/12) | realmadrid.com, ESPN | conferido |
 | Real teria de vender antes, e o nome é Vini | Defensa Central / Madrid Universal, 20/12 | relato |
-| Recurso do City ouvido em Londres, painel com 30 dias | BritBrief | **reconferir no dia da narração** |
-| Real 8 pontos atrás do Barcelona | após a 17ª rodada | **reconferir no dia da narração** |
+| Recurso do City: audiência terminou em 21/12/2026, decisão até ~20/01/2027 | Goal, Yahoo Sports | conferido em 22/12 |
+| Real 8 pontos atrás do Barcelona (51 a 43) | El Debate, Sky Sports, 21/12 | conferido em 22/12 |
 
 ## SCRIPT (EN)
 
@@ -91,9 +91,9 @@ D05|By now, the price is a different conversation. In January twenty twenty-five
 D06|The sum in this week's reports starts with a hundred and fifty million euros for City. Add five years of a salary of around thirty-two million, and it reaches three hundred and ten, before the commissions.
 
 ### 5 · WHO SITS DOWN NOW
-E01|And this time there is competition. Barcelona wanted him in twenty twenty-two and could not afford it. This month, Hansi Flick was asked if he would like to coach him, and he said yes three times. Both clubs are waiting for the same thing, the answer to City's appeal, which was heard in London last week. On English television, they think Madrid still wins.
+E01|And this time there is competition. Barcelona wanted him in twenty twenty-two and could not afford it. This month, Hansi Flick was asked if he would like to coach him, and he said yes three times. Both clubs are waiting for the same thing, the answer to City's appeal. The hearing ended in London this week, and the decision is due in January. On English television, they think Madrid still wins.
 [SKY]
-E02|But Real Madrid cannot just add him to this team. Reports in Spain say they would have to sell first, and the name that keeps coming up is Vinícius Júnior. He signed until twenty thirty-two in August. On Sunday, against Deportivo, he started on the bench.
+E02|But Real Madrid cannot just add him to this team. Reports in Spain say they would have to sell first, and the name that keeps coming up is Vinícius Júnior. He signed until twenty thirty-two in August. In the last game before Christmas, against Deportivo, he started on the bench.
 E03|So look at where this leaves Pérez. In twenty twenty-two he said no, because one great striker would have to sit down. If Haaland comes in twenty twenty-seven, somebody still has to sit down. The only things that have changed are the price and his age. He will be turning twenty-seven, not twenty-two.
 E04|Pérez was right about Benzema. That summer, he was the best striker in the world. What he got wrong was how long it would last, and a club that plans ten years ahead made this decision by looking at one season. It gave Real Madrid twelve more months of Benzema. It may cost them three hundred million euros, and Vinícius.
 E05|Real Madrid said Haaland would sit on the bench. Now they want him.

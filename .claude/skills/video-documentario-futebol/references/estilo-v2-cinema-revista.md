@@ -164,3 +164,13 @@ Cada pool mistura janelas de vídeo (`V`/`span`) e fotos (`Ph`), e `SAFE` define
 - **Fonte**: não chame uma família de `Serif`; o CSS entende a palavra-chave genérica e usa Times. O nome é `InstSerif`.
 - **Era da foto**: camisa, número e patch dizem o ano. No vídeo do Endrick uma foto da Copa de 2026 saiu com a legenda "17 years old"; confira a legenda contra a camisa.
 - **Duas telas lado a lado**: a que ainda não foi citada fica visível em P&B escuro, nunca preta.
+
+## Lições do vídeo "Real Madrid Said Haaland Would Sit on the Bench" (dez/2026)
+- **Critérios do mentor do dono**: (1) jogador ou clube na notícia da semana; (2) nome com torcida gigante; (3) fala real antiga de alguém próximo, logo no segundo 0; o título tem de ser a conclusão do vídeo.
+- **A melhor fala costuma estar em upload de jornal espanhol** (AS, laSexta, CGTN): a busca `"<técnico> <jogador A> <jogador B> rueda de prensa"` achou a pergunta de 2022 ao Ancelotti, que virou a virada do capítulo 1.
+- **Áudio bom, imagem ruim**: use o áudio original com quadros parados da MESMA entrevista em cópia limpa (`flo_ivan`) e fotos do que está sendo dito. Nunca encaixe os lábios de outro trecho.
+- **Confirme quem fala**: numa coletiva, a frase "viendo cómo está Karim hoy" era da repórter, não do técnico. Compare o tom (f0) e a boca nos quadros antes de pôr aspas.
+- **Ordem dos fatos**: em 04/06/2023 o Haaland ainda não tinha ganho a Champions (foi em 10/06). Confira a data de cada "by then".
+- **ASR em português/espanhol**: `asr_p.py` roda o Whisper small em 4 processos; janelas de 8–14 s; não rode junto com o render.
+- **Foto vertical**: `object-position` com y de 0 a 10% mostra a cabeça inteira; com 20–30% quase sempre corta a testa.
+- **Marca d'água discreta** (site no meio da foto, perfil de fã no pé): só aparece no quadro grande; olhe a folha de contato antes do render.

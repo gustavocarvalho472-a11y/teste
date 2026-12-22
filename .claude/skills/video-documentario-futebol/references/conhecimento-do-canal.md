@@ -25,6 +25,7 @@ Resumo de tudo o que foi aprendido na primeira conversa de produção (vídeos d
 | Outros no canal | "Why the Internet Is Calling Ronaldo the R...", "The Joke That Cost Mbappé Millions in C..." | feitos fora deste repositório |
 | Endrick / Mourinho | "Mourinho Is Making the Same Mistake With Endrick" | 9:33, entregue em 18/12/2026 e corrigido em 22/12 (foto da Copa de 2026 com legenda de 17 anos); abre com a fala completa do Endrick; `video-production/endrick-mourinho/` |
 | Van Dijk / Gündogan | "Liverpool Are Making the Same Mistake With Van Dijk" | 7:52, 22/12/2026; abre com Gerrard "I hope they don't make the same mistake again"; thumb planejada FOR / FREE; edição no ritmo do GOALATO; `video-production/vandijk-gundogan/`, `roteiros/vandijk-same-mistake.md` |
+| Haaland / Florentino | "Real Madrid Said Haaland Would Sit on the Bench… Now They Want Him" | 8:37 + tela final, 22/12/2026; critérios do mentor (notícia da semana + nome gigante + fala real no segundo 0 + conclusão igual ao título); abre com o áudio do Florentino em 2022; thumb BENCH / HIM? por código; `video-production/haaland-madrid/`, `roteiros/haaland-madrid-bench.md` |
 
 ## O vídeo do Brasil — ângulo e conceito (modelo de referência)
 - **Ângulo:** "o 7x1 não foi o fundo do poço". Parte de algo que todo mundo sabe (7x1 = pior momento) e mostra que o que veio depois é pior, porque o torcedor parou de esperar.

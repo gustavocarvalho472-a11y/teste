@@ -6,3 +6,5 @@ pinsrc/
 package-lock.json
 pt/vo/
 pt/slots.json
+thumb/out.png
+__pycache__/

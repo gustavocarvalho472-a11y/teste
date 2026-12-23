@@ -1,6 +1,6 @@
 # Mourinho Blamed Vinicius… Then He Became His Coach
 
-Versão 1 (23/12/2026), enviada ao dono para validação. **Ainda não aprovada.**
+Versão 1 (23/12/2026). **Aprovada pelo dono ("Pode gerar")** e produzida no mesmo dia: `out/mourinho-vini.mp4` (8:46 com a tela final). Kit em `mourinho-vini-blamed-publicacao.md`.
 **Tese:** em fevereiro, no Benfica, o Mourinho pôs o problema no jogador ("acontece em tantos estádios, sempre com o mesmo"). Dez meses como técnico dele inverteram a frase: o problema são os estádios. Só que defender não garante lugar no time.
 **Critérios do mentor:** notícia da semana (banco no Riazor, 20/12), dois nomes gigantes, fala real no segundo 0, título = conclusão.
 **Cuidado:** o vídeo não pode sugerir que a comemoração justifica insulto. Kompany e o próprio Vini respondem no bloco 1. UEFA: insulto racista **não provado**; punição por insulto homofóbico.
@@ -12,7 +12,7 @@ Versão 1 (23/12/2026), enviada ao dono para validação. **Ainda não aprovada.
 | FEB1 | Mourinho, coletiva, 17/02/2026: "La única cosa que digo yo es que pasa en tantos estadios, siempre con lo mismo. Hay algo que no va" | feb_full (TPbAU7MO3lw) ou mou_feb (JkkymXO6bVU) | 171–179 / 38–45 | painel UEFA: áudio com fotos/lances |
 | FEB2 | Repórter "¿Crees que Vinicius ha provocado…?" / "¿En cuántos estadios ha pasado esto? ¿En cuántos?" | feb_kix (zr6G74aHQOQ) | 71–80 | painel UEFA: só áudio |
 | KOM1 / KOM2 | Kompany, 20/02/2026 (inglês) | kompany (1MnXwyFD4CQ) | 65–84 / 110–122 | ok |
-| VIN | Vini, coletiva antes do Bayern, abril/2026 | vini_apr (CMKUWpn05aI) | 531–546 | checar painel |
+| VIN | Vini, coletiva antes do Bayern, abril/2026 | vini_apr (CMKUWpn05aI) | 534–546 | painel UEFA: só áudio |
 | AGO1 | "la respuesta es muy simple: Prestianni era mi jugador. Punto" | aug_chir (TvtWs0N9Xzw, El Chiringuito, ~19/08/2026) | 65–76 | ok |
 | AGO2 | "ahora sabe de qué lado estoy" | aug_chir | 85–92 | ok |
 | AGO3 | "qué sentido tiene un estadio pitar a uno de los mejores jugadores del mundo… por qué lo pitas la primera vez que toca balón" (cita A Coruña) | aug_chir | 175–200 | ok |
@@ -20,7 +20,7 @@ Versão 1 (23/12/2026), enviada ao dono para validação. **Ainda não aprovada.
 | SET2 | "contra el Benfica el Bernabéu estaba asustado y él acabó solo con la eliminatoria, ese Vinicius va a llegar" | sep_prov | 95–110 | ok |
 | OUT1 | "lo que más me hace mal es sentir este dolor que él siente, siendo un chico que para sorpresa mía es un chico extraordinario" (09/10/2026, El Desmarque) | oct_treat (0vC0gygnI3k) | 104–118 | ok |
 | OUT2 | "Si soy yo en su lugar, probablemente no estaré aquí… hubiera forzado una salida a una competición, a un país, a un núcleo de clubes, de estadios, adversarios que lo respeten" (17/10/2026) | oct_8min (o8vmbrpUvhw) | 308–340 | ok |
-| DEZ1 | Repórter + "No, no creo" (09/12/2026, Arsenal 2-4) | dec_ars_es (1Ww9gIo7nCI) | 518–534 | painel UEFA? |
+| DEZ1 | Repórter + "No, no creo" (09/12/2026, Arsenal 2-4) | dec_ars_es (1Ww9gIo7nCI) | 518–534 | painel UEFA: só áudio |
 | DEZ2 | "no juega porque le quiero hacer un favor… juega porque merece jugar" (12/12) | dec_osa (tdclHG0ybLg) | 126–138 | ok |
 | DEZ3 | "es una decisión extraordinariamente difícil para mí… me duele el corazón cuando lo hago" (20/12) | dec_heart (BFCaymT2Y1c) | 10–29 | ok |
 | DEZ4 | "cuando las cosas aprieten de verdad, eliminatorias de Champions, vivir o morir, yo creo que lo vamos a tener" | dec_heart | 55–70 | ok |

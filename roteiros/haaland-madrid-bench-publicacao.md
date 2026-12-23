@@ -3,6 +3,7 @@
 **Título (EN):** Real Madrid Said Haaland Would Sit on the Bench… Now They Want Him
 **Título (PT):** O Real Madrid disse que o Haaland ia ficar no banco… Agora quer ele
 **Capa:** `out/haaland-bench-thumb.jpg` (BENCH / HIM?)
+**Capa alternativa 2 (Haaland rejeita o Real):** `out/haaland-madrid-5de10-thumb.jpg` (MADRID 5/10, a nota que o pai deu ao Real em 2022, "cinco ou seis"; `thumb/gen_score.py`)
 **Capa alternativa (atrito, pedida em 23/12):** `out/haaland-rejected-thumb.jpg` (REJECTED, foto rasgada entre Florentino e Haaland; `thumb/gen_rejected.py haa_face.png 'x="652" y="0" height="790"'`)
 
 ## Descrição

@@ -9,11 +9,12 @@ Roteiro, falas e fatos: `roteiros/mourinho-vini-blamed.md`. Kit: `roteiros/mouri
 - `st_some.sh i j k`: quadros (início e fim) só dos planos pedidos -> `build/some.jpg`.
 - `chk_subs.py`: transcreve o áudio final dentro de cada legenda de fala real e mostra lado a lado.
 - `comps.js`: `title5` (título à esquerda, dois rostos à direita); capítulos, `split` e `statement2` menos escuros; sombra no nome e na data para ler sobre painel de patrocinador; `word` aceita subtítulo com duas linhas.
+- **Início de lance:** o primeiro quadro extraído pode ser do plano anterior. Depois do render, medir a diferença entre os 5 primeiros quadros de cada lance; aqui 6 lances começavam 2 a 4 quadros cedo demais. `remap3.py` + `render_todo.sh` refaz só os trocados.
 - A torcida (`crowd`) entra sozinha sob os gols, nunca sob fala real.
 
 ```bash
 SPEED=1.06 python3 tts.py && python3 pauses.py > build/pauses.txt && python3 anchors.py && python3 build_full.py && ./stills.sh
-echo "0 13155" > build/todo.txt && ./render_todo.sh build/frames     # 4 processos, ~10 min
+echo "0 13155" > build/todo.txt && ./render_todo.sh build/frames3     # 4 processos, ~10 min; enc.sh lê build/frames3
 python3 mix_music.py && python3 make_srt.py && ./enc.sh
 ```
 

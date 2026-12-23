@@ -3,6 +3,7 @@
 **Título (EN):** Real Madrid Said Haaland Would Sit on the Bench… Now They Want Him
 **Título (PT):** O Real Madrid disse que o Haaland ia ficar no banco… Agora quer ele
 **Capa:** `out/haaland-bench-thumb.jpg` (BENCH / HIM?)
+**Capa alternativa (atrito, pedida em 23/12):** `out/haaland-rejected-thumb.jpg` (REJECTED, foto rasgada entre Florentino e Haaland; `thumb/gen_rejected.py haa_face.png 'x="652" y="0" height="790"'`)
 
 ## Descrição
 In June 2022, Florentino Pérez explained why Real Madrid did not sign Erling Haaland: "We are not going to bring Haaland here to sit on the bench." Four and a half years later, Haaland is reported to be Real Madrid's first choice for 2027, in an operation that could pass €300 million. In 2022, his release clause was €60 million.

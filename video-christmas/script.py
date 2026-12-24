@@ -183,12 +183,12 @@ b("Good tidings. A Savior. A *birthday*. Do you hear it?", ["priene", "ai_shephe
 b("Those are the emperor's words. The words on the *stone*. And heaven has just taken them back.", "priene",
   ("pair", "PRIENE, 9 BC", "“…a savior… the beginning of the good tidings…”", "LUKE 2:10-11", "“…good tidings of great joy… a Saviour, which is Christ the Lord.”"), p=1.0, fx="hit")
 b("Then the sky *opens*.", "angels_host", ("verse", "Glory to God in the highest, and on earth peace, good will toward men.", "LUKE 2:14"), p=1.6, fx="choir")
-b("And far to the east, men who read the stars see one they've never seen before. They load their camels, and they *go*.", ["ai_magi", "magi_print"], ("verse", "…we have seen his star in the east, and are come to worship him.", "MATTHEW 2:2"))
+b("And far to the east, men who read the stars see one they've never seen before. They load their camels, and they *go*.", ["ai_magi", "magi_print", "magi_star"], ("verse", "…we have seen his star in the east, and are come to worship him.", "MATTHEW 2:2"))
 b("They bring gold, for a king. Frankincense, for God. And *myrrh*.", ["magi_paint", "gold_v", "magi_gift"], ("verse", "…they presented unto him gifts; gold, and frankincense, and myrrh.", "MATTHEW 2:11"), p=0.5)
 b("Myrrh is what you put on the *dead*.", "magi_gift", p=1.1, fx="drop")
 b("Imagine it. A mother opens a gift for her baby, and it smells like a *funeral*.", ["ai_mary_face", "magi_paint"], p=0.7)
 b("And in Jerusalem, a king named Herod hears that a king has been born. He doesn't bring a gift. He sends *soldiers*.", ["herod_magi", "roman_soldiers"], ("ref", "MATTHEW 2:16"), p=0.5, fx="heart")
-b("He was days old in this world, and the world was already trying to *kill* Him. Joseph wakes up in the dark, takes them both, and runs to Egypt.", ["flight_road", "flight_egypt"], ("ref", "MATTHEW 2:13-14"), p=0.8)
+b("He was days old in this world, and the world was already trying to *kill* Him. Joseph wakes up in the dark, takes them both, and runs to Egypt.", ["flight_road", "flight_paint", "flight_egypt"], ("ref", "MATTHEW 2:13-14"), p=0.8)
 b("An old man in the temple had already told her. He took the child in his arms, and then he looked at *her*.", ["simeon", "hayez_temple"], p=0.3)
 b("“Yea, a *sword* shall pierce through thy own soul also.”", "simeon", ("verse", "Yea, a sword shall pierce through thy own soul also…", "LUKE 2:35"), p=1.1, fx="heart")
 
@@ -198,7 +198,7 @@ b("Here's the honest answer. The Bible doesn't *say*. No day. No month.", ["bibl
 b("The oldest clear record we have of December twenty-fifth is a Roman calendar, from the year three hundred and fifty-*four*.", "chrono354", ("bigyear", "AD 354"), y=354,
   say="The oldest clear record we have of December twenty fifth is a Roman calendar, from the year three hundred and fifty four.")
 b("Before that, Christians guessed. Some said spring. Some said January. And for a long time, many didn't celebrate it at *all*.", ["catacomb", "candle_v"], p=0.4)
-b("And even the year is a little off. King Herod was still alive when Jesus was born, and most historians say Herod died in four B.C.", ["herod", "herod_magi"], y=-4,
+b("And even the year is a little off. King Herod was still alive when Jesus was born, and most historians say Herod died in four B.C.", ["herod", "jerusalem_old", "herod_magi"], y=-4,
   say="And even the year is a little off. King Herod was still alive when Jesus was born, and most historians say Herod died in four B C.")
 b("So the monk missed by a few *years*. Which means Jesus was probably born before… Christ.", ["ai_monk", "ai_monk_hand"], p=0.6, say="So the monk missed by a few years. Which means Jesus was probably born, before Christ.")
 b("Does that shake your faith? It shouldn't. If God wanted you to have the date, He would have *given* it to you.", ["ai_bethlehem", "bible_v"], p=0.4)
@@ -279,26 +279,30 @@ b("And while He hangs there, the soldiers sit on the ground and gamble for His *
   ("pair", "PSALM 22:18", "“They part my garments among them, and cast lots upon my vesture.”", "JOHN 19:24", "“…They parted my raiment among them…”"), p=0.7)
 b("Two criminals, one on each *side*.", ["ai_crosses", "three_crosses"], ("pair", "ISAIAH 53:12", "“…and he was numbered with the transgressors…”", "LUKE 23:33", "“…and the malefactors, one on the right hand, and the other on the left.”"), p=0.6)
 b("People walk by and laugh. If you're the Son of God, come *down*.", ["k_pharisees2", "cross_crowd"], ("ref", "MATTHEW 27:40"), p=0.4)
-b("He could have. That's what we have to understand. The nails were not what *held* Him there.", "k_cross_face", p=0.9)
+b("He could have. That's what we have to understand. The nails were not what *held* Him there.", ["k_cross_face", "crucifixion"], p=0.9)
 b("And with the breath He has left, He doesn't curse them. He *prays* for them.", "ai_thorns", p=0.4)
-b("“Father, *forgive* them; for they know not what they do.”", "k_cross_face2",
+b("“Father, *forgive* them; for they know not what they do.”", ["k_cross_face2", "ai_nail_hand"],
   ("pair", "ISAIAH 53:12", "“…and made intercession for the transgressors.”", "LUKE 23:34", "“Father, forgive them; for they know not what they do.”"), p=1.2, fx="bell")
-b("One of the criminals has been listening. He has no time left to fix anything. No baptism. No good works. Just a *sentence*.", ["k_thieves", "k_thief_good"], p=0.4)
-b("“Lord, *remember* me when thou comest into thy kingdom.”", "k_thief_good", ("verse", "Lord, remember me when thou comest into thy kingdom.", "LUKE 23:42"), p=0.8)
-b("“To day shalt thou be with me in *paradise*.”", "k_cross_light", ("verse", "Verily I say unto thee, To day shalt thou be with me in paradise.", "LUKE 23:43"), p=1.0, fx="bell", say="Today shalt thou be with me in paradise.")
+b("One of the criminals has been listening. He has no time left to fix anything. No baptism. No good works. Just a *sentence*.", ["k_thieves", "ai_crosses"], p=0.4)
+b("“Lord, *remember* me when thou comest into thy kingdom.”", ["k_thief_good", "three_crosses"], ("verse", "Lord, remember me when thou comest into thy kingdom.", "LUKE 23:42"), p=0.8)
+b("“To day shalt thou be with me in *paradise*.”", ["k_cross_light", "paradise"], ("verse", "Verily I say unto thee, To day shalt thou be with me in paradise.", "LUKE 23:43"), p=1.0, fx="bell", say="Today shalt thou be with me in paradise.")
 b("The gate that closed in Genesis just opened. And the first one we see go in is a *thief*.", ["expulsion", "three_crosses"], p=0.9)
-b("His mother is there. *Standing*. The sword Simeon talked about has finally come.", ["mater", "stabat"], ("ref", "JOHN 19:25"), p=0.9, fx="heart")
+b("His mother is there. *Standing*. The sword Simeon talked about has finally come.", ["mater", "stabat"], ("ref", "JOHN 19:25"), p=0.9, fx="heart", say="His mother is there. Standing. The sword Simmy-un talked about has finally come.")
 b("At noon, the sky goes *black*. On the night He was born, the night was full of light. On the day He dies, the day is full of night.", ["ai_crosses", "k_cross_dark", "shep_angel"],
   ("pair", "BETHLEHEM", "Light at midnight", "CALVARY", "Darkness at noon"), p=0.9, fx="drop")
 b("And out of that dark comes the loneliest sentence ever *spoken*.", "dark_v", p=0.4)
 b("“My God, my God, why hast thou *forsaken* me?”", "crucifixion", ("verse", "My God, my God, why hast thou forsaken me?", "MATTHEW 27:46"), p=1.3)
 b("He was left alone, so that you would never have to be. That's what love looks like when it's not a *feeling*.", ["crucifixion", "ai_alone"], p=0.7)
 b("Six hours. From nine in the morning until three in the afternoon. The One who made the oceans says, “I *thirst*.”", ["k_cross_sky", "sea_v"], ("verse", "…I thirst.", "JOHN 19:28"), p=0.9, fx="heart")
-b("“But God commendeth his love toward us, in that, while we were yet *sinners*, Christ died for us.”", "k_cross_light",
+b("“But God commendeth his love toward us, in that, while we were yet *sinners*, Christ died for us.”", ["k_cross_light", "crucifixion"],
   ("verse", "But God commendeth his love toward us, in that, while we were yet sinners, Christ died for us.", "ROMANS 5:8"), p=0.7)
 b("Not when we got better. Not when we said sorry. *While*.", "ai_crosses", ("punch", "WHILE"), p=0.8, fx="hit")
+b("If you've ever wondered what you're worth to God, don't look in the *mirror*. Look at the price.", ["reflect_v", "k_cross_light"], p=0.5)
+b("“Not redeemed with corruptible things, as silver and gold… but with the precious blood of Christ, as of a *lamb* without blemish.”", "lamb_paint",
+  ("verse", "…ye were not redeemed with corruptible things, as silver and gold… But with the precious blood of Christ, as of a lamb without blemish and without spot", "1 PETER 1:18-19"), p=0.9, fx="heart",
+  say="Not redeemed with corruptible things, as silver and gold, but with the precious blood of Christ, as of a lamb without blemish.")
 b("And then, one last *word*. In Greek, it's only one.", "dark_v", p=0.5, fx="drop")
-b("Tetelestai. “It is *finished*.”", "crucifixion", ("word", "τετέλεσται", "tetelestai", "IT IS FINISHED"), p=1.8, fx="bell", say="Teh-tell-ess-tie. It is finished.")
+b("Tetelestai. “It is *finished*.”", "crucifixion", ("word", "τετέλεσται", "tetelestai", "IT IS FINISHED"), p=1.8, fx="bell", say="Teh-teh-less-tie. It is finished.")
 b("He didn't say, I am finished. He said, *it* is finished. The thing He came to do. The name the angel gave Him. “He shall save his people from their sins.”", ["k_death", "joseph_dream"], ("ref", "JOHN 19:30"), p=0.6)
 b("And in the temple, the curtain that kept people away from God is torn in two. From the *top*.", ["k_veil", "temple_model"], ("verse", "…the veil of the temple was rent in twain from the top to the bottom…", "MATTHEW 27:51"), p=1.0, fx="tear")
 
@@ -307,7 +311,7 @@ b("They take Him *down*. And a rich man gives Him his own tomb.", ["deposition",
 b("Isaiah had seen that, too.", "isaiah_scroll2", ("pair", "ISAIAH 53:9", "“And he made his grave with the wicked, and with the rich in his death…”", "MATTHEW 27:57-60", "Joseph, a rich man, laid him in his own new tomb."), p=0.7)
 b("They bring myrrh. They wrap Him in linen *cloth*. They lay Him on stone, in a place that belongs to somebody else.", ["entombment", "ai_linen"], ("ref", "JOHN 19:39-40"), p=0.5)
 b("Cloth. Stone. Borrowed. *Myrrh*. You've seen this scene before.", ["ai_manger", "ai_linen"], ("pair", "THE MANGER", "Wrapped in cloth, laid on stone", "THE TOMB", "Wrapped in cloth, laid on stone"), p=1.1, fx="bell")
-b("Bethlehem was the rehearsal. And everybody thought the story ended the way it *began*: a silent night.", "k_tomb_closed", p=0.9)
+b("Bethlehem was the rehearsal. And everybody thought the story ended the way it *began*: a silent night.", ["k_tomb_closed", "tomb_lament"], p=0.9)
 b("Friday night. *Saturday*. Nothing.", "dark_v", p=1.8, fx="drop")
 b("And then, on Sunday, before the sun is up, some women walk to the tomb with *spices*. They're going to finish a funeral.", ["k_tomb_dawn", "women_tomb"], p=0.4)
 b("The stone is *gone*.", ["k_tomb_open", "ai_dawn"], p=0.8, fx="rise")
@@ -324,6 +328,12 @@ b("Thomas said he wouldn't believe it until he could touch the holes. And Jesus 
 b("The same hand. He's God. He could have healed it. He *kept* the scar.", "ai_scar_hand", p=0.6)
 b("“I have graven thee upon the palms of my *hands*.” Isaiah. Seven hundred years before.", "ai_scar_hand",
   ("verse", "Behold, I have graven thee upon the palms of my hands…", "ISAIAH 49:16"), p=1.3, fx="bell")
+b("And before He goes back to His Father, He takes them up a mountain, and gives them the whole *world*. “Go ye therefore, and teach all nations.”", ["great_commission", "earth_v"], ("ref", "MATTHEW 28:19"), p=0.4)
+b("Now look at something. On the first page of Matthew, the angel's name for the baby is Immanuel. God *with* us.", ["ai_birth", "gospel_open"], ("ref", "MATTHEW 1:23"), p=0.4)
+b("And these are the last words of the same *book*.", "ascension", p=0.4, fx="drop")
+b("“And, lo, I am *with* you alway, even unto the end of the world.”", "ascension",
+  ("pair", "MATTHEW, FIRST PAGE", "“…they shall call his name Emmanuel, which being interpreted is, God with us.”", "MATTHEW, LAST LINE", "“…and, lo, I am with you alway, even unto the end of the world.”"), p=1.0, fx="bell")
+b("He came at Christmas. And He never *left*.", ["ascension", "ai_alone"], p=1.2)
 
 # ── XI · THE ONES WHO SAW ─────────────────────────────────────────────────────────────────────────
 b("Now watch the men who *ran*.", ["peter_denial", "locked_door"], ("chapter", "XI", "THE ONES WHO SAW"), ch="The apostles who wouldn't take it back", p=0.5, y=33)
@@ -378,17 +388,18 @@ b("But let me ask you something. What good is it to have His birthday on your ca
 b("Because the angel didn't say He came to give us a *holiday*.", "tree_v", p=0.4)
 b("You know what sin is. I don't have to explain it. It's the thing you thought of when I *said* it.", ["ai_alone", "reflect_v"], p=0.9)
 b("And you've tried. You've tried to forget it. You've tried to be good enough to *balance* it. And it doesn't come off.", ["washing_v", "ai_alone"], p=0.6)
-b("“For the wages of sin is death; but the gift of God is eternal *life* through Jesus Christ our Lord.”", "gift_v",
+b("“For the wages of sin is death; but the gift of God is eternal *life* through Jesus Christ our Lord.”", ["gift_v", "tree_v"],
   ("verse", "For the wages of sin is death; but the gift of God is eternal life through Jesus Christ our Lord.", "ROMANS 6:23"), p=0.7, fx="bell")
 b("Wages are what you earn. A gift is what somebody *else* paid for.", "gift_v", p=0.8)
 b("Death came to your door. And there was blood on the *wood*.", ["passover_door", "ai_crosses"], ("triad", "LAMB", "BLOOD", "WOOD"), p=1.0, fx="heart")
-b("“The blood of Jesus Christ his Son cleanseth us from *all* sin.”", "k_cross_light", ("verse", "…the blood of Jesus Christ his Son cleanseth us from all sin.", "1 JOHN 1:7"), p=0.7)
+b("“The blood of Jesus Christ his Son cleanseth us from *all* sin.”", ["k_cross_light", "ai_crosses"], ("verse", "…the blood of Jesus Christ his Son cleanseth us from all sin.", "1 JOHN 1:7"), p=0.7)
 b("*All*. Not the small ones. Not only the old ones. The one you've never told *anyone*.", "ai_alone", ("punch", "ALL"), p=0.9, fx="hit")
 b("“Unto him that loved us, and *washed* us from our sins in his own blood.”", "water_v", ("verse", "…Unto him that loved us, and washed us from our sins in his own blood…", "REVELATION 1:5"), p=0.8, fx="bell")
 b("Loved, and then washed. In that order. He didn't clean you up so that He could love *you*.", "ai_scar_hand", p=0.9)
 b("And that's why death isn't the end of this story. He went into it, and He came out the *other side*.", ["ai_dawn", "anastasis"],
   ("verse", "I am the resurrection, and the life: he that believeth in me, though he were dead, yet shall he live.", "JOHN 11:25"), p=0.7)
 b("He took the worst thing the world could do, and He turned it into a *door*.", ["k_tomb_open", "ai_dawn"], p=0.8)
+b("“O death, where is thy *sting*? O grave, where is thy victory?”", ["k_tomb_empty", "ai_dawn"], ("verse", "O death, where is thy sting? O grave, where is thy victory?", "1 CORINTHIANS 15:55"), p=0.8, fx="joy")
 b("So that empty chair at your table this year, if they were in Christ, is not a *goodbye*.", ["chair_v", "ai_alone"], p=0.9)
 b("There's one more thing Isaiah *wrote*. It's in the first chapter. And I think it's the most beautiful Christmas verse nobody reads at Christmas.", ["ai_isaiah_write", "isaiah_scroll"], p=0.6, y=-740)
 b("“Come now, and let us reason together, saith the LORD: though your sins be as *scarlet*…", "scarlet_v",

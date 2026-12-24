@@ -5,16 +5,18 @@ Uso:
   python3 render.py video out.mp4 [--short t0:t1] [--workers 4]
 
 Novidades deste vídeo:
-  linha de som   onda dourada no rodapé; a amplitude é o campo `h` do roteiro (1 = Salomão ouve, 0 = linha reta).
-                 O card ("wave",) leva a mesma onda para o centro da tela.
-  cor por ato    MOOD: ouro (I a III), brasa (IV a VI), cinza (VII e VIII), noite (IX), aurora (X). Transição de 2 s.
-  ("pair", …)    dois versículos lado a lado, a palavra em comum em dourado; o segundo entra na metade da fala.
-  ("hill", n)    corte do terreno: templo, vale do Cedrom e o monte (1 = altares de Salomão, 2 = noite do Getsêmani).
+  linha do tempo  fio dourado no rodapé com a estrela no centro (o nascimento). O marcador desliza até o ano da cena
+                  (campo `y` do roteiro). Não é cronômetro: só anda quando a história muda de época.
+  profundidade    as cenas de IA (d3=...) ganham câmera em 2,5D: um mapa de profundidade move perto e longe em ritmos diferentes.
+  partículas      neve, poeira de luz, brasas ou chuva sobre a cena (px="snow" | "dust" | "embers" | "rain").
+  ("bigyear", …)  o ano, grande, no centro. ("quote", texto, fonte) citação de documento antigo.
+  cor por ato     MOOD por capítulo e MOOD_AT por fala. Transição de 2 s.
 """
 import json, math, os, re, subprocess, sys, hashlib
 import numpy as np
 import cv2
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
+Image.MAX_IMAGE_PIXELS = None
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
@@ -26,7 +28,8 @@ NARR = os.path.join(WORK, "narr")
 FPS = 30
 W, H = 1920, 1080
 XF = 0.45            # crossfade
-LONG_XF = {("ai_young_face", "ai_old_face2"): 1.9, ("ai_hill_dusk", "ai_hill_night2"): 2.1}      # transformações
+LONG_XF = {("ai_baby_hand", "ai_nail_hand"): 1.7, ("ai_manger", "ai_linen"): 1.9, ("ai_manger", "ai_manger_shadow"): 1.6,
+           ("scarlet_v", "snow_v"): 2.2, ("k_tomb_open", "ai_dawn"): 1.2}      # transformações
 FONT = "/root/fonts"
 CREAM = (240, 230, 208)
 GOLD = (214, 168, 74)
@@ -50,7 +53,7 @@ FILM_MAX = 2.8
 def timeline():
     timing = json.load(open(os.path.join(NARR, "timing.json")))
     t = 0.7
-    beats, shots = [], []
+    beats, shots, used = [], [], {}
     for i, bt in enumerate(script.B):
         card = bt["card"]
         if card and card[0] == "chapter" and i > 0:
@@ -58,8 +61,12 @@ def timeline():
         d = timing[str(i)]["dur"]
         end = t + d + bt["p"]
         beats.append(dict(i=i, start=round(t, 3), adur=d, end=round(end, 3), card=card, fx=bt["fx"],
-                          text=bt["t"], ch=bt["ch"], h=bt.get("h")))
-        keys = bt["v"]
+                          text=bt["t"], ch=bt["ch"], y=bt.get("y")))
+        keys = []
+        for k in bt["v"]:                                   # a mesma cena volta com outro enquadramento
+            u_ = used.get(k, 0)
+            used[k] = u_ + 1
+            keys.append(f"{k}#{u_ % assets.variants(k)}")
         n = len(keys)
         span = end - t
         # takes de filme ficam no máximo FILM_MAX s; a sobra vai para as imagens do mesmo beat
@@ -216,6 +223,63 @@ def view(arr, ps, z, cx, cy, fw, fh):
     return cv2.warpAffine(arr, M, (fw, fh), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
 
 
+_DEPTH = {}
+
+
+def depth_of(key, arr):
+    """mapa de profundidade 0..1 (1 = perto) alinhado com a imagem já preparada; guarda em cache no disco"""
+    if key in _DEPTH:
+        return _DEPTH[key]
+    os.makedirs(os.path.join(WORK, "depth"), exist_ok=True)
+    tag = hashlib.md5(cv2.resize(arr, (64, 36), interpolation=cv2.INTER_AREA).tobytes()).hexdigest()[:10]
+    fn = os.path.join(WORK, "depth", f"{key}_{tag}.npy")
+    if os.path.exists(fn):
+        d = np.load(fn)
+    else:
+        import onnxruntime as ort
+        so = ort.SessionOptions()
+        so.intra_op_num_threads = 2
+        ses = ort.InferenceSession(os.path.join(WORK, "depth.onnx"), so, providers=["CPUExecutionProvider"])
+        x = cv2.resize(arr, (924, 518), interpolation=cv2.INTER_AREA)[..., ::-1].astype(np.float32) / 255.0
+        x = ((x - np.array([0.485, 0.456, 0.406], np.float32)) / np.array([0.229, 0.224, 0.225], np.float32)).transpose(2, 0, 1)[None]
+        d = np.asarray(ses.run(None, {ses.get_inputs()[0].name: x})[0]).squeeze().astype(np.float32)
+        lo, hi = np.percentile(d, 2), np.percentile(d, 98)
+        d = np.clip((d - lo) / (hi - lo + 1e-6), 0, 1)
+        d = cv2.dilate(d, np.ones((7, 7), np.uint8))                # a borda do objeto anda junto com ele
+        d = cv2.GaussianBlur(d, (0, 0), 7)
+        np.save(fn + f".{os.getpid()}.npy", d)
+        os.replace(fn + f".{os.getpid()}.npy", fn)
+    if len(_DEPTH) > 10:
+        _DEPTH.pop(next(iter(_DEPTH)))
+    _DEPTH[key] = d
+    return d
+
+
+_GRID = {}
+
+
+def view3d(arr, d, ps, z, cx, cy, fw, fh, tx, ty, tz):
+    """view() com paralaxe: tx, ty = deslocamento do primeiro plano em pixels de tela; tz = zoom extra do primeiro plano"""
+    Ph, Pw = arr.shape[:2]
+    vw, vh = fw * ps / z, fh * ps / z
+    x0 = min(max(cx * Pw - vw / 2, 0), max(0, Pw - vw))
+    y0 = min(max(cy * Ph - vh / 2, 0), max(0, Ph - vh))
+    k = z / ps
+    if (fw, fh) not in _GRID:
+        X, Y = np.meshgrid(np.arange(fw, dtype=np.float32), np.arange(fh, dtype=np.float32))
+        _GRID[(fw, fh)] = (X, Y)
+    X, Y = _GRID[(fw, fh)]
+    dh, dw = d.shape
+    q = 4                                                           # a profundidade é suave: calcula em 1/4 e amplia
+    M = np.float32([[k * Pw / dw / q, 0, -x0 * k / q], [0, k * Ph / dh / q, -y0 * k / q]])
+    D = cv2.warpAffine(d, M, (fw // q, fh // q), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
+    D = cv2.resize(D, (fw, fh), interpolation=cv2.INTER_LINEAR) - 0.42
+    r = 1.0 - tz * D
+    mx = x0 + (fw / 2 + (X - fw / 2) * r - tx * D) / k
+    my = y0 + (fh / 2 + (Y - fh / 2) * r - ty * D) / k
+    return cv2.remap(arr, mx, my, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
+
+
 def ease(u):
     return u * u * (3 - 2 * u) * 0.35 + u * 0.65
 
@@ -241,7 +305,70 @@ def render_image_shot(shot, t, fw, fh):
         z, cx, cy = zr[1] * 0.98, fx, fy + amp - 2 * amp * u
     else:  # down
         z, cx, cy = zr[1] * 0.98, fx, fy - amp + 2 * amp * u
+    d3 = a.get("d3")
+    if d3 and SHORT is None:
+        s_ = u - 0.5
+        sx, sy = {"lr": (-1, 0.15), "rl": (1, 0.15), "up": (0.1, -1), "down": (0.1, 1)}.get(m, ((-1, 0.2) if hash_bit(shot) else (1, 0.2)))
+        g = 46.0 * d3
+        out = view3d(arr, depth_of(shot["key"], arr), ps, z, cx, cy, fw, fh, sx * g * s_ * 2, sy * g * 0.5 * s_ * 2,
+                     0.075 * d3 * (s_ if m != "out" else -s_) * 2)
+        return out
     return view(arr, ps, z, cx, cy, fw, fh)
+
+
+def hash_bit(shot):
+    return int(hashlib.md5((shot["key"] + str(shot["n"])).encode()).hexdigest(), 16) & 1
+
+
+# ── partículas ────────────────────────────────────────────────────────────────────────────────────
+_PT = {}
+
+
+def particles(img, t, kind, seed=0):
+    """soma pontos de luz macios sobre a cena; determinístico em t (blocos paralelos dão o mesmo quadro)"""
+    fh, fw = img.shape[:2]
+    q = 2
+    w_, h_ = fw // q, fh // q
+    n = {"snow": 150, "dust": 70, "embers": 80, "rain": 170}[kind]
+    if (kind, seed) not in _PT:
+        r = np.random.default_rng(abs(hash_s(kind + str(seed))) % (2 ** 32))
+        _PT[(kind, seed)] = r.random((n, 6)).astype(np.float32)
+    P = _PT[(kind, seed)]
+    lay = np.zeros((h_, w_), np.float32)
+    dep = 0.35 + 0.65 * P[:, 2] ** 2                                # perto = maior, mais rápido
+    if kind == "snow":
+        x = P[:, 0] * 1.2 - 0.1 + 0.018 * np.sin(t * (0.5 + P[:, 3]) + 6.28 * P[:, 4]) + 0.012 * t * dep
+        y = P[:, 1] + t * 0.085 * dep
+        rad, al, col = 1.0 + 3.0 * dep ** 2, 0.30 + 0.45 * P[:, 5], (255, 250, 244)
+    elif kind == "dust":
+        x = P[:, 0] + 0.03 * np.sin(t * 0.21 * (0.5 + P[:, 3]) + 6.28 * P[:, 4])
+        y = P[:, 1] - 0.012 * t * dep + 0.02 * np.sin(t * 0.3 + 6.28 * P[:, 5])
+        rad, al, col = 0.8 + 1.8 * dep ** 2, (0.10 + 0.32 * P[:, 5]) * (0.55 + 0.45 * np.sin(t * (0.6 + P[:, 3]) + 6.28 * P[:, 4])), (150, 208, 255)
+    elif kind == "embers":
+        x = P[:, 0] + 0.05 * np.sin(t * (0.7 + P[:, 3]) + 6.28 * P[:, 4])
+        y = P[:, 1] - t * 0.16 * dep
+        rad, al, col = 0.8 + 1.5 * dep, (0.35 + 0.6 * P[:, 5]) * (0.6 + 0.4 * np.sin(t * 7 * (0.5 + P[:, 3]) + 6.28 * P[:, 4])), (50, 140, 255)
+    else:
+        x = P[:, 0] * 1.2 - 0.02 * t
+        y = P[:, 1] + t * (1.3 + 0.9 * dep)
+        rad, al, col = None, 0.10 + 0.16 * P[:, 5], (235, 225, 215)
+    x, y = (x % 1.0) * w_, (y % 1.0) * h_
+    if rad is None:
+        for i in range(n):
+            L = int(14 + 26 * dep[i])
+            cv2.line(lay, (int(x[i]), int(y[i])), (int(x[i]) - 3, int(y[i]) + L), float(al[i]), 1, cv2.LINE_AA)
+    else:
+        for i in range(n):
+            if al[i] > 0.02:
+                cv2.circle(lay, (int(x[i] * 8), int(y[i] * 8)), max(4, int(rad[i] * 8)), float(al[i]), -1, cv2.LINE_AA, 3)
+        lay = cv2.GaussianBlur(lay, (0, 0), 1.1) + cv2.GaussianBlur(lay, (0, 0), 5.0) * 0.8
+    lay = cv2.resize(lay, (fw, fh), interpolation=cv2.INTER_LINEAR)
+    add_ = cv2.merge([lay * c for c in col])
+    return np.clip(img.astype(np.float32) + add_, 0, 255).astype(np.uint8)
+
+
+def hash_s(s_):
+    return int(hashlib.md5(s_.encode()).hexdigest()[:8], 16)
 
 
 def frame_no(local):
@@ -358,9 +485,8 @@ def film_look(img, a, n):
 
 def render_shot(shot, t, fw, fh):
     a = assets.get(shot["key"])
-    if a["f"].endswith(".mp4"):
-        return render_video_shot(shot, t, fw, fh)
-    return render_image_shot(shot, t, fw, fh)
+    out = render_video_shot(shot, t, fw, fh) if a["f"].endswith(".mp4") else render_image_shot(shot, t, fw, fh)
+    return particles(out, t, a["px"], a.get("ps", 0)) if a.get("px") else out
 
 
 # ── overlays (cards) ──────────────────────────────────────────────────────────────────────────────
@@ -406,7 +532,7 @@ def spaced(draw, xy, text, f, fill, sp=0.18, anchor="l"):
     return total
 
 
-PAIR_GOLD = {"loved"}
+PAIR_GOLD = set()
 
 
 def pool(im, sc, grow=80, alpha=205, blur=54):
@@ -426,123 +552,6 @@ def pool(im, sc, grow=80, alpha=205, blur=54):
     return Image.alpha_composite(base, im)
 
 
-def _terrain(n):
-    """perfil do terreno olhando para o norte: templo à esquerda (oeste), Cedrom no meio, Oliveiras à direita (leste)"""
-    x = np.linspace(0, 1, n)
-    px = [0.0, 0.08, 0.14, 0.36, 0.42, 0.50, 0.58, 0.70, 0.80, 0.90, 1.0]
-    py = [0.60, 0.56, 0.515, 0.515, 0.60, 0.775, 0.62, 0.45, 0.415, 0.47, 0.55]
-    y = np.interp(x, px, py)
-    k = np.hanning(max(3, n // 14))
-    return np.convolve(np.pad(y, len(k) // 2, mode="edge"), k / k.sum(), mode="same")[len(k) // 2:len(k) // 2 + n]
-
-
-def hill_layers(stage, fw, fh, dur):
-    S = 2                                                # desenha em 2x e reduz (bordas lisas)
-    gw, gh = fw * S, fh * S
-    u = gw / 1920
-    ter = _terrain(gw) * gh
-    X = lambda f_: f_ * gw
-    Y = lambda f_: float(ter[min(gw - 1, max(0, int(f_ * gw)))])
-    night = stage == 2
-
-    def blank():
-        im_ = Image.new("RGBA", (gw, gh), (0, 0, 0, 0))
-        return im_, ImageDraw.Draw(im_)
-
-    def out(im_):
-        return np.asarray(im_.resize((fw, fh), Image.LANCZOS))
-
-    v = np.linspace(0, 1, gh)[:, None]
-    stops = ([(0, (7, 11, 24)), (0.45, (16, 26, 50)), (0.8, (34, 48, 78)), (1, (34, 48, 78))] if night else
-             [(0, (20, 15, 20)), (0.30, (58, 30, 26)), (0.52, (150, 76, 34)), (1, (170, 92, 40))])
-    sky = np.stack([np.interp(v[:, 0], [a_ for a_, _ in stops], [c_[k_] for _, c_ in stops]) for k_ in range(3)], -1)
-    base = np.repeat(sky[:, None, :], gw, 1).astype(np.uint8)
-    im = Image.fromarray(np.dstack([base, np.full((gh, gw), 255, np.uint8)]), "RGBA")
-    d = ImageDraw.Draw(im)
-    if night:
-        rng = np.random.default_rng(3)
-        for _ in range(170):
-            sx, sy, r_ = rng.uniform(0, gw), rng.uniform(0, gh * 0.42), rng.uniform(0.8, 2.2) * u
-            d.ellipse([sx - r_, sy - r_, sx + r_, sy + r_], fill=(226, 232, 246, int(rng.uniform(90, 230))))
-        glow, dg = blank()                               # Páscoa = lua cheia
-        mx, my = X(0.515), gh * 0.20
-        for r_, al in ((150, 26), (100, 40), (66, 70)):
-            dg.ellipse([mx - r_ * u, my - r_ * u, mx + r_ * u, my + r_ * u], fill=(214, 224, 244, al))
-        im = Image.alpha_composite(im, glow.filter(ImageFilter.GaussianBlur(26 * u)))
-        d = ImageDraw.Draw(im)
-        d.ellipse([mx - 40 * u, my - 40 * u, mx + 40 * u, my + 40 * u], fill=(236, 238, 240, 255))
-    far = gh * 0.60 + np.sin(np.linspace(0, 9, gw)) * 14 * u + np.sin(np.linspace(0, 23, gw)) * 6 * u    # serra ao fundo
-    d.polygon([(0, gh)] + [(i_, far[i_]) for i_ in range(0, gw, 6)] + [(gw, gh)], fill=(24, 34, 58, 255) if night else (104, 54, 32, 255))
-    ink = (11, 15, 25, 255) if night else (28, 17, 15, 255)
-    d.polygon([(0, gh)] + [(i_, ter[i_]) for i_ in range(0, gw, 3)] + [(gw, gh)], fill=ink)
-    rim = (92, 110, 150, 255) if night else (214, 140, 66, 255)
-    d.line([(i_, ter[i_]) for i_ in range(0, gw, 3)], fill=rim, width=int(3 * u))
-    # templo: plataforma, casa, pórtico, colunas, porta acesa
-    ty, tx = Y(0.25) + 2 * u, X(0.25)
-    body = (52, 60, 84, 255) if night else (92, 58, 36, 255)
-    d.rectangle([tx - 190 * u, ty - 16 * u, tx + 190 * u, ty + 6 * u], fill=body)
-    d.rectangle([tx - 130 * u, ty - 118 * u, tx + 70 * u, ty - 14 * u], fill=body)
-    d.rectangle([tx + 66 * u, ty - 158 * u, tx + 118 * u, ty - 14 * u], fill=body)
-    for k_ in range(5):
-        wx = tx - (112 - 38 * k_) * u
-        d.rectangle([wx, ty - 98 * u, wx + 9 * u, ty - 74 * u], fill=GOLD + (255,))
-    for px_ in (132, 152):
-        d.rectangle([tx + px_ * u, ty - 92 * u, tx + (px_ + 9) * u, ty - 14 * u], fill=GOLD + (255,))
-        d.rectangle([tx + (px_ - 3) * u, ty - 100 * u, tx + (px_ + 12) * u, ty - 90 * u], fill=GOLD + (255,))
-    L = lambda s_: font("Oswald.ttf", int(s_ * u), "Medium")
-
-    def label(d_, fx_, y_, big_, small_):
-        spaced(d_, (X(fx_), y_), big_, L(30), CREAM + (255,), 0.30, "m")
-        spaced(d_, (X(fx_), y_ + 46 * u), small_, font("Oswald.ttf", int(21 * u), "Regular"), GOLD + (255,), 0.30, "m")
-
-    label(d, 0.25, gh * 0.245 if not night else gh * 0.27, "THE TEMPLE", "BUILT BY SOLOMON" if not night else "JERUSALEM")
-    first = [(out(im), 0.0, 0.9)]
-    im, d = blank()
-    label(d, 0.50, gh * 0.635, "KIDRON", "VALLEY")
-    valley = out(im)
-    im, d = blank()
-    if not night:
-        for k_, fx_ in enumerate((0.735, 0.80, 0.865)):                      # três altares acesos
-            ax, ay = X(fx_), Y(fx_) + 3 * u
-            d.polygon([(ax - 30 * u, ay), (ax - 23 * u, ay - 44 * u), (ax + 23 * u, ay - 44 * u), (ax + 30 * u, ay)], fill=(74, 44, 30, 255))
-            gl, dg = blank()
-            dg.ellipse([ax - 74 * u, ay - 146 * u, ax + 74 * u, ay - 4 * u], fill=(255, 120, 30, 120))
-            im = Image.alpha_composite(im, gl.filter(ImageFilter.GaussianBlur(26 * u)))
-            d = ImageDraw.Draw(im)
-            for w_, h_, c_ in ((21, 74, (232, 96, 24)), (13, 50, (255, 170, 50)), (6, 26, (255, 232, 160))):
-                fl = [(ax + w_ * u * np.sin(a_) * (1 - max(0, -np.cos(a_ + np.pi)) * 0.0) * (1 if np.cos(a_) < 0 else 1 - np.cos(a_) ** 2 * 0.9),
-                       ay - 46 * u - h_ * u * (0.32 + 0.0) - np.cos(a_) * h_ * u * (0.62 if np.cos(a_) > 0 else 0.32)) for a_ in np.linspace(0, 2 * np.pi, 48)]
-                d.polygon(fl, fill=c_ + (255,))
-        label(d, 0.80, gh * 0.175, "THE HILL", "“BEFORE JERUSALEM” · 1 KINGS 11:7")
-    else:
-        for fx_, sz in ((0.665, 0.8), (0.715, 1.0), (0.855, 1.05), (0.905, 0.8)):   # oliveiras
-            ax, ay = X(fx_), Y(fx_) + 4 * u
-            d.line([(ax, ay), (ax - 6 * u * sz, ay - 40 * u * sz), (ax + 4 * u * sz, ay - 70 * u * sz)], fill=(9, 14, 24, 255), width=int(15 * u * sz))
-            for dx, dy, r_ in ((-46, -88, 26), (-20, -110, 30), (14, -118, 32), (46, -96, 28), (0, -86, 34)):
-                d.ellipse([ax + (dx - r_) * u * sz, ay + (dy - r_ * 0.72) * u * sz, ax + (dx + r_) * u * sz, ay + (dy + r_ * 0.72) * u * sz], fill=(9, 14, 24, 255))
-        ax, ay = X(0.785), Y(0.785)
-        gl, dg = blank()
-        dg.ellipse([ax - 110 * u, ay - 120 * u, ax + 110 * u, ay + 40 * u], fill=GOLD + (120,))
-        im = Image.alpha_composite(im, gl.filter(ImageFilter.GaussianBlur(34 * u)))
-        d = ImageDraw.Draw(im)
-        d.ellipse([ax - 8 * u, ay - 24 * u, ax + 8 * u, ay - 8 * u], fill=(255, 236, 190, 255))
-        label(d, 0.785, gh * 0.215, "MOUNT OF OLIVES", "LUKE 22:39")
-    hill = out(im)
-    im, d = blank()
-    x0, y0, x1, y1 = X(0.715), Y(0.715) - 60 * u, X(0.25) + 130 * u, Y(0.25) - 130 * u                 # linha de visão
-    nseg = 26
-    for k_ in range(nseg):
-        a_, b_ = k_ / nseg, (k_ + 0.5) / nseg
-        d.line([(x0 + (x1 - x0) * a_, y0 + (y1 - y0) * a_), (x0 + (x1 - x0) * b_, y0 + (y1 - y0) * b_)], fill=CREAM + (230,), width=int(3 * u))
-    sight = out(im)
-    if night:                                            # o mapa do pôr do sol volta e anoitece diante do espectador
-        day = hill_layers(1, fw, fh, 0.0)[:3]
-        full = Image.alpha_composite(Image.alpha_composite(Image.fromarray(first[0][0], "RGBA"), Image.fromarray(valley, "RGBA")),
-                                     Image.fromarray(hill, "RGBA"))
-        return [(a_, 0.0, sc_) for a_, _, sc_ in day] + [(np.asarray(full), 1.15, 0.0)]
-    return first + [(valley, dur * 0.20, 0.0), (hill, dur * 0.45, 0.0), (sight, dur * 0.68, 0.0)]
-
-
 def card_layers(card, fw, fh, dur):
     """→ lista de (rgba np, appear_at_rel, scrim) ; rgba do tamanho do quadro"""
     typ = card[0]
@@ -554,7 +563,7 @@ def card_layers(card, fw, fh, dur):
         im = Image.new("RGBA", (fw, fh), (0, 0, 0, 0))
         return im, ImageDraw.Draw(im)
 
-    if typ == "verse":
+    if typ in ("verse", "quote"):
         _, text, ref = card
         im, d = new()
         n = len(text)
@@ -572,6 +581,19 @@ def card_layers(card, fw, fh, dur):
             d.text((fw / 2, y), ln, font=f, fill=CREAM + (255,), anchor="ma")
             y += lh
         layers.append((np.asarray(pool(im, sc)), 0.0, 0.34))
+    elif typ == "bigyear":
+        im, d = new()
+        num = card[1].replace("AD ", "").replace(" BC", "")
+        f = font("Oswald.ttf", int(330 * sc), "Bold")
+        x, y = fw / 2, fh * 0.44
+        d.text((x, y), num, font=f, fill=GOLD + (255,), anchor="mm")
+        w2 = d.textlength(num, font=f) / 2
+        fe = font("Oswald.ttf", int(62 * sc), "Medium")
+        if card[1].startswith("AD "):
+            d.text((x - w2 - 34 * sc, y + 108 * sc), "AD", font=fe, fill=CREAM + (255,), anchor="rs")
+        elif card[1].endswith(" BC"):
+            d.text((x + w2 + 34 * sc, y + 108 * sc), "BC", font=fe, fill=CREAM + (255,), anchor="ls")
+        layers.append((np.asarray(pool(im, sc, 120, 200, 80)), 0.0, 0.42))
     elif typ == "punch":
         im, d = new()
         txt = card[1]
@@ -611,7 +633,7 @@ def card_layers(card, fw, fh, dur):
             cx = fw * (0.27 if j == 0 else 0.73) if not vertical else fw / 2
             top = fh * 0.34 if not vertical else fh * (0.28 if j == 0 else 0.52)
             spaced(d, (cx, top), r_, fr, GOLD + (255,), 0.32, "m")
-            lines = wrap_bal(d, "“" + tx.replace("*", "") + "”", f, int(fw * (0.36 if not vertical else 0.84)))
+            lines = wrap_bal(d, tx.replace("*", ""), f, int(fw * (0.36 if not vertical else 0.84)))
             y = top + 72 * sc
             for ln in lines:
                 x = cx - d.textlength(ln, font=f) / 2
@@ -624,8 +646,6 @@ def card_layers(card, fw, fh, dur):
                 d.line([(fw / 2, fh * 0.32), (fw / 2, fh * 0.62)], fill=GOLD + (170,), width=max(2, int(2 * sc)))
             layers.append((np.asarray(pool(im, sc, 60, 190)), 0.02 if j == 0 else dur * 0.46, 0.45))
         layers.insert(0, (np.zeros((fh, fw, 4), np.uint8), 0.0, 0.45))
-    elif typ == "hill":
-        layers += hill_layers(card[1], fw, fh, dur)
     elif typ == "word":
         _, heb, tl, gloss = card
         im, d = new()
@@ -770,7 +790,7 @@ def card_layers(card, fw, fh, dur):
     elif typ == "challenge":
         refs = card[1]
         im, d = new()
-        spaced(d, (fw / 2, fh * 0.24), "THIS WEEK", font("Oswald.ttf", int(32 * sc), "Medium"), GOLD + (255,), 0.4, "m")
+        spaced(d, (fw / 2, fh * 0.24), "BEFORE THE PRESENTS", font("Oswald.ttf", int(32 * sc), "Medium"), GOLD + (255,), 0.4, "m")
         for j, r in enumerate(refs):
             im_j, d_j = new()
             d_j.text((fw / 2, fh * 0.36 + j * 120 * sc), r, font=font("PlayfairDisplay.ttf", int(76 * sc), "Bold"),
@@ -865,10 +885,10 @@ def blend(frame, ov, alpha):
     frame[y0:y0 + h, x0:x0 + w] = (reg * (1 - a) + rgb * a).astype(np.uint8)
 
 
-NO_CAPTION = {"verse", "punch", "title", "triad", "math", "letters", "challenge", "pair"}
+NO_CAPTION = {"quote", "verse", "punch", "title", "triad", "math", "letters", "challenge", "pair"}
 
 
-FULL = {"verse", "punch", "title", "triad", "word", "number", "pair", "challenge"}      # cards que ocupam o centro
+FULL = {"bigyear", "quote", "verse", "punch", "title", "triad", "word", "number", "pair", "challenge"}      # cards que ocupam o centro
 
 
 def build_overlays(tl, fw, fh, near=None):
@@ -901,7 +921,7 @@ def build_overlays(tl, fw, fh, near=None):
                     t0 += 0.32
             for arr, rel, scrim in card_layers(card, fw, fh, dur):
                 ovs.append(dict(t0=t0 + rel, t1=t1, ov=crop_rgba(arr), scrim=scrim if rel == 0 else 0.0,
-                                fade=0.75 if typ == "hill" and rel > 0 else 0.35, beat=bt["i"]))
+                                fade=0.35, beat=bt["i"]))
         if not card or card[0] not in NO_CAPTION:
             chunks = caption_chunks(bt["text"])
             total_c = sum(sum(len(w_) + 1 for w_, _ in c) for c in chunks)
@@ -928,11 +948,16 @@ def vignette(fw, fh, strength=0.55):
 
 
 # cor por ato: (preto RGB, branco RGB, saturação)
-MOODS = {"gold": ((11, 9, 8), (255, 246, 226), 1.0), "ember": ((24, 9, 5), (255, 212, 168), 0.72),
-         "ash": ((12, 13, 15), (224, 224, 222), 0.30), "night": ((5, 11, 26), (204, 221, 247), 0.62),
-         "dawn": ((12, 10, 8), (255, 243, 222), 0.95)}
-CH_MOOD = {None: "ember", "I": "gold", "II": "gold", "III": "gold", "IV": "ember", "V": "ember", "VI": "ember",
-           "VII": "ash", "VIII": "ash", "IX": "night", "X": "dawn"}
+MOODS = {"gold": ((11, 9, 8), (255, 246, 226), 1.0), "ember": ((22, 9, 5), (255, 218, 178), 0.80),
+         "ash": ((12, 13, 15), (224, 224, 222), 0.34), "night": ((6, 11, 24), (214, 226, 247), 0.78),
+         "cross": ((11, 11, 13), (232, 224, 212), 0.50), "dawn": ((12, 10, 8), (255, 243, 222), 1.0)}
+CH_MOOD = {None: "gold", "I": "gold", "II": "gold", "III": "ash", "IV": "dawn", "V": "night", "VI": "gold", "VII": "dawn",
+           "VIII": "ember", "IX": "cross", "X": "cross", "XI": "gold", "XII": "ember", "XIII": "dawn", "XIV": "dawn"}
+# viradas de cor dentro do capítulo (trecho da fala → clima)
+MOOD_AT = {"There was a time when": "ember", "He started the count again": "gold", "But then Isaiah writes a page": "ash",
+           "So it happens where the animals eat": "gold", "And in Jerusalem, a king named Herod": "ash",
+           "He was led as a sheep to the slaughter": "gold", "And then, on Sunday": "dawn", "Rome tried to stop it": "ember",
+           "He'd count the years from": "dawn", "In nineteen fourteen": "night", "But a birthday doesn't split time": "gold"}
 _LUMA = np.array([0.114, 0.587, 0.299], np.float32)
 
 
@@ -943,45 +968,88 @@ def tint(img, lo, hi, sat):
     return cv2.LUT(cv2.transform(img, M), lut.reshape(1, 256, 3))
 
 
-def hearing_line(img, t, h, big=False, alpha=1.0):
-    """onda dourada: h=1 viva, h=0 linha reta"""
+def year_x(y):
+    """ano → posição 0..1 no fio (0,5 = o nascimento). Raiz: os anos perto de Cristo ficam mais abertos."""
+    y = max(-2000, min(2026, y))
+    v = 0.5 * (abs(y) / 2000.0) ** 0.6 if y < 0 else 0.5 * (y / 2026.0) ** 0.6
+    return 0.5 - v if y < 0 else 0.5 + v
+
+
+def year_label(y):
+    return "THE BIRTH" if y == 0 else f"{-y} BC" if y < 0 else (f"AD {y}" if y < 1000 else str(y))
+
+
+_YL = {}
+
+
+def label_sprite(txt, fw):
+    if (txt, fw) not in _YL:
+        sc = fw / 1920
+        im = Image.new("RGBA", (int(300 * sc), int(34 * sc)), (0, 0, 0, 0))
+        d = ImageDraw.Draw(im)
+        f = font("Oswald.ttf", int(19 * sc), "Medium")
+        spaced(d, (im.size[0] / 2 + 1, 5 * sc + 1), txt, f, (0, 0, 0, 190), 0.22, "m")
+        spaced(d, (im.size[0] / 2, 5 * sc), txt, f, CREAM + (255,), 0.22, "m")
+        a = np.asarray(im)
+        _YL[(txt, fw)] = (cv2.cvtColor(np.ascontiguousarray(a[..., :3]), cv2.COLOR_RGB2BGR).astype(np.float32),
+                          a[..., 3:4].astype(np.float32) / 255.0)
+    return _YL[(txt, fw)]
+
+
+def time_line(img, t, pos, lab, lab_al, near, alpha=1.0):
+    """fio do tempo: linha fina, estrela no centro e o marcador na época da cena. near = quão perto do nascimento (acende)"""
     fh, fw = img.shape[:2]
-    vertical = fh > fw
-    n = 420
-    x = np.linspace(0, 1, n)
-    env = np.sin(np.pi * x) ** 1.3
-    w_ = (0.50 * np.sin(2 * np.pi * (5.2 * x - 0.9 * t)) + 0.32 * np.sin(2 * np.pi * (11.7 * x + 1.3 * t) + 1.1)
-          + 0.24 * np.sin(2 * np.pi * (23.0 * x - 1.9 * t) + 2.3))
-    beat = 0.62 + 0.38 * np.sin(2 * np.pi * 0.31 * t) * np.sin(2 * np.pi * 0.83 * t + 0.7)
-    amp = (0.17 if big else 0.026) * fh * h * beat
-    y0 = fh * ((0.50 if big else 0.955) if not vertical else (0.42 if big else 0.90))
-    pad = int(amp * 1.2 + (44 if big else 14))
-    ya, yb = max(0, int(y0 - pad)), min(fh, int(y0 + pad))
-    pts = np.stack([x * fw, y0 - ya + env * w_ * amp], -1)
-    pts = np.round(pts * 16).astype(np.int32).reshape(-1, 1, 2)
-    mask = np.zeros((yb - ya, fw), np.uint8)
-    cv2.polylines(mask, [pts], False, 255, 4 if big else 2, cv2.LINE_AA, 4)
-    m = mask.astype(np.float32) / 255.0
-    if big:
-        m = np.clip(m + cv2.GaussianBlur(m, (0, 0), 11) * 1.5, 0, 1)
-    ends = np.clip(np.minimum(x, 1 - x) / 0.06, 0, 1)
-    m *= np.interp(np.arange(fw), x * fw, ends)[None, :].astype(np.float32) * alpha * (0.95 if big else 0.62)
+    sc = fw / 1920
+    x0, x1, y0 = 0.07 * fw, 0.93 * fw, 0.950 * fh
+    ya, yb = int(y0 - 34 * sc), min(fh, int(y0 + 46 * sc))
+    X = np.arange(fw, dtype=np.float32)
+    Y = np.arange(ya, yb, dtype=np.float32)[:, None] - y0
+    m = np.exp(-(Y / (1.0 * sc)) ** 2) * 0.42 * np.clip((X - x0) / (90 * sc), 0, 1) * np.clip((x1 - X) / (90 * sc), 0, 1)
+    px = x0 + (x1 - x0) * pos
+    cx = x0 + (x1 - x0) * 0.5
+    # rastro aceso entre o marcador e a estrela
+    a_, b_ = min(px, cx), max(px, cx)
+    m += np.exp(-(Y / (1.2 * sc)) ** 2) * 0.40 * ((X > a_) & (X < b_))
+    # estrela (o nascimento): raios finos + brilho que pulsa de leve
+    g = 0.55 + 0.45 * near
+    tw = 1 + 0.12 * np.sin(2.2 * t)
+    dx = X - cx
+    m += g * (np.exp(-(np.abs(dx) / (15 * sc * tw)) - (Y / (1.7 * sc)) ** 2) + np.exp(-(np.abs(Y) / (13 * sc * tw)) - (dx / (1.7 * sc)) ** 2))
+    m += g * 0.42 * np.exp(-(dx ** 2 + Y ** 2) / (2 * (10 * sc * tw) ** 2))
+    # marcador
+    dp = X - px
+    r = np.sqrt(dp ** 2 + Y ** 2)
+    m += np.clip(5.2 * sc - r + 0.5, 0, 1) + 0.38 * np.exp(-(r / (13 * sc)) ** 2)
+    m = np.clip(m, 0, 1)[..., None] * alpha
     reg = img[ya:yb].astype(np.float32)
-    img[ya:yb] = (reg * (1 - m[..., None]) + np.array(GOLD[::-1], np.float32) * m[..., None]).astype(np.uint8)
+    reg = reg * (1 - m) + np.array((112, 196, 240), np.float32) * m
+    if lab_al > 0.01:
+        rgb, al = label_sprite(lab, fw)
+        h_, w_ = al.shape[:2]
+        lx = int(min(max(px - w_ / 2, 0), fw - w_))
+        ly = int(12 * sc) + int(y0 - ya)
+        h_ = min(h_, reg.shape[0] - ly)
+        z = al[:h_] * lab_al * alpha * 0.9
+        reg[ly:ly + h_, lx:lx + w_] = reg[ly:ly + h_, lx:lx + w_] * (1 - z) + rgb[:h_] * z
+    img[ya:yb] = reg.astype(np.uint8)
 
 
 class Compositor:
     def __init__(self, tl, fw, fh, near=None):
-        self.hkeys, self.moods, last = [], [], 1.0
+        self.ykeys, self.moods, used = [], [], set()
         for bt in tl["beats"]:
-            if bt.get("h") is not None:
-                # a linha que morre (h=0) espera a fala acabar: ela se achata dentro do silêncio
-                self.hkeys.append((bt["start"] + (bt["adur"] - 0.2 if bt["h"] == 0 else 0.0), float(bt["h"])))
+            if bt.get("y") is not None:
+                self.ykeys.append((bt["start"], bt["y"]))
             c = bt["card"]
             if c and c[0] == "chapter":
                 self.moods.append((bt["start"] - 0.6, CH_MOOD.get(c[1], "gold")))
-        self.waves = [(bt["start"], bt["end"]) for bt in tl["beats"] if bt["card"] and bt["card"][0] == "wave"]
-        self.t_line = next((b2["start"] for b2 in tl["beats"] if b2["card"] and b2["card"][0] == "title"), 0.0)
+            for k_, m_ in MOOD_AT.items():
+                if k_ in bt["text"].replace("*", "") and k_ not in used:
+                    used.add(k_)
+                    self.moods.append((bt["start"] - 0.6, m_))
+        assert used == set(MOOD_AT), set(MOOD_AT) - used
+        self.moods.sort()
+        self.t_line = self.ykeys[0][0] if self.ykeys else 1e9
         self.t_noline = next((b2["start"] for b2 in tl["beats"] if b2["card"] and b2["card"][0] == "endscreen"), 1e9)
         self.tl, self.fw, self.fh = tl, fw, fh
         self.shots = tl["shots"]
@@ -990,14 +1058,26 @@ class Compositor:
         self.hits = [bt["start"] for bt in tl["beats"] if bt["fx"] == "hit"]
         self.si = 0
 
-    def hearing(self, t):
-        v = 1.0
-        for (a, h) in self.hkeys:                         # desce/sobe em 1,4 s a partir do início da fala
+    def year(self, t, slide=1.8):
+        """→ (posição, rótulo, opacidade do rótulo)"""
+        pos, lab, al = None, "", 0.0
+        for a, y in self.ykeys:
             if t < a:
                 break
-            u = min(1.0, (t - a) / 1.4)
-            v = v + (h - v) * u * u * (3 - 2 * u)
-        return v
+            u = min(1.0, (t - a) / slide)
+            u = u * u * u * (u * (6 * u - 15) + 10)
+            x = year_x(y)
+            if pos is None:
+                pos, lab, al = x, year_label(y), u
+            else:
+                moved = abs(x - pos) > 1e-6 or year_label(y) != lab
+                pos = pos + (x - pos) * u
+                if moved:                                  # o rótulo antigo some na saída, o novo aparece na chegada
+                    if u < 0.5:
+                        al = al * max(0.0, 1 - u * 4)
+                    else:
+                        lab, al = year_label(y), min(1.0, (u - 0.5) * 2.5)
+        return pos, lab, al
 
     def mood(self, t):
         cur = MOODS[CH_MOOD[None]]
@@ -1029,7 +1109,7 @@ class Compositor:
         for n_ in [n_ for n_ in _VR if n_ not in live]:
             _VR.pop(n_).close()
         img = render_shot(cur, t, fw, fh)
-        xf = LONG_XF.get((self.shots[k - 1]["key"], cur["key"]), XF) if k > 0 else XF
+        xf = LONG_XF.get((self.shots[k - 1]["key"].split("#")[0], cur["key"].split("#")[0]), XF) if k > 0 else XF
         if k > 0 and not cur["hard"] and t < cur["t0"] + xf:
             prev = self.shots[k - 1]
             a = (t - cur["t0"]) / xf
@@ -1059,16 +1139,10 @@ class Compositor:
         if scrim > 0.01:
             img = cv2.convertScaleAbs(img, alpha=1 - scrim, beta=0)
         img = cv2.multiply(img, self.vig, scale=1 / 255.0)
-        big = 0.0
-        for a_, b_ in self.waves:
-            if a_ - 0.4 <= t <= b_ + 0.4:
-                big = max(big, min(1.0, (t - a_ + 0.4) / 0.6, (b_ + 0.4 - t) / 0.6))
-        if t > self.t_line and t < self.t_noline:
-            hv = self.hearing(t)
-            if big < 1:
-                hearing_line(img, t, hv, False, (1 - big) * min(1.0, (t - self.t_line) / 1.0))
-            if big > 0:
-                hearing_line(img, t, hv, True, big)
+        if self.t_line < t < self.t_noline and fw > fh:
+            pos, lab, lal = self.year(t)
+            time_line(img, t, pos, lab, lal, max(0.0, 1 - abs(pos - 0.5) * 6),
+                      min(1.0, (t - self.t_line) / 1.0, (self.t_noline - t) / 0.6))
         for o, al in active:
             blend(img, o["ov"], al)
         # fade de entrada/saída

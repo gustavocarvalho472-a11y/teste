@@ -1,4 +1,4 @@
-# The 10 Moments That Defined Football in 2026 — roteiro v1 (24/12/2026)
+# The 10 Moments That Defined Football in 2026 — roteiro v2 (24/12/2026, produzido)
 
 **Pedido do dono (24/12):** trocar o recap pelo formato top 10. O narrador começa contando o que vai ser o vídeo e mostra a lista. Depois vem cada item, um por um.
 **Formato:** contagem regressiva do 10 ao 1. A lista aparece na abertura com o nº 1 escondido ("?"), volta entre os itens com o atual aceso e é revelada inteira no fim. Cada item: cartão com número, título, data e escudos; 3 ou 4 frases com datas e números; uma fala real quando existe.
@@ -8,21 +8,27 @@
 
 ## SCRIPT (EN, British)
 
-**INTRO**
-In twenty twenty-six, football gave us a World Cup in America, a title that had been twenty-two years in the making, two legends saying goodbye on the same afternoon, and one of the biggest clubs in the world sitting bottom of the table on Christmas Day.
-These are the ten moments that defined the year, counted down from number ten to number one.
+**INTRO (v2: ganchos de curiosidade, pedido do dono em 24/12)**
+In May, Manchester United finish third in the Premier League. On Christmas Day, they are bottom of it, for the first time since nineteen thirty-six.
+The goal that wins the World Cup is scored by a substitute, and less than a month later, his own club sells him.
+A manager walks away from Manchester City after ten years and asks everyone not to ask him why, while a striker who spent years being mocked for never winning anything ends the year as the best player in the world.
+And in Budapest, a club loses a Champions League final by a single penalty, six days after the best night in its history.
+These are the ten moments that defined football in twenty twenty-six, counted down from number ten to number one.
 [LIST — 10 to 2 visible, number 1 hidden]
-And number ten begins in Madrid, in January, with a coach who was supposed to stay for a decade.
+Number one is a night the greatest player of his generation will never forget, for all the wrong reasons. But the countdown starts in Madrid, in January, with a coach who was supposed to stay for a decade.
+
+**Revelações (v2):** cada item abre com a lista (item aceso) e depois o número grande sobre um lance real (Supercopa, De Bruyne no túnel do Etihad, torcida em Atlanta, Salah em Anfield, Pep no Etihad, gol do Kane, fumaça do PSG em Budapeste, Arsenal x United, Arteta com a medalha, Ferran comemorando).
 
 **#10 — REAL MADRID'S REVOLVING DOOR**
 In January, Real Madrid lose the Spanish Super Cup final to Barcelona, three-two in Jeddah, and the next day Xabi Alonso is sacked, seven months into a job that was meant to last for years.
 On the eleventh of June, the club turns to a familiar face, and José Mourinho is back at the Bernabéu, thirteen years after he left.
+[MOURINHO, June, AS, em espanhol: "Y es volver a casa… es más bonito que la primera vez." Legenda: "It's coming home. It's more beautiful than the first time."]
 By Christmas, Barcelona are eight points clear at the top of La Liga, the biggest gap Real Madrid have faced at Christmas since twenty eighteen.
 
 **#9 — DE BRUYNE COMES HOME**
 On the twenty-fourth of November, Kevin De Bruyne walks back into the Etihad in a Napoli shirt, for a Champions League night against Manchester City.
 The game finishes two-two, and nobody remembers the score, because when he is substituted, the whole stadium stands and a banner in the crowd calls him King Kev.
-[NAT — the stands singing "Oh, Kevin De Bruyne"]
+[NAT — the stands singing for De Bruyne]
 It is his second return since he left in twenty twenty-five, and this time the noise does not stop until he reaches the touchline.
 
 **#8 — THE WORLD CUP COMES TO AMERICA**

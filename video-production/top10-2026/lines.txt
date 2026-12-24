@@ -1,0 +1,52 @@
+I01|In May, Manchester United finish third in the Premier League. On Christmas Day, they are bottom of it, for the first time since nineteen thirty-six.
+I02|The goal that wins the World Cup is scored by a substitute, and less than a month later, his own club sells him.
+I03|A manager walks away from Manchester City after ten years and asks everyone not to ask him why, while a striker who spent years being mocked for never winning anything ends the year as the best player in the world.
+I04|And in Budapest, a club loses a Champions League final by a single penalty, six days after the best night in its history.
+I05|These are the ten moments that defined football in twenty twenty-six, counted down from number ten to number one.
+I06|Number one is a night the greatest player of his generation will never forget, for all the wrong reasons. But the countdown starts in Madrid, in January, with a coach who was supposed to stay for a decade.
+R10|Number ten. Real Madrid's revolving door.
+T10A|In January, Real Madrid lose the Spanish Super Cup final to Barcelona, three-two in Jeddah, and the next day Xabi Alonso is sacked, seven months into a job that was meant to last for years.
+T10B|On the eleventh of June, the club turns to a familiar face, and José Mourinho is back at the Bernabéu, thirteen years after he left.
+T10C|By Christmas, Barcelona are eight points clear at the top of La Liga, the biggest gap Real Madrid have faced at Christmas since twenty eighteen.
+R09|Number nine. Kevin De Bruyne comes home.
+T09A|On the twenty-fourth of November, Kevin De Bruyne walks back into the Etihad in a Napoli shirt, for a Champions League night against Manchester City.
+T09B|The game finishes two-two, and nobody remembers the score, because when he is substituted, the whole stadium stands and a banner in the crowd calls him King Kev.
+T09C|It is his second return since he left in twenty twenty-five, and this time the noise does not stop until he reaches the touchline.
+R08|Number eight. The World Cup comes to America.
+T08A|The first World Cup with forty-eight teams arrives in the United States, Canada and Mexico, and the hosts win their group before Belgium beat them four-one in the round of sixteen.
+T08B|England go further. Thomas Tuchel's team reach the semi-finals, and on the fifteenth of July, in Atlanta, Argentina beat them two-one.
+T08C|It is the seventh World Cup in a row that England leave against a team in the world's top ten, and the team that beats them is on its way to New Jersey.
+R07|Number seven. Salah says goodbye.
+T07A|On the twenty-fourth of May, Mohamed Salah plays his last game for Liverpool, a one-one draw with Brentford at Anfield.
+T07B|In the seventy-fourth minute he is substituted, the whole stadium rises, and he kneels to kiss the grass, nine years after he arrived from Roma.
+T07C|On the same afternoon, in Manchester, another era is ending too.
+R06|Number six. Guardiola leaves Manchester City.
+T06A|Two days earlier, Pep Guardiola announces that he is leaving Manchester City, after ten years, a treble, and a style of football the whole league tried to copy.
+T06B|His farewell message ends with a sentence that, by the end of the year, could describe football itself.
+T06C|On the last day of the season he waves goodbye to the Etihad, and his former assistant, Enzo Maresca, takes over.
+R05|Number five. Harry Kane finally wins.
+T05A|For years, Harry Kane was the best striker in England who never won a trophy, and in twenty twenty-three he left Tottenham for Bayern Munich to change that.
+T05B|On the twenty-sixth of October, at the London Palladium, the Ballon d'Or is his, ahead of Kylian Mbappé and Lamine Yamal. He is the first English winner in twenty-five years, and he thanks the club he left.
+R04|Number four. Paris Saint-Germain rule Europe again.
+T04A|On the thirtieth of May, in Budapest, Arsenal face the holders, Paris Saint-Germain, in their first Champions League final for twenty years.
+T04B|Kai Havertz scores after six minutes, Ousmane Dembélé equalises from the penalty spot in the sixty-fifth, and after extra time the final goes to penalties.
+T04C|Gabriel Magalhães misses the last one. Four-three, and Paris Saint-Germain become only the second club in the Champions League era to defend the trophy.
+T04D|It hurts even more because of what Arsenal had done six days earlier, and that is still to come on this list.
+R03|Number three. Manchester United, bottom at Christmas.
+T03A|In May, Manchester United finish third under Michael Carrick, return to the Champions League, and give him a contract until twenty twenty-eight.
+T03B|By November, after the worst start to a Premier League season in their history, Carrick is gone, and Mauricio Pochettino leaves the United States national team to take over.
+T03C|On the twentieth of December, Arsenal beat them three-two at the Emirates, and Manchester United spend Christmas Day bottom of the table for the first time since nineteen thirty-six.
+T03D|Ten of the last eleven teams that were bottom on Christmas Day have gone down.
+R02|Number two. Arsenal end the wait.
+T02A|Arsenal have finished second three years in a row when, on Tuesday the nineteenth of May, they win the league without kicking a ball.
+T02B|Their players are watching on television as Manchester City draw one-one at Bournemouth, with Erling Haaland's equaliser coming in the fifth minute of stoppage time, too late to change anything.
+T02C|Eight thousand and sixty days after the Invincibles, Arsenal are champions of England, with eighty-five points, seven clear of City, and five days later they lift the trophy at Selhurst Park.
+T02D|At Christmas, they are top again, six points clear.
+R01|And number one. Spain, and Messi's last World Cup.
+T01A|On the nineteenth of July, at MetLife Stadium in New Jersey, Spain play Argentina in the World Cup final, and Lionel Messi, at thirty-nine, is chasing a second title in a row.
+T01B|He has scored eight goals on the way. In the final, Spain allow him a single shot, and none in normal time.
+T01C|Late on, Enzo Fernández is sent off, and in the hundred and sixth minute a substitute, Ferran Torres, scores the only goal of the game. Spain are world champions for the second time.
+T01D|Messi cries during the trophy ceremony, and later he writes.
+T01E|Less than a month later, Barcelona sell the hero of the final to Paris Saint-Germain for around fifty million euros.
+X01|That was twenty twenty-six: the year that took Messi's last World Cup, Guardiola's City and Salah's Liverpool, and gave Arsenal the title they had waited twenty-two years for.
+X02|And twenty twenty-seven begins with Manchester United at the bottom of the Premier League.

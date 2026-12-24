@@ -62,3 +62,30 @@ IMAGE 23, CHRISTMAS TODAY, ALONE: a modern living room at night. One person sits
 
 IMAGE 24, JOSEPH AWAKE: Joseph sits alone at night in his small carpentry workshop, his face in his hands, one lamp, wood shavings on the floor, an unfinished wooden cradle beside him.
 ```
+
+# Movimento: um prompt só, 16 clipes (opcional)
+
+Só depois das imagens prontas, na mesma conversa, se a ferramenta também fizer vídeo.
+
+```
+Now animate images 1 to 16 from this conversation. Make 16 separate video clips, one at a time, each 5 seconds long, 16:9 landscape, highest resolution, starting exactly from the finished image. If you cannot make all of them at once, continue with the next numbers when I say "next".
+
+RULES FOR ALL CLIPS: slow, solemn, realistic motion, like a great biblical film. One continuous shot, no cuts. One slow camera move only. Faces, hands and clothes must keep exactly the same shape and identity from the first frame to the last. Nobody speaks, lips stay closed. No new people or objects appear. No text, no watermark, no music, no sound. Keep the bottom 20% of the frame dark and simple.
+
+CLIP 1, THE NIGHT: the camera moves in very slowly. The lamp flame trembles, Mary breathes and looks down at the child, the baby moves slightly in the cloth.
+CLIP 2, THE MANGER: almost still. The baby's chest rises and falls. The camera moves down very slowly toward the manger while the cross-shaped shadow grows a little darker.
+CLIP 3, THE BABY'S HAND: the tiny fingers close gently around the mother's finger. Camera still.
+CLIP 4, THE HAND ON THE WOOD: the fingers of the open hand tremble slightly, the shadow of the nail moves slowly across the palm. Camera still.
+CLIP 5, THE RISEN HAND: the open hand moves slowly toward the viewer, the morning light grows warmer.
+CLIP 6, THE THREE CROSSES: the black clouds move slowly, the break of light behind the center cross narrows. Very slow camera move forward.
+CLIP 7, THE DAWN: the camera moves slowly from the dark tomb toward the door, the sunlight grows, the white robe moves in the wind.
+CLIP 8, MARY AND THE LIGHT: the light coming through the doorway grows stronger, dust floats in the air, Mary's veil moves slightly.
+CLIP 9, MARY'S FACE: she breathes in, one tear runs down her cheek, she closes her eyes and gives a small nod. Very slow camera move in.
+CLIP 10, ISAIAH AND THE STAR: the wind moves his cloak and beard, the brightest star pulses softly. The camera rises slowly toward the sky.
+CLIP 11, THE MONK: the candle flame moves, the monk slowly lifts his eyes from the parchment, the quill stays in the air. Slow camera move in.
+CLIP 12, THE QUILL: the drop of ink trembles on the tip of the quill and almost falls. The parchment stays completely blank. Camera still.
+CLIP 13, THE THORNS: rain runs down his face, he breathes slowly, his eyes stay closed. Camera still.
+CLIP 14, THE CLOTHS: the ray of dawn light moves slowly over the empty linen cloths, dust floats in the light. Same slow camera move as clip 2.
+CLIP 15, THE SHEPHERDS: the golden light opens in the clouds and falls over the hillside, the sheep move, one shepherd sinks to his knees.
+CLIP 16, THE ROAD: Joseph and the donkey walk slowly away along the road, dust rises, the light of dusk fades a little.
+```

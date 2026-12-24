@@ -1,13 +1,12 @@
-"""Thumbnail 1280x720 → /root/xm/thumb.png. O rosto do rei velho e o altar aceso ("WARNED TWICE").
-  python3 thumb.py [saida.png] [--b]     --b = variante para teste A/B: o jovem e o velho, "WHAT DID HE LOSE?"
-As duas usam as cenas de IA geradas para o vídeo (pasta ia/).
+"""Thumbnail 1280x720 → /root/xm/thumb.png. O bebê na luz e a pergunta: "2026 SINCE WHAT?".
+  python3 thumb.py [saida.png] [--b]     --b = variante para teste A/B: o berço e a cruz, divididos por uma linha de luz ("HE SPLIT TIME")
 """
 import os, sys
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageEnhance
 
 W, H = 1280, 720
-IMG = os.path.join(os.path.dirname(os.path.abspath(__file__)), "ia")
+IMG = "/root/xm/img"
 F = "/root/fonts"
 CREAM = (244, 234, 212)
 GOLD = (232, 180, 70)
@@ -18,20 +17,6 @@ def font(name, size, var=None):
     if var:
         f.set_variation_by_name(var)
     return f
-
-
-def face(name, cx, cy, h_frac, w, h, bright=1.05):
-    """recorta w×h (px finais) centrado em (cx, cy) com altura h_frac da imagem."""
-    im = Image.open(f"{IMG}/{name}.jpg").convert("RGB")
-    iw, ih = im.size
-    ch = h_frac * ih
-    cw = ch * w / h
-    x0, y0 = cx * iw - cw / 2, cy * ih - ch / 2
-    im = im.crop((round(x0), round(y0), round(x0 + cw), round(y0 + ch))).resize((w, h), Image.LANCZOS)
-    im = im.filter(ImageFilter.UnsharpMask(2, 35, 3))
-    im = ImageEnhance.Contrast(im).enhance(1.14)
-    im = ImageEnhance.Color(im).enhance(1.08)
-    return ImageEnhance.Brightness(im).enhance(bright)
 
 
 def text(base, xy, txt, f, col, anchor="mm", blur=10):
@@ -61,36 +46,45 @@ def ellipse_mask(size, soft):
     return m.filter(ImageFilter.GaussianBlur(soft / 2.2))
 
 
+def glow_line(base, x, w=5):
+    """linha vertical de luz dourada: o ponto em que o tempo se divide."""
+    a = np.asarray(base).astype(np.float32)
+    xx = np.arange(W)[None, :].astype(np.float32)
+    yy = np.arange(H)[:, None].astype(np.float32)
+    core = np.exp(-((xx - x) / w) ** 2)
+    halo = .55 * np.exp(-((xx - x) / 34) ** 2) + .8 * np.exp(-(((xx - x) / 120) ** 2 + ((yy - 250) / 120) ** 2))
+    L = np.repeat(core, H, 0)[..., None] * np.array([255, 244, 214]) + (np.zeros((H, 1)) + halo)[..., None] * np.array([232, 170, 70]) * .8
+    return Image.fromarray(np.clip(a + L, 0, 255).astype(np.uint8))
+
+
+def shade(base, m, col=(7, 6, 8)):
+    """escurece base onde m (0..1, H×W) é alto."""
+    return Image.composite(Image.new("RGB", (W, H), col), base, Image.fromarray((np.clip(m, 0, 1) * 255).astype(np.uint8)))
+
+
 def main(out="/root/xm/thumb.png", variant="a"):
+    xx = np.repeat(np.linspace(0, 1, W)[None, :], H, 0)
+    yy = np.repeat(np.linspace(0, 1, H)[:, None], W, 1)
     if variant == "a":
-        base = Image.new("RGB", (W, H), (9, 7, 8))
-        fw = 1172                                                                     # a foto acaba antes da borda: o resto é fundo escuro
-        base.paste(crop("ai_old_face", 0.205, 0.0, 0.795, (fw, H), 1.22), (0, 0))
-        dark = np.clip((np.linspace(0, 1, W) - 0.49) / 0.12, 0, 1)                    # escurece o fundo da direita
-        base = Image.composite(Image.new("RGB", (W, H), (9, 7, 8)), base,
-                               Image.fromarray((np.repeat(dark[None, :], H, 0) * 235).astype(np.uint8)))
-        fire = crop("ai_hill_dusk", 0.565, 0.265, 0.33, (640, 430), 1.18, 1.10, 1.2)
-        m = ellipse_mask(fire.size, 74)
-        base.paste(fire, (668, 322), m)
-        base = text(base, (970, 130), "WARNED", font("Oswald.ttf", 166, "Bold"), CREAM)
-        base = text(base, (970, 308), "TWICE", font("Oswald.ttf", 208, "Bold"), GOLD)
+        base = Image.new("RGB", (W, H), (7, 6, 8))
+        fw = 900
+        base.paste(crop("shep_night", 0.372, 0.43, 0.59, (fw, H), 1.32, 1.12, 1.2), (0, 0))
+        base = shade(base, np.clip((xx - .42) / .20, 0, 1) * 1.0)
+        base = shade(base, np.clip((yy - .80) / .2, 0, 1) * .5)
+        base = text(base, (926, 236), "2026", font("Oswald.ttf", 306, "Bold"), GOLD)
+        base = text(base, (926, 480), "SINCE WHAT?", font("Oswald.ttf", 124, "Bold"), CREAM)
     else:
-        base = Image.new("RGB", (W, H), (8, 7, 8))
-        pw = 690
-        left = crop("ai_young_face", 0.36, 0.03, 0.50, (pw, H), 1.25)
-        right = crop("ai_old_face", 0.16, 0.0, 0.54, (pw, H), 1.2)
-        ramp = np.clip(np.linspace(0, 1, pw) * 5.0, 0, 1) ** 1.2
-        base.paste(left, (0, 0), Image.fromarray((np.repeat(ramp[None, ::-1], H, 0) * 255).astype(np.uint8)))
-        base.paste(right, (W - pw, 0), Image.fromarray((np.repeat(ramp[None, :], H, 0) * 255).astype(np.uint8)))
-        low = np.clip((np.linspace(0, 1, H) - 0.55) / 0.30, 0, 1)
-        base = Image.composite(Image.new("RGB", (W, H), (6, 5, 6)), base,
-                               Image.fromarray((np.repeat(low[:, None], W, 1) * 215).astype(np.uint8)))
-        f = font("Oswald.ttf", 148, "Bold")
-        d = ImageDraw.Draw(base)
-        w1, w2 = d.textlength("WHAT DID HE ", font=f), d.textlength("LOSE?", font=f)
-        x = (W - w1 - w2) / 2
-        base = text(base, (x, 598), "WHAT DID HE ", f, CREAM, "lm")
-        base = text(base, (x + w1, 598), "LOSE?", f, GOLD, "lm")
+        base = Image.new("RGB", (W, H), (7, 6, 8))
+        base.paste(crop("shep_night", 0.375, 0.447, 0.47, (W // 2, H), 1.28, 1.12, 1.2), (0, 0))
+        base.paste(crop("cross_dark", 0.10, 0.05, 0.80, (W // 2, H), 1.30, 1.14, 1.05), (W // 2, 0))
+        base = shade(base, np.clip((yy - .68) / .20, 0, 1) * .90)
+        base = glow_line(base, W // 2)
+        f = font("Oswald.ttf", 158, "Bold")
+        base = text(base, (W // 2 - 30, 606), "HE SPLIT", f, CREAM, "rm")
+        base = text(base, (W // 2 + 30, 606), "TIME", f, GOLD, "lm")
+        f = font("Oswald.ttf", 84, "Bold")
+        base = text(base, (W // 2 - 34, 66), "B.C.", f, CREAM, "rm")
+        base = text(base, (W // 2 + 34, 66), "A.D.", f, GOLD, "lm")
     base.save(out)
     print("OK", out)
 

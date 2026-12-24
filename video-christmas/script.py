@@ -40,7 +40,7 @@ b("Because this story doesn't begin in a manger. It begins seven hundred years e
 b("The birth. The wounds. Even the *grave*.", ["ai_birth", "ai_thorns", "ai_linen"], p=0.6)
 b("And if this Christmas feels heavy, if there's an empty chair, or something you can't forgive yourself for… stay. This one was written for *you*.",
   ["ai_alone", "window_snow_v"], p=0.5)
-b("This is the story of the birthday that split *time*.", "ai_bethlehem", ("title", "THE BIRTHDAY THAT SPLIT TIME", "FROM ISAIAH TO THE EMPTY TOMB"), p=1.8, fx="rise", y=0)
+b("This is the story of the birthday that split *time*.", "ai_bethlehem", ("title", "THE BIRTHDAY|THAT SPLIT TIME", "FROM ISAIAH TO THE EMPTY TOMB"), p=1.8, fx="rise", y=0)
 
 # ── I · THE PROMISE ───────────────────────────────────────────────────────────────────────────────
 b("To understand Christmas, you have to go back to the first bad *day*.", ["paradise", "expulsion"], ("chapter", "I", "THE PROMISE"), ch="The promise in the garden", y=-2000)

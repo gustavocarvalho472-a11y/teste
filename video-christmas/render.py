@@ -610,7 +610,7 @@ def card_layers(card, fw, fh, dur):
     elif typ == "title":
         im, d = new()
         f = font("PlayfairDisplay.ttf", int(118 * sc), "Bold")
-        lines = wrap(d, card[1], f, fw * 0.86)
+        lines = card[1].split("|") if "|" in card[1] else wrap(d, card[1], f, fw * 0.86)
         y = fh / 2 - len(lines) * 70 * sc
         for ln in lines:
             d.text((fw / 2, y), ln, font=f, fill=CREAM + (255,), anchor="ma")
@@ -985,9 +985,9 @@ _YL = {}
 def label_sprite(txt, fw):
     if (txt, fw) not in _YL:
         sc = fw / 1920
-        im = Image.new("RGBA", (int(300 * sc), int(34 * sc)), (0, 0, 0, 0))
+        im = Image.new("RGBA", (int(340 * sc), int(40 * sc)), (0, 0, 0, 0))
         d = ImageDraw.Draw(im)
-        f = font("Oswald.ttf", int(19 * sc), "Medium")
+        f = font("Oswald.ttf", int(24 * sc), "Medium")
         spaced(d, (im.size[0] / 2 + 1, 5 * sc + 1), txt, f, (0, 0, 0, 190), 0.22, "m")
         spaced(d, (im.size[0] / 2, 5 * sc), txt, f, CREAM + (255,), 0.22, "m")
         a = np.asarray(im)
@@ -1000,8 +1000,8 @@ def time_line(img, t, pos, lab, lab_al, near, alpha=1.0):
     """fio do tempo: linha fina, estrela no centro e o marcador na época da cena. near = quão perto do nascimento (acende)"""
     fh, fw = img.shape[:2]
     sc = fw / 1920
-    x0, x1, y0 = 0.07 * fw, 0.93 * fw, 0.950 * fh
-    ya, yb = int(y0 - 34 * sc), min(fh, int(y0 + 46 * sc))
+    x0, x1, y0 = 0.07 * fw, 0.93 * fw, 0.945 * fh
+    ya, yb = int(y0 - 34 * sc), min(fh, int(y0 + 56 * sc))
     X = np.arange(fw, dtype=np.float32)
     Y = np.arange(ya, yb, dtype=np.float32)[:, None] - y0
     m = np.exp(-(Y / (1.0 * sc)) ** 2) * 0.42 * np.clip((X - x0) / (90 * sc), 0, 1) * np.clip((x1 - X) / (90 * sc), 0, 1)
@@ -1154,17 +1154,14 @@ class Compositor:
         return img
 
 
-_COMP = {}
-
-
 def render_range(args):
     t0, t1, out, short, enc = args
     global SHORT
     SHORT = short
     fw, fh = (W, H) if short is None else (1080, 1920)
-    if (fw, fh) not in _COMP:                      # um compositor por processo (montar as legendas leva ~30 s)
-        _COMP[(fw, fh)] = Compositor(timeline(), fw, fh)
-    comp = _COMP[(fw, fh)]
+    # um compositor por bloco, só com as legendas e os cards daquele trecho: o vídeo inteiro na memória dava ~2,5 GB por processo
+    _PREP.clear(), _DEPTH.clear(), _PT.clear()
+    comp = Compositor(timeline(), fw, fh, near=list(np.arange(t0, t1 + 2, 2.0)))
     n0, n1 = int(round(t0 * FPS)), int(round(t1 * FPS))
     p = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{fw}x{fh}",
                           "-r", str(FPS), "-i", "-"] + enc + ["-f", "mp4", out + ".tmp"], stdin=subprocess.PIPE)

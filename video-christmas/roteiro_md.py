@@ -70,15 +70,15 @@ for x in script.B:
     elif k == "ref":
         ref = f"  _({c[1].title()})_"
     elif k == "title":
-        ref = f"  **[título na tela: {c[1]}]**"
+        ref = f"  **[título na tela: {c[1].replace(chr(124), " ")}]**"
     elif k == "word":
         ref = f"  **[na tela: {c[1]} · {c[2]} · {c[3].lower()}]**"
     elif k in ("bigyear", "quote", "triad"):
         ref = "  **[na tela: %s]**" % " · ".join(str(z).strip("…") for z in c[1:])
     elif k == "number":
-        ref = f"  **[na tela: {c[1]}]**"
+        ref = f"  **[na tela: {c[1].replace(chr(124), " ")}]**"
     elif k == "punch":
-        ref = f"  **[na tela: {c[1]}]**"
+        ref = f"  **[na tela: {c[1].replace(chr(124), " ")}]**"
     elif k == "pair":
         ref = "  **[os dois versículos lado a lado]**"
     elif k == "endscreen":

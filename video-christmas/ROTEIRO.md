@@ -1,6 +1,6 @@
 # Roteiro: "The Birthday That Split Time" (especial de Natal)
 
-Vídeo em inglês, 291 falas e cerca de 4750 palavras, mais de 30 minutos.
+Vídeo em inglês, 299 falas e cerca de 4882 palavras, mais de 30 minutos.
 Os versículos entre aspas foram conferidos com a King James (`check_kjv.py`). As palavras entre asteriscos aparecem em dourado.
 
 Título sugerido: **✝️ Why Is It 2026? The Birthday That Split Time in Two**
@@ -285,6 +285,8 @@ Vídeos de referência (estrutura e referências bíblicas, sem copiar texto nem
 - Six hours. From nine in the morning until three in the afternoon. The One who made the oceans says, “I *thirst*.”  _(John 19:28)_
 - “But God commendeth his love toward us, in that, while we were yet *sinners*, Christ died for us.”  _(Romans 5:8)_
 - Not when we got better. Not when we said sorry. *While*.  **[na tela: WHILE]**
+- If you've ever wondered what you're worth to God, don't look in the *mirror*. Look at the price.
+- “Not redeemed with corruptible things, as silver and gold… but with the precious blood of Christ, as of a *lamb* without blemish.”  _(1 Peter 1:18-19)_
 - And then, one last *word*. In Greek, it's only one.
 - Tetelestai. “It is *finished*.”  **[na tela: τετέλεσται · tetelestai · it is finished]**
 - He didn't say, I am finished. He said, *it* is finished. The thing He came to do. The name the angel gave Him. “He shall save his people from their sins.”  _(John 19:30)_
@@ -311,6 +313,11 @@ Vídeos de referência (estrutura e referências bíblicas, sem copiar texto nem
 - Thomas said he wouldn't believe it until he could touch the holes. And Jesus walks up to him, and holds them *out*.  _(John 20:28)_
 - The same hand. He's God. He could have healed it. He *kept* the scar.
 - “I have graven thee upon the palms of my *hands*.” Isaiah. Seven hundred years before.  _(Isaiah 49:16)_
+- And before He goes back to His Father, He takes them up a mountain, and gives them the whole *world*. “Go ye therefore, and teach all nations.”  _(Matthew 28:19)_
+- Now look at something. On the first page of Matthew, the angel's name for the baby is Immanuel. God *with* us.  _(Matthew 1:23)_
+- And these are the last words of the same *book*.
+- “And, lo, I am *with* you alway, even unto the end of the world.”  **[os dois versículos lado a lado]**
+- He came at Christmas. And He never *left*.
 
 ### XI · The ones who saw
 
@@ -364,6 +371,7 @@ Vídeos de referência (estrutura e referências bíblicas, sem copiar texto nem
 - Loved, and then washed. In that order. He didn't clean you up so that He could love *you*.
 - And that's why death isn't the end of this story. He went into it, and He came out the *other side*.  _(John 11:25)_
 - He took the worst thing the world could do, and He turned it into a *door*.
+- “O death, where is thy *sting*? O grave, where is thy victory?”  _(1 Corinthians 15:55)_
 - So that empty chair at your table this year, if they were in Christ, is not a *goodbye*.
 - There's one more thing Isaiah *wrote*. It's in the first chapter. And I think it's the most beautiful Christmas verse nobody reads at Christmas.
 - “Come now, and let us reason together, saith the LORD: though your sins be as *scarlet*…  _(Isaiah 1:18)_

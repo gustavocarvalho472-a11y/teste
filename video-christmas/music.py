@@ -672,7 +672,7 @@ def mix(out_path=os.path.join(WORK, "mix.wav")):
     gp = np.pad(gain, (k, k), mode="edge").astype(np.float64)
     cs = np.concatenate([[0.0], np.cumsum(gp)])
     duck = ((cs[k:] - cs[:-k]) / k)[k // 2: k // 2 + n].astype(np.float32)      # média móvel rápida
-        ir = np.random.default_rng(1).standard_normal(int(0.35 * sr)) * np.exp(-np.arange(int(0.35 * sr)) / (0.07 * sr))
+    ir = np.random.default_rng(1).standard_normal(int(0.35 * sr)) * np.exp(-np.arange(int(0.35 * sr)) / (0.07 * sr))
     ir /= np.sqrt(np.sum(ir ** 2))
     vroom = voice + oaconvolve(voice, ir)[:n].astype(np.float32) * 0.10
     out = music * duck[:, None] * 0.85 + sfx * 0.42 + vroom[:, None]

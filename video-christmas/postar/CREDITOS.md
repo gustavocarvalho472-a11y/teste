@@ -74,107 +74,105 @@
 | 68 | Adoration of the Shepherds | Bernardo Cavallino (Italian, 1616–1656) | CC0 (Cleveland Museum of Art) | https://clevelandart.org/art/1968.100 |
 | 69 | The Nativity | Gerard David | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/436100 |
 | 70 | The Nativity | Gerard David (Netherlandish, 1450/60–1523) | CC0 (Cleveland Museum of Art) | https://clevelandart.org/art/1958.320 |
-| 71 | The Nativity | Fra Bartolommeo (Baccio della Porta; Italian, 1472-1517) | CC0 (Art Institute of Chicago) | https://www.artic.edu/artworks/184371 |
-| 72 | Annunciation to the Shepherds | Jean Jacques Lagrenée | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/337514 |
-| 73 | The Adoration of the Shepherds | L'Ortolano (Giovanni Battista Benvenuti) | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/437231 |
-| 74 | The Journey of the Magi | Sassetta (Stefano di Giovanni) | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/437611 |
-| 75 | The Adoration of the Magi | Gerard David | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/436104 |
-| 76 | Adoration of the Magi | Guido Reni (Italian, 1575–1642) | CC0 (Cleveland Museum of Art) | https://clevelandart.org/art/1969.132 |
-| 77 | The Adoration of the Magi | Netherlandish (Antwerp Mannerist) Painter | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/437212 |
-| 78 | Massacre of the Innocents | Aegidius Sadeler II | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/396789 |
-| 79 | The Flight into Egypt | Carlo Maratti | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/816629 |
-| 80 | Study for "The Presentation of Christ in the Temple" (for Saint Ulrich, Vienna) | Franz Anton Maulbertsch (Austrian, 1724–1796) | CC0 (Cleveland Museum of Art) | https://clevelandart.org/art/1963.326 |
-| 81 | The Presentation in the Temple | Rembrandt van Rijn (Dutch, 1606–1669) | CC0 (Cleveland Museum of Art) | https://clevelandart.org/art/1999.3 |
-| 82 | Good Shepherd, Jonah, Adam and Eve, Orans, in the Catacomba Maggiore, from the book Die Malereien der Katakomben Roms (Tafeln), ed. by Joseph Wilpert, plate 171 cropped sharpened.jpg | unknown artist, 4th century A.D., Rome photo made under direction of Joseph Wilp | Public domain | https://commons.wikimedia.org/wiki/File:Good_Shepherd,_Jonah,_Adam_and_Eve,_Orans,_in_the_Catacomba_Maggiore,_from_the_book_Die_Malereien_der_Katakomben_Roms_(Tafeln),_ed._by_Joseph_Wilpert,_plate_171_cropped_sharpened.jpg |
-| 83 | Jaharis Byzantine Lectionary | — | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/477499 |
-| 84 | Book of Hours (Use of Rouen): fol. 12r, Calendar Page for December | Master of the Geneva Latini (French, active Rouen, 1460–80) | CC0 (Cleveland Museum of Art) | https://clevelandart.org/art/1952.227.12.a |
-| 85 | Assassination of Julius Caesar | Vincenzo Camuccini | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/338349 |
-| 86 | Roman Forum | Anonymous, Italian, 17th century | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/399600 |
-| 87 | Fantasy View of the Roman Forum | Victor Jean Nicolle | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/337891 |
-| 88 | Christ and the Virgin in the House at Nazareth | Francisco de Zurbarán (Spanish, 1598–1664) | CC0 (Cleveland Museum of Art) | https://clevelandart.org/art/1960.117 |
-| 89 | [The River Jordan, Holy Land] | — | No known restrictions (Library of Congress) | http://www.loc.gov/item/2002725029/ |
-| 90 | Saint John the Baptist; Saint Francis Receiving the Stigmata | Gerard David | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/438385 |
-| 91 | Baptism of Christ | Jacopo Tintoretto (Italian, 1518–1594) | CC0 (Cleveland Museum of Art) | https://clevelandart.org/art/1950.400 |
-| 92 | The Synagogue | Alessandro Magnasco (Italian, 1667-1749) | CC0 (Art Institute of Chicago) | https://www.artic.edu/artworks/66046 |
-| 93 | Brooklyn Museum - Jesus Unrolls the Book in the Synagogue (Jésus dans la synagogue déroule le livre) - James Tissot - overall.jpg | James Tissot | Public domain | https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Jesus_Unrolls_the_Book_in_the_Synagogue_(J%C3%A9sus_dans_la_synagogue_d%C3%A9roule_le_livre)_-_James_Tissot_-_overall.jpg |
-| 94 | Christ Healing the Leper, from "The Story of Christ" | Georg Pencz | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/432109 |
-| 95 | Christ Healing the Blind | El Greco (Domenikos Theotokopoulos) | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/436572 |
-| 96 | The Calling of Saint Matthew | Giovanni Battista Caracciolo | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/712946 |
-| 97 | Christ and the Woman Taken in Adultery | Sebastiano Ricci (Italian, 1659–1734) | CC0 (Cleveland Museum of Art) | https://clevelandart.org/art/1916.785 |
-| 98 | Rembrandt - Christ in the Storm on the Sea of Galilee.jpeg | Rembrandt | Public domain | https://commons.wikimedia.org/wiki/File:Rembrandt_-_Christ_in_the_Storm_on_the_Sea_of_Galilee.jpeg |
-| 99 | Raising of Lazarus | Giovanni Benedetto Castiglione (Il Grechetto) | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/335670 |
-| 100 | Christ and Nicodemus | Christen Købke | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/382505 |
-| 101 | The Last Supper | Ugolino da Siena (Ugolino di Nerio) | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/459131 |
-| 102 | The Last Supper | Albrecht Dürer (German, 1471–1528) | CC0 (Cleveland Museum of Art) | https://clevelandart.org/art/1926.112 |
-| 103 | Christ Washing the Feet of the Disciples, from "The Small Passion" | Albrecht Dürer | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/387409 |
-| 104 | The Supper at Emmaus | Velázquez (Diego Rodríguez de Silva y Velázquez) | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/437871 |
-| 105 | The Supper at Emmaus | Giovanni Battista Piazzetta (Italian, 1682–1754) | CC0 (Cleveland Museum of Art) | https://clevelandart.org/art/1931.245 |
-| 106 | The Last Supper | Albrecht Dürer (German, 1471–1528) | CC0 (Cleveland Museum of Art) | https://clevelandart.org/art/1966.9 |
-| 107 | [Garden of Gethsemane, Jerusalem, Holy Land] | — | Public domain (Library of Congress, Prints & Photographs) | http://www.loc.gov/item/2002725020/ |
-| 108 | Jesus in the Garden of Olives | Gustave Doré | Public domain | https://www.gutenberg.org/ebooks/8710 |
-| 109 | The Agony in the Garden | Gustave Doré | Public domain | https://www.gutenberg.org/ebooks/8710 |
-| 110 | Agony in the Garden | Benoit Thiboust | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/400653 |
-| 111 | The Betrayal of Christ | Jacob Jordaens (Flemish, 1593–1678) | CC0 (Cleveland Museum of Art) | https://clevelandart.org/art/1970.32 |
-| 112 | The Denial of Saint Peter | Caravaggio (Michelangelo Merisi) | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/437986 |
-| 113 | Christ Before Pilate: Large Plate | Rembrandt van Rijn (Dutch, 1606–1669) | CC0 (Cleveland Museum of Art) | https://clevelandart.org/art/1926.482 |
-| 114 | The Passion: The Flagellation | Hendrick Goltzius (Dutch, 1558–1617) | CC0 (Cleveland Museum of Art) | https://clevelandart.org/art/1982.122 |
-| 115 | The Flagellation, from "The Passion" | Albrecht Dürer | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/391368 |
-| 116 | Christ Carrying the Cross | El Greco (Domenikos Theotokopoulos) | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/459087 |
-| 117 | The Passion: The Crowning with Thorns | Hieronymus Wierix (Flemish, 1553–1619) | CC0 (Cleveland Museum of Art) | https://clevelandart.org/art/1923.932.8 |
-| 118 | Ecce Homo. Christ Presented to the People | Rembrandt van Rijn (Dutch, 1606–1669) | CC0 (Cleveland Museum of Art) | https://clevelandart.org/art/2006.155 |
-| 119 | Nail | — | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/471691 |
-| 120 | Street in the Arab Quarter, Jerusalem | Auguste Salzmann (French, 1824–1872) | CC0 (Cleveland Museum of Art) | https://clevelandart.org/art/1990.120 |
-| 121 | Christ Crucified between the Two Thieves: "The Three Crosses" | Rembrandt van Rijn Dutch, 1606-1669 | CC0 (Art Institute of Chicago) | https://www.artic.edu/artworks/80077 |
-| 122 | The Crucifixion | Bartolomé Estebán Murillo | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/437172 |
-| 123 | Nail | — | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/471696 |
-| 124 | The Crucifixion | Lucas Cranach the Elder (German, 1472–1553) | CC0 (Art Institute of Chicago) | https://www.artic.edu/artworks/59856 |
-| 125 | Christ Crucified Between the Two Thieves: 'The Three Crosses' | Rembrandt van Rijn (Dutch, 1606–1669) | CC0 (Cleveland Museum of Art) | https://clevelandart.org/art/1959.241 |
-| 126 | The Crucifixion | Jan Provoost | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/437338 |
-| 127 | The Crucifixion | Francisco de Zurbarán (Spanish, 1598–1664) | CC0 (Art Institute of Chicago) | https://www.artic.edu/artworks/80084 |
-| 128 | The Crucifixion with a Carthusian Monk | Rogier van der Weyden (Flemish, c. 1399–1464) | CC0 (Cleveland Museum of Art) | https://clevelandart.org/art/1931.449 |
-| 129 | Preparation for the Crucifixion | — | CC0 (Cleveland Museum of Art) | https://clevelandart.org/art/1916.816 |
-| 130 | Jerusalem Modell BW 2.JPG | Berthold Werner | Public domain | https://commons.wikimedia.org/wiki/File:Jerusalem_Modell_BW_2.JPG |
-| 131 | The Great Passion:  The Deposition | Albrecht Dürer (German, 1471–1528) | CC0 (Cleveland Museum of Art) | https://clevelandart.org/art/1926.119 |
-| 132 | Christ with Joseph of Arimathea | Giovanni Girolamo Savoldo (Italian, c. 1480–after 1548) | CC0 (Cleveland Museum of Art) | https://clevelandart.org/art/1952.512 |
-| 133 | The Entombment of Christ | Juan Rodríguez Juárez | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/631985 |
-| 134 | The Dead Christ with Angels | Leandro Bassano (Italian, 1557–1623) | CC0 (Cleveland Museum of Art) | https://clevelandart.org/art/1916.806 |
-| 135 | Lamentation over the Body of Christ | Gerard David (Netherlandish, c. 1460–1523) | CC0 (Art Institute of Chicago) | https://www.artic.edu/artworks/16261 |
-| 136 | The Holy Women at the Sepulchre | Sisto Badalocchio | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/338112 |
-| 137 | The Three Marys at the Tomb with the Angel | After Jacques Bellange French, 1594-1638 | CC0 (Art Institute of Chicago) | https://www.artic.edu/artworks/86970 |
-| 138 | Noli me Tangere | Martin Schongauer | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/338743 |
-| 139 | Noli Me Tangere | Perugino (Pietro di Cristoforo Vannucci; Italian, 1445/46-1523) | CC0 (Art Institute of Chicago) | https://www.artic.edu/artworks/16207 |
-| 140 | Zünd Gang nach Emmaus 1877.jpg | Robert Zünd | Public domain | https://commons.wikimedia.org/wiki/File:Z%C3%BCnd_Gang_nach_Emmaus_1877.jpg |
-| 141 | The Incredulity of Saint Thomas-Caravaggio (1601-2).jpg | Caravaggio | Public domain | https://commons.wikimedia.org/wiki/File:The_Incredulity_of_Saint_Thomas-Caravaggio_(1601-2).jpg |
-| 142 | Christ Appearing to the Apostles | Rembrandt (Rembrandt van Rijn) | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/391023 |
-| 143 | Adoration of the Shepherds | Bernardo Cavallino (Italian, 1616–1656) | CC0 (Cleveland Museum of Art) | https://clevelandart.org/art/1968.100 |
-| 144 | The Ascension of Christ, after Raphael | Nicolas Beatrizet | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/693891 |
-| 145 | The Ascension of Christ | Ventura Salimbeni | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/341154 |
-| 146 | The Ascension of Christ | Hans Süss von Kulmbach | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/436835 |
-| 147 | The Tears of Saint Peter | Jusepe de Ribera (called Lo Spagnoletto) | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/441971 |
-| 148 | Saint Peter Repentant | Georges de La Tour (French, 1593–1652) | CC0 (Cleveland Museum of Art) | https://clevelandart.org/art/1951.454 |
-| 149 | Pentecost | Workshop of Bernard van Orley (Netherlandish, 1490–1542) | CC0 (Art Institute of Chicago) | https://www.artic.edu/artworks/41217 |
-| 150 | Penitent Saint Peter | Jusepe de Ribera (Spanish, 1588–1652) | CC0 (Art Institute of Chicago) | https://www.artic.edu/artworks/120172 |
-| 151 | Saint Peter being released from prison by the angel | Girolamo Pedrignani | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/400210 |
-| 152 | The Conversion of Saint Paul | Johannes Meyssens | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/770156 |
-| 153 | Saint Paul, Rembrandt van Rijn (and Workshop?), c. 1657.jpg | Rembrandt | Public domain | https://commons.wikimedia.org/wiki/File:Saint_Paul,_Rembrandt_van_Rijn_(and_Workshop%3F),_c._1657.jpg |
-| 154 | Martyrdom of St. James the Greater | Lucas Cranach the Elder (German, 1472–1553) | CC0 (Cleveland Museum of Art) | https://clevelandart.org/art/1923.526.11 |
-| 155 | The Crucifixion of Saint Peter, after Michelangelo's frescoes in the Pauline Chapel, Vatican Palace | Michele Lucchese | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/364099 |
-| 156 | Saint Paul | Lippo Memmi (Filippo di Memmo) | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/437065 |
-| 157 | Saint Peter | Bernardo Strozzi | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/335981 |
-| 158 | Saint Matthew and the Angel | Giovanni Gerolamo Savoldo | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/437630 |
-| 159 | A Saint (Mark?) Reading | Bartolomeo Vivarini | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/437913 |
-| 160 | Leaf from a Lectionary with St. Luke | — | CC0 (Cleveland Museum of Art) | https://clevelandart.org/art/1942.1511 |
-| 161 | Gospels, Opening of Mark's Gospel, Walters Manuscript W.538, fol. 96r.jpg | Walters Art Museum Illuminated Manuscripts | CC0 | https://commons.wikimedia.org/wiki/File:Gospels,_Opening_of_Mark%27s_Gospel,_Walters_Manuscript_W.538,_fol._96r.jpg |
-| 162 | Saint John on Patmos | Hans Baldung (called Hans Baldung Grien) | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/435600 |
-| 163 | The Baptism of The Eunuch | Rembrandt (Rembrandt van Rijn) | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/359971 |
-| 164 | Veduta dell'Anfiteatro Flavio detto il Colosseo. From 'Vedute di Roma' (Views of Rome) | Giovanni Battista Piranesi | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/360270 |
-| 165 | Jean-Léon Gérôme Consummatum est.jpg | Jean-Léon Gérôme | Public domain | https://commons.wikimedia.org/wiki/File:Jean-L%C3%A9on_G%C3%A9r%C3%B4me_Consummatum_est.jpg |
-| 166 | [Spalato, Diocletian's Palace, the Peristyle, Dalmatia, Austro-Hungary] | — | Public domain (Library of Congress, Prints & Photographs) | http://www.loc.gov/item/2002710817/ |
-| 167 | [Spalato, Diocletian's Palace, the Peristyle, Dalmatia, Austro-Hungary] | — | Public domain (Library of Congress, Prints & Photographs) | http://www.loc.gov/item/2002710818/ |
-| 168 | Roman Ruins, Villa Pamfili | Hubert Robert (French, 1733–1808) | CC0 (Cleveland Museum of Art) | https://clevelandart.org/art/1951.485 |
-| 169 | Chora Anastasis.jpg | User:Neuceu | Public domain | https://commons.wikimedia.org/wiki/File:Chora_Anastasis.jpg |
-| 170 | Resurrection of Christ | Samuel van Hoogstraten (Dutch, 1627-1678) | CC0 (Art Institute of Chicago) | https://www.artic.edu/artworks/31173 |
-| 171 | Spas vsederzhitel sinay.jpg | Unknown artist | Public domain | https://commons.wikimedia.org/wiki/File:Spas_vsederzhitel_sinay.jpg |
+| 71 | Annunciation to the Shepherds | Jean Jacques Lagrenée | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/337514 |
+| 72 | The Adoration of the Shepherds | L'Ortolano (Giovanni Battista Benvenuti) | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/437231 |
+| 73 | The Journey of the Magi | Sassetta (Stefano di Giovanni) | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/437611 |
+| 74 | The Adoration of the Magi | Gerard David | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/436104 |
+| 75 | Adoration of the Magi | Guido Reni (Italian, 1575–1642) | CC0 (Cleveland Museum of Art) | https://clevelandart.org/art/1969.132 |
+| 76 | The Adoration of the Magi | Netherlandish (Antwerp Mannerist) Painter | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/437212 |
+| 77 | Massacre of the Innocents | Aegidius Sadeler II | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/396789 |
+| 78 | The Flight into Egypt | Carlo Maratti | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/816629 |
+| 79 | Study for "The Presentation of Christ in the Temple" (for Saint Ulrich, Vienna) | Franz Anton Maulbertsch (Austrian, 1724–1796) | CC0 (Cleveland Museum of Art) | https://clevelandart.org/art/1963.326 |
+| 80 | The Presentation in the Temple | Rembrandt van Rijn (Dutch, 1606–1669) | CC0 (Cleveland Museum of Art) | https://clevelandart.org/art/1999.3 |
+| 81 | Good Shepherd, Jonah, Adam and Eve, Orans, in the Catacomba Maggiore, from the book Die Malereien der Katakomben Roms (Tafeln), ed. by Joseph Wilpert, plate 171 cropped sharpened.jpg | unknown artist, 4th century A.D., Rome photo made under direction of Joseph Wilp | Public domain | https://commons.wikimedia.org/wiki/File:Good_Shepherd,_Jonah,_Adam_and_Eve,_Orans,_in_the_Catacomba_Maggiore,_from_the_book_Die_Malereien_der_Katakomben_Roms_(Tafeln),_ed._by_Joseph_Wilpert,_plate_171_cropped_sharpened.jpg |
+| 82 | Jaharis Byzantine Lectionary | — | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/477499 |
+| 83 | Book of Hours (Use of Rouen): fol. 12r, Calendar Page for December | Master of the Geneva Latini (French, active Rouen, 1460–80) | CC0 (Cleveland Museum of Art) | https://clevelandart.org/art/1952.227.12.a |
+| 84 | Assassination of Julius Caesar | Vincenzo Camuccini | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/338349 |
+| 85 | Roman Forum | Anonymous, Italian, 17th century | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/399600 |
+| 86 | Fantasy View of the Roman Forum | Victor Jean Nicolle | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/337891 |
+| 87 | Christ and the Virgin in the House at Nazareth | Francisco de Zurbarán (Spanish, 1598–1664) | CC0 (Cleveland Museum of Art) | https://clevelandart.org/art/1960.117 |
+| 88 | [The River Jordan, Holy Land] | — | No known restrictions (Library of Congress) | http://www.loc.gov/item/2002725029/ |
+| 89 | Saint John the Baptist; Saint Francis Receiving the Stigmata | Gerard David | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/438385 |
+| 90 | Baptism of Christ | Jacopo Tintoretto (Italian, 1518–1594) | CC0 (Cleveland Museum of Art) | https://clevelandart.org/art/1950.400 |
+| 91 | The Synagogue | Alessandro Magnasco (Italian, 1667-1749) | CC0 (Art Institute of Chicago) | https://www.artic.edu/artworks/66046 |
+| 92 | Brooklyn Museum - Jesus Unrolls the Book in the Synagogue (Jésus dans la synagogue déroule le livre) - James Tissot - overall.jpg | James Tissot | Public domain | https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Jesus_Unrolls_the_Book_in_the_Synagogue_(J%C3%A9sus_dans_la_synagogue_d%C3%A9roule_le_livre)_-_James_Tissot_-_overall.jpg |
+| 93 | Christ Healing the Leper, from "The Story of Christ" | Georg Pencz | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/432109 |
+| 94 | Christ Healing the Blind | El Greco (Domenikos Theotokopoulos) | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/436572 |
+| 95 | The Calling of Saint Matthew | Giovanni Battista Caracciolo | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/712946 |
+| 96 | Christ and the Woman Taken in Adultery | Sebastiano Ricci (Italian, 1659–1734) | CC0 (Cleveland Museum of Art) | https://clevelandart.org/art/1916.785 |
+| 97 | Rembrandt - Christ in the Storm on the Sea of Galilee.jpeg | Rembrandt | Public domain | https://commons.wikimedia.org/wiki/File:Rembrandt_-_Christ_in_the_Storm_on_the_Sea_of_Galilee.jpeg |
+| 98 | Raising of Lazarus | Giovanni Benedetto Castiglione (Il Grechetto) | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/335670 |
+| 99 | Christ and Nicodemus | Christen Købke | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/382505 |
+| 100 | The Last Supper | Ugolino da Siena (Ugolino di Nerio) | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/459131 |
+| 101 | The Last Supper | Albrecht Dürer (German, 1471–1528) | CC0 (Cleveland Museum of Art) | https://clevelandart.org/art/1926.112 |
+| 102 | Christ Washing the Feet of the Disciples, from "The Small Passion" | Albrecht Dürer | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/387409 |
+| 103 | The Supper at Emmaus | Velázquez (Diego Rodríguez de Silva y Velázquez) | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/437871 |
+| 104 | The Supper at Emmaus | Giovanni Battista Piazzetta (Italian, 1682–1754) | CC0 (Cleveland Museum of Art) | https://clevelandart.org/art/1931.245 |
+| 105 | The Last Supper | Albrecht Dürer (German, 1471–1528) | CC0 (Cleveland Museum of Art) | https://clevelandart.org/art/1966.9 |
+| 106 | [Garden of Gethsemane, Jerusalem, Holy Land] | — | Public domain (Library of Congress, Prints & Photographs) | http://www.loc.gov/item/2002725020/ |
+| 107 | Jesus in the Garden of Olives | Gustave Doré | Public domain | https://www.gutenberg.org/ebooks/8710 |
+| 108 | The Agony in the Garden | Gustave Doré | Public domain | https://www.gutenberg.org/ebooks/8710 |
+| 109 | Agony in the Garden | Benoit Thiboust | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/400653 |
+| 110 | The Betrayal of Christ | Jacob Jordaens (Flemish, 1593–1678) | CC0 (Cleveland Museum of Art) | https://clevelandart.org/art/1970.32 |
+| 111 | The Denial of Saint Peter | Caravaggio (Michelangelo Merisi) | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/437986 |
+| 112 | Christ Before Pilate: Large Plate | Rembrandt van Rijn (Dutch, 1606–1669) | CC0 (Cleveland Museum of Art) | https://clevelandart.org/art/1926.482 |
+| 113 | The Passion: The Flagellation | Hendrick Goltzius (Dutch, 1558–1617) | CC0 (Cleveland Museum of Art) | https://clevelandart.org/art/1982.122 |
+| 114 | The Flagellation, from "The Passion" | Albrecht Dürer | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/391368 |
+| 115 | Christ Carrying the Cross | El Greco (Domenikos Theotokopoulos) | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/459087 |
+| 116 | The Passion: The Crowning with Thorns | Hieronymus Wierix (Flemish, 1553–1619) | CC0 (Cleveland Museum of Art) | https://clevelandart.org/art/1923.932.8 |
+| 117 | Ecce Homo. Christ Presented to the People | Rembrandt van Rijn (Dutch, 1606–1669) | CC0 (Cleveland Museum of Art) | https://clevelandart.org/art/2006.155 |
+| 118 | Nail | — | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/471691 |
+| 119 | Street in the Arab Quarter, Jerusalem | Auguste Salzmann (French, 1824–1872) | CC0 (Cleveland Museum of Art) | https://clevelandart.org/art/1990.120 |
+| 120 | Christ Crucified between the Two Thieves: "The Three Crosses" | Rembrandt van Rijn Dutch, 1606-1669 | CC0 (Art Institute of Chicago) | https://www.artic.edu/artworks/80077 |
+| 121 | The Crucifixion | Bartolomé Estebán Murillo | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/437172 |
+| 122 | Nail | — | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/471696 |
+| 123 | The Crucifixion | Lucas Cranach the Elder (German, 1472–1553) | CC0 (Art Institute of Chicago) | https://www.artic.edu/artworks/59856 |
+| 124 | Christ Crucified Between the Two Thieves: 'The Three Crosses' | Rembrandt van Rijn (Dutch, 1606–1669) | CC0 (Cleveland Museum of Art) | https://clevelandart.org/art/1959.241 |
+| 125 | The Crucifixion | Jan Provoost | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/437338 |
+| 126 | The Crucifixion | Francisco de Zurbarán (Spanish, 1598–1664) | CC0 (Art Institute of Chicago) | https://www.artic.edu/artworks/80084 |
+| 127 | The Crucifixion with a Carthusian Monk | Rogier van der Weyden (Flemish, c. 1399–1464) | CC0 (Cleveland Museum of Art) | https://clevelandart.org/art/1931.449 |
+| 128 | Jerusalem Modell BW 2.JPG | Berthold Werner | Public domain | https://commons.wikimedia.org/wiki/File:Jerusalem_Modell_BW_2.JPG |
+| 129 | The Great Passion:  The Deposition | Albrecht Dürer (German, 1471–1528) | CC0 (Cleveland Museum of Art) | https://clevelandart.org/art/1926.119 |
+| 130 | Christ with Joseph of Arimathea | Giovanni Girolamo Savoldo (Italian, c. 1480–after 1548) | CC0 (Cleveland Museum of Art) | https://clevelandart.org/art/1952.512 |
+| 131 | The Entombment of Christ | Juan Rodríguez Juárez | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/631985 |
+| 132 | The Dead Christ with Angels | Leandro Bassano (Italian, 1557–1623) | CC0 (Cleveland Museum of Art) | https://clevelandart.org/art/1916.806 |
+| 133 | Lamentation over the Body of Christ | Gerard David (Netherlandish, c. 1460–1523) | CC0 (Art Institute of Chicago) | https://www.artic.edu/artworks/16261 |
+| 134 | The Holy Women at the Sepulchre | Sisto Badalocchio | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/338112 |
+| 135 | The Three Marys at the Tomb with the Angel | After Jacques Bellange French, 1594-1638 | CC0 (Art Institute of Chicago) | https://www.artic.edu/artworks/86970 |
+| 136 | Noli me Tangere | Martin Schongauer | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/338743 |
+| 137 | Noli Me Tangere | Perugino (Pietro di Cristoforo Vannucci; Italian, 1445/46-1523) | CC0 (Art Institute of Chicago) | https://www.artic.edu/artworks/16207 |
+| 138 | Zünd Gang nach Emmaus 1877.jpg | Robert Zünd | Public domain | https://commons.wikimedia.org/wiki/File:Z%C3%BCnd_Gang_nach_Emmaus_1877.jpg |
+| 139 | The Incredulity of Saint Thomas-Caravaggio (1601-2).jpg | Caravaggio | Public domain | https://commons.wikimedia.org/wiki/File:The_Incredulity_of_Saint_Thomas-Caravaggio_(1601-2).jpg |
+| 140 | Christ Appearing to the Apostles | Rembrandt (Rembrandt van Rijn) | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/391023 |
+| 141 | Adoration of the Shepherds | Bernardo Cavallino (Italian, 1616–1656) | CC0 (Cleveland Museum of Art) | https://clevelandart.org/art/1968.100 |
+| 142 | The Ascension of Christ, after Raphael | Nicolas Beatrizet | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/693891 |
+| 143 | The Ascension of Christ | Ventura Salimbeni | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/341154 |
+| 144 | The Ascension of Christ | Hans Süss von Kulmbach | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/436835 |
+| 145 | The Tears of Saint Peter | Jusepe de Ribera (called Lo Spagnoletto) | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/441971 |
+| 146 | Saint Peter Repentant | Georges de La Tour (French, 1593–1652) | CC0 (Cleveland Museum of Art) | https://clevelandart.org/art/1951.454 |
+| 147 | Pentecost | Workshop of Bernard van Orley (Netherlandish, 1490–1542) | CC0 (Art Institute of Chicago) | https://www.artic.edu/artworks/41217 |
+| 148 | Penitent Saint Peter | Jusepe de Ribera (Spanish, 1588–1652) | CC0 (Art Institute of Chicago) | https://www.artic.edu/artworks/120172 |
+| 149 | Saint Peter being released from prison by the angel | Girolamo Pedrignani | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/400210 |
+| 150 | The Conversion of Saint Paul | Johannes Meyssens | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/770156 |
+| 151 | Saint Paul, Rembrandt van Rijn (and Workshop?), c. 1657.jpg | Rembrandt | Public domain | https://commons.wikimedia.org/wiki/File:Saint_Paul,_Rembrandt_van_Rijn_(and_Workshop%3F),_c._1657.jpg |
+| 152 | Martyrdom of St. James the Greater | Lucas Cranach the Elder (German, 1472–1553) | CC0 (Cleveland Museum of Art) | https://clevelandart.org/art/1923.526.11 |
+| 153 | The Crucifixion of Saint Peter, after Michelangelo's frescoes in the Pauline Chapel, Vatican Palace | Michele Lucchese | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/364099 |
+| 154 | Saint Paul | Lippo Memmi (Filippo di Memmo) | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/437065 |
+| 155 | Saint Peter | Bernardo Strozzi | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/335981 |
+| 156 | Saint Matthew and the Angel | Giovanni Gerolamo Savoldo | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/437630 |
+| 157 | A Saint (Mark?) Reading | Bartolomeo Vivarini | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/437913 |
+| 158 | Leaf from a Lectionary with St. Luke | — | CC0 (Cleveland Museum of Art) | https://clevelandart.org/art/1942.1511 |
+| 159 | Gospels, Opening of Mark's Gospel, Walters Manuscript W.538, fol. 96r.jpg | Walters Art Museum Illuminated Manuscripts | CC0 | https://commons.wikimedia.org/wiki/File:Gospels,_Opening_of_Mark%27s_Gospel,_Walters_Manuscript_W.538,_fol._96r.jpg |
+| 160 | Saint John on Patmos | Hans Baldung (called Hans Baldung Grien) | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/435600 |
+| 161 | The Baptism of The Eunuch | Rembrandt (Rembrandt van Rijn) | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/359971 |
+| 162 | Veduta dell'Anfiteatro Flavio detto il Colosseo. From 'Vedute di Roma' (Views of Rome) | Giovanni Battista Piranesi | CC0 (The Met) | https://www.metmuseum.org/art/collection/search/360270 |
+| 163 | Jean-Léon Gérôme Consummatum est.jpg | Jean-Léon Gérôme | Public domain | https://commons.wikimedia.org/wiki/File:Jean-L%C3%A9on_G%C3%A9r%C3%B4me_Consummatum_est.jpg |
+| 164 | [Spalato, Diocletian's Palace, the Peristyle, Dalmatia, Austro-Hungary] | — | Public domain (Library of Congress, Prints & Photographs) | http://www.loc.gov/item/2002710817/ |
+| 165 | [Spalato, Diocletian's Palace, the Peristyle, Dalmatia, Austro-Hungary] | — | Public domain (Library of Congress, Prints & Photographs) | http://www.loc.gov/item/2002710818/ |
+| 166 | Roman Ruins, Villa Pamfili | Hubert Robert (French, 1733–1808) | CC0 (Cleveland Museum of Art) | https://clevelandart.org/art/1951.485 |
+| 167 | Chora Anastasis.jpg | User:Neuceu | Public domain | https://commons.wikimedia.org/wiki/File:Chora_Anastasis.jpg |
+| 168 | Resurrection of Christ | Samuel van Hoogstraten (Dutch, 1627-1678) | CC0 (Art Institute of Chicago) | https://www.artic.edu/artworks/31173 |
+| 169 | Spas vsederzhitel sinay.jpg | Unknown artist | Public domain | https://commons.wikimedia.org/wiki/File:Spas_vsederzhitel_sinay.jpg |
 
 ## Imagens geradas por IA para o canal
 
@@ -201,13 +199,12 @@ Ilustrações, não fotografias: ai_hill_night.
 - fire_v: https://mixkit.co/free-stock-video/closeup-view-of-a-fireplace-2709/ (Mixkit Stock Video Free License)
 - flame_v: https://mixkit.co/free-stock-video/flames-suddenly-burst-and-intertwine-over-a-black-background-52304/ (Mixkit Stock Video Free License)
 - candle3: https://mixkit.co/free-stock-video/candles-burning-in-a-church-29425/ (Mixkit Stock Video Free License)
-- city_night_v: Media Dung, https://www.pexels.com/video/vibrant-nightlife-on-bustling-city-street-29192126/ (licença Pexels)
+- city_day: https://mixkit.co/free-stock-video/crowds-of-people-cross-a-street-junction-4401/ (Mixkit Stock Video Free License)
 - starsdes: https://mixkit.co/free-stock-video/starry-night-in-the-desert-46119/ (Mixkit Stock Video Free License)
 - fabric_v: https://mixkit.co/free-stock-video/bright-dark-orange-fabric-waving-40226/ (Mixkit Stock Video Free License)
 - window: https://mixkit.co/free-stock-video/an-upset-young-woman-by-the-window-32056/ (Mixkit Stock Video Free License)
 - snow: https://mixkit.co/free-stock-video/slow-motion-of-snow-falling-in-the-pine-forest-25106/ (Mixkit Stock Video Free License)
 - smoke2_v: https://mixkit.co/free-stock-video/plume-of-smoke-in-lower-third-1962/ (Mixkit Stock Video Free License)
-- stars_v: Klaus, https://www.pexels.com/video/timelapse-footage-of-night-sky-5004222/ (licença Pexels)
 - desert_v: Joao Pavese, https://www.pexels.com/video/serene-desert-dunes-at-sunset-33665977/ (licença Pexels)
 - candle1: https://mixkit.co/free-stock-video/candle-flame-on-black-background-closeup-48919/ (Mixkit Stock Video Free License)
 - milky: https://mixkit.co/free-stock-video/stars-in-space-background-1610/ (Mixkit Stock Video Free License)
@@ -231,7 +228,6 @@ Ilustrações, não fotografias: ai_hill_night.
 - earth: https://mixkit.co/free-stock-video/video-of-the-earth-slowly-spinning-on-its-axis-29351/ (Mixkit Stock Video Free License)
 - earthnight: https://mixkit.co/free-stock-video/beautiful-satellite-shot-of-planet-earth-45033/ (Mixkit Stock Video Free License)
 - plane: https://mixkit.co/free-stock-video/plane-taking-off-at-dusk-28000/ (Mixkit Stock Video Free License)
-- city_day: https://mixkit.co/free-stock-video/crowds-of-people-cross-a-street-junction-4401/ (Mixkit Stock Video Free License)
 - write: https://mixkit.co/free-stock-video/writing-in-a-brown-notebook-22855/ (Mixkit Stock Video Free License)
 - snow_pine: https://mixkit.co/free-stock-video/snow-falling-in-a-pine-forest-3352/ (Mixkit Stock Video Free License)
 - snow_forest: https://mixkit.co/free-stock-video/snowing-in-a-foggy-forest-slow-motion-35040/ (Mixkit Stock Video Free License)

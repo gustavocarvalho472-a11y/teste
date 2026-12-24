@@ -88,14 +88,14 @@ A = {
     "ai_nail_hand": ai("ai_nail_hand", [(.5, .5, 1, I_), (.5, .5, .66, I_)], [
         at("cross_dark", .22, .13, .52, m="in", d3=.7, gain=1.15), at("nail4", .5, .5, .86, m="in", keyw=True, duo=False)], desat=.12),
     "ai_scar_hand": ai("ai_scar_hand", [(.5, .5, 1, I_), (.5, .5, .66, I_), (.5, .5, .8, O_)], [
-        at("caravaggio_thomas", .42, .58, .46, m="in", d3=.8, duo=False), at("emmaus_vel", .40, .62, .56, m="in", **P3),
+        at("caravaggio_thomas", .42, .58, .46, m="in", d3=.8, duo=False), at("caravaggio_thomas", .48, .385, .48, m="in", d3=.8, duo=False),
         at("caravaggio_thomas", .42, .50, .66, m="out", d3=.8, duo=False), at("emmaus_cma", .36, .52, .60, m="in", gain=1.2, **P3)], px="dust"),
     "ai_crosses": ai("ai_crosses", [(.5, .5, 1, I_), (.5, .42, .66, I_), (.5, .5, .9, O_), (.42, .45, .7, L_)], [
         at("three_crosses2", .5, .42, .90, m="in", d3=.6, duo=True), at("cross_dark", .5, .27, .96, m="in", d3=.8, duo=False),
         at("three_crosses", .52, .36, .66, m="in", d3=.6, duo=True), at("crucifixion_crowd", .5, .02, .96, m="in", d3=.6, desat=.45),
-        raw("cross_s", desat=.35), at("cross_prep", .5, .55, .94, m="in", d3=.6, desat=.3)], desat=.10),
+        raw("cross_s", desat=.35), at("crucifixion2", .5, .17, .90, m="in", d3=.6, desat=.3)], desat=.10),
     "ai_dawn": ai("ai_dawn", [(.5, .5, 1, I_), (.5, .5, .72, I_), (.5, .5, .9, O_)], [
-        raw("sunsnow"), film("k_tomb_dawn", 1.2, color=True), vid("sky_rays_v"), at("resurrection_dark", .5, .26, .96, m="in", d3=.6, gain=1.2)], px="dust"),
+        raw("sunsnow"), film("k_tomb_dawn", 1.2, color=True), vid("sky_rays_v"), at("resurrection_dark", .5, .225, 1, m="lr", d3=.6, gain=1.25)], px="dust"),
     "ai_mary_light": ai("ai_mary_light", [(.5, .5, 1, I_), (.5, .45, .66, I_), (.5, .5, .86, O_)], [
         at("annun_dark", .52, .36, .92, m="in", gain=1.12, **P3), film("m_annun", 0.6, .26), at("annun_dark", .60, .52, .66, m="up", gain=1.15, **P3)], px="dust"),
     "ai_mary_face": ai("ai_mary_face", [(.5, .5, 1, I_), (.5, .42, .66, I_), (.5, .5, .84, O_), (.5, .45, .74, R_)], [
@@ -105,7 +105,7 @@ A = {
         raw("starsdes"), at("dore_044", .52, .42, .92, m="in", gain=1.15, **G), raw("milky"), at("ai_hill_night", .36, .42, .66, m="in", d3=1.0),
         at("blake_stars", .5, .50, .66, m="in", duo=True)], px="dust"),
     "ai_isaiah_write": ai("ai_isaiah_write", [(.5, .5, 1, I_), (.5, .55, .62, I_), (.5, .5, .86, L_)], [
-        at("isaiah_glass", .50, .40, .72, m="in", duo=False), at("scribe", .50, .46, .86, m="lr", d3=.6), at("isaiah_print", .5, .32, .86, m="in", **G),
+        at("isaiah_glass", .50, .40, .72, m="in", duo=False), at("isaiah_glass", .54, .36, .56, m="lr", duo=False), at("isaiah_print", .5, .32, .86, m="in", **G),
         at("isaiah_glass", .46, .34, .50, m="in", duo=False), at("scribe", .62, .42, .70, m="in", d3=.6)], px="dust"),
     "ai_monk": ai("ai_monk", [(.5, .5, 1, I_), (.5, .5, .86, L_), (.5, .5, .92, O_)], [
         at("ms_chron", .50, .48, .60, m="in"), at("byz_open", .60, .48, .60, m="in"), raw("candle1"), at("cal_ms2", .40, .33, .62, m="up"), raw("candle3")], px="dust"),
@@ -137,11 +137,11 @@ A = {
     "ai_alone": ai("ai_alone", [(.5, .5, 1, I_), (.5, .5, .66, I_), (.5, .5, .84, O_), (.45, .5, .74, L_)], [
         raw("window"), raw("window2"), raw("window", ss=5.0), raw("window2", ss=5.0)], px="snow"),
     "ai_joseph": ai("ai_joseph", [(.5, .5, 1, I_), (.5, .45, .66, I_), (.5, .5, .84, O_)], [
-        at("latour", .5, .22, 1, m="in", gain=1.1, d3=.7, duo=False), at("latour", .66, .40, .72, m="in", gain=1.1, d3=.7, duo=False), at("joseph_dream", .50, .46, .86, m="in", duo=True)], px="dust"),
+        at("latour", .5, .22, 1, m="in", gain=1.1, d3=.7, duo=False), at("latour", .64, .19, .66, m="in", gain=1.1, d3=.7, duo=False), at("joseph_dream", .50, .46, .86, m="in", duo=True)], px="dust"),
     # ══════════ Antigo Testamento ══════════
     "paradise": at("eden_cole", .5, .55, .94, m="in", **P3),
     "eden_cole": at("paradise_garden", .5, .55, .72, m="rl", duo=False),
-    "expulsion": [at("cole_expulsion", .5, .55, .96, m="lr", **P3), at("expulsion_dark", .5, .52, .92, m="in", **P3), at("cole_expulsion", .40, .55, .60, m="in", **P3),
+    "expulsion": [at("cole_expulsion", .5, .55, .96, m="lr", **P3), at("expulsion_dark", .5, .37, .84, m="in", **P3), at("cole_expulsion", .40, .55, .60, m="in", **P3),
                   at("cole_expulsion", .72, .5, .54, m="rl", **P3)],
     "expulsion_dark": at("expulsion_dark", .50, .26, .92, m="in", **P3),
     "cain_abel": at("cain_abel", .5, .32, 1, m="in", gain=1.1, **G),
@@ -175,17 +175,17 @@ A = {
     "heb_bible": at("heb_bible", .5, .5, .86, m="in"),
     "greek_ms": at("greek_ms", .5, .34, .80, m="up"), "greek_ms2": at("sinaiticus", .5, .54, .86, m="in"),
     "harbor_night": raw("clouds2"),
-    "nativity_latour": [at("cradle", .54, .40, .70, m="in", d3=.6), at("nativity_david", .5, .66, .92, m="in", **P3)],
+    "nativity_latour": [at("cradle", .54, .40, .70, m="in", d3=.6), at("nativity_david", .5, .58, .92, m="in", **P3)],
     "rabbi": at("rabbi", .5, .34, .86, m="in", d3=.5),
     "ecce_homo": [at("ecce_head", .5, .44, .84, m="in", d3=.5, duo=False), at("ecce_remb", .5, .40, .80, m="in", d3=.4)],
     "man_sorrows": at("sorrows_golt", .5, .40, .84, m="in", **G),
-    "sheep_v": raw("sheep"), "lamb_paint": [at("agnus", .5, .33, .84, m="in", duo=False), at("agnus", .46, .20, .56, m="in", duo=False)],
+    "sheep_v": raw("sheep"), "lamb_paint": [at("agnus", .5, .33, .84, m="in", duo=False), at("agnus", .5, .325, .96, m="lr", duo=False)],
     "library_v": vid("library3_v", gain=.85), "latin_bible": at("latin_bible", .5, .30, .80, m="up"),
     "qumran": at("qumran", .5, .52, .92, m="in", d3=.5), "dss_rolled": at("dss_rolled", .52, .5, .92, m="in"),
     "malachi": at("torah_scroll", .44, .52, .60, m="up"),
     # ══════════ Roma ══════════
     "ruins": [at("forum6", .5, .5, .86, m="lr", d3=.5), at("forum1", .5, .45, .72, m="in", d3=.4), at("forum7", .5, .52, .86, m="rl", d3=.4)],
-    "old_man": at("old_man", .5, .28, .80, m="in", d3=.5), "old_man2": at("old_man2", .5, .36, .62, m="in"),
+    "old_man": at("old_man", .5, .40, .80, m="in", d3=.5), "old_man2": at("old_man2", .5, .36, .62, m="in"),
     "augustus": [at("aug0", .5, .47, 1, m="in", d3=.6, duo=False), at("aug3", .5, .46, 1, m="in", d3=.6, duo=False)],
     "augustus_face": [at("aug1", .5, .46, .92, m="in", d3=.6, duo=False), at("aug0", .5, .47, .80, m="lr", d3=.6, duo=False), at("aug1", .5, .47, .74, m="in", d3=.6, duo=False)],
     "rome_forum": [at("forum0", .5, .48, .90, m="lr", d3=.4), at("forum4", .55, .5, .86, m="in", d3=.4)],
@@ -202,7 +202,7 @@ A = {
     "tissot_joseph": film("m_joseph", 2.4, .06), "joseph_dream": [film("m_jdream", 1.4, .28), at("joseph_dream", .5, .46, .86, m="in", duo=True), at("joseph_dream", .52, .40, .60, m="in", duo=True)],
     # ══════════ Belém ══════════
     "flight_road": [film("m_road_far", 0.6, .24), film("c_flight", 0.6, .16)], "judea_hills": at("judea_hills", .5, .5, .86, m="rl", gain=1.25),
-    "nativity_light": [at("shep_night", .55, .72, .74, m="in", **P3), at("nativity2", .5, .74, .94, m="in", **P3)],
+    "nativity_light": [at("shep_night", .55, .72, .74, m="in", **P3), at("cradle", .64, .45, .56, m="out", d3=.6)],
     "nativity_paint": at("nativity_cma", .5, .56, .90, m="in", **P3),
     "shep_print": at("shep_paint", .62, .60, .72, m="lr", **P3),
     "shep_angel": [film("c_angels", 0.6, .02), at("shep_night", .5, .16, .92, m="in", **P3), film("c_angels", 2.0, .02)],
@@ -222,7 +222,7 @@ A = {
     "sinaiticus": at("sinaiticus", .36, .54, .50, m="up"),
     # ══════════ ministério ══════════
     "m_work1": film("m_work1", 1.0, .12), "m_work3": film("m_work3", 1.0, .12), "joseph_shop": at("zurb_naz", .5, .5, .94, m="in", **P3),
-    "jordan_v": at("jordan", .5, .5, .86, m="lr", d3=.4), "john_points": [at("baptist_david", .26, .34, .46, m="in", **P3), at("baptist_david", .26, .27, .34, m="in", **P3)],
+    "jordan_v": at("jordan", .5, .5, .86, m="lr", d3=.4), "john_points": [at("baptist_david", .26, .34, .46, m="in", **P3), at("baptist_david", .325, .475, .38, m="in", **P3)],
     "bapt_paint": at("bapt_wide", .55, .45, .90, m="in", gain=1.12, **P3),
     "tissot_unroll": [at("tissot_unroll", .5, .40, .90, m="down", d3=.4), at("tissot_unroll", .5, .66, .84, m="in", d3=.4)], "synagogue": at("synagogue", .5, .5, .90, m="lr", gain=1.45, d3=.5),
     "k_crowd": film("k_crowd", 1.0), "k_jesus_teach": film("k_jesus_teach", 1.0), "leper": at("leper_print", .5, .46, .84, m="in", **G), "k_healing": film("k_healing", 1.0),
@@ -236,7 +236,7 @@ A = {
     "silver_v": raw("coins2", desat=.55, gain=.62), "supper_bread": at("supper_durer", .5, .48, .86, m="in", **G), "supper_cup": at("supper_ugo", .16, .46, .46, m="in", d3=.4, duo=False),
     "olive_night": at("jer_geth", .5, .5, .86, m="in", gain=.55, d3=.5), "geth_ai": [at("dore_084", .51, .58, .92, m="in", gain=1.45, **G), at("ai_hill_night", .62, .55, .66, m="in", d3=1.0),
                                                                                   at("geth_fall", .5, .66, .92, m="in", **G), at("geth_fall", .5, .62, .62, m="in", **G)],
-    "geth_dore": [at("dore_083", .67, .62, .62, m="in", gain=1.35, **G), at("dore_083", .5, .50, .96, m="in", gain=1.35, **G)], "geth_paint": at("geth_fall", .5, .34, .94, m="up", **G),
+    "geth_dore": [at("dore_083", .67, .62, .62, m="in", gain=1.35, **G), at("dore_083", .5, .70, .96, m="in", gain=1.35, **G)], "geth_paint": at("geth_fall", .5, .34, .94, m="up", **G),
     "betrayal": at("betrayal_cma", .55, .32, .84, m="in", gain=1.35, **P3), "k_arrest": film("k_arrest", 1.0),
     "peter_denial": [at("denial_carav", .5, .42, .90, m="in", gain=1.2, **P3), at("peter_ribera", .5, .30, .92, m="in", gain=1.1, **P3), at("peter_latour", .58, .20, .84, m="in", gain=1.15, **P3)],
     # ══════════ cruz ══════════
@@ -252,12 +252,12 @@ A = {
     "temple_model": at("temple_model", .5, .6, .86, m="in"),
     # ══════════ túmulo e ressurreição ══════════
     "deposition": at("deposition_durer", .5, .30, .92, m="down", **G), "joseph_arim": at("joseph_arimathea", .42, .42, .84, m="in", **P3), "entombment": at("entomb_met", .5, .48, .92, m="in", **P3),
-    "k_tomb_closed": film("k_tomb_closed", 1.0, color=True), "k_tomb_dawn": film("k_tomb_dawn", 1.6, color=True), "women_tomb": at("women_draw", .5, .46, .82, m="lr", d3=.4),
+    "k_tomb_closed": film("k_tomb_closed", 1.0, color=True), "k_tomb_dawn": film("k_tomb_dawn", 1.6, color=True), "women_tomb": at("women_draw", .5, .35, .84, m="lr", d3=.4),
     "k_tomb_open": film("k_tomb_empty", 1.15, color=True, gain=1.4), "marys_tomb": at("marys_tomb", .5, .34, .90, m="in", **G), "noli": [at("noli_durer", .5, .46, .92, m="in", **G), at("noli_paint", .5, .40, .84, m="lr", **P3)],
     "k_magdalene": film("k_magdalene", 1.0, color=True), "emmaus_road": at("zund_emmaus", .55, .58, .92, m="in", **P3), "emmaus_road2": [at("zund_emmaus", .55, .72, .56, m="in", **P3), at("zund_emmaus", .5, .55, .80, m="rl", **P3)],
     "emmaus_rembrandt": at("emmaus_vel", .5, .48, .92, m="in", **P3), "thomas": at("caravaggio_thomas", .5, .5, .98, m="in", d3=.8, duo=False),
     "great_commission": at("risen_remb", .5, .46, .88, m="in", d3=.4, duo=True), "gospel_open": [at("byz_open", .5, .46, .74, m="in"), at("mark_opening", .5, .34, .84, m="up", duo=False)],
-    "ascension": [at("asc_print", .5, .30, .86, m="up", **G), at("asc_dark", .5, .30, .84, m="up", gain=1.2, d3=.5, duo=True), at("asc_paint", .5, .24, .88, m="up", **P3)],
+    "ascension": [at("asc_print", .5, .30, .86, m="up", **G), at("asc_dark", .5, .215, .86, m="in", gain=1.2, d3=.5, duo=True), at("asc_paint", .5, .24, .88, m="up", **P3)],
     # ══════════ apóstolos ══════════
     "locked_door": img("door_light", m="in", zr=(1.0, 1.16), gain=.85, duo=False), "pentecost": at("pentecost_paint", .5, .30, .92, m="in", **P3), "peter_preach": at("peter", .52, .30, .92, m="in", **P3),
     "apostles_trial": film("k_sanhedrin", .9), "peter_prison": at("prison_print2", .5, .62, .84, m="in", **G), "paul_damascus": at("paul_rub", .52, .45, .84, m="in", **G),
@@ -271,10 +271,10 @@ A = {
     # ══════════ hoje ══════════
     "write_v": [raw("write2"), raw("write"), raw("write4"), raw("write", ss=5.0), raw("write4", ss=4.0), raw("write2", ss=5.0)], "calendar_v": [raw("calendar2", gain=.72), raw("calendar")],
     "phone_v": raw("phone"), "cemetery_v": raw("cemetery", gain=.8, desat=.4), "dark_v": [vid("smoke_v"), vid("smoke2_v"), vid("smoke_v", ss=6.0), vid("smoke2_v", ss=6.0)],
-    "city_night_v": [vid("city_night_v"), raw("earthnight")], "window_snow_v": raw("snow"), "stars_v": [vid("stars_v"), raw("milky"), raw("stars2"), vid("stars_v", ss=6.0)], "desert_v": [vid("desert_v"), vid("arid_v")],
+    "city_night_v": [raw("city_day"), raw("earthnight")], "window_snow_v": raw("snow"), "stars_v": [raw("starsdes"), raw("milky"), raw("stars2"), raw("milky", ss=5.0)], "desert_v": [vid("desert_v"), vid("arid_v")],
     "night_sky": img("night_sky", m="in", zr=(1.0, 1.10), desat=0.0, duo=False, blur=0.01), "candle_v": [raw("candle1"), vid("candle_v"), raw("candles"), raw("candle3")],
     "sky_rays_v": [vid("sky_rays_v", ss=3.0), vid("sky_rays_v")], "bible_v": [vid("bible_v"), vid("bible2_v"), vid("page_v"), vid("bible_v", ss=5.0)], "earth_v": [raw("earth"), raw("earth2"), raw("earthnight"), raw("earth", ss=5.0)],
-    "plane_v": raw("plane"), "city_day_v": raw("city_day"), "washing_v": raw("washhands"), "gift_v": raw("gift"), "tree_v": [raw("tree"), raw("tree2")], "water_v": raw("river"),
+    "plane_v": raw("plane"), "city_day_v": raw("city_day", ss=5.0), "washing_v": raw("washhands"), "gift_v": raw("gift"), "tree_v": [raw("tree"), raw("tree2")], "water_v": raw("river"),
     "chair_v": raw("table", gain=.8), "scarlet_v": vid("scarlet_v"), "snow_v": [raw("snow_forest"), raw("snow")], "snow_church_v": raw("snow_pine"), "family_v": raw("family"),
     "anastasis": at("anastasis_chora", .5, .52, .84, m="in", duo=False), "pantocrator": at("pantocrator", .5, .28, .96, m="in", duo=False),
 }

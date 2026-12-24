@@ -91,7 +91,7 @@ The carved stone shown in the video is an illustration with an English translati
 🎬 Film (public domain in the US): From the Manger to the Cross (1912, dir. Sidney Olcott), Christus (1916, dir. Giulio Antamoro), The King of Kings (1927, dir. Cecil B. DeMille).
 🎨 Art: public domain / CC0 works from The Met, The Cleveland Museum of Art, the Art Institute of Chicago, the Library of Congress and Wikimedia Commons (Carlo Dolci, Murillo, Zurbarán, Caravaggio, Rembrandt, Georges de La Tour, Gustave Doré, Albrecht Dürer, El Greco, Gerard David, Rogier van der Weyden, Thomas Cole and others). Qumran caves photo: SuperJew, CC BY-SA 3.0, via Wikimedia Commons, cropped and color graded.
 🤖 One night view of Jerusalem is an AI-generated illustration, not a photograph.
-Footage: Pexels (cottonbro studio, Nothing Ahead, Florencio Rojas, Media Dung, Joao Pavese, Sini Ko, Nui MALAMA, Klaus) and Mixkit.
+Footage: Pexels (cottonbro studio, Nothing Ahead, Florencio Rojas, Joao Pavese, Sini Ko, Nui MALAMA) and Mixkit.
 Music: original arrangements of public-domain carols (O Come O Come Emmanuel, Silent Night, O Sacred Head Now Wounded, Angels We Have Heard on High, We Three Kings, Joy to the World). Narration: synthetic voice, produced for this channel.
 
 #Christmas #Jesus #BibleStudy
@@ -118,7 +118,7 @@ If this Christmas is hard, you are not alone. In the US and Canada you can call 
 O vídeo termina com um quadro "WATCH NEXT" nos últimos segundos.
 1. Adicione o elemento **Vídeo → Escolher vídeo específico → "The 18 Years the Bible Doesn't Explain"** e posicione sobre a moldura da esquerda. A miniatura dele já aparece ali, e a narração convida para ele.
 2. Adicione o elemento **Inscrever-se** sobre o círculo da direita.
-3. Estique os dois para começar em @@END@@.
+3. Estique os dois para começar em 30:13.
 
 ## Observações para a publicação
 

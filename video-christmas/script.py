@@ -288,7 +288,7 @@ b("“Lord, *remember* me when thou comest into thy kingdom.”", ["k_thief_good
 b("“To day shalt thou be with me in *paradise*.”", ["k_cross_light", "paradise"], ("verse", "Verily I say unto thee, To day shalt thou be with me in paradise.", "LUKE 23:43"), p=1.0, fx="bell", say="Today shalt thou be with me in paradise.")
 b("The gate that closed in Genesis just opened. And the first one we see go in is a *thief*.", ["expulsion", "three_crosses"], p=0.9)
 b("His mother is there. *Standing*. The sword Simeon talked about has finally come.", ["mater", "stabat"], ("ref", "JOHN 19:25"), p=0.9, fx="heart", say="His mother is there. Standing. The sword Simmy-un talked about has finally come.")
-b("At noon, the sky goes *black*. On the night He was born, the night was full of light. On the day He dies, the day is full of night.", ["ai_crosses", "k_cross_dark", "shep_angel"],
+b("At noon, the sky goes *black*. On the night He was born, the night was full of light. On the day He dies, the day is full of night.", ["ai_crosses", "shep_angel", "k_cross_dark"],
   ("pair", "BETHLEHEM", "Light at midnight", "CALVARY", "Darkness at noon"), p=0.9, fx="drop")
 b("And out of that dark comes the loneliest sentence ever *spoken*.", "dark_v", p=0.4)
 b("“My God, my God, why hast thou *forsaken* me?”", "crucifixion", ("verse", "My God, my God, why hast thou forsaken me?", "MATTHEW 27:46"), p=1.3)

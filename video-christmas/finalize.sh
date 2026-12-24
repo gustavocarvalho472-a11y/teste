@@ -1,12 +1,12 @@
 #!/usr/bin/env bash
-# Montagem final: áudio normalizado, versão HQ (repo, <100 MB), preview (<30 MB) e Short.
-# uso: bash finalize.sh [etapa...]   etapas: audio hq preview short   (padrão: todas)
+# Montagem final: áudio normalizado, versão HQ em AV1 (repo, <100 MB), prévia em duas partes (<30 MB cada) e Short.
+# uso: bash finalize.sh [etapa...]   etapas: audio hq preview short   (padrão: audio hq preview)
 set -euo pipefail
 cd "$(dirname "$0")"
 G=/root/xm
 OUT=postar
 RAW=$G/out/christmas_raw.mp4
-STEPS="${*:-audio hq preview short}"
+STEPS="${*:-audio hq preview}"
 T0=${T0:-0}; T1=${T1:-56}
 has() { [[ " $STEPS " == *" $1 "* ]]; }
 
@@ -23,24 +23,33 @@ if has audio; then
 fi
 
 if has hq; then
-  # 1080p HEVC 2 passadas, ~99 MB (abaixo do limite de 100 MB do GitHub, sem LFS)
-  DUR=$(ffprobe -v error -show_entries format=duration -of csv=p=0 $RAW)
-  VB=$(python3 -c "print(int(93*8*1024*1024/$DUR/1000 - 112))")
-  P="-c:v libx265 -preset fast -b:v ${VB}k -pix_fmt yuv420p -tag:v hvc1"
-  (cd $G/out && ffmpeg -v error -y -i christmas_raw.mp4 $P -x265-params pass=1:log-level=error -an -f mp4 /dev/null)
-  (cd $G/out && ffmpeg -v error -y -i christmas_raw.mp4 -i $G/mix_norm.wav $P -x265-params pass=2:log-level=error \
-     -c:a aac -b:a 112k -ar 48000 -shortest -movflags +faststart $OLDPWD/$OUT/christmas_en_1080p.mp4)
+  # 1080p AV1 10 bits, abaixo de 100 MB (limite do GitHub sem LFS): um arquivo por bloco de 30 s, dois por vez, depois junta.
+  # CRF maior = arquivo menor. Só refaz os blocos que mudaram (apague $G/av1 para refazer todos).
+  CRF=${CRF:-50}; mkdir -p $G/av1
+  export G CRF
+  ls $RAW.part*.mp4 | sed 's/.*part\([0-9]*\).mp4/\1/' | xargs -P 2 -I{} bash -c '
+    o=$G/av1/{}.$CRF.mp4; i=$G/out/christmas_raw.mp4.part{}.mp4
+    [ $o -nt $i ] && exit 0
+    ffmpeg -v error -y -i $i -pix_fmt yuv420p10le -c:v libsvtav1 -preset ${AVP:-6} -crf $CRF -g 300 -svtav1-params tune=0:lp=2 -an $o.tmp.mp4 2>/dev/null && mv $o.tmp.mp4 $o'
+  ls $G/av1/*.$CRF.mp4 | sed "s/.*/file '&'/" > $G/av1/lista.txt
+  ffmpeg -v error -y -f concat -safe 0 -i $G/av1/lista.txt -i $G/mix_norm.wav -map 0:v -map 1:a -c:v copy \
+    -c:a aac -b:a 128k -ar 48000 -movflags +faststart $OUT/christmas_en_1080p.mp4
   ls -la $OUT/christmas_en_1080p.mp4
 fi
 
 if has preview; then
-  # 540p H.264 para assistir no app (<30 MB)
+  # 540p H.264 para assistir no app, em duas partes (<30 MB cada), divididas no começo do capítulo da ceia
+  CUT=${CUT:-955}
+  part() {   # nome início duração
+    local vb; vb=$(python3 -c "print(int(27*8*1024*1024/$3/1000 - 50))")
+    local a="-ss $2 -t $3 -i $RAW" v="-vf scale=960:540 -c:v libx264 -preset medium -b:v ${vb}k -threads 2 -passlogfile $G/out/p$1"
+    ffmpeg -v error -y $a $v -pass 1 -an -f mp4 /dev/null
+    ffmpeg -v error -y $a -ss $2 -t $3 -i $G/mix_norm.wav -map 0:v -map 1:a $v -pass 2 -c:a aac -b:a 48k -ac 1 \
+      -movflags +faststart $G/out/christmas_en_preview_$1.mp4
+  }
   DUR=$(ffprobe -v error -show_entries format=duration -of csv=p=0 $RAW)
-  VB=$(python3 -c "print(int(26.5*8*1024*1024/$DUR/1000 - 48))")
-  (cd $G/out && ffmpeg -v error -y -i christmas_raw.mp4 -vf scale=960:540 -c:v libx264 -preset slow -b:v ${VB}k -pass 1 -an -f mp4 /dev/null)
-  (cd $G/out && ffmpeg -v error -y -i christmas_raw.mp4 -i $G/mix_norm.wav -vf scale=960:540 -c:v libx264 -preset slow -b:v ${VB}k -pass 2 \
-     -c:a aac -b:a 48k -ac 1 -shortest -movflags +faststart $G/out/christmas_en_preview.mp4)
-  ls -la $G/out/christmas_en_preview.mp4
+  part 1 0 $CUT & part 2 $CUT $(python3 -c "print($DUR-$CUT)") & wait
+  ls -la $G/out/christmas_en_preview_*.mp4
 fi
 
 if has short; then

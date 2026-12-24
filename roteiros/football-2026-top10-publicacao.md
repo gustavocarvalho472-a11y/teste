@@ -2,13 +2,15 @@
 
 **Arquivos:** `video-production/top10-2026/out/top10-2026-EN.mp4` (8:40), `out/top10-2026-EN.srt`, `out/thumb_top10.png` (Messi chorando no centro, Pep e Kane ao lado, TOP 10 / 2026). A mídia fica fora do git.
 
-## Título
-- Principal: **The 10 Moments That Defined Football in 2026** (PT: Os 10 momentos que marcaram o futebol em 2026)
-- Teste A/B: **Top 10 Football Moments of 2026 Nobody Saw Coming** (PT: Os 10 momentos do futebol em 2026 que ninguém previu)
+## Título (formato "em 8 minutos", pedido do dono em 24/12)
+- Principal: **The Top 10 Football Moments of 2026 in 8 Minutes** (PT: Os 10 maiores momentos do futebol em 2026 em 8 minutos)
+- Teste A/B: **2026 in 8 Minutes: 10 Moments Football Will Never Forget** (PT: 2026 em 8 minutos: 10 momentos que o futebol nunca vai esquecer)
+- Outras: Football in 2026 in 8 Minutes: The Top 10 Moments · The Whole 2026 Football Year in 8 Minutes · Top 10 Football Moments of 2026, Explained in 8 Minutes · The Craziest Year in Football? 2026 in 8 Minutes · Football 2026 in 8 Minutes: Arsenal, Messi, Pep and More · Top 10 Football Moments of 2026 in Under 9 Minutes
+- O vídeo tem 8:40 (8:30 de conteúdo mais a tela final).
 
 ## Descrição (EN)
 ```
-From Arsenal's 8,060-day wait to Lionel Messi's last World Cup: these are the ten moments that defined football in 2026, counted down from ten to one.
+The whole football year of 2026 in 8 minutes: from Arsenal's 8,060-day wait to Lionel Messi's last World Cup, these are the ten moments that defined it, counted down from ten to one.
 
 In May, Manchester United finished third. On Christmas Day, they were bottom of the Premier League for the first time since 1936. A substitute scored the goal that won the World Cup, and his club sold him less than a month later. Pep Guardiola left Manchester City after ten years, Harry Kane finally won the Ballon d'Or, and Arsenal lost a Champions League final on penalties six days after the best night in their history.
 
@@ -34,7 +36,7 @@ Sources: Premier League; UEFA; La Liga; ESPN; Sky Sports; AP; Al Jazeera; ITV; T
 
 ## Tags
 ```
-football 2026, top 10 football moments 2026, football year in review 2026, best football moments 2026, Arsenal champions, Arsenal Premier League title, Champions League final 2026, PSG Arsenal final, World Cup 2026 final, Spain Argentina final, Ferran Torres, Messi last World Cup, Harry Kane Ballon d'Or, Guardiola leaves City, Salah goodbye Liverpool, De Bruyne Napoli Etihad, Mourinho Real Madrid, Manchester United bottom, Pochettino Manchester United
+football 2026 in 8 minutes, top 10 football moments 2026, football 2026, football recap 2026, football year in review 2026, best football moments 2026, Arsenal champions, Champions League final 2026, PSG Arsenal final, World Cup 2026 final, Spain Argentina, Messi last World Cup, Harry Kane Ballon d Or, Guardiola leaves City, Salah goodbye Liverpool, De Bruyne Napoli, Mourinho Real Madrid, Manchester United bottom
 ```
 
 ## Comentário para fixar

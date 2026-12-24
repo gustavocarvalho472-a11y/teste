@@ -93,7 +93,7 @@ A = {
     "ai_crosses": ai("ai_crosses", [(.5, .5, 1, I_), (.5, .42, .66, I_), (.5, .5, .9, O_), (.42, .45, .7, L_)], [
         at("three_crosses2", .5, .42, .90, m="in", d3=.6, duo=True), at("cross_dark", .5, .27, .96, m="in", d3=.8, duo=False),
         at("three_crosses", .52, .36, .66, m="in", d3=.6, duo=True), at("crucifixion_crowd", .5, .02, .96, m="in", d3=.6, desat=.45),
-        raw("cross_s", desat=.35), at("crucifixion2", .5, .17, .90, m="in", d3=.6, desat=.3)], desat=.10),
+        raw("cross_s", desat=.35), at("crucifixion2", .5, .17, 1, m="in", d3=.6, desat=.3, fy=.12)], desat=.10),
     "ai_dawn": ai("ai_dawn", [(.5, .5, 1, I_), (.5, .5, .72, I_), (.5, .5, .9, O_)], [
         raw("sunsnow"), film("k_tomb_dawn", 1.2, color=True), vid("sky_rays_v"), at("resurrection_dark", .5, .225, 1, m="lr", d3=.6, gain=1.25)], px="dust"),
     "ai_mary_light": ai("ai_mary_light", [(.5, .5, 1, I_), (.5, .45, .66, I_), (.5, .5, .86, O_)], [

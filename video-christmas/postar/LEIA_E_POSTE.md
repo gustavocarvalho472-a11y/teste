@@ -24,7 +24,7 @@ Arquivos nesta pasta:
 | `christmas_en.srt` | legenda em inglês |
 | `CREDITOS.md` | créditos de cada imagem, take de filme e vídeo de apoio |
 
-A versão `christmas_en_preview.mp4` (540p, enviada pelo chat) é só para assistir no celular. Não é para postar.
+A prévia em duas partes (`christmas_en_preview_1.mp4` e `_2.mp4`, 540p, enviadas pelo chat) é só para assistir no celular. Não é para postar.
 O arquivo para postar está no repositório `teste`, branch `claude/stoic-babbage-lticur`, pasta `video-christmas/postar/`.
 No GitHub, abra o arquivo e clique em "Download raw file".
 

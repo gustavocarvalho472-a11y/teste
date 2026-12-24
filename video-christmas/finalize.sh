@@ -25,7 +25,7 @@ fi
 if has hq; then
   # 1080p AV1 10 bits, abaixo de 100 MB (limite do GitHub sem LFS): um arquivo por bloco de 30 s, dois por vez, depois junta.
   # CRF maior = arquivo menor. Só refaz os blocos que mudaram (apague $G/av1 para refazer todos).
-  CRF=${CRF:-50}; mkdir -p $G/av1
+  CRF=${CRF:-61}; mkdir -p $G/av1
   export G CRF
   ls $RAW.part*.mp4 | sed 's/.*part\([0-9]*\).mp4/\1/' | xargs -P 2 -I{} bash -c '
     o=$G/av1/{}.$CRF.mp4; i=$G/out/christmas_raw.mp4.part{}.mp4
@@ -33,7 +33,7 @@ if has hq; then
     ffmpeg -v error -y -i $i -pix_fmt yuv420p10le -c:v libsvtav1 -preset ${AVP:-6} -crf $CRF -g 300 -svtav1-params tune=0:lp=2 -an $o.tmp.mp4 2>/dev/null && mv $o.tmp.mp4 $o'
   ls $G/av1/*.$CRF.mp4 | sed "s/.*/file '&'/" > $G/av1/lista.txt
   ffmpeg -v error -y -f concat -safe 0 -i $G/av1/lista.txt -i $G/mix_norm.wav -map 0:v -map 1:a -c:v copy \
-    -c:a aac -b:a 128k -ar 48000 -movflags +faststart $OUT/christmas_en_1080p.mp4
+    -c:a aac -b:a 96k -ar 48000 -movflags +faststart $OUT/christmas_en_1080p.mp4
   ls -la $OUT/christmas_en_1080p.mp4
 fi
 

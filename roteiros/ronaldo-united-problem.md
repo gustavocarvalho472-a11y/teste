@@ -50,13 +50,13 @@ FLOODLIT "Ten Hag Said Ronaldo Was Finished" (221 mil): prova que ele não acabo
 | Van Nistelrooy vendido em 07/2006; United campeão em 2006/07 | UEFA; conhecimento geral | conferir a 2ª parte antes da narração |
 
 ## ROTEIRO v1 (PT, para validação) — 27/12/2026
-Narração em primeira pessoa, texto corrido. Placar no canto da tela do começo ao fim.
+Narração em primeira pessoa, texto corrido. Placar no canto da tela do começo ao fim. A soma é só de centroavantes (em inglês, sempre "strikers"): Cunha e Mbeumo ficam fora e isso tem de estar claro no gráfico.
 
 ### ABERTURA (0:00)
 [CENA: 23/12, Kuwait. O Ronaldo bate o pênalti, depois beija a taça. Som do estádio.]
 N|Este é o Cristiano Ronaldo na antevéspera do Natal, aos 41 anos, beijando uma taça que tinha perdido em duas finais seguidas, e naquele mesmo Natal o Manchester United, o clube que o deixou sair, estava em último lugar na Inglaterra.
 F|RONALDO, 2022: "Eu me sinto traído."
-N|Eu somei os gols de todos os atacantes que o United trouxe depois dele, e é por causa dessa soma que eu fico do lado do Ronaldo nesta história, mesmo sabendo que ele também errou, e errou feio.
+N|Eu somei os gols de todos os centroavantes que o United trouxe depois dele, e é por causa dessa soma que eu fico do lado do Ronaldo nesta história, mesmo sabendo que ele também errou, e errou feio.
 
 ### O PLACAR (0:27)
 N|De um lado do placar estão os 145 gols que ele já fez pelo clube novo. Do outro estão os gols de quem veio para o lugar dele, e essa conta eu só fecho no final, porque antes existe uma pergunta que ficou no ar em Old Trafford esse tempo todo: quem era o problema? O homem que tirou o Ronaldo do time já respondeu, com todas as letras, e eu guardei a resposta dele para o fim.
@@ -81,7 +81,7 @@ N|No dia seguinte o Ronaldo marcou, Portugal passou na prorrogação, e menos de
 
 ### 4 · OS OUTROS TRÊS (5:05)
 N|Antes dele tinha passado o Weghorst, emprestado, que foi embora com dois. Depois chegou o Zirkzee, que numa noite contra o Newcastle foi trocado com meia hora de jogo e desceu para o vestiário ouvindo a própria torcida comemorar a substituição, e que hoje tem onze. E por fim o Šeško, que começou bem, chegou a catorze e está parado desde o começo da temporada, machucado.
-N|São quatro atacantes de quatro estilos, contratados por gente diferente, e quando todos eles murcham no mesmo lugar, eu começo a olhar para o lugar.
+N|São quatro centroavantes de quatro estilos, contratados por gente diferente, e quando todos eles murcham no mesmo lugar, eu começo a olhar para o lugar.
 
 ### 5 · O VESTIÁRIO (5:45)
 N|O Patrice Evra também começou. Ele foi campeão da Europa ao lado do Ronaldo no United, e na semana do Natal, no podcast do Rio Ferdinand, apontou para o capitão, o Bruno Fernandes.
@@ -99,5 +99,5 @@ F|TEN HAG, 08/2025: "Ele nunca foi o problema, e acho que isso é passado."
 N|Então vamos fechar o placar. O Weghorst, o Højlund, o Zirkzee e o Šeško, somados, fizeram 53 gols pelo United. O Ronaldo fez 145 pelo Al-Nassr, numa liga mais fraca, é verdade, e numa idade em que quase todo atacante já parou. E aquele pênalti no Kuwait, o da taça, foi justamente o de número 145, o que quer dizer que ele igualou na Arábia tudo o que tinha feito nas duas passagens por Old Trafford.
 N|Em outubro o Højlund marcou de novo contra Portugal, poucos dias depois de o Ronaldo ter deixado a seleção, e fez o Siu mais uma vez. Disse que queria dedicar o gol ao ídolo, por tudo o que ele estava passando.
 C|HØJLUND, 10/2026 (citação na tela): "Ele nunca vai ser esquecido."
-N|Esses são todos os gols dos atacantes que substituíram o Ronaldo, e um deles ainda comemora igualzinho a ele.
+N|Esses são todos os gols dos centroavantes que substituíram o Ronaldo, e um deles ainda comemora igualzinho a ele.
 [CENA FINAL: o Siu do Højlund e o do Ronaldo lado a lado. Corta para a tela final.]

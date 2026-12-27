@@ -78,6 +78,7 @@ Resumo de tudo o que foi aprendido na primeira conversa de produção (vídeos d
 5. Responder os primeiros comentários com uma pergunta, dar coração e fixar um.
 
 ## Ideias aprovadas e ainda não feitas
+- **Vinícius e o substituto no mesmo dia (27/12/2026):** título e thumb feitos antes do roteiro, como o dono pediu. Roteiro v1 em `roteiros/vini-same-day.md`, aguardando ok; clipes já importados em `video-production/vini-same-day/assets/real/`. Lição: conferir o título na apuração antes de escrever ("Won't Sell" caiu porque a Sky e a COPE dizem o contrário); a data dos dois anúncios deu um fato melhor que a tese.
 - Para novos temas: checar o que está em alta nos canais de referência (vidiq_channel_videos, 5 créditos) e propor 3 a 5 ângulos com título e ideia de thumb.
 
 ## Ambiente

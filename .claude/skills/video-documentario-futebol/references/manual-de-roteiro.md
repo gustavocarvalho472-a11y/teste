@@ -26,6 +26,16 @@ Estudo feito em nov/2026: 38 vídeos longos do Becir e 50 do Second Half (títul
 - A ordem do tempo dentro de cada bloco tem de ser coerente; não volte no calendário sem avisar.
 - O resumo da tese não pode prometer mais do que o roteiro mostra.
 
+### Teste das 8 perguntas (dez/2026, pedido do dono) — responder antes de gerar a narração
+1. **Emoção:** qual sentimento o vídeo entrega? Um só, dito em uma palavra.
+2. **Promessa:** a abertura mostra, até 0:15, o que o título prometeu?
+3. **Spoiler:** o título, a thumb ou a abertura entregam o final?
+4. **Posição:** de que lado o narrador está? Dizer cedo e assumir o que pesa contra.
+5. **Dados:** onde o roteiro lista números em vez de contar uma história? No máximo um número por frase.
+6. **Cara de IA:** quais frases têm? Ver a lista de vetos em `conhecimento-do-canal.md`.
+7. **Molde:** título e estrutura repetem os últimos três vídeos? O molde "X disse Y… agora Z" já saiu nos do Endrick, do Haaland e do Mourinho.
+8. **Entrega:** o final cumpre o título com uma cena ou um número novo?
+
 ## 1. O ângulo (é aqui que o vídeo ganha ou perde)
 
 O Becir quase nunca conta a notícia. Ele pega **uma frase antiga de alguém famoso** e mostra que **um fato de agora deu razão a ela**. O espectador já conhece os dois nomes; a novidade é a ligação entre eles.

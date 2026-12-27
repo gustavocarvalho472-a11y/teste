@@ -21,3 +21,10 @@
 
 ## O que já foi feito (não repetir)
 FLOODLIT "Ten Hag Said Ronaldo Was Finished" (221 mil): prova que ele não acabou. Golvane "Ronaldo Told Man United…" (105 mil): a previsão. Matty FC "The Problem" (113 mil): a temporada 2021/22. O nosso: **quem era o problema**, com a soma dos substitutos.
+
+## Revisão pelas 8 perguntas (27/12/2026)
+- **Título novo (sai do molde "X achou Y… agora Z"):** "I Added Up Every Goal by the Strikers Who Replaced Ronaldo". A/B: "Who Was Really the Problem at Man United?".
+- **Emoção:** injustiça. Cena central: a filha internada em julho de 2022, três meses depois da morte do irmão gêmeo, e o Ronaldo dizendo que o clube duvidou dele (Sky Sports, Goal, ITV; é a versão dele, o clube disse que apuraria os fatos).
+- **Posição:** o narrador fica do lado do Ronaldo e assume os erros dele (saiu antes do fim contra o Tottenham; 3 gols nos últimos 16 jogos).
+- **Dados:** contar só a história do Højlund; os outros três entram no placar, sem bloco próprio.
+- **Edição:** no máximo 4 cartelas de número; 4 gráficos feitos para este vídeo.

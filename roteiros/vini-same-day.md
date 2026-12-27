@@ -141,3 +141,21 @@ N|Aconteceu mesmo. O garoto que não sabia finalizar fez o gol do título na fin
 N|Então, quem tirou o Vinícius do time? O Mourinho deu o motivo, que é o nível do Diomande. Só que o Diomande estava lá porque, no mesmo dia em que segurou o Vinícius até 2032, o clube comprou a chance de jogar sem ele.
 F|MOU5: "O treinador é pago para tomar decisões. Às vezes certas, às vezes não."
 N|A decisão de dezembro é do Mourinho, e ele diz que dói. A de agosto é do clube. No dia 6 de agosto, o Real Madrid contratou o Vinícius e o substituto dele no mesmo dia, e naquela noite nem os dois sabiam qual era qual.
+
+## v3 — título com a renovação (pedido do dono, 27/12/2026, para validação)
+**Título:** Vini Jr Signed Until 2032. Then Mourinho Benched Him. (53 letras; PT: O Vini Jr renovou até 2032. Depois, o Mourinho deixou ele no banco.)
+**Papéis:** título = renovação e banco; thumb = as duas frases do Mourinho; **"mesmo dia" vira a surpresa do vídeo**, aos 27 s, e não aparece no título.
+**Ordem da abertura:** renovação ao vivo (6 AUGUST) → Mourinho (20 DECEMBER) → motivo: Diomande → a thumb recriada → "hoje também" (SAME DAY). Prova: `out/prova-abertura-v2.mp4`.
+
+**ABERTURA v3**
+F|SKY1: "Preciso te interromper, chegou uma notícia urgente. Ele renovou com o Real Madrid até 30 de junho de 2032."
+F|MOU-H e MOU-R
+N|Em agosto, o Vinícius renova até 2032. Em dezembro, ele está no banco, e o Mourinho diz que o motivo é o nível de um garoto de 20 anos. Só que esse garoto já estava na história desde o dia da renovação.
+F|SKY2: "Então o Vini Jr fica no Real Madrid, e eles contrataram alguém para essa posição hoje também."
+N|Hoje também. No dia 6 de agosto, à tarde, o Real Madrid anuncia a contratação mais cara da sua história, o Yan Diomande. À noite, anuncia a renovação do Vinícius, que escreve no Instagram: "mais seis anos, e para sempre".
+N|Então eu quis saber quem tirou o Vinícius do time: o Mourinho, em dezembro, ou o Real Madrid, naquele dia de agosto. E o que eu encontrei começa com todo mundo olhando para o jogador errado.
+
+**ÚLTIMA FALA (repete o título)**
+N|A decisão de dezembro é do Mourinho, e ele diz que dói. A de agosto é do clube. O Vinícius assinou até 2032, e no mesmo dia o Real Madrid contratou o jogador que ia deixar ele no banco.
+
+**Atenção:** o Diomande tinha 19 anos em agosto e fez 20 em novembro.

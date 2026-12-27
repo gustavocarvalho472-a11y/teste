@@ -22,12 +22,14 @@ const mou = (src, k) => img(src, `left:866px;top:-8px;width:1075px;transform:sca
 const duo = k => img('assets/pin/moudi7s.jpg', `left:330px;top:-20px;width:2000px;transform-origin:55% 30%;transform:scale(${1.02 + .07 * smooth(k)});filter:contrast(1.07) saturate(.98)`);
 const tag = (t, at, a, b, x, y) => { const r = rise(t, at, .3); return r ? `<div style="position:absolute;left:${x}px;top:${y}px;opacity:${r};transform:translateX(${(1 - r) * 24}px);text-shadow:0 2px 14px rgba(0,0,0,.9)"><div style="font:800 46px/1 Barlow;text-transform:uppercase;letter-spacing:.02em">${a}</div><div style="font:500 21px/1.5 Mono;opacity:.85">${b}</div></div>` : ''; };
 const sub = (t, a, b, s) => t >= a && t < b ? `<div style="position:absolute;left:0;right:0;bottom:74px;text-align:center;font:700 66px/1.12 Barlow;text-transform:uppercase;text-shadow:0 4px 20px rgba(0,0,0,.95),0 0 6px rgba(0,0,0,.8)">${s}</div>` : '';
+const stamp = (t, at, a, b, x, y, seed = 31) => { const r = rise(t, at, .3); return r ? `<div style="position:absolute;left:${x}px;top:${y}px;opacity:${r};transform:translateY(${(1 - r) * -20}px);filter:drop-shadow(0 8px 24px rgba(0,0,0,.6))"><div style="position:relative;display:inline-block;padding:2px 34px"><div class="p" style="overflow:visible">${brush(seed)}</div><span style="position:relative;font:italic 800 84px/1.08 Barlow;white-space:nowrap">${a}</span></div><div style="font:500 24px/1.5 Mono;margin:12px 0 0 20px;text-shadow:0 2px 10px #000">${b}</div></div>` : ''; };
 const flash = (t, at) => { const f = t >= at ? 1 - clamp((t - at) / .22) : 0; return f ? `<div class="p" style="background:#fff;opacity:${.75 * f}"></div>` : ''; };
 window.render = async T => { let h = '';
   if (T < CC) { // A + B
     const t = T, d = t < B ? 0 : 0, dim = rise(t, B - .1, .5), k0 = rise(t, 0, .35);
     const right = t < A2 ? mou(fr('mouA1', t), 0) : t < A3 ? mou(fr('mouA2', t - A2), .3) : t < B ? mou(fr('mouA3', t - A3), .7) : t < B + 2.4 ? img('assets/pin/diom_15.jpg', `left:800px;top:-70px;width:1130px;transform:scale(${1 + .05 * smooth((t - B) / 2.4)});filter:contrast(1.05)`) : t < BA ? duo((t - B - 2.4) / 3) : mou(fr('mouB', t - BA), .8);
     h += L(t < A3 ? vini(t, 0) : t < B ? bench((t - A3) / 13.5 + .02, 0) : bench((t - A3) / 13.5 + .02, .75 * rise(t, B, .5))) + R(right) + slash(1, 0, 1 + 1.4 * (1 - k0));
+    h += t < B ? stamp(t, .05, '20 DECEMBER', 'four months later', 1040, 40, 33) : '';
     h += t < B ? tag(t, .5, 'José Mourinho', '20 Dec 2026, after Deportivo 0–3 Real Madrid', 1120, 868) : '';
     h += quote(t, { x: 96, y: 1032, lines: [['Leaving one of the best'], ['players in the world'], ['on the bench', 1]], at: [-.1, .8, 2.0], out: A3 + .75, size: 83, seed: 3 });
     h += quote(t, { x: 96, y: 1032, lines: [['It hurts my heart'], ['when I do it', 1]], at: [A3 + 1.15, A3 + 3.95], out: B - .12, size: 112, seed: 9 });
@@ -50,6 +52,7 @@ window.render = async T => { let h = '';
     h += slash(1, 0, 1.3);
     h += quote(t, { x: 96, y: 1032, lines: [['Vinicius'], ['until 2032', 1]], at: [.05, .25], size: 108, seed: 5, marks: false });
     h += quote(t, { x: 960, y: 1032, lines: [['Yan Diomande'], ['until 2033', 1]], at: [2.55, 2.8], size: 108, seed: 17, marks: false, w: 900 });
+    h += stamp(t, .1, '6 AUGUST', 'same programme', 622, 40, 31);
     const s = rise(t, 4.12, .2); if (s) h += `<div style="position:absolute;left:0;right:0;top:478px;text-align:center;opacity:${s};transform:scale(${1.5 - .5 * s}) rotate(-3deg);filter:drop-shadow(0 18px 50px rgba(0,0,0,.75))"><div style="position:relative;display:inline-block;padding:0 60px"><div class="p" style="overflow:visible">${brush(44)}</div><span style="position:relative;font:italic 800 270px/1.02 Barlow;letter-spacing:-.005em">SAME DAY</span></div></div>`;
     h += flash(T, E) + (t >= 4.12 ? flash(T, E + 4.18) : ''); const q = clamp((t - 6.25) / .35); if (q) h += `<div class="p" style="background:#000;opacity:${q}"></div>`; }
   const el = document.getElementById('r'), n = document.createElement('div'); n.style.cssText = 'position:absolute;inset:0'; n.innerHTML = h; await Promise.all([...n.querySelectorAll('img')].map(x => x.decode().catch(() => {}))); el.replaceChildren(n); };

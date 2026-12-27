@@ -159,3 +159,8 @@ N|Então eu quis saber quem tirou o Vinícius do time: o Mourinho, em dezembro, 
 N|A decisão de dezembro é do Mourinho, e ele diz que dói. A de agosto é do clube. O Vinícius assinou até 2032, e no mesmo dia o Real Madrid contratou o jogador que ia deixar ele no banco.
 
 **Atenção:** o Diomande tinha 19 anos em agosto e fez 20 em novembro.
+
+## v4 — título com o tempo explícito (27/12/2026, para validação)
+O dono achou que a renovação era de agora. O público pode achar o mesmo, então o título diz quanto tempo passou.
+**Título:** Vini Jr Signed Until 2032. 4 Months Later, He's on the Bench. (PT: O Vini Jr assinou até 2032. 4 meses depois, está no banco.)
+**Estratégia:** a notícia de agora é o banco e a janela de janeiro; a renovação é o contraste; "mesmo dia" é a surpresa aos 27 s. O Mourinho já está na thumb e não precisa estar no título. A abertura v3 continua valendo (selos 6 AUGUST e 20 DECEMBER, "four months later").

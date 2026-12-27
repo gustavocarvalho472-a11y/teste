@@ -83,6 +83,7 @@ Resumo de tudo o que foi aprendido na primeira conversa de produção (vídeos d
 - O título conta o que a thumb não diz, e a pergunta do vídeo liga os dois.
 - Conferir na thumb: a frase bate com o áudio original? O nome do canal está certo?
 - Mandar uma prova curta da abertura, só com falas reais, antes de narrar.
+- **Fato antigo no título leva o tempo junto** ("4 months later"). O dono achou que a renovação do Vini, de agosto, era de dezembro; se ele se confundiu, o público também se confunde.
 
 ## Ideias aprovadas e ainda não feitas
 - **Vinícius e o substituto no mesmo dia (27/12/2026):** título e thumb feitos antes do roteiro, como o dono pediu. Roteiro v1 em `roteiros/vini-same-day.md`, aguardando ok; clipes já importados em `video-production/vini-same-day/assets/real/`. Lição: conferir o título na apuração antes de escrever ("Won't Sell" caiu porque a Sky e a COPE dizem o contrário); a data dos dois anúncios deu um fato melhor que a tese.

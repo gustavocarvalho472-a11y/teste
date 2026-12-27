@@ -192,6 +192,15 @@ O dono pediu uma chamada que ajude a crescer inscritos. O que foi montado:
 - **A tese sozinha não garante:** "Chicharito Knew All Along" (18 mil, Becir), "They Said Mourinho Was Finished" (234, FLOODLIT), "Klopp's Liverpool Lost Two Titles…" (847). Faltou um destes: injustiçado gigante, culpado com nome, prova desta semana, dívida em aberto.
 - **Teste das 4 peças antes do título:** 1) quem é o injustiçado (torcida mundial)? 2) quem é o culpado, com nome? 3) qual fato desta semana prova? 4) o que ainda não foi pago?
 - **Cuidado de fato, City:** a condenação cobre 2009/10 a 2017/18 e está em recurso (decisão esperada em janeiro de 2027, sem data). As derrotas do Klopp por um ponto (2019 e 2022) ficam fora; a do Gerrard em 2013/14 fica dentro. Gerrard falou disso no Overlap Daily (out/2026).
-- **Fila sugerida:** Güler (Real pagou €125 mi pela posição dele e ele não saiu; imagens já baixadas) → Gerrard x City no dia da decisão do recurso → continuação do Vini se passar de 4% de cliques.
+- **Fila (revista na análise crítica abaixo):** Van Dijk em 1º de janeiro, Vini e os €130 mi na janela, Haaland no dia da decisão do City. Güler e Gerrard ficam para depois.
 - Ferramentas gratuitas usadas: página pública dos canais e comentários (sem créditos vidIQ).
 
+## Análise crítica do canal (27/12/2026, pedido do dono; dados públicos + retenção já coletada)
+- **Padrão mais forte até aqui:** títulos sobre o **próximo destino de um craque** ("vai sair?") = 6 vídeos, mediana 615 (Vini 3,6 mil; Haaland 3,1 mil; Van Dijk 683; Florentino/Haaland 548; Haaland 323; Endrick 44). Os outros 18 = mediana 132. Vale mais que a divisão "injustiçado x sábio": a injustiça precisa ter futuro em aberto. Classificação minha, amostra pequena.
+- **Mourinho como sujeito do título:** 4 vídeos, todos abaixo de 151 (Espí 15, Endrick 44, mimado 61, Vini 150). Usar o craque como sujeito e o Mourinho como apoio.
+- **O chão é baixo:** 15 de 26 vídeos abaixo de 200 (2 deles do próprio dia 27); mediana 150, contra 568 (defndr) e 642 (FLOODLIT), que também são pequenos.
+- **Dezembro teve 17 vídeos,** com dois no mesmo dia em 14, 22 e 27. A continuação do acerto do Vini (14/12) só saiu 10 dias depois e contava o passado.
+- **Retenção caiu com os roteiros "notícia primeiro"** (público sugerido: de 5 a 6 min em novembro para cerca de 2 min em Van Dijk e Haaland/banco).
+- **Página do canal fala de negócios, empreendedorismo e valores cristãos** (descrição e palavras-chave), sem a palavra futebol. Texto novo entregue no chat.
+- **Descrição do vídeo do Pochettino** começa com "Aqui está a descrição em inglês, pronta para colar": texto do chat foi colado junto. **Regra:** entregar descrição sempre dentro de um bloco só, sem frase nenhuma colada antes.
+- **Thumb do Vini (27/12) subiu na versão antiga** ("FOOTBALL LEGENDS" e "BREAKS"). **Regra:** depois de publicar, conferir a thumb no ar. Ela também tem 25 palavras; as duas que mais renderam no canal têm 2 e 3.

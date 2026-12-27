@@ -27,6 +27,7 @@ Resumo de tudo o que foi aprendido na primeira conversa de produção (vídeos d
 | Van Dijk / Gündogan | "Liverpool Are Making the Same Mistake With Van Dijk" | 7:52, 22/12/2026; abre com Gerrard "I hope they don't make the same mistake again"; thumb planejada FOR / FREE; edição no ritmo do GOALATO; `video-production/vandijk-gundogan/`, `roteiros/vandijk-same-mistake.md` |
 | Haaland / Florentino | "Real Madrid Said Haaland Would Sit on the Bench… Now They Want Him" | 8:33 + tela final, 22/12/2026 (v3: gols do Haaland na abertura e no lugar de fotos, TV até 3 s por lance, mais versão com áudio em PT; sem Benzema na abertura, a pedido do dono); critérios do mentor (notícia da semana + nome gigante + fala real no segundo 0 + conclusão igual ao título); abre com o áudio do Florentino em 2022; thumb BENCH / HIM? por código; `video-production/haaland-madrid/`, `roteiros/haaland-madrid-bench.md` |
 | Mourinho / Vinícius | "Mourinho Blamed Vinicius… Then He Became His Coach" | 8:36 + tela final, 23/12/2026; vídeo 4 da lista do mentor; abre com o áudio do Mourinho no Benfica (17/02) sobre o gol do Vini em Lisboa e fecha com a mesma frase; 16 falas reais, 50 lances de até 3 s; "três momentos" como fio; thumb ALWAYS / HIM por código; `video-production/vini-mourinho/`, `roteiros/mourinho-vini-blamed.md` |
+| Ronaldo / Man United | "I Added Up Every Goal by the Strikers Who Replaced Ronaldo" | 7:33 + tela final de 15 s, 27/12/2026; primeiro roteiro em 1ª pessoa com o narrador tomando lado, placar 145 x ? no canto do começo ao fim, 4 suspeitos riscados um a um, gols como cadeiras acesas; 8 falas reais; primeira chamada de inscrição ligada à história; thumb 145 / ?; `video-production/ronaldo-united/`, `roteiros/ronaldo-united-problem.md` |
 
 ## O vídeo do Brasil — ângulo e conceito (modelo de referência)
 - **Ângulo:** "o 7x1 não foi o fundo do poço". Parte de algo que todo mundo sabe (7x1 = pior momento) e mostra que o que veio depois é pior, porque o torcedor parou de esperar.
@@ -115,3 +116,13 @@ Curvas de 8 vídeos e corte por origem de tráfego. Amostras pequenas (de 64 a 9
 **Aberturas de canais minúsculos que estouraram na semana de 22 a 27/12:** FLOODLIT (447 inscritos, 221 mil em 3 dias, "Stop it right there. Look at this man.") e defndr (83 inscritos, 69 mil em 2 dias: cena, virada "But here's the uncomfortable part" e promessa "it's the wrong number… We'll get to it"). Becir faz a pergunta do vídeo aos 10 s.
 
 **Regras propostas (aguardando ok do dono):** cena + virada + pergunta até 0:15; nenhum nome de jornalista nem cifra de contrato antes de 0:45; cartela de no máximo 2 s na abertura; passado só como prova dentro de uma pergunta do presente, nunca "voltemos a 2022" antes de 2:30; uma resposta prometida na abertura e entregue no fim; voltar ao texto corrido dos roteiros de novembro.
+
+
+## Chamada de inscrição (CTA) — testada a partir do vídeo do Ronaldo (27/12/2026)
+O dono pediu uma chamada que ajude a crescer inscritos. O que foi montado:
+- **Motivo dentro da história:** o placar do vídeo não acabou ("this score isn't finished… subscribe if you want to know where it stops"). O pedido vira curiosidade, não favor.
+- **Meio do vídeo**, logo depois da cena mais emocionante, com cerca de 10 s: 4 s com imagem do personagem e 6 s com o placar grande e o botão verde-limão sendo clicado. A frase seguinte já volta para a história.
+- **Tela final** com voz: inscrição, pergunta para comentar ("wrong suspect?") e o próximo vídeo.
+- **Nunca antes de 1:00**, porque é onde o canal perde de 26 a 48 pontos de público.
+- **Promessa que o canal precisa cumprir:** um vídeo curto ou post atualizando o placar no fim da temporada (maio de 2027).
+- **Como medir:** no YouTube Studio, inscritos ganhos por vídeo e a curva de retenção em torno da chamada. Se a queda no trecho passar de 5 pontos, encurtar para 5 s.

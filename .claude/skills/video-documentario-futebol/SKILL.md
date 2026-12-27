@@ -244,3 +244,10 @@ Rode os dois comandos longos em segundo plano e acompanhe pelo log. O `.srt` sai
   - Antes de entregar, faça a folha de conferência: primeiro e último quadro de cada cena com foto, procurando topo da cabeça cortado.
 - **Tempo de 8 a 9 min**: com falas novas, tire tempo dos cartões (capítulo 3,2 s, título 4,4 s, tela final 8 s) e encurte uma fala longa no meio de uma pausa, nunca a narração aprovada.
 
+## Lições do vídeo do Ronaldo / Man United (27/12/2026) — velocidade e conferência
+- **Proxies primeiro:** `proxy.sh NOME` cria cópias de 432 px com os mesmos tempos e a lista de cortes. Folha de quadros a partir do proxy sai em 1 s; do original em 1080p60 leva mais de 1 min.
+- **Folha de quadros mente até um passo:** no `sheet2.py` (filtro `fps`), o quadro mostrado é o do FIM do intervalo. Rótulo 114 com passo 3 é o segundo ~117. Para escolher o início de um take, use passo de até 0,5 s.
+- **Olhe dois quadros por plano:** `stills2.sh .04 video` (início) e `stills2.sh .8 all` (fim). O início pegou 20 takes que começavam em cima de um corte; o quadro do fim não mostrava.
+- **Corte pela palavra, não pelo segundo:** `align.py` casa as pausas da narração com a pontuação; no build, `('he refuses', plano)` entra no segundo em que a frase começa.
+- **Download pelo log da sessão:** `dl_jobs.py PASTA nome1 nome2` lê os links assinados do vidIQ no histórico da conversa. Passe sempre os nomes: sem eles, ele baixa tudo de novo.
+- **Compilação de fã pode esconder Copa do Mundo:** um vídeo "Ronaldo 2006/07" tinha lances da Copa de 2006 (FIFA). Confira a camisa em cada take.

@@ -1,12 +1,18 @@
-# Publicação — I Added Up Every Goal by the Strikers Who Replaced Ronaldo
+# Publicação — Was Ronaldo Really the Problem at Man United?
 
 **Publicar até 31/12/2026** (o Ronaldo joga o clássico contra o Al-Hilal em 01/01).
 
-## Título
-**EN:** I Added Up Every Goal by the Strikers Who Replaced Ronaldo
-**PT:** Somei todos os gols dos centroavantes que substituíram o Ronaldo
+## Título (escolhido pelo dono em 27/12/2026)
+**EN:** Was Ronaldo Really the Problem at Man United?
+**PT:** O Ronaldo era mesmo o problema do Man United?
 
-Teste A/B: Who Was Really the Problem at Man United? (Quem era mesmo o problema do Man United?)
+Teste A/B: Man United Replaced Ronaldo With 4 Strikers. I Counted Their Goals
+
+## Thumb
+O dono pediu que ela dê contexto e responda ao título: um homem fez mais gols que os quatro. `thumb/make2.py`:
+- **A (recomendada):** 145 GOALS ALONE | ALL 4 TOGETHER: FEWER
+- **B:** 145 GOALS ALONE | 53 GOALS ALL 4 (entrega o número que o vídeo guarda para o final)
+- **C:** 145 GOALS ALONE | ? GOALS ALL 4
 
 ## Descrição
 ```

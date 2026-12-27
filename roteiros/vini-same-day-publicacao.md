@@ -46,6 +46,7 @@ Real Madrid win 8 out of 8 without him in the eleven, and Mourinho still says he
 ```
 
 ## Notas
+- Ponto com uma fonte só: "10 assists" do Güler vem de manchete do site do Real Madrid (27/12/2026); a soma não foi confirmada em outra fonte.
 - Subir como **não listado** primeiro e esperar a verificação de direitos: a abertura usa ~13 s da Sky Sports News; o filme usa coletivas, trechos da CBS e lances de TV de até 3 s sem o som da transmissão.
 - Marcar "conteúdo alterado ou sintético"? Não há cena realista falsa; a narração é por IA. A caixa do YouTube é para cena realista que não aconteceu.
 - Tela final (últimos 14 s): inscrição no círculo da esquerda, vídeo no retângulo da direita = "Real Madrid Are Making a HUGE Mistake With Vinicius Jr".

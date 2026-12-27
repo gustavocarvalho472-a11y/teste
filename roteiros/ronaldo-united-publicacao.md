@@ -9,10 +9,9 @@
 Teste A/B: Man United Replaced Ronaldo With 4 Strikers. I Counted Their Goals
 
 ## Thumb
-O dono pediu que ela dê contexto e responda ao título: um homem fez mais gols que os quatro. `thumb/make2.py`:
-- **A (recomendada):** 145 GOALS ALONE | ALL 4 TOGETHER: FEWER
-- **B:** 145 GOALS ALONE | 53 GOALS ALL 4 (entrega o número que o vídeo guarda para o final)
-- **C:** 145 GOALS ALONE | ? GOALS ALL 4
+**Feita pelo dono (27/12/2026):** fundo preto, "OUTSCORED?" gigante em branco atrás da cabeça, Ronaldo colorido no centro com a camisa do United e os 4 substitutos apagados (Šeško e Højlund à esquerda, Zirkzee e Weghorst à direita). Arte dele em `assets/thumb_dono/` (fora do git).
+Variação sugerida: "OUTSCORED ALL 4" (`thumb/thumb_dono4.html`), porque a interrogação pode ser lida como "o Ronaldo foi superado?".
+Versões anteriores, por código: `thumb/make2.py`.
 
 ## Descrição
 ```

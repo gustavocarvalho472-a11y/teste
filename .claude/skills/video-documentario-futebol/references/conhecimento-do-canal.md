@@ -87,3 +87,31 @@ Resumo de tudo o que foi aprendido na primeira conversa de produção (vídeos d
 - Busca no YouTube sem custo: Nexlev `youtube_search` e `get_video_transcript`.
 - API do Commons tem limite: uma busca a cada ~25 s; troque `thumb.wikimedia.org` por `upload.wikimedia.org` nos links.
 - Render completo passa de 30 min: rode em background e reaproveite segmentos com `--reuse`.
+
+## Retenção: o que os dados mostram (YouTube Analytics, 27/12/2026)
+Curvas de 8 vídeos e corte por origem de tráfego. Amostras pequenas (de 64 a 910 visualizações engajadas por linha); a curva mostra **onde** o público sai, não por quê.
+
+**Tempo médio só de quem veio de vídeo sugerido (mesmo tipo de público):**
+| Vídeo | Tempo médio | % |
+|---|---|---|
+| City / patrocínio (nov) | 6:17 | 51% |
+| Ferguson / Pochettino (nov) | 5:44 | 56% |
+| Arteta / Vini (nov) | 5:08 | 42% |
+| Haaland, medo do Real (dez) | 4:50 | 42% |
+| Klopp / Wirtz (dez) | 4:45 | 53% |
+| De Bruyne (dez) | 4:29 | 33% |
+| Vini, erro do Real (dez) | 4:28 | 39% |
+| Van Dijk (22/12) | 2:25 | 31% |
+| Haaland / banco (23/12) | 2:03 | 24% |
+
+- **O formato "notícia primeiro" (frases curtas, datas, nomes de jornalistas, cifras) segurou cerca de metade do tempo** dos roteiros de história em texto corrido. O tema também muda entre eles, então é forte indício, não prova.
+- **Maior queda sempre entre 0:07 e 0:45:** perde de 26 a 48 pontos. No Haaland / banco, de 0:16 a 0:38 a tela é quase só cartela (Carpio, 1º e 2º, €300M, €60M).
+- **Segundo degrau na volta ao passado:** nos 4 vídeos conferidos, a maior queda depois do primeiro minuto cai quando a narração recua no tempo (Klopp 1:48 "In June 2025…", −10; Van Dijk 1:20 "June 2023…", −7; Haaland 1:18 "March 2022…", −5; Vini 1:08, final de 2022, −4).
+- **Klopp / Wirtz ficou plano de 0:30 a 1:45** com uma pergunta entre duas pessoas ("quem estava certo?").
+- **City é o único acima da mediana do YouTube** para a duração (0,56): investigação com um personagem e uma resposta adiada.
+- **Origem:** página inicial = 8.103 visualizações, mas só 29% passam dos primeiros instantes (2:39 em média); sugeridos = 2.840, 84% passam (4:26) e geram 62% do tempo assistido.
+- Encurtar não resolve: os vídeos de 7:55 e 8:44 têm menos minutos assistidos que os de 10 a 13 min.
+
+**Aberturas de canais minúsculos que estouraram na semana de 22 a 27/12:** FLOODLIT (447 inscritos, 221 mil em 3 dias, "Stop it right there. Look at this man.") e defndr (83 inscritos, 69 mil em 2 dias: cena, virada "But here's the uncomfortable part" e promessa "it's the wrong number… We'll get to it"). Becir faz a pergunta do vídeo aos 10 s.
+
+**Regras propostas (aguardando ok do dono):** cena + virada + pergunta até 0:15; nenhum nome de jornalista nem cifra de contrato antes de 0:45; cartela de no máximo 2 s na abertura; passado só como prova dentro de uma pergunta do presente, nunca "voltemos a 2022" antes de 2:30; uma resposta prometida na abertura e entregue no fim; voltar ao texto corrido dos roteiros de novembro.

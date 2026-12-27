@@ -133,3 +133,27 @@ O dono pediu uma chamada que ajude a crescer inscritos. O que foi montado:
 - **Fala real solta fica vaga.** "I feel betrayed" sozinha não diz traído por quem. Usar a troca inteira: pergunta do entrevistador, resposta e a frase forte no fim (10 s corridos), com corte para quem é citado.
 - **Número que coincide com outro número famoso precisa de aviso** (145 no Al-Nassr e 145 no United): dizer o clube e o período no placar e na descrição.
 - Placar de canto com rótulo em linguagem comum: "Ronaldo alone 145 | His 4 replacements ?".
+
+## Por que os vídeos não passam de 3,6 mil (diagnóstico de 27/12/2026, dados públicos do YouTube)
+24 vídeos, 12,3 mil visualizações, mediana de 150 por vídeo. **Dois vídeos têm 55% de tudo:** "Real Madrid Are Making a HUGE Mistake With Vinicius Jr" (3,6 mil) e "The Haaland Transfer That Changes Everything" (3,1 mil).
+
+| Tipo de ângulo (classificação minha) | Vídeos | Mediana |
+|---|---|---|
+| Futuro ou presente de um craque (vai sair? o que acontece agora?) | 8 | 507 |
+| Passado, explicação, biografia, debate, dinheiro | 16 | 128 |
+| Dentro do segundo grupo, "X estava certo" (Arteta, Wenger, Mourinho, Keane x Wright, Klopp) | 5 | 137 |
+
+**Canais do mesmo tamanho, mesmo assunto, título diferente:**
+| Assunto | Nosso | Canal pequeno |
+|---|---|---|
+| Mourinho e Vini | "Mourinho Thought He Knew Vini Jr. Then He Coached Him" (148) | "Mourinho Is Doing to Vinícius What Alonso Couldn't" (70 mil, defndr, 86 inscritos) |
+| United na lanterna | "Man United Are Going Down… And The World Is Laughing" (474) | "Why the Premier League Can't Afford to Relegate Man United (Or Man City)" (167 mil, after ninety, 248 inscritos) |
+| Bruno Fernandes | "Roy Keane vs. Ian Wright: Who Was Right About Bruno?" (78) | "Ronaldo Left. Then Bernardo Left. Bruno Stayed." (190 mil, FLOODLIT, 453 inscritos) |
+
+- Os títulos que estouraram trazem **uma ideia nova sobre algo que está acontecendo agora**; os nossos repetem a notícia ou pedem que a pessoa já conheça uma história antiga.
+- Esses canais também erram muito: FLOODLIT tem mediana de 686 em 28 vídeos (16 abaixo de mil) e dois acertos de 190 e 223 mil. Tamanho do canal não impede; o acerto vem da ideia.
+- A página inicial já mostrou nossos vídeos (8,1 mil visualizações), mas só 29% ficam depois dos primeiros instantes.
+- Depois dos dois acertos, o canal mudou de assunto (Estevão, Endrick, biografia, top 10) em vez de fazer a continuação.
+- **Falta saber:** impressões e taxa de cliques (só no YouTube Studio, aba Alcance).
+
+**Regras propostas (aguardando ok do dono):** título e thumb antes do roteiro; ideia no presente ou futuro com um craque de torcida gigante; frase que alguém repetiria para um amigo sem conhecer a história; continuar o que funcionou (Real Madrid, Vini, Haaland) antes de abrir tema novo; "X estava certo" só com um fato desta semana.

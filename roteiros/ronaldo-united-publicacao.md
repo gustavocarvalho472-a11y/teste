@@ -1,12 +1,10 @@
-# Publicação — Was Ronaldo Really the Problem at Man United?
+# Publicação — Was Ronaldo Really the Problem? He Scored More Than All 4 Replacements
 
 **Publicar até 31/12/2026** (o Ronaldo joga o clássico contra o Al-Hilal em 01/01).
 
-## Título (escolhido pelo dono em 27/12/2026)
-**EN:** Was Ronaldo Really the Problem at Man United?
-**PT:** O Ronaldo era mesmo o problema do Man United?
-
-Teste A/B: Man United Replaced Ronaldo With 4 Strikers. I Counted Their Goals
+## Título (ideia do dono, 27/12/2026)
+**EN:** Was Ronaldo Really the Problem? He Scored More Than All 4 Replacements
+**PT:** O Ronaldo era mesmo o problema? Ele fez mais gols que os 4 substitutos
 
 ## Thumb
 **Feita pelo dono (27/12/2026):** fundo preto, "OUTSCORED?" gigante em branco atrás da cabeça, Ronaldo colorido no centro com a camisa do United e os 4 substitutos apagados (Šeško e Højlund à esquerda, Zirkzee e Weghorst à direita). Arte dele em `assets/thumb_dono/` (fora do git).
@@ -15,9 +13,9 @@ Versões anteriores, por código: `thumb/make2.py`.
 
 ## Descrição
 ```
-When Cristiano Ronaldo left Manchester United, the club brought in four strikers to replace him: Weghorst, Højlund, Zirkzee and Šeško. In the four years since, Ronaldo, on his own, has scored 145 goals for Al Nassr. So I added up every goal those four have scored for United, all together.
+Was Cristiano Ronaldo really the problem at Manchester United? When he left, the club brought in four strikers to replace him: Weghorst, Højlund, Zirkzee and Šeško. In the four years since, Ronaldo has scored 145 goals for Al Nassr, more than all four of them put together for United.
 
-One man against four. The number is at the end, and it says a lot about who the problem really was at Old Trafford.
+I added up every goal, one by one. The difference is at the end of the video, and so is the answer from the man who dropped him.
 
 The count isn't finished. Subscribe to see where it stops in May: https://www.youtube.com/@beyondsuccess12?sub_confirmation=1
 

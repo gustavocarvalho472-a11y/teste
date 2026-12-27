@@ -126,3 +126,10 @@ O dono pediu uma chamada que ajude a crescer inscritos. O que foi montado:
 - **Nunca antes de 1:00**, porque é onde o canal perde de 26 a 48 pontos de público.
 - **Promessa que o canal precisa cumprir:** um vídeo curto ou post atualizando o placar no fim da temporada (maio de 2027).
 - **Como medir:** no YouTube Studio, inscritos ganhos por vídeo e a curva de retenção em torno da chamada. Se a queda no trecho passar de 5 pontos, encurtar para 5 s.
+
+## Abertura didática (correções do dono em 27/12/2026, vídeo do Ronaldo)
+- **O começo tem de explicar o conceito como para quem nunca ouviu falar**, com as palavras do título e a imagem da thumb. Se o dono precisa perguntar "vc tá comparando o quê com o quê?", o público também não entendeu.
+- Modelo aprovado: quem saiu → quem entrou no lugar (nomes na tela, um a um) → o número dele → "então eu somei…" (título dito em voz alta) → a thumb animada na tela, tudo em 25 s.
+- **Fala real solta fica vaga.** "I feel betrayed" sozinha não diz traído por quem. Usar a troca inteira: pergunta do entrevistador, resposta e a frase forte no fim (10 s corridos), com corte para quem é citado.
+- **Número que coincide com outro número famoso precisa de aviso** (145 no Al-Nassr e 145 no United): dizer o clube e o período no placar e na descrição.
+- Placar de canto com rótulo em linguagem comum: "Ronaldo alone 145 | His 4 replacements ?".

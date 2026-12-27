@@ -17,7 +17,7 @@ for e in A['events']:
     def split(a, b):
         p = txt[a:b]
         if len(p) <= 84: return [(a, b)]
-        cs = [a + m.end() for m in re.finditer(r', ', p)] or [a + m.end() for m in re.finditer(r' (?=and |that |who |to )', p)]
+        cs = [a + m.end() for m in re.finditer(r', ', p)] or [a + m.end() for m in re.finditer(r' (?=and (?!forty)|that |who |to )', p)]
         cs = [c for c in cs if a + 12 < c < b - 12]
         if not cs: return [(a, b)]
         k = min(cs, key=lambda c: abs(c - (a + b) / 2)); return split(a, k) + split(k, b)

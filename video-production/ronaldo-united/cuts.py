@@ -14,6 +14,7 @@ def cut(name, src, segs, fi=.04, fo=.1, gap=.3):
     x = np.tanh(x * (10 ** (-19.5 / 20) / np.sqrt(np.mean(act ** 2)))); x = np.clip(x, -.95, .95)
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'f32le', '-ar', '48000', '-ac', '1', '-i', '-', '-ac', '2', out], input=x.astype(np.float32).tobytes(), check=True); open(meta, 'w').write(tag); return out
 BETR = cut('BETR', 'PB', [(168.38, 169.86)])                       # "Yes, I feel betrayed"
+EXCH = cut('EXCH', 'PB', [(148.36, 158.5)], fo=.25)             # Piers: "They're trying to force you out?" ... "Yes. I felt betrayed." (uncut)
 WINT = cut('WINT', 'PB', [(447.98, 454.02)])                       # "He's 37. He's played, I think, 520 minutes in the Premier League, one goal, no assist."
 BEL1 = cut('BEL1', 'PB', [(547.05, 554.0)])                        # "I never, Piers, ever gonna change the health of my family for the football. Never."
 BEL2 = cut('BEL2', 'PB', [(560.55, 564.2)])                        # "And it's something that really hurt me, because they doubt of my words."

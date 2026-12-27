@@ -10,25 +10,25 @@ Teste A/B: Who Was Really the Problem at Man United? (Quem era mesmo o problema 
 
 ## Descrição
 ```
-Two days before Christmas, Cristiano Ronaldo kissed a trophy in Kuwait. That same Christmas, Manchester United were bottom of the league. So I added up every goal by the strikers United brought in to replace him.
+When Cristiano Ronaldo left Manchester United, the club brought in four strikers to replace him: Weghorst, Højlund, Zirkzee and Šeško. In the four years since, Ronaldo, on his own, has scored 145 goals for Al Nassr. So I added up every goal those four have scored for United, all together.
 
-Weghorst, Højlund, Zirkzee and Šeško on one side. Ronaldo at Al Nassr on the other. And one question that has hung over Old Trafford ever since: who was the problem? The man who dropped him answers it at the end.
+One man against four. The number is at the end, and it says a lot about who the problem really was at Old Trafford.
 
 The count isn't finished. Subscribe to see where it stops in May: https://www.youtube.com/@beyondsuccess12?sub_confirmation=1
 
 Who was the problem: Ronaldo, the strikers, the captain or the club? Tell me below.
 
-0:00 Kuwait, two days before Christmas
-0:28 The scoreboard
-0:53 The case against Ronaldo
-2:13 It had worked before
-2:58 The kid who grew up a fan
-4:29 The other three
-4:59 The captain
-5:34 The club
-6:15 What Ten Hag answered
+0:00 One man against four
+0:30 How it ended
+1:13 The case against Ronaldo
+2:33 It had worked before
+3:18 The kid who grew up a fan
+4:49 The other three
+5:19 The captain
+5:54 The club
+6:35 What Ten Hag answered
 
-How the count works: strikers only, all competitions, up to Christmas 2026. Ronaldo's goals are for Al Nassr only, not Portugal. Forwards who play wide, such as Cunha and Mbeumo, are not included.
+How the count works: goals since Ronaldo left United in November 2022, all competitions, up to Christmas 2026. Ronaldo's 145 are for Al Nassr only (by coincidence, he also scored 145 for United across his two spells; those are not counted here). On the other side, only the strikers signed to replace him, so forwards such as Cunha and Mbeumo are not included.
 
 Sources: manutd.com, ESPN, Sky Sports, Premier League, Al Jazeera, TNT Sports, World Soccer Talk.
 Interviews: Piers Morgan Uncensored (2022), Rio Ferdinand Presents (2024 and 2026), Sky Sports News (2025), Portugal press conference (2025).

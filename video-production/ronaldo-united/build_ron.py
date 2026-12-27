@@ -7,20 +7,20 @@ DUR = json.load(open('assets/vo/durations.json')); AL = json.load(open('build/al
 TXT = dict(l.strip().split('|', 1) for l in open('lines.txt') if '|' in l)
 SRC.update({k: R + v + '.mp4' for k, v in dict(KIS='kuw_kiss', KHL='kuw_hl', ODR='ot_drone', ROT='ron_leaves_ot', TSK='ron_tunnel_sky', RSP='ron_spurs_hl', RNF='ron_newcastle_fan', VIL='villa_hl', HVF='hoj_villa_fan',
     ZFU='zir_fulham', ZOF='zir_off', SES='ses_goals', CUP='cup23', FAC='facup24_dress', RVN='rvn_top10', R07='ron0607', CAM='ron_cam0607', FKD='fk2011', HBT='hoj_bts', S5B='hoj_siu25b', S5C='hoj_siu25c', S6B='hoj_siu26b',
-    PDK='por_den52', TRN='ron_training', MFH='mu_forest_hl', AMU='ars_mu_hl', CAR='carrick_forest', POA='poch_post_arsenal', AMO='amorim_last', BRU='bruno_sky22', THN='tenhag_nl', BIC='bicycle').items()})
+    PDK='por_den52', TRN='ron_training', MFH='mu_forest_hl', AMU='ars_mu_hl', CAR='carrick_forest', POA='poch_post_arsenal', AMO='amorim_last', BRU='bruno_sky22', THN='tenhag_nl', BIC='bicycle', N30='nassr30').items()})
 CROP = {'PB': '1480:832:0:28', 'WIN': '1340:754:330:66', 'RSI': '1040:585:160:82', 'EVR': '1000:562:270:40', 'R24': '1600:900:200:60', 'THG': '1700:956:0:60',
         'KIS': '1800:1012:60:30', 'KHL': '1640:922:140:140', 'ODR': '1920:1080:0:0', 'ROT': '1600:900:60:130', 'TSK': '1800:1012:60:34', 'RSP': '1640:922:60:158', 'RNF': '1800:1012:60:34', 'VIL': '1640:922:60:158', 'HVF': '1300:731:300:150',
         'ZFU': '1640:922:60:158', 'ZOF': '1480:832:440:240', 'SES': '1640:922:60:158', 'CUP': '1640:922:60:158', 'FAC': '1060:596:40:110', 'RVN': '1640:922:240:158', 'R07': '1040:585:0:120', 'CAM': '1560:878:0:180', 'FKD': '620:349:146:80',
         'HBT': '1500:844:0:200', 'S5B': '1800:1012:60:34', 'S5C': '1640:922:100:130', 'S6B': '1680:945:0:120', 'PDK': '1600:900:100:170', 'TRN': '1640:922:0:0', 'MFH': '1400:788:260:60', 'AMU': '1640:922:140:110', 'CAR': '1600:900:160:60',
-        'POA': '1600:900:160:40', 'AMO': '1600:900:160:90', 'BRU': '1600:900:0:0', 'THN': '1800:1012:60:34', 'BIC': '1600:900:160:180'}
+        'POA': '1600:900:160:40', 'AMO': '1600:900:160:90', 'BRU': '1600:900:0:0', 'THN': '1800:1012:60:34', 'BIC': '1600:900:160:180', 'N30': '1400:788:440:140'}
 SHARP = {'EVR': ',unsharp=5:5:0.5', 'RSI': ',unsharp=5:5:0.5', 'FAC': ',unsharp=5:5:0.4', 'R07': ',unsharp=5:5:0.4', 'FKD': ',unsharp=5:5:0.6', 'S6B': ',unsharp=5:5:0.3'}
-TV = {'KHL', 'RSP', 'VIL', 'ZFU', 'SES', 'RVN', 'R07', 'CAM', 'FKD', 'S5B', 'S5C', 'PDK', 'MFH', 'AMU', 'TSK', 'CUP', 'BIC'}   # broadcast feed: muted, never more than 3 s per take
+TV = {'KHL', 'RSP', 'VIL', 'ZFU', 'SES', 'RVN', 'R07', 'CAM', 'FKD', 'S5B', 'S5C', 'PDK', 'MFH', 'AMU', 'TSK', 'CUP', 'BIC', 'N30'}   # broadcast feed: muted, never more than 3 s per take
 OWNSOUND = {'KIS', 'ROT', 'RNF', 'HVF', 'ZOF', 'S6B'}                                                                        # stadium recordings by fans: their own sound, low
 OK = {}
 for k, f in SRC.items():
     j = f'build/sc_{os.path.basename(f)[:-4]}.json'
     if os.path.exists(j): d = json.load(open(j)); c = [0] + d['cuts'] + [d['dur']]; OK[k] = [(round(a + .08, 2), round(b - .08, 2)) for a, b in zip(c, c[1:]) if b - a > .4]
-for k in ('PB', 'R24', 'EVR', 'ODR', 'KIS', 'S6B', 'HBT', 'ROT', 'TSK', 'THG', 'THN', 'RSI', 'BRU', 'TRN', 'FAC', 'ZOF', 'HVF', 'RNF', 'CAR', 'POA', 'AMO', 'CAM', 'R07', 'BIC'):
+for k in ('PB', 'R24', 'EVR', 'ODR', 'KIS', 'S6B', 'HBT', 'ROT', 'TSK', 'THG', 'THN', 'RSI', 'BRU', 'TRN', 'FAC', 'ZOF', 'HVF', 'RNF', 'CAR', 'POA', 'AMO', 'CAM', 'R07', 'BIC', 'N30'):
     OK[k] = [(0, float(subprocess.check_output(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', SRC[k]])))]      # windows checked by eye on the frame sheets
 shots, audio, used, ERR = [], [], set(), []; t = 0.0
 def seq(src, ss, d, crop=None, flip=False):
@@ -78,18 +78,23 @@ SUSP = lambda out=(), **k: G('suspects', items=[dict(name='RONALDO', img=K('ron2
 CHS = {}
 def CH(n): CHS[n] = round(t, 3)
 
-# ================================================================ OPENING
-CH('Kuwait, two days before Christmas')
-B('A01', [(0, V('KHL', 127.75, z=(1.0, 1.05), f=(50, 40))), ('two days', V('KIS', 35.6, f=(45, 40), slate='Kuwait · 23 December 2026')), ('at forty-one', V('KIS', 10.55, crop='1920:1080:0:0', z=(1.0, 1.05), f=(45, 5))), ('he had lost', V('KHL', 67.8, f=(50, 35))),
-          ('And that same', V('ODR', 23.0, slate='Old Trafford · Manchester', acc='risk')), ('Manchester United', P('amorim_03', 50, 30, (1.0, 1.06))), ('the club that', P('mubottom_09', 50, 12, (1.0, 1.08))), ('are bottom', G('word', img=K('mubottom_04'), pos='50% 60%', word='BOTTOM', fs=250, color='var(--risk)', f=[60, 60]))], gap=.25)
-SB(BETR, dict(V('PB', base=168.38, z=(1.0, 1.05), f=(46, 35), lt=['Cristiano Ronaldo', 'November 2022 · original audio'])), [[0, 1.7, '“Yes, ' + LM % 'I feel betrayed' + '.”']], tail=.3)
-B('A02', [(0, P('weg_13', 50, 22, (1.0, 1.06))), (1.05, V('VIL', 113.82, f=(50, 35))), (2.05, P('zir_13', 50, 12, (1.0, 1.06))), (3.05, V('SES', 487.5, f=(50, 35))), ('and that total', V('RSP', 66.3, f=(50, 35))), ("I'm on Ronaldo's", V('BIC', 20.88, f=(50, 45))),
-          ('even though', V('TSK', 13.7, f=(50, 40), slate='Old Trafford · October 2022', acc='risk')), ('and got them', P('ronsad_14', 40, 30, (1.0, 1.08), bw=1))], gap=.4)
-
-# ================================================================ THE SCOREBOARD
-CH('The scoreboard'); SC0 = t + W('S01', 'and I\'m only')
-B('S01', [(0, V('BIC', 14.2, f=(60, 45))), (1.9, G('seats', img=K('ot_13'), lt0=.1, ld=1.9)), ('On the other', G('seats', img=K('ot_13'))), (7.8, P('hojmu_19', 50, 12, (1.0, 1.06))), ("and I'm only", P('hojmu_01', 50, 15, (1.0, 1.08))),
-          ("because there's", V('ODR', 4.0, f=(40, 50))), (14.15, V('RNF', 112.0, z=(1.0, 1.06), f=(50, 45)))], gap=.3)
+# ================================================================ OPENING · title and thumbnail said out loud: one man against the four who replaced him
+CH('One man against four')
+B('A01', [(0, V('RSP', 67.3, z=(1.0, 1.05), f=(50, 35))), (1.45, V('TSK', 13.7, f=(50, 40), slate='Old Trafford · October 2022', acc='risk')), ('the club brought', V('HBT', 239.6, crop='1590:894:0:60', f=(55, 30))),
+          (5.52, G('managers', items=[dict(name=n, when='Signed ' + y, img=K(im), pos=ps, t=W('A01', n) - 5.57) for n, y, im, ps in (('Weghorst', 'January 2023 · loan', 'weg_02', '14% 0%'), ('Højlund', 'August 2023', 'hojmu_19', '50% 10%'), ('Zirkzee', 'July 2024', 'zir_16', '50% 10%'), ('Šeško', 'August 2025', 'ses_11', '50% 5%'))])),
+          ('In the four', V('N30', 36.3, f=(50, 45))), ('Ronaldo, on', V('N30', 58.7, f=(50, 45))), ('has scored', G('seats', img=K('ot_13'), lt0=.05, ld=1.5))], gap=.3)
+B('A03', [(0, V('VIL', 113.82, f=(50, 35))), (.86, P('weg_13', 50, 22, (1.0, 1.06))), (1.72, P('zir_11', 50, 25, (1.0, 1.06))), (2.58, V('SES', 487.5, f=(50, 35))), ('the four of', lambda s: G('versus', img=K('ot_03'), qAt=W('A03', 'to put it') - s)), ("I'll show", G('versus', img=K('ot_03'), qAt=-9, t0=10, zoom=1)),
+          ('because for', V('EVR', 546.4, crop='1240:698:36:10', f=(50, 40))), (10.75, V('TSK', 61.0, crop='1240:698:620:110', f=(45, 35))), ('and that number', P('hojmu_05', 50, 15, (1.0, 1.08)))], gap=.45)
+CH('How it ended')
+B('A02', [(0, P('ronsad_14', 40, 30, (1.0, 1.08), bw=1)), ('Ronaldo sat', V('PB', 100.0, crop='1390:782:70:78', f=(50, 35), slate='November 2022', acc='risk')), ('and told him', V('PB', 160.6, f=(46, 35)))], gap=.25)
+_PM = '<span style="font-weight:500;color:#C9CDD2">Piers Morgan:</span> '
+SB(EXCH, [(0, V('PB', base=148.36, f=(65, 35))), (.72, V('PB', base=148.36, z=(1.0, 1.02), f=(46, 35))), (1.74, V('TSK', 153.6, crop='1440:810:240:60', f=(50, 35))), (3.06, V('PB', base=148.36, z=(1.06, 1.1), f=(46, 32), lt=['Cristiano Ronaldo', 'Piers Morgan Uncensored · original audio'])),
+          (6.2, V('PB', base=148.36, f=(65, 35))), (7.7, V('PB', base=148.36, z=(1.12, 1.2), f=(47, 30)))],
+   [[0, .95, _PM + '“They’re trying to force you out?”'], [.95, 3.06, '“Yes. Not only the coach,'], [3.06, 5.9, 'but the other two or three guys ' + LM % 'around the club' + '.”'], [6.2, 7.65, _PM + '“At the senior executive level?”'], [7.75, 8.45, '“Yes.'], [8.45, 10.4, LM % 'I felt betrayed' + '.”']], tail=.45)
+SC0 = t
+B('A04', [(0, V('KIS', 35.6, f=(45, 40), slate='Kuwait · 23 December 2026')), ('at forty-one', V('KIS', 10.55, crop='1920:1080:0:0', z=(1.0, 1.05), f=(45, 5))), ('he had lost', V('KHL', 67.8, f=(50, 35))),
+          ('And that same', V('ODR', 23.0, slate='Old Trafford · Manchester', acc='risk')), ('Manchester United', P('amorim_03', 50, 30, (1.0, 1.06))), ('are bottom', G('word', img=K('mubottom_04'), pos='50% 60%', word='BOTTOM', fs=250, color='var(--risk)', f=[60, 60]))], gap=.35)
+B('A05', [(0, V('BIC', 20.88, f=(50, 45))), ('even though', V('ROT', 16.2, crop='1360:765:200:160', f=(50, 45))), ('and got them', P('ronsad_12', 50, 12, (1.0, 1.06), bw=1))], gap=.35)
 B('S02', [(0, SUSP(intro=True, dt=.16)), (2.6, P('tenhag_14', 50, 18, (1.0, 1.07), lt=['Erik ten Hag', 'Manchester United manager, 2022–2024'])), ("and I've kept", P('tenhag_10', 45, 18, (1.0, 1.08), bw=1))], gap=.5)
 
 # ================================================================ 1 · RONALDO
@@ -99,8 +104,8 @@ B('R01', [(0, V('RNF', 105.0, f=(50, 40), slate='Old Trafford', acc='risk')), ('
 B('R02', [(0, V('RSP', 112.3, crop='1400:788:440:170', f=(60, 45), slate='March 2022 · a hat-trick v Tottenham')), (2.3, N('3', 'Ronaldo · 2022/23', 'GOALS IN 16 GAMES', 'ronsad_06', 50, 12, acc='risk')), ('and a good', P('ronsad_03', 50, 10, (1.0, 1.08)))], gap=.3)
 SB(WINT, [(0, V('PB', base=447.98, crop='WIN', z=(1.0, 1.04), f=(50, 35), lt=['Henry Winter', 'The Times · November 2022'], acc='risk')), (3.3, V('PB', base=447.98, crop='WIN', z=(1.12, 1.16), f=(50, 30)))],
    [[0, 1.0, '“He’s 37.'], [1.1, 4.4, 'He’s played, I think, 520 minutes in the Premier League,'], [4.4, 6.2, LM % 'one goal, no assist' + '.”']], tail=.35)
-B('R03', [(0, P('ronsad_13', 50, 20, (1.0, 1.06))), (2.3, V('PB', 150.7, f=(46, 35), slate='November 2022')), (4.9, V('PB', 154.1, f=(70, 35))), ('In April', P('ronsad_05', 50, 25, (1.0, 1.08), bw=1)), ('Three months', P('ronsad_01', 50, 34, (1.0, 1.08), bw=1)), (12.1, P('ronsad_02', 50, 30, (1.0, 1.07))),
-          ('Ronaldo missed', P('ron21_06', 50, 8, (1.0, 1.07))), ('and he says', V('PB', 156.2, f=(46, 35))), (18.9, P('ot_10', 50, 60, (1.0, 1.08)))], gap=.35)
+B('R03', [(0, P('ronsad_13', 50, 20, (1.0, 1.06))), (2.3, V('PB', 171.3, f=(46, 35), slate='November 2022')), ('In April', P('ronsad_05', 50, 25, (1.0, 1.08), bw=1)), ('Three months', P('ronsad_01', 50, 34, (1.0, 1.08), bw=1)), (12.1, P('ronsad_02', 50, 30, (1.0, 1.07))),
+          ('Ronaldo missed', P('ron21_06', 50, 8, (1.0, 1.07))), ('and he says', V('PB', 164.9, f=(46, 35))), (18.9, P('ot_10', 50, 60, (1.0, 1.08)))], gap=.35)
 SB(BEL1, [(0, V('PB', base=547.05, z=(1.0, 1.04), f=(46, 35), lt=['Cristiano Ronaldo', 'Piers Morgan Uncensored · November 2022'])), (3.4, V('PB', base=547.05, z=(1.12, 1.17), f=(47, 30)))],
    [[0, 1.0, '“I never, Piers,'], [1.0, 5.4, 'ever gonna change ' + LM % 'the health of my family' + ' for the football.'], [5.5, 7.1, 'Never.”']], tail=.25)
 SB(BEL2, V('PB', base=560.55, z=(1.04, 1.09), f=(46, 32)), [[0, 1.75, '“It’s something that really hurt me,'], [1.75, 3.8, 'because ' + LM % 'they doubt of my words' + '.”']], tail=.4)
@@ -116,7 +121,7 @@ B('P03', [(0, P('ron06_11', 50, 15, (1.0, 1.06))), (1.9, V('CAM', 159.0, f=(35, 
 CH('The kid who grew up a fan')
 B('H01', [(0, V('HBT', 100.6, f=(38, 45))), (2.9, V('FKD', 9.0, f=(60, 45), slate='Copenhagen · 11 October 2011')), ('Denmark won', V('FKD', 30.55, f=(50, 40))), ('but what', V('FKD', 17.8, f=(55, 45))), (9.0, V('FKD', 43.2, f=(50, 45))), (10.95, V('HBT', 28.3, crop='1500:844:210:180', f=(50, 40))), ('Twelve years', V('HBT', 243.0, crop='1500:844:200:180', f=(50, 45))),
           ('United paid', N('£72m', 'August 2023 · up to', 'FOR A 20-YEAR-OLD', 'hojmu_16', 50, 20))], gap=.35)
-B('H02', [(0, V('HBT', 254.7, crop='1500:844:200:150', f=(60, 45))), (.0 + 1.35, P('hojmu_03', 50, 45, (1.0, 1.06))), ('He arrived', V('HBT', 229.7, f=(45, 35))), ('game after', P('hojmu_05', 50, 15, (1.0, 1.08))), ('with the ground', V('RNF', 60.0, f=(50, 40))),
+B('H02', [(0, V('HBT', 254.7, crop='1500:844:200:150', f=(60, 45))), (.0 + 1.35, P('hojmu_03', 50, 45, (1.0, 1.06))), ('He arrived', V('HBT', 229.7, f=(45, 35))), ('game after', P('hojmu_01', 50, 15, (1.0, 1.08))), ('with the ground', V('RNF', 60.0, f=(50, 40))),
           ('until the', V('VIL', 101.0, f=(50, 40), slate='Old Trafford · 26 December 2023')), ('late on', V('VIL', 105.0, f=(50, 45))), ('when the ball', V('VIL', 110.75, f=(45, 45))), (16.35, V('VIL', 115.0, f=(50, 35))), (17.35, V('HVF', 58.95, f=(50, 45))), ('He came off', V('VIL', 145.6, f=(55, 35)))], gap=.35)
 B('H03', [(0, P('hojmu_17', 50, 12, (1.0, 1.06))), ('just never', P('hojmu_09', 50, 12, (1.0, 1.06))), ('and after', N('26', 'Rasmus Højlund · 95 games', 'GOALS IN TWO SEASONS', 'hojmu_07', 50, 15))], gap=.45)
 B('H04', [(0, P('hojmu_18', 50, 12, (1.0, 1.06))), ('for me', V('S5B', 15.9, f=(50, 45), slate='Copenhagen · 20 March 2025', acc='risk')), ('Højlund, still', P('hojden_10', 50, 12, (1.0, 1.06))), ('scores the', V('S5B', 23.0, f=(50, 45))), ('runs to', V('S5C', 28.5, f=(55, 40))), (10.0, P('hojden_01', 65, 30, (1.0, 1.08))),
@@ -181,7 +186,7 @@ for s in shots:
 fx = lambda f, at: audio.append(dict(f=f'assets/sfx/{f}.wav', at=round(max(0, at), 3), kind='sfx'))
 for s in shots:
     ty = s['type']
-    if ty in ('number', 'word', 'duo', 'tquote', 'suspects', 'managers', 'seats', 'cta'): fx('whoosh', s['a'] - .15)
+    if ty in ('number', 'word', 'duo', 'tquote', 'suspects', 'managers', 'seats', 'cta', 'versus'): fx('whoosh', s['a'] - .15)
     if ty in ('number', 'word'): fx('hit', s['a'] + .1)
     if ty == 'seats' and s.get('fill'):
         for x in s['fill']: fx('hit', s['a'] + x[2])
@@ -191,6 +196,7 @@ for s in shots:
             if isinstance(x.get('out'), float): fx('hit', s['a'] + x['out'])
             if x.get('on') is not None: fx('boom', s['a'] + x['on'])
     if ty == 'cta': fx('hit', s['a'] + s['click'])
+    if ty == 'versus' and not s.get('zoom'): fx('hit', s['a'] + .1); fx('boom', s['a'] + s['qAt'])
 TLD = dict(T0=0, END=round(t, 3), score=[round(SC0, 2), round(SC1, 2)], shots=shots)
 imgs = re.findall(r'"((?:assets/pin|assets/photos)/[^"]+\.(?:jpg|png))"', json.dumps(shots)); miss = [i for i in set(imgs) if not os.path.exists(i)]
 main = [s['b'] - s['a'] for s in shots[:-1]]

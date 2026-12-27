@@ -1,6 +1,8 @@
-A01|This is Cristiano Ronaldo, two days before Christmas, at forty-one, kissing a trophy he had lost in two finals in a row. And that same Christmas, Manchester United, the club that let him go, are bottom of the league.
-A02|I've added up the goals of every striker United have brought in since, and that total is the reason I'm on Ronaldo's side in this one, even though I know he got things wrong too, and got them badly wrong.
-S01|On one side of the scoreboard are the hundred and forty-five goals he's scored for his new club. On the other are the goals of the men who came to replace him, and I'm only closing that side at the end, because there's a question that's been hanging over Old Trafford all this time.
+A01|When Cristiano Ronaldo left Manchester United, the club brought in four strikers to replace him: Weghorst, Højlund, Zirkzee and Šeško. In the four years since, Ronaldo, on his own, has scored a hundred and forty-five goals for Al Nassr.
+A03|So I added up every goal by the strikers who replaced him, the four of them together, to put it next to his. I'll show you their number at the end, because for four years people have been arguing about who the problem was, and that number settles it for me.
+A02|Just before it ended, Ronaldo sat down with Piers Morgan and told him the club wanted him out.
+A04|This is the same man two days before Christmas, at forty-one, kissing a trophy he had lost in two finals in a row. And that same Christmas, Manchester United are bottom of the league.
+A05|I'm on Ronaldo's side in this one, even though I know he got things wrong too, and got them badly wrong.
 S02|Who was the problem? The man who took Ronaldo out of the team has already answered it, in plain words, and I've kept his answer for last.
 R01|If you'd asked in Manchester in October twenty twenty-two, the answer was him. Against Tottenham, with the game won, Erik ten Hag wants Ronaldo on for the last few minutes. He refuses, gets up from the bench and walks out before the final whistle, and for the next match he isn't even in the squad.
 R02|The team's top scorer from the season before had three goals in sixteen games, and a good part of the English press was already doing the maths.

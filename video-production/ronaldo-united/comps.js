@@ -435,22 +435,22 @@ C.top10 = p => { const lit = p.lit ?? 0, big = p.bg ? [0, '', '', p.bg, p.bgpos 
 
 // ================================================================ RONALDO / UNITED film — custom graphics
 // ---- the scoreboard in the corner (drawn by the stage over every shot between TL.score windows)
-const SBHTML = (r = '?') => `<div style="display:flex;align-items:stretch;height:92px;background:rgba(9,10,12,.86);border-left:6px solid var(--lime);box-shadow:0 12px 40px rgba(0,0,0,.45)">
-  <div style="padding:12px 20px 0 20px;text-align:right"><div style="font:500 17px Mono;letter-spacing:.14em;color:#cfd3d8">RONALDO</div><div style="font:700 58px/.95 Barlow;color:var(--lime)">145</div></div>
-  <div style="width:1px;background:rgba(255,255,255,.22);margin:16px 0"></div>
-  <div style="padding:12px 24px 0 20px"><div style="font:500 17px Mono;letter-spacing:.14em;color:#cfd3d8">HIS REPLACEMENTS</div><div style="font:700 58px/.95 Barlow;color:#fff">${r}</div></div></div>`;
+const SBHTML = (r = '?') => `<div style="display:flex;align-items:stretch;height:112px;background:rgba(9,10,12,.9);border-left:7px solid var(--lime);box-shadow:0 12px 40px rgba(0,0,0,.45)">
+  <div style="padding:13px 22px 0 22px"><div style="font:700 21px Inter;color:#fff;white-space:nowrap">Ronaldo alone</div><div style="font:700 68px/.98 Barlow;color:var(--lime)">145</div></div>
+  <div style="width:1px;background:rgba(255,255,255,.25);margin:18px 0"></div>
+  <div style="padding:13px 24px 0 22px"><div style="font:700 21px Inter;color:#fff;white-space:nowrap">His 4 replacements</div><div style="font:700 68px/.98 Barlow;color:#fff">${r}</div></div></div>`;
 // ---- goals as seats: two stands of 145 seats; the right stand stays dark until the strikers light theirs
 const SEATC = ['#8FB8FF', '#FF5A4F', '#FFB020', '#F1EDE3'];
 C.seats = p => { const cols = 29, rows = 5, sw = 24, sh = 30, gx = 5, gy = 13; const fill = p.fill || []; const tot = fill.reduce((a, x) => a + x[1], 0);
   const stand = (cls, left) => H(cls, `left:${left}px;top:610px;width:${cols * (sw + gx)}px;height:${rows * (sh + gy)}px;transform:perspective(900px) rotateX(16deg);transform-origin:50% 100%`,
     Array.from({ length: cols * rows }, (_, i) => { const c = i % cols, r = rows - 1 - Math.floor(i / cols); return `<div class="s" style="position:absolute;left:${c * (sw + gx)}px;top:${r * (sh + gy)}px;width:${sw}px;height:${sh}px;border-radius:7px 7px 3px 3px;background:#23272d;box-shadow:inset 0 -7px 0 rgba(0,0,0,.35)"></div>`; }).join(''));
   return [`<img class="cover BG" src="${P(p.img)}" style="object-position:${p.pos || '50% 60%'};filter:grayscale(.5) brightness(.34) contrast(1.1)"><div class="abs" style="inset:0;background:linear-gradient(rgba(8,9,11,.35),rgba(8,9,11,.55) 45%,rgba(8,9,11,.92))"></div>
-    ${H('', 'left:118px;top:196px', '<span class="lbl">Ronaldo · Al Nassr</span>')}${H('NL', 'left:108px;top:232px;font:700 350px/.86 Barlow;color:var(--lime)', '0')}
-    ${H('', 'left:1000px;top:196px', '<span class="lbl">His replacements · Man United</span>')}${H('NR', 'left:992px;top:232px;font:700 350px/.86 Barlow;color:#fff', p.fill ? '0' : '?')}
+    ${H('', 'left:118px;top:172px', '<span style="font:700 38px Inter">Ronaldo alone</span> <span class="src" style="margin-left:10px">Al Nassr</span>')}${H('NL', 'left:108px;top:232px;font:700 350px/.86 Barlow;color:var(--lime)', '0')}
+    ${H('', 'left:1000px;top:172px', '<span style="font:700 38px Inter">His 4 replacements</span> <span class="src" style="margin-left:10px">Man United</span>')}${H('NR', 'left:992px;top:232px;font:700 350px/.86 Barlow;color:#fff', p.fill ? '0' : '?')}
     ${stand('SL', 118)}${stand('SR', 1000)}
     ${fill.map((x, i) => H('LG LG' + i, `left:${1000 + i * 212}px;top:872px;opacity:0`, `<div style="display:flex;align-items:center;gap:12px"><i style="width:18px;height:18px;border-radius:4px;background:${SEATC[i]}"></i><span style="font:700 27px Inter">${x[0]} ${x[1]}</span></div>`)).join('')}
-    ${p.fill ? '' : H('', 'left:1000px;top:872px', '<span class="lbl" style="color:#9aa0a8">Strikers only · count closes at the end</span>')}
-    ${H('', 'left:118px;top:872px', `<span class="lbl" style="color:#9aa0a8">${p.lsub || 'Goals for the club, 2023–2026'}</span>`)}${GRAIN}`,
+    ${p.fill ? '' : H('', 'left:1000px;top:872px', '<span class="lbl" style="color:#9aa0a8">Goals in the same four years</span>')}
+    ${H('', 'left:118px;top:872px', `<span class="lbl" style="color:#9aa0a8">${p.lsub || 'Goals since he left United'}</span>`)}${GRAIN}`,
   (el, t, pr) => { cam(q(el, '.BG'), pr, 1.02, 1.08, 50, 60);
     const a = p.lt0 == null ? 145 : Math.round(145 * io((t - p.lt0) / (p.ld || 2.2))); q(el, '.NL').textContent = a; qa(el, '.SL .s').forEach((s, i) => { if (i < a) { s.style.background = 'var(--lime)'; s.style.boxShadow = 'inset 0 -7px 0 rgba(0,0,0,.18),0 0 14px rgba(198,255,0,.28)'; } });
     if (p.fill) { let base = 0, n = 0; const S = qa(el, '.SR .s'); fill.forEach((x, i) => { const k = Math.round(x[1] * io((t - x[2]) / (x[3] || .6))); for (let j = 0; j < k; j++) { S[base + j].style.background = SEATC[i]; } n += k; base += x[1]; q(el, '.LG' + i).style.opacity = rise(t, x[2], .25); });
@@ -470,7 +470,7 @@ C.managers = p => { const n = p.items.length, gw = 10, w = (1920 - gw * (n - 1))
   (el, t, pr) => p.items.forEach((x, i) => { const e = q(el, '.M' + i), r = rise(t, x.t, .3), g = x.gone != null ? rise(t, x.gone, .4) : 0; e.style.opacity = 1; e.lastElementChild.style.opacity = r; const m = q(e, 'img'); m.style.filter = `grayscale(${Math.max(g, 1 - r)}) brightness(${Math.min(1 - .45 * g, .3 + .7 * r)})`; m.style.transformOrigin = '50% 25%'; m.style.transform = `scale(${1 + .05 * io(pr)})`; })]; };
 // ---- subscribe card tied to the scoreboard ---------------------------------------------------------------------
 C.cta = p => [`<img class="cover L" src="${p.seq ? SEQ(p.seq, 1) : P(p.img)}" style="object-position:${p.pos || '50% 30%'};filter:brightness(.6) saturate(.8)"><div class="vig"></div>
-    ${H('BX', 'left:0;right:0;top:250px;display:flex;justify-content:center;gap:120px;opacity:0', `<div style="text-align:right"><div class="lbl">Ronaldo</div><div style="font:700 330px/.86 Barlow;color:var(--lime);margin-top:14px">145</div></div><div style="width:2px;background:rgba(255,255,255,.3)"></div><div><div class="lbl">His replacements</div><div class="QM" style="font:700 330px/.86 Barlow;margin-top:14px">?</div></div>`)}
+    ${H('BX', 'left:0;right:0;top:250px;display:flex;justify-content:center;gap:120px;opacity:0', `<div style="text-align:right"><div style="font:700 36px Inter">Ronaldo alone</div><div style="font:700 330px/.86 Barlow;color:var(--lime);margin-top:14px">145</div></div><div style="width:2px;background:rgba(255,255,255,.3)"></div><div><div style="font:700 36px Inter">His 4 replacements</div><div class="QM" style="font:700 330px/.86 Barlow;margin-top:14px">?</div></div>`)}
     ${H('PL', 'left:50%;top:700px;width:560px;margin-left:-280px;height:120px;border-radius:60px;background:var(--lime);color:#0b0c0e;display:flex;align-items:center;justify-content:center;gap:22px;font:800 52px Inter;opacity:0', `<span class="TX">Subscribe</span>`)}
     ${H('CR', 'left:0;top:0;width:64px;height:64px;opacity:0', '<svg viewBox="0 0 24 24" width="74" height="74"><path d="M4 2l15 11-7 1 4 7-3 1.6-4-7-5 5z" fill="#fff" stroke="#0b0c0e" stroke-width="1.4"/></svg>')}
     ${H('CP', 'left:0;right:0;top:850px;text-align:center;opacity:0', `<span class="serif" style="font-style:italic;font-size:54px">${p.note || 'The count goes on until the end of the season'}</span>`)}${GRAIN}`,
@@ -484,3 +484,12 @@ C.end2 = p => [`<img class="cover L" src="${P(p.img)}" style="object-position:${
     <div class="abs" style="left:1330px;top:330px;width:400px;height:400px;border:3px solid var(--lime);border-radius:50%;background:rgba(0,0,0,.35)"></div>
     ${H('', 'left:1230px;top:770px;width:600px;text-align:center;font:800 54px/1.1 Inter', 'Subscribe')}${H('', 'left:1230px;top:842px;width:600px;text-align:center', '<span class="serif" style="font-style:italic;font-size:46px;color:#d8dadd">The count goes on until May</span>')}${GRAIN}`,
   (el, t, pr) => cam(q(el, '.L'), pr, 1, 1.06, 50, 40)];
+
+// ---- the thumbnail, alive: Ronaldo and 145 on the left, the four replacements and the question mark on the right ------------
+C.versus = p => [`<img class="cover BG" src="${P(p.img)}" style="object-position:50% 60%;filter:brightness(.2) saturate(.4) blur(9px)"><div class="abs" style="inset:0;background:radial-gradient(ellipse 720px 720px at 26% 36%,rgba(198,255,0,.42),rgba(198,255,0,.08) 58%,transparent 78%),radial-gradient(ellipse 690px 630px at 78% 40%,rgba(217,67,66,.38),transparent 75%)"></div>
+    <img class="abs FR" src="assets/cut/four.png" style="left:0;top:0;width:1920px;height:1080px;opacity:0;filter:brightness(.96)"><img class="abs RO" src="assets/cut/r10.png" style="left:-90px;top:-9px;height:1590px;opacity:0;-webkit-mask-image:linear-gradient(90deg,#000 84%,transparent 99%);filter:contrast(1.06) brightness(1.06) drop-shadow(0 20px 60px rgba(0,0,0,.95))">
+    <div class="abs" style="inset:0;background:linear-gradient(transparent 52%,rgba(5,6,7,.9))"></div>
+    ${H('VA', 'left:40px;bottom:-14px;font:800 440px/1 Barlow;color:var(--lime);opacity:0;text-shadow:0 14px 60px rgba(0,0,0,.95)', '145')}${H('VB', 'right:250px;bottom:-18px;font:800 500px/1 Barlow;opacity:0;text-shadow:0 14px 60px rgba(0,0,0,.95)', '?')}${GRAIN}`,
+  (el, t, pr) => { t += p.t0 || 0; if (p.zoom) { el.style.transformOrigin = '100% 100%'; el.style.transform = `scale(${1.26 + .07 * io(pr)})`; } cam(q(el, '.BG'), pr, 1.04, 1.1, 50, 50); const r = rise(t, 0, .35), f = rise(t, .3, .5), a = rise(t, .1, .25), b = rise(t, p.qAt, .25);
+    const R = q(el, '.RO'), F = q(el, '.FR'); R.style.opacity = r; R.style.transformOrigin = '40% 20%'; R.style.transform = `translateX(${(1 - r) * -90}px) scale(${1 + .035 * io(pr)})`; F.style.opacity = f; F.style.transformOrigin = '75% 30%'; F.style.transform = `translateX(${(1 - f) * 110}px) scale(${1 + .03 * io(pr)})`;
+    const A = q(el, '.VA'), B = q(el, '.VB'); A.style.opacity = a; A.style.transformOrigin = '0 100%'; A.style.transform = `scale(${1.25 - .25 * a})`; B.style.opacity = b * (.72 + .28 * Math.abs(Math.cos((t - p.qAt) * 2.2))); B.style.transformOrigin = '50% 100%'; B.style.transform = `scale(${1.3 - .3 * b})`; }];

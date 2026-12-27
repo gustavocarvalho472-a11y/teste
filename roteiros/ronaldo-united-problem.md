@@ -142,3 +142,13 @@ Mudanças em relação ao roteiro v1 em PT, feitas na checagem: "poucos dias dep
   - 🎙 (on screen) HØJLUND (10/2026): "He will never be forgotten."
 - **T05** — Those are all the goals of the strikers who replaced Ronaldo, and one of them still celebrates just like him.
 - **CTA2** — The count goes on until the end of the season, so subscribe and you'll see where it stops. And if you think I've picked the wrong suspect, tell me in the comments. The next story is right here.
+
+## ABERTURA v2 (27/12/2026, pedida pelo dono: didática, casando com título e thumb)
+- **A01** — When Cristiano Ronaldo left Manchester United, the club brought in four strikers to replace him: Weghorst, Højlund, Zirkzee and Šeško. In the four years since, Ronaldo, on his own, has scored a hundred and forty-five goals for Al Nassr.
+- **A03** — So I added up every goal by the strikers who replaced him, the four of them together, to put it next to his. I'll show you their number at the end, because for four years people have been arguing about who the problem was, and that number settles it for me.
+- **A02** — Just before it ended, Ronaldo sat down with Piers Morgan and told him the club wanted him out.
+- **A04** — This is the same man two days before Christmas, at forty-one, kissing a trophy he had lost in two finals in a row. And that same Christmas, Manchester United are bottom of the league.
+- **A05** — I'm on Ronaldo's side in this one, even though I know he got things wrong too, and got them badly wrong.
+- **S02** — Who was the problem? The man who took Ronaldo out of the team has already answered it, in plain words, and I've kept his answer for last.
+- 🎙 Entre A02 e A04, conversa corrida de 10 s (Piers Morgan Uncensored, piers_bella.mp4 148,36–158,50): Piers "They're trying to force you out?" / Ronaldo "Yes. Not only the coach, but the other two or three guys around the club." / Piers "At the senior executive level?" / Ronaldo "Yes. I felt betrayed."
+- A fala antiga A01/A02/S01 e a frase solta "I feel betrayed" saíram.

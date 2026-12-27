@@ -624,7 +624,8 @@ def card_layers(card, fw, fh, dur):
     elif typ == "wave":                                  # só escurece; a onda é desenhada no Compositor
         layers.append((np.zeros((fh, fw, 4), np.uint8), 0.0, card[1] if len(card) > 1 else 0.72))
     elif typ == "pair":
-        _, r1, t1_, r2, t2_ = card
+        _, r1, t1_, r2, t2_ = card[:5]
+        rel = card[5:] or (0.02, dur * 0.46)              # opcional: segundos em que cada lado entra
         size = int(62 * sc)
         f = font("CormorantGaramond-Italic.ttf", size, "Medium Italic")
         fr = font("Oswald.ttf", int(28 * sc), "Medium")
@@ -644,8 +645,8 @@ def card_layers(card, fw, fh, dur):
                 y += size * 1.2
             if j == 1 and not vertical:
                 d.line([(fw / 2, fh * 0.32), (fw / 2, fh * 0.62)], fill=GOLD + (170,), width=max(2, int(2 * sc)))
-            layers.append((np.asarray(pool(im, sc, 60, 190)), 0.02 if j == 0 else dur * 0.46, 0.45))
-        layers.insert(0, (np.zeros((fh, fw, 4), np.uint8), 0.0, 0.45))
+            layers.append((np.asarray(pool(im, sc, 60, 190)), rel[j], 0.45))
+        layers.insert(0, (np.zeros((fh, fw, 4), np.uint8), rel[0] if card[5:] else 0.0, 0.45))     # escurece junto com o 1º lado
     elif typ == "word":
         _, heb, tl, gloss = card
         im, d = new()
@@ -920,7 +921,7 @@ def build_overlays(tl, fw, fh, near=None):
                 if pv and pv[0] in FULL:
                     t0 += 0.32
             for arr, rel, scrim in card_layers(card, fw, fh, dur):
-                ovs.append(dict(t0=t0 + rel, t1=t1, ov=crop_rgba(arr), scrim=scrim if rel == 0 else 0.0,
+                ovs.append(dict(t0=t0 + rel, t1=t1, ov=crop_rgba(arr), scrim=scrim if rel == 0 or not arr.any() else 0.0,
                                 fade=0.35, beat=bt["i"]))
         if not card or card[0] not in NO_CAPTION:
             chunks = caption_chunks(bt["text"])

@@ -31,6 +31,7 @@ L += ["", "## Desenhadas em código para o vídeo", "",
 IA = "https://archive.org/details/"
 FILMS = [("m_", "From the Manger to the Cross", 1912, "Sidney Olcott", "from-the-manger-to-the-cross-1912_202605"),
          ("c_", "Christus", 1916, "Giulio Antamoro", "christmas3_202512"),
+         ("b_", "Ben-Hur: A Tale of the Christ", 1925, "Fred Niblo", "benhur-a-tale-of-the-christ_1927"),
          ("k_", "The King of Kings", 1927, "Cecil B. DeMille", "the-king-of-kings_1927")]
 L += ["", "## Filmes mudos (domínio público nos EUA, takes de até 2,8 s, sem som)", ""]
 for pre, t, y, d, page in FILMS:

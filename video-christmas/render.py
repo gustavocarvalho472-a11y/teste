@@ -790,7 +790,7 @@ def card_layers(card, fw, fh, dur):
     elif typ == "challenge":
         refs = card[1]
         im, d = new()
-        spaced(d, (fw / 2, fh * 0.24), "BEFORE THE PRESENTS", font("Oswald.ttf", int(32 * sc), "Medium"), GOLD + (255,), 0.4, "m")
+        spaced(d, (fw / 2, fh * 0.24), "BEFORE THE YEAR CHANGES", font("Oswald.ttf", int(32 * sc), "Medium"), GOLD + (255,), 0.4, "m")
         for j, r in enumerate(refs):
             im_j, d_j = new()
             d_j.text((fw / 2, fh * 0.36 + j * 120 * sc), r, font=font("PlayfairDisplay.ttf", int(76 * sc), "Bold"),

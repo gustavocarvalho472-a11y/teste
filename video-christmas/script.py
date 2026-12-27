@@ -38,8 +38,8 @@ b("The other one, most people who write the date every morning have never *heard
 b("Because this story doesn't begin in a manger. It begins seven hundred years earlier, with a man who saw it all, and *wrote it down*.",
   ["ai_isaiah_star", "ai_isaiah_write"], y=-700)
 b("The birth. The wounds. Even the *grave*.", ["ai_birth", "ai_thorns", "ai_linen"], p=0.6)
-b("And if this Christmas feels heavy, if there's an empty chair, or something you can't forgive yourself for… stay. This one was written for *you*.",
-  ["ai_alone", "window_snow_v"], p=0.5)
+b("And if this time of year feels heavy, if there's an empty chair, or something you can't forgive yourself for… stay. This one was written for *you*.",
+  ["ai_alone", "window_snow_v"], p=0.286)
 b("This is the story of the birthday that split *time*.", "ai_bethlehem", ("title", "THE BIRTHDAY|THAT SPLIT TIME", "FROM ISAIAH TO THE EMPTY TOMB"), p=1.8, fx="rise", y=0)
 
 # ── I · THE PROMISE ───────────────────────────────────────────────────────────────────────────────
@@ -163,7 +163,7 @@ b("Before He had a crib, He had a *mission*.", "ai_joseph", p=0.9)
 # ── V · THE NIGHT ─────────────────────────────────────────────────────────────────────────────────
 b("About ninety miles. On foot, maybe with a donkey. At the end of a *pregnancy*.", ["ai_road", "flight_road", "judea_hills"], ("chapter", "V", "THE NIGHT"), ch="The night in Bethlehem", y=-5)
 b("The town that was waiting for a king is *full*. And nobody knows He's at the door.", ["ai_door", "census_brueghel"], p=0.5)
-b("God is coming into the world He made. And there's no *room*.", "ai_door", ("verse", "…because there was no room for them in the inn.", "LUKE 2:7"), p=0.9, fx="drop")
+b("God is coming into the world He made. And there's no *room*.", ["ai_door", "ai_door"], ("verse", "…because there was no room for them in the inn.", "LUKE 2:7"), p=0.9, fx="drop")
 b("So it happens where the animals eat. No crowd. No doctor. A girl, a carpenter, and a *lamp*.", ["ai_birth", "nativity_latour"], p=0.6)
 b("And then, a *cry*.", "dark_v", p=1.6, fx="cry", y=0)
 b("The One who put the stars where they are… is *cold*.", ["ai_birth", "stars_v"], p=0.6, say="The One who put the stars where they are, is cold.")
@@ -420,14 +420,14 @@ b("The world has already signed it. Without *knowing*. The only signature missin
 b("If you've never asked Him, ask Him *now*. Not when you're better. While. Say it with me, wherever you are.", ["ai_alone", "candle_v"], p=0.8)
 b("Jesus, I believe You were born for me. I believe You died for me, and that You're *alive*.", "ai_scar_hand", p=0.9)
 b("Wash me. Forgive me. This year, and every year I have left, is *Yours*.", "ai_dawn", p=1.6, fx="joy")
-b("And here's this week's *challenge*. Before the presents, read two pages out loud. Luke two. And Isaiah fifty-three.", ["family_v", "bible_v"], ("challenge", ["LUKE 2:1-20", "ISAIAH 53"]), p=0.4,
-  say="And here's this week's challenge. Before the presents, read two pages out loud. Luke two. And Isaiah fifty three.")
-b("The cradle, and the cross. Then take a piece of paper, and write today's date the *old* way. In the year of our Lord, two thousand and twenty-six.", ["write_v", "candle_v"], p=0.4,
-  say="The cradle, and the cross. Then take a piece of paper, and write today's date the old way. In the year of our Lord, two thousand and twenty six.")
+b("And here's this week's *challenge*. Before the year changes, read two pages out loud. Luke two. And Isaiah fifty-three.", ["family_v", "bible_v"], ("challenge", ["LUKE 2:1-20", "ISAIAH 53"]), p=0.4,
+  say="And here's this week's challenge. Before the year changes, read two pages out loud. Luke two. And Isaiah fifty three.")
+b("The cradle, and the cross. Then take a piece of paper, and write today's date the *old* way. In the year of our Lord. And then the *number*.", ["write_v", "candle_v"], p=0.4,
+  say="The cradle, and the cross. Then take a piece of paper, and write today's date the old way. In the year of our Lord. And then the number.")
 b("And under it, write the thing you want to leave at the *cross*.", ["write_v", "ai_crosses"], p=0.8)
 b("If you prayed with me, or if you're going to read those two pages, leave one word in the comments: *Immanuel*. And when you see somebody else's, pray for them.", "ai_bethlehem", ("punch", "IMMANUEL"), p=0.6)
-b("Send this to someone who's spending Christmas alone. And *subscribe*, because there's a lot more in this book than they told us.", ["tree_v", "ai_bethlehem"], ("subscribe",), p=0.5)
+b("Send this to someone who's counting the days alone. And *subscribe*, because there's a lot more in this book than they told us.", ["tree_v", "ai_bethlehem"], ("subscribe",), p=0.5)
 b("Every day of your life, you write down a number. Now you know where it came *from*.", ["write_v", "ai_manger"], p=0.8, y=0)
-b("Merry Christmas. In the year of our *Lord*.", "ai_bethlehem", p=1.6, fx="bell")
+b("The number will change. The One it counts from never *will*. In the year of our *Lord*.", ["earth_v", "ai_bethlehem"], p=1.6, fx="bell")
 b("And if you want to know what happened between the manger and the river, those eighteen years the Bible barely mentions… I'll see you right *here*.", "ai_bethlehem",
-  ("endscreen",), p=13.0, say="And if you want to know what happened between the manger and the river, those eighteen years the Bible barely mentions, I'll see you right here.")
+  ("endscreen",), p=10.715, say="And if you want to know what happened between the manger and the river, those eighteen years the Bible barely mentions, I'll see you right here.")

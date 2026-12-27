@@ -14,8 +14,9 @@ O que mudou em relação ao vídeo anterior:
   em velocidades diferentes, com poeira e brasas. Rode `depths.py` depois de mudar qualquer recorte e **antes** do render.
 - **Enquadramentos em rodízio**: cada chave de `assets.py` pode ter uma lista de variantes; `timeline()` conta os usos e
   gera `chave#n`, para a mesma obra nunca aparecer duas vezes do mesmo jeito.
-- **Cenas de IA**: `PROMPT_IMAGENS.md` tem o prompt único com 24 imagens. Se `/root/xm/img/ai_*.jpg` existir, ele entra no
-  lugar da pintura. Sem ele, a chave usa pinturas e vídeos.
+- **Sem cenas de IA** (decisão do Gustavo, 27/12): os 24 lugares reservados a elas usam filmes mudos em domínio público
+  (com destaque para a natividade em Technicolor de *Ben-Hur*, 1925), vídeos do Pexels e pinturas. As chaves continuam se
+  chamando `ai_*` no roteiro. A única imagem de IA é a vista noturna de Jerusalém (`ai_hill_night`).
 - **Trilha com hinos de Natal** em domínio público: Veni Emmanuel, Silent Night, O Sacred Head, Gloria, We Three Kings, Joy to the World.
 - **Pedra de Priene**: desenhada em código (`stone.py`) com a tradução em inglês. É ilustração, e isso está dito na descrição.
 - **Memória**: o compositor agora monta só as legendas do bloco. Cada processo usa cerca de 0,6 GB, em vez de 2,5 GB.

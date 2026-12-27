@@ -1,6 +1,6 @@
 # Roteiro: "The Birthday That Split Time" (especial de Natal)
 
-Vídeo em inglês, 299 falas e cerca de 4882 palavras, mais de 30 minutos.
+Vídeo em inglês, 299 falas e cerca de 4894 palavras, mais de 30 minutos.
 Os versículos entre aspas foram conferidos com a King James (`check_kjv.py`). As palavras entre asteriscos aparecem em dourado.
 
 Título sugerido: **✝️ Why Is It 2026? The Birthday That Split Time in Two**
@@ -67,7 +67,7 @@ Vídeos de referência (estrutura e referências bíblicas, sem copiar texto nem
 - The other one, most people who write the date every morning have never *heard*. We'll open that letter before the end.
 - Because this story doesn't begin in a manger. It begins seven hundred years earlier, with a man who saw it all, and *wrote it down*.
 - The birth. The wounds. Even the *grave*.
-- And if this Christmas feels heavy, if there's an empty chair, or something you can't forgive yourself for… stay. This one was written for *you*.
+- And if this time of year feels heavy, if there's an empty chair, or something you can't forgive yourself for… stay. This one was written for *you*.
 - This is the story of the birthday that split *time*.  **[título na tela: THE BIRTHDAY THAT SPLIT TIME]**
 
 ### I · The promise
@@ -389,11 +389,11 @@ Vídeos de referência (estrutura e referências bíblicas, sem copiar texto nem
 - If you've never asked Him, ask Him *now*. Not when you're better. While. Say it with me, wherever you are.
 - Jesus, I believe You were born for me. I believe You died for me, and that You're *alive*.
 - Wash me. Forgive me. This year, and every year I have left, is *Yours*.
-- And here's this week's *challenge*. Before the presents, read two pages out loud. Luke two. And Isaiah fifty-three.
-- The cradle, and the cross. Then take a piece of paper, and write today's date the *old* way. In the year of our Lord, two thousand and twenty-six.
+- And here's this week's *challenge*. Before the year changes, read two pages out loud. Luke two. And Isaiah fifty-three.
+- The cradle, and the cross. Then take a piece of paper, and write today's date the *old* way. In the year of our Lord. And then the *number*.
 - And under it, write the thing you want to leave at the *cross*.
 - If you prayed with me, or if you're going to read those two pages, leave one word in the comments: *Immanuel*. And when you see somebody else's, pray for them.  **[na tela: IMMANUEL]**
-- Send this to someone who's spending Christmas alone. And *subscribe*, because there's a lot more in this book than they told us.
+- Send this to someone who's counting the days alone. And *subscribe*, because there's a lot more in this book than they told us.
 - Every day of your life, you write down a number. Now you know where it came *from*.
-- Merry Christmas. In the year of our *Lord*.
+- The number will change. The One it counts from never *will*. In the year of our *Lord*.
 - And if you want to know what happened between the manger and the river, those eighteen years the Bible barely mentions… I'll see you right *here*.  **[tela final: The Missing Years]**

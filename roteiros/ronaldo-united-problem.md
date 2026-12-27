@@ -45,7 +45,7 @@ FLOODLIT "Ten Hag Said Ronaldo Was Finished" (221 mil): prova que ele não acabo
 | Ten Hag: "He was never the problem and I think that's the past" | Sky Sports News (hn0ChD_fW1o, 76–82 s) | áudio conferido |
 | Ronaldo 2024: "Manchester, they need to rebuild everything, in my opinion" | Rio Ferdinand Presents (o1ZOEVx_Tr8, ~188 s) | áudio conferido |
 | Evra: "I don't like his energy. No, no, I'm being straight" | Rio Ferdinand Presents (0MC6jjpdcBs, 0–15 s) | áudio conferido |
-| "I feel betrayed" | talkSPORT, ITV | falta cravar o tempo no áudio |
+| "Yes, I feel betrayed" | Piers Morgan Uncensored (piers_bella.mp4, ~166–169 s) | áudio conferido |
 | Zirkzee trocado aos 33' contra o Newcastle, torcida comemorou | manutd.com, Yahoo | conferido |
 | Van Nistelrooy vendido em 07/2006; United campeão em 2006/07 | UEFA; conhecimento geral | conferir a 2ª parte antes da narração |
 
@@ -59,10 +59,10 @@ F|RONALDO, 2022: "Eu me sinto traído."
 N|Eu somei os gols de todos os atacantes que o United trouxe depois dele, e é por causa dessa soma que eu fico do lado do Ronaldo nesta história, mesmo sabendo que ele também errou, e errou feio.
 
 ### O PLACAR (0:27)
-N|De um lado do placar estão os 145 gols que ele já fez pelo clube novo. Do outro estão os gols de quem veio para o lugar dele, e essa conta eu só fecho no final, porque antes existe uma pergunta que ficou no ar em Old Trafford esse tempo todo: quem era o problema? O homem que tirou o Ronaldo do time já respondeu, com todas as letras, e quase ninguém prestou atenção.
+N|De um lado do placar estão os 145 gols que ele já fez pelo clube novo. Do outro estão os gols de quem veio para o lugar dele, e essa conta eu só fecho no final, porque antes existe uma pergunta que ficou no ar em Old Trafford esse tempo todo: quem era o problema? O homem que tirou o Ronaldo do time já respondeu, com todas as letras, e eu guardei a resposta dele para o fim.
 
 ### 1 · O CASO CONTRA O RONALDO (0:55)
-N|Se você perguntasse em Manchester em outubro de 2022, a resposta era ele. Contra o Tottenham, com o jogo ganho, o Erik ten Hag mandou o Ronaldo entrar nos minutos finais, ele se recusou, levantou do banco e foi embora antes do apito, e no jogo seguinte nem foi relacionado. O artilheiro da temporada anterior terminou aquela passagem com três gols, e na imprensa inglesa quase todo mundo dizia a mesma coisa.
+N|Se você perguntasse em Manchester em outubro de 2022, a resposta era ele. Contra o Tottenham, com o jogo ganho, o Erik ten Hag mandou o Ronaldo entrar nos minutos finais, ele se recusou, levantou do banco e foi embora antes do apito, e no jogo seguinte nem foi relacionado. O artilheiro do time na temporada anterior tinha só três gols em 16 jogos, e boa parte da imprensa inglesa já fazia esta conta.
 F|HENRY WINTER, The Times, 11/2022: "Ele tem 37 anos. Jogou, acho, 520 minutos no Premier League, um gol, nenhuma assistência."
 N|É um caso forte, e eu teria parado nele se não fosse o que o Ronaldo contou naquela mesma semana sobre o verão anterior. Em abril, ele e a Georgina tinham perdido um dos gêmeos no parto, e três meses depois a irmã, a Bella, foi internada com bronquite. O Ronaldo faltou à pré-temporada para ficar com ela, e disse que, quando explicou o motivo, gente da direção do United duvidou.
 F|RONALDO, 2022: "Eu nunca, Piers, vou trocar a saúde da minha família pelo futebol. Nunca. Isso me machucou de verdade, porque duvidaram da minha palavra."
@@ -70,7 +70,7 @@ N|O clube disse que ia apurar os fatos, e pouco mais de uma semana depois o cont
 
 ### 2 · O PLANO QUE JÁ TINHA DADO CERTO (2:20)
 N|Aqui a história complica para o meu lado, porque o United melhorou sem ele. Três meses depois ganhou a Copa da Liga, fechou a temporada em terceiro, e no ano seguinte ainda levou a FA Cup em cima do Manchester City. Quem defendia a saída tinha até um precedente dentro de casa, porque em 2006 o Alex Ferguson vendeu o Van Nistelrooy, o grande goleador do time, e na temporada seguinte foi campeão inglês.
-N|Só que em 2006 já havia um garoto de 21 anos esperando para herdar aqueles gols, e o garoto era o Cristiano Ronaldo. Dezesseis anos depois, o United precisava encontrar outro igual, e foi buscar um menino que tinha crescido imitando exatamente o homem que ele ia substituir.
+N|Só que em 2006 já havia um garoto de 21 anos esperando para herdar aqueles gols, e o garoto era o Cristiano Ronaldo. Dezesseis anos depois, o United precisava encontrar outro igual, e foi buscar um menino que tinha crescido fã justamente do homem que ele ia substituir.
 
 ### 3 · O MENINO (3:10)
 N|O Rasmus Højlund tinha oito anos quando foi ao estádio, em Copenhague, ver a Dinamarca jogar contra Portugal. A Dinamarca ganhou, mas o que ele guardou daquela noite foi uma falta do Ronaldo, no ângulo, e ele conta que é fã desde então. Doze anos mais tarde, o United pagou por ele até 72 milhões de libras.
@@ -86,12 +86,12 @@ N|São quatro atacantes de quatro estilos, contratados por gente diferente, e qu
 ### 5 · O VESTIÁRIO (5:45)
 N|O Patrice Evra também começou. Ele foi campeão da Europa ao lado do Ronaldo no United, e na semana do Natal, no podcast do Rio Ferdinand, apontou para o capitão, o Bruno Fernandes.
 F|EVRA, 21/12/2026: "Eu não gosto da energia dele. Não, estou sendo sincero."
-N|Ele chegou a dizer que não se surpreenderia se o Bruno tivesse pesado na saída do Ronaldo. Eu procurei alguma prova disso e não achei nenhuma. O Bruno já defendeu o Ronaldo em público, soma dez gols num time que está afundando, e o próprio Evra admite, na mesma conversa, que sente pena dele. Por mim, o Bruno sai da lista, e com isso sobra um suspeito só.
+N|Ele chegou a dizer que não se surpreenderia se o Bruno tivesse pesado na saída do Ronaldo. Eu procurei alguma prova disso e não achei nenhuma. O Bruno já defendeu o Ronaldo em público, e o próprio Evra admite, na mesma conversa, que sente pena dele. Por mim, o Bruno sai da lista, e com isso sobra um suspeito só.
 
 ### 6 · O CLUBE (6:35)
 N|O Ronaldo já tinha dito qual era. Em 2024, em casa, conversando com o mesmo Rio Ferdinand, ele falou do United num tom bem mais calmo do que o daquela entrevista.
 F|RONALDO, 2024: "O Manchester precisa reconstruir tudo, na minha opinião."
-N|Na época dava para ouvir aquilo como mágoa de quem saiu pela porta dos fundos. De lá para cá, o United demitiu o Ten Hag, demitiu o Rúben Amorim, trocou o Carrick pelo Pochettino, e em maio, quando parecia finalmente ter se acertado, terminou em terceiro, para sete meses depois passar o Natal na lanterna pela primeira vez desde 1936.
+N|Na época dava para ouvir aquilo como mágoa de quem saiu pela porta dos fundos. De lá para cá, o United demitiu o Ten Hag e demitiu o Rúben Amorim, terminou em terceiro em maio com o Carrick, quando parecia finalmente ter se acertado, e seis meses depois já estava trocando o Carrick pelo Pochettino, para passar o Natal na lanterna pela primeira vez desde 1936.
 
 ### 7 · A RESPOSTA (7:25)
 N|Falta ouvir o Ten Hag. Em novembro ele foi à televisão holandesa e disse que o Ronaldo tinha acabado desde a Juventus, então ninguém pode acusar o homem de ser fã. Só que no ano anterior, depois de um amistoso em Londres, um repórter tinha perguntado a ele se o Ronaldo era o problema do Manchester United, e a resposta foi esta.

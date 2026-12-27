@@ -10,3 +10,6 @@ __pycache__/
 thumb/cut/
 thumb/pinsrc/
 thumb/fonts/
+node_modules
+fonts
+thumb/package/

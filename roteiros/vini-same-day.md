@@ -1,12 +1,12 @@
 # Real Madrid Signed Vinicius and His Replacement on the Same Day
 
-**Status (27/12/2026):** título aprovado pelo dono era "Real Madrid Won't Sell Vinicius. They Won't Start Him Either."; na apuração ele ficou frágil (Sky Sports em 24/12 e COPE dizem que o Real aceita ouvir ofertas) e apareceu um fato melhor. **Título novo e roteiro v1 aguardando ok do dono.** Nada narrado ainda.
+**Status (27/12/2026):** título aprovado pelo dono era "Real Madrid Won't Sell Vinicius. They Won't Start Him Either."; na apuração ele ficou frágil (Sky Sports em 24/12 e COPE dizem que o Real aceita ouvir ofertas) e apareceu um fato melhor. Título novo e roteiro v1 enviados. **Depois disso o dono mandou a thumb dele** (Mourinho com duas frases, Vini no banco e Diomande) e pediu que título, thumb, vídeo e edição se conectem: ver **v2** no fim. Nada narrado ainda.
 
 **Ideia em uma frase (a que alguém repete para um amigo):** no dia em que o Vinícius renovou até 2032, o Real Madrid anunciou o garoto que hoje joga na vaga dele.
 **Pergunta do vídeo:** o clube já sabia? **Resposta (posição do narrador):** não há prova de plano; o Diomande vinha para a direita. O que o Real garantiu naquele dia foi não depender mais do Vinícius. Quem abriu a esquerda foi o próprio Vinícius, em 20 minutos contra o Villarreal.
 **Emoção:** insegurança (ser trocado no dia em que se sente mais seguro).
 **Continuação de:** "Real Madrid Are Making a HUGE Mistake With Vinicius Jr" (3,6 mil, o maior do canal). A tela final aponta para ele.
-**Thumb A (recomendada):** SAME DAY, Vini "BENCHED" e Diomande "STARTING". **Thumb B:** foto do banco no Emirates com "UNTIL 2032". Arquivos em `video-production/vini-same-day/thumb/`.
+**Thumb do dono (27/12):** duas frases do Mourinho, tela dividida por uma faixa de luz, pincelada vermelha. Versão com o texto corrigido em `out/thumb-dono-corrigida.jpg`: "hurts" no lugar de "breaks" (ele disse "me duele") e BEYOND SUCCESS no lugar de FOOTBALL LEGENDS.
 
 ## Quem já falou disso
 Ninguém grande usou "mesmo dia". GOALNOVA (87 views) chegou perto: "Vinícius Signed Until 2032. Madrid Already Had a Plan". Tifo (754 mil) e DMac (158 mil) explicam a disputa tática; defndr (70 mil) fala do Mourinho.
@@ -22,8 +22,11 @@ Ninguém grande usou "mesmo dia". GOALNOVA (87 views) chegou perto: "Vinícius S
 | MOU3 | Mourinho em inglês, véspera de Arsenal: "From my point of view, Vini is to stay and to help the team. But of course, not everything is under my control" | v2_calderon (T4HnaecYyBQ, Sky) | 111–123 | conferido |
 | FAN | Torcedor do Arsenal, 09/12, intervalo: "Vini, Vini! It's time to come Arsenal! You need to come Arsenal, yeah? My friend!" | v2_fan_bench (uirMkReDtjE) e v2_fan_bench2 (noAGUe-qSHY) | 0–9 | conferido; imagem com legenda queimada do canal Gbzzi, cortar embaixo |
 | SKY3 | Sky, fim de julho: "Vinicius Jr has only got one year left on his contract, so in six months from now he could sign a pre-contract agreement with a club outside Spain, and then he could join any club for no money at all next summer" | v2_sky_both (xEftgkl7Yjs) | 38–57 | conferido |
-| BER | Bernardo Silva, Panini Studios, 21–22/12: "La gente piensa que está 'muerto', ha pasado muchas veces, y siempre aparece" | v2_bernardo (E6xQN06IX4s) | localizar | texto conferido em 3 veículos; achar o áudio |
+| BER | Bernardo Silva, Panini Studios, 21–22/12: "La gente piensa que está 'muerto', ha pasado muchas veces, y siempre aparece" | v2_bernardo (E6xQN06IX4s) | 1929–1936 | conferido: "por veces la gente lo da como muerto… en los últimos años muchas veces, y siempre aparece" |
 | MOU4 | Mourinho, 20/12, La Coruña: "continúo a pensar que lo vamos a tener cuando las cosas aprieten de verdad, cuando tienes eliminatorias de Champions, vivir o morir" | v2_mou_depor (aLxmpcrprCY) | 168–190 | conferido (usada também no vídeo de 23/12) |
+| MOU-H | Mourinho, 20/12: "dejar a uno de los mejores jugadores del mundo en banquillo es difícil, me duele el corazón cuando lo hago" | v2_mou_heart_as (BFCaymT2Y1c, AS, imagem limpa) | 19.27–19.99 / 21.18–23.7 / 24.28–29.26 | conferido |
+| MOU-R | Repórter: "el nivel de Yan Diomande… se puede entender un poco más que Vinicius vaya al banquillo". Mourinho: "No, ese es el motivo por el que lo estoy haciendo" | v2_mou_depor (aLxmpcrprCY) | 367.9–376.4 | conferido; a 2ª frase da thumb junta pergunta e resposta, sentido fiel |
+| MOU5 | "Al entrenador le pagan para tomar decisiones, unas veces correctas, otras no correctas" | v2_mou_depor | 383–391 | conferido |
 | SKY4 | Sky, 24/12: "it's understood Real Madrid would be open to an offer for the Brazil international next month, and one which could include an initial loan" | v2_calderon | 13–22 | conferido (reserva) |
 
 ## Fatos
@@ -108,3 +111,33 @@ N|Quem começa na esquerda em março, Vinícius ou Diomande? Escreve aqui embaix
 - Volta no tempo (2018, 2022, 2024) só depois de 2:30 e como prova.
 - Lances de TV até 3 s cada, sem o som da transmissão; risco de reivindicação a avisar na entrega.
 - Título alternativo, se o dono preferir o primeiro: trocar a tese da abertura e avisar que o "won't sell" é contestado.
+
+## v2 — vídeo preso à thumb do dono (27/12/2026, para validação)
+**Pergunta nova (liga thumb e título):** quem tirou o Vinícius do time, o Mourinho em dezembro (thumb) ou o Real Madrid em agosto (título)?
+**Título:** Real Madrid Signed Vinicius and His Replacement on the Same Day (a thumb mostra quem é o substituto; o título conta o que a thumb não diz).
+
+### Linguagem visual (só deste vídeo, tirada da thumb)
+- Tela dividida pela faixa de luz: **Vini sempre à esquerda, em azul; Diomande sempre à direita, em dourado.**
+- **A faixa anda:** quando o Diomande ganha espaço (10/10, Barcelona, Londres), ela empurra o lado do Vini. No veredito volta ao meio, para março.
+- Falas em caixa alta condensada com a palavra-chave na pincelada vermelha (`quote.js`: `quote`, `brush`, `slash`). O vermelho substitui o verde-limão aqui.
+- Selo de data em pincelada nos três dias da história: 6 AUGUST, 10 OCTOBER, 9 DECEMBER.
+- Prova da abertura (33 s, sem narração): `opening.html` + `op_audio.py`.
+
+### Trechos que mudam
+**ABERTURA**
+F|MOU-H: "Deixar no banco um dos melhores jogadores do mundo é difícil. Me dói o coração quando eu faço isso."
+F|MOU-R: Repórter: "Quando a gente vê o nível do Yan Diomande, dá para entender um pouco mais o Vinícius no banco." Mourinho: "Não, esse é o motivo de eu estar fazendo isso."
+N|As duas respostas são da mesma noite, 20 de dezembro. A primeira é sobre o Vinícius. A segunda é sobre o garoto que está jogando no lugar dele. E os dois contratos foram anunciados no mesmo dia.
+F|SKY1 e SKY2
+N|6 de agosto. À tarde, o Real Madrid anuncia a contratação mais cara da sua história, o Yan Diomande, de 19 anos. À noite, anuncia que o Vinícius fica até 2032, e o Vinícius escreve no Instagram: "mais seis anos, e para sempre".
+N|Então eu quis saber quem tirou o Vinícius do time: o Mourinho, em dezembro, ou o Real Madrid, naquele dia de agosto. E o que eu encontrei começa com todo mundo olhando para o jogador errado.
+
+**BLOCO 4:** "a Sky fala em ouvir ofertas e até em empréstimo".
+
+**BLOCO 5 (antes da fala sobre a Champions)**
+N|Aconteceu mesmo. O garoto que não sabia finalizar fez o gol do título na final da Champions de 2022 e marcou de novo na final de 2024. É por isso que o Mourinho, na mesma entrevista em que diz que dói o coração, já está pensando em março.
+
+**VEREDITO**
+N|Então, quem tirou o Vinícius do time? O Mourinho deu o motivo, que é o nível do Diomande. Só que o Diomande estava lá porque, no mesmo dia em que segurou o Vinícius até 2032, o clube comprou a chance de jogar sem ele.
+F|MOU5: "O treinador é pago para tomar decisões. Às vezes certas, às vezes não."
+N|A decisão de dezembro é do Mourinho, e ele diz que dói. A de agosto é do clube. No dia 6 de agosto, o Real Madrid contratou o Vinícius e o substituto dele no mesmo dia, e naquela noite nem os dois sabiam qual era qual.

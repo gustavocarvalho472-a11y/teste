@@ -12,7 +12,7 @@ Teste A/B: Who Was Really the Problem at Man United? (Quem era mesmo o problema 
 ```
 Two days before Christmas, Cristiano Ronaldo kissed a trophy in Kuwait. That same Christmas, Manchester United were bottom of the league. So I added up every goal by the strikers United brought in to replace him.
 
-Weghorst, Højlund, Zirkzee and Šeško on one side. Ronaldo at Al Nassr on the other. And one question nobody at Old Trafford wanted to answer: who was the problem? The man who dropped him answers it at the end.
+Weghorst, Højlund, Zirkzee and Šeško on one side. Ronaldo at Al Nassr on the other. And one question that has hung over Old Trafford ever since: who was the problem? The man who dropped him answers it at the end.
 
 The count isn't finished. Subscribe to see where it stops in May: https://www.youtube.com/@beyondsuccess12?sub_confirmation=1
 
@@ -28,7 +28,7 @@ Who was the problem: Ronaldo, the strikers, the captain or the club? Tell me bel
 5:34 The club
 6:15 What Ten Hag answered
 
-How the count works: strikers only, all competitions, up to 27 December 2026. Ronaldo's goals are for Al Nassr only, not Portugal. Forwards who play wide, such as Cunha and Mbeumo, are not included.
+How the count works: strikers only, all competitions, up to Christmas 2026. Ronaldo's goals are for Al Nassr only, not Portugal. Forwards who play wide, such as Cunha and Mbeumo, are not included.
 
 Sources: manutd.com, ESPN, Sky Sports, Premier League, Al Jazeera, TNT Sports, World Soccer Talk.
 Interviews: Piers Morgan Uncensored (2022), Rio Ferdinand Presents (2024 and 2026), Sky Sports News (2025), Portugal press conference (2025).

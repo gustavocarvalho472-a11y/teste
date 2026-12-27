@@ -183,3 +183,15 @@ O dono pediu uma chamada que ajude a crescer inscritos. O que foi montado:
 - **Leitura depois de cerca de mil impressões:** clique abaixo de 4% → trocar thumb e título; clique bom e tempo baixo → o problema é a abertura; os dois bons → fazer a continuação na mesma semana.
 
 **Regras propostas (aguardando ok do dono):** título e thumb antes do roteiro; ideia no presente ou futuro com um craque de torcida gigante; frase que alguém repetiria para um amigo sem conhecer a história; continuar o que funcionou (Real Madrid, Vini, Haaland) antes de abrir tema novo; "X estava certo" só com um fato desta semana.
+
+## Tese emocional do nicho (27/12/2026, pedido do dono a partir do post do @fullzao) — PROPOSTA, aguardando ok para virar regra
+**Tese:** quem manda no futebol descartou alguém que merecia mais, todo mundo achou normal, e o tempo está provando quem errou. **Sentimento:** injustiça com a conta chegando ("eu avisei").
+- **O que muda em relação ao manual (seção 0):** a tese de novembro punha o herói no sábio que tinha razão. O público não sofre pelo sábio, sofre pelo injustiçado. O sábio vira testemunha.
+- **Nossos vídeos (classificação minha, 5 de cada, dados públicos):** clube ou técnico errando com um craque (Vini 3,6 mil; Van Dijk 683; Haaland no banco 548; Estevão 127; Endrick 44) = mediana 548. "O sábio estava certo" (Arteta 794; Klopp 262; Wenger 137; Keane x Wright 78; Mourinho e o mimado 61) = mediana 137. Exceção: "The Haaland Transfer…" (3,1 mil) é curiosidade sobre o destino, sem injustiça.
+- **Concorrentes (vídeos acima do dobro da mediana de cada canal):** Becir 6 de 7 na tese; The Football Realm 6 de 11; FLOODLIT os 3 maiores (225 mil "Ten Hag Said Ronaldo Was Finished", 191 mil "Bruno Stayed", 7,2 mil "United Gave Up on Amorim").
+- **A tese sozinha não garante:** "Chicharito Knew All Along" (18 mil, Becir), "They Said Mourinho Was Finished" (234, FLOODLIT), "Klopp's Liverpool Lost Two Titles…" (847). Faltou um destes: injustiçado gigante, culpado com nome, prova desta semana, dívida em aberto.
+- **Teste das 4 peças antes do título:** 1) quem é o injustiçado (torcida mundial)? 2) quem é o culpado, com nome? 3) qual fato desta semana prova? 4) o que ainda não foi pago?
+- **Cuidado de fato, City:** a condenação cobre 2009/10 a 2017/18 e está em recurso (decisão esperada em janeiro de 2027, sem data). As derrotas do Klopp por um ponto (2019 e 2022) ficam fora; a do Gerrard em 2013/14 fica dentro. Gerrard falou disso no Overlap Daily (out/2026).
+- **Fila sugerida:** Güler (Real pagou €125 mi pela posição dele e ele não saiu; imagens já baixadas) → Gerrard x City no dia da decisão do recurso → continuação do Vini se passar de 4% de cliques.
+- Ferramentas gratuitas usadas: página pública dos canais e comentários (sem créditos vidIQ).
+

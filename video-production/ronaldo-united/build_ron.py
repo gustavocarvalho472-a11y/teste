@@ -81,7 +81,7 @@ def CH(n): CHS[n] = round(t, 3)
 # ================================================================ OPENING
 CH('Kuwait, two days before Christmas')
 B('A01', [(0, V('KHL', 127.75, z=(1.0, 1.05), f=(50, 40))), ('two days', V('KIS', 35.6, f=(45, 40), slate='Kuwait · 23 December 2026')), ('at forty-one', V('KIS', 10.55, crop='1920:1080:0:0', z=(1.0, 1.05), f=(45, 5))), ('he had lost', V('KHL', 67.8, f=(50, 35))),
-          ('And that same', V('ODR', 23.0, slate='Old Trafford · Christmas 2026', acc='risk')), ('Manchester United', P('amorim_03', 50, 30, (1.0, 1.06))), ('the club that', P('mubottom_09', 50, 12, (1.0, 1.08))), ('are bottom', G('word', img=K('mubottom_04'), pos='50% 60%', word='BOTTOM', fs=250, color='var(--risk)', f=[60, 60]))], gap=.25)
+          ('And that same', V('ODR', 23.0, slate='Old Trafford · Manchester', acc='risk')), ('Manchester United', P('amorim_03', 50, 30, (1.0, 1.06))), ('the club that', P('mubottom_09', 50, 12, (1.0, 1.08))), ('are bottom', G('word', img=K('mubottom_04'), pos='50% 60%', word='BOTTOM', fs=250, color='var(--risk)', f=[60, 60]))], gap=.25)
 SB(BETR, dict(V('PB', base=168.38, z=(1.0, 1.05), f=(46, 35), lt=['Cristiano Ronaldo', 'November 2022 · original audio'])), [[0, 1.7, '“Yes, ' + LM % 'I feel betrayed' + '.”']], tail=.3)
 B('A02', [(0, P('weg_13', 50, 22, (1.0, 1.06))), (1.05, V('VIL', 113.82, f=(50, 35))), (2.05, P('zir_13', 50, 12, (1.0, 1.06))), (3.05, V('SES', 487.5, f=(50, 35))), ('and that total', V('RSP', 66.3, f=(50, 35))), ("I'm on Ronaldo's", V('BIC', 20.88, f=(50, 45))),
           ('even though', V('TSK', 13.7, f=(50, 40), slate='Old Trafford · October 2022', acc='risk')), ('and got them', P('ronsad_14', 40, 30, (1.0, 1.08), bw=1))], gap=.4)
@@ -89,12 +89,12 @@ B('A02', [(0, P('weg_13', 50, 22, (1.0, 1.06))), (1.05, V('VIL', 113.82, f=(50, 
 # ================================================================ THE SCOREBOARD
 CH('The scoreboard'); SC0 = t + W('S01', 'and I\'m only')
 B('S01', [(0, V('BIC', 14.2, f=(60, 45))), (1.9, G('seats', img=K('ot_13'), lt0=.1, ld=1.9)), ('On the other', G('seats', img=K('ot_13'))), (7.8, P('hojmu_19', 50, 12, (1.0, 1.06))), ("and I'm only", P('hojmu_01', 50, 15, (1.0, 1.08))),
-          ("because there's", V('ODR', 4.0, f=(40, 50)))], gap=.3)
+          ("because there's", V('ODR', 4.0, f=(40, 50))), (14.15, V('RNF', 112.0, z=(1.0, 1.06), f=(50, 45)))], gap=.3)
 B('S02', [(0, SUSP(intro=True, dt=.16)), (2.6, P('tenhag_14', 50, 18, (1.0, 1.07), lt=['Erik ten Hag', 'Manchester United manager, 2022–2024'])), ("and I've kept", P('tenhag_10', 45, 18, (1.0, 1.08), bw=1))], gap=.5)
 
 # ================================================================ 1 · RONALDO
 CH('The case against Ronaldo')
-B('R01', [(0, V('RNF', 105.0, f=(50, 40), slate='Manchester · October 2022', acc='risk')), ('the answer', P('ronsad_09', 50, 12, (1.0, 1.08))), ('Against Tottenham', V('ROT', 1.0, crop='1360:765:200:160', f=(55, 40))), ('Erik ten Hag', P('tenhag_09', 50, 12, (1.0, 1.06))), (8.7, P('ronsad_15', 45, 35, (1.12, 1.18))),
+B('R01', [(0, V('RNF', 105.0, f=(50, 40), slate='Old Trafford', acc='risk')), ('the answer', P('ronsad_09', 50, 12, (1.0, 1.08))), ('Against Tottenham', V('ROT', 1.0, crop='1360:765:200:160', f=(55, 40))), ('Erik ten Hag', P('tenhag_09', 50, 12, (1.0, 1.06))), (8.7, P('ronsad_15', 45, 35, (1.12, 1.18))),
           ('He refuses', P('ronsad_16', 50, 48, (1.0, 1.1), bw=1)), ('gets up', V('ROT', 13.9, crop='1360:765:200:160', f=(50, 45))), (13.3, V('ROT', 28.6, crop='1440:810:240:140', f=(50, 40))), ('and for the', P('ronsad_00', 50, 75, (1.0, 1.1)))], gap=.35)
 B('R02', [(0, V('RSP', 112.3, crop='1400:788:440:170', f=(60, 45), slate='March 2022 · a hat-trick v Tottenham')), (2.3, N('3', 'Ronaldo · 2022/23', 'GOALS IN 16 GAMES', 'ronsad_06', 50, 12, acc='risk')), ('and a good', P('ronsad_03', 50, 10, (1.0, 1.08)))], gap=.3)
 SB(WINT, [(0, V('PB', base=447.98, crop='WIN', z=(1.0, 1.04), f=(50, 35), lt=['Henry Winter', 'The Times · November 2022'], acc='risk')), (3.3, V('PB', base=447.98, crop='WIN', z=(1.12, 1.16), f=(50, 30)))],
@@ -109,8 +109,8 @@ B('R04', [(0, V('ODR', 14.0, f=(50, 50))), ('and just over', P('ron21_08', 60, 1
 # ================================================================ 2 · IT HAD WORKED BEFORE
 CH('It had worked before')
 B('P01', [(0, P('ron21_07', 50, 12, (1.0, 1.06))), ('because United', V('CUP', 11.0, f=(50, 40))), ('Three months', V('CUP', 15.2, f=(50, 40), slate='Wembley · February 2023')), ('they finished', P('tenhag_08', 50, 15, (1.0, 1.07))), ('and the year', V('FAC', 279.8, f=(50, 40), slate='Wembley · May 2024')), (11.6, P('tenhag_00', 50, 12, (1.0, 1.08)))], gap=.35)
-B('P02', [(0, P('ot_03', 50, 50, (1.0, 1.08))), ('because in', P('fergie_01', 45, 6, (1.0, 1.06), slate='2006')), (5.0, V('CAM', 199.62, f=(50, 35))), (6.55, V('RVN', 40.0, f=(50, 35), lt=['Ruud van Nistelrooy', 'Manchester United, 2001–2006'])), ('the great', V('RVN', 89.05, f=(50, 35))), (10.3, P('rvn_04', 50, 10, (1.0, 1.06))), ('and won', P('ron06_01', 50, 12, (1.0, 1.08), slate='Premier League champions · 2007'))], gap=.3)
-B('P03', [(0, P('ron06_11', 50, 15, (1.0, 1.06), slate='Ronaldo · 2006')), (1.9, V('CAM', 159.0, f=(35, 45))), (3.6, P('ron06_09', 50, 8, (1.0, 1.06))), ('and the boy', V('CAM', 162.15, f=(50, 40))), ('Sixteen years', V('ODR', 30.0, f=(50, 50))), ('United needed', P('hojmu_08', 50, 20, (1.0, 1.06))), ('and they went', V('HBT', 12.35, crop='1500:844:10:60', f=(50, 35), lt=['Rasmus Højlund', 'Signed for Manchester United · August 2023'])), (14.4, P('ron21_02', 50, 37, (1.0, 1.08), slate='Old Trafford · September 2021'))], gap=.4)
+B('P02', [(0, P('ot_03', 50, 50, (1.0, 1.08))), ('because in', P('fergie_01', 45, 6, (1.0, 1.06))), (5.0, V('CAM', 199.62, f=(50, 35))), (6.55, V('RVN', 40.0, f=(50, 35), lt=['Ruud van Nistelrooy', 'Manchester United, 2001–2006'])), ('the great', V('RVN', 89.05, f=(50, 35))), (10.3, P('rvn_04', 50, 10, (1.0, 1.06))), ('and won', P('ron06_01', 50, 12, (1.0, 1.08), slate='Premier League champions · 2007'))], gap=.3)
+B('P03', [(0, P('ron06_11', 50, 15, (1.0, 1.06))), (1.9, V('CAM', 159.0, f=(35, 45))), (3.6, P('ron06_09', 50, 8, (1.0, 1.06))), ('and the boy', V('CAM', 162.15, f=(50, 40))), ('Sixteen years', V('ODR', 30.0, f=(50, 50))), ('United needed', P('hojmu_08', 50, 20, (1.0, 1.06))), ('and they went', V('HBT', 12.35, crop='1500:844:10:60', f=(50, 35), lt=['Rasmus Højlund', 'Signed for Manchester United · August 2023'])), (14.4, P('ron21_02', 50, 37, (1.0, 1.08)))], gap=.4)
 
 # ================================================================ 3 · THE KID
 CH('The kid who grew up a fan')
@@ -120,7 +120,7 @@ B('H02', [(0, V('HBT', 254.7, crop='1500:844:200:150', f=(60, 45))), (.0 + 1.35,
           ('until the', V('VIL', 101.0, f=(50, 40), slate='Old Trafford · 26 December 2023')), ('late on', V('VIL', 105.0, f=(50, 45))), ('when the ball', V('VIL', 110.75, f=(45, 45))), (16.35, V('VIL', 115.0, f=(50, 35))), (17.35, V('HVF', 58.95, f=(50, 45))), ('He came off', V('VIL', 145.6, f=(55, 35)))], gap=.35)
 B('H03', [(0, P('hojmu_17', 50, 12, (1.0, 1.06))), ('just never', P('hojmu_09', 50, 12, (1.0, 1.06))), ('and after', N('26', 'Rasmus Højlund · 95 games', 'GOALS IN TWO SEASONS', 'hojmu_07', 50, 15))], gap=.45)
 B('H04', [(0, P('hojmu_18', 50, 12, (1.0, 1.06))), ('for me', V('S5B', 15.9, f=(50, 45), slate='Copenhagen · 20 March 2025', acc='risk')), ('Højlund, still', P('hojden_10', 50, 12, (1.0, 1.06))), ('scores the', V('S5B', 23.0, f=(50, 45))), ('runs to', V('S5C', 28.5, f=(55, 40))), (10.0, P('hojden_01', 65, 30, (1.0, 1.08))),
-          ('with Ronaldo', P('siuron_406', 50, 40, (1.0, 1.12))), (13.1, V('S5B', 49.0, f=(55, 60))), ('He swore', V('S5B', 43.12, z=(1.0, 1.06), f=(60, 40))), ('And two days', V('RSI', 5.0, f=(50, 35), slate='Lisbon · 22 March 2025'))], gap=.2)
+          ('with Ronaldo', P('siuron_406', 50, 40, (1.0, 1.12))), (13.1, V('S5B', 49.0, f=(55, 60))), ('He swore', V('S5B', 43.12, z=(1.0, 1.06), f=(60, 40))), ('And two days', V('RSI', 5.0, f=(50, 35), slate='Portugal camp · 22 March 2025'))], gap=.2)
 SB(RONS, [(0, V('RSI', base=27.25, z=(1.0, 1.04), f=(50, 30), lt=['Cristiano Ronaldo', 'Portugal press conference · original audio'])), (2.35, V('RSI', base=27.25, z=(1.14, 1.18), f=(48, 26)))],
    [[0, 2.0, '“For me, ' + LM % 'it’s an honour' + ','], [2.0, 4.7, 'but I hope that tomorrow ' + LM % 'he can see my celebration' + '.”']], tail=.35)
 B('H05', [(0, V('PDK', 62.5, f=(50, 35), slate='Lisbon · 23 March 2025')), ('Portugal went', V('PDK', 119.42, f=(50, 40))), (2.8, P('ronpor_10', 50, 12, (1.0, 1.06))), ('and less', P('hojmu_12', 50, 15, (1.0, 1.08), slate='Napoli · September 2025', acc='sky'))], gap=.35)
@@ -143,7 +143,7 @@ B('E02', [(0, V('EVR', 553.6, crop='900:506:380:50', f=(60, 35))), (2.5, P('bruc
 
 # ================================================================ 6 · THE CLUB
 CH('The club')
-B('C01', [(0, V('R24', 0.3, f=(50, 35), slate='Riyadh · 2024')), ('In twenty', V('R24', 4.4, f=(50, 45))), ('talking to', V('R24', 9.6, f=(50, 35))), ('he spoke', V('R24', 196.4, f=(52, 32)))], gap=.25)
+B('C01', [(0, V('R24', 0.3, f=(50, 35), slate='Portugal · September 2024')), ('In twenty', V('R24', 4.4, f=(50, 45))), ('talking to', V('R24', 9.6, f=(50, 35))), ('he spoke', V('R24', 196.4, f=(52, 32)))], gap=.25)
 SB(RON24, [(0, V('R24', base=189.36, z=(1.0, 1.04), f=(55, 32), lt=['Cristiano Ronaldo', 'Rio Ferdinand Presents · 2024 · original audio'])), (3.2, V('R24', base=189.36, z=(1.14, 1.19), f=(56, 28)))],
    [[0, 2.0, '“Manchester… they need'], [2.0, 4.95, LM % 'to rebuild everything' + ','], [4.95, 6.1, 'in my opinion.”']], tail=.4)
 B('C02', [(0, V('R24', 206.0, f=(52, 32))), (2.4, P('ron21_05', 50, 8, (1.0, 1.07), bw=1)), ('Since then', G('managers', items=[dict(name='Erik ten Hag', when='Sacked · October 2024', img=K('tenhag_13'), pos='45% 10%', t=.05, gone=1.5), dict(name='Rúben Amorim', when='Sacked · January 2026', img=K('amorim_10'), pos='50% 15%', t=2.1, gone=3.2)])),

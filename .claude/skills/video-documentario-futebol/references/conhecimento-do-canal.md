@@ -154,6 +154,21 @@ O dono pediu uma chamada que ajude a crescer inscritos. O que foi montado:
 - Esses canais também erram muito: FLOODLIT tem mediana de 686 em 28 vídeos (16 abaixo de mil) e dois acertos de 190 e 223 mil. Tamanho do canal não impede; o acerto vem da ideia.
 - A página inicial já mostrou nossos vídeos (8,1 mil visualizações), mas só 29% ficam depois dos primeiros instantes.
 - Depois dos dois acertos, o canal mudou de assunto (Estevão, Endrick, biografia, top 10) em vez de fazer a continuação.
-- **Falta saber:** impressões e taxa de cliques (só no YouTube Studio, aba Alcance).
+
+**Impressões e cliques (prints do YouTube Studio enviados pelo dono em 27/12/2026):**
+| | "Real Madrid Are Making a HUGE Mistake With Vinicius Jr" (13 dias) | "Mourinho Thought He Knew Vini Jr…" (3 dias) |
+|---|---|---|
+| Visualizações | 3,6 mil | 148 |
+| Impressões da thumb | 28,7 mil (cerca de 20 mil em 2 a 3 dias) | 998 |
+| Taxa de cliques | 4,0% | 2,8% |
+| Tempo médio | 3:41 (32,5%) | 2:17 (26,0%), 0:39 abaixo da média do canal |
+| Página inicial / sugeridos | 65,3% / 32,6% | 89,9% / 8,1% |
+| Cliques (conta minha: impressões × taxa) | cerca de 1.150 | cerca de 28 |
+
+- O YouTube testou os dois; o segundo perdeu no clique **e** no tempo assistido e parou perto de mil impressões. A cada mil aparições, o do Vini rendeu cerca de 147 min assistidos e o outro 64 (estimativa).
+- As duas taxas são baixas. Segundo a Ajuda do YouTube, metade dos canais fica entre 2% e 10%.
+- Desde 24/08/2026 o YouTube conta visualização no primeiro quadro, inclusive quando o vídeo toca sozinho na página inicial (blog oficial, 19/08/2026). Por isso há muito mais visualizações que cliques. Acompanhar **visualizações engajadas**, taxa de cliques e tempo médio, não o total.
+- **Piso para os próximos vídeos** (o melhor do canal): 4% de cliques e 33% de tempo médio. **Meta** (escolha nossa): 6% e 40%.
+- **Leitura depois de cerca de mil impressões:** clique abaixo de 4% → trocar thumb e título; clique bom e tempo baixo → o problema é a abertura; os dois bons → fazer a continuação na mesma semana.
 
 **Regras propostas (aguardando ok do dono):** título e thumb antes do roteiro; ideia no presente ou futuro com um craque de torcida gigante; frase que alguém repetiria para um amigo sem conhecer a história; continuar o que funcionou (Real Madrid, Vini, Haaland) antes de abrir tema novo; "X estava certo" só com um fato desta semana.

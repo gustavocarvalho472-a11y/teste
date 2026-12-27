@@ -1,0 +1,6 @@
+assets/
+build/
+out/
+node_modules
+pinsrc/
+__pycache__/

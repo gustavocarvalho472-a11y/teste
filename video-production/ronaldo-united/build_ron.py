@@ -157,7 +157,7 @@ B('C02', [(0, V('R24', 206.0, f=(52, 32))), (2.4, P('ron21_05', 50, 8, (1.0, 1.0
 
 # ================================================================ 7 · THE ANSWER
 CH('What Ten Hag answered')
-B('T01', [(0, P('tenlev_01', 45, 50, (1.0, 1.06))), ('This autumn', V('THN', 83.2, f=(40, 35), slate='Dutch television · autumn 2026', acc='risk')), (4.4, P('ronnassr_15', 50, 22, (1.0, 1.08))), ('so nobody', V('THN', 178.65, f=(50, 35))), ('But the year', P('tenlev_00', 45, 12, (1.0, 1.07))), ('after a', V('THG', 14.0, f=(42, 35), slate='London · August 2025')), ('a reporter', V('THG', 26.0, f=(45, 35))), (15.6, P('ron21_19', 50, 12, (1.0, 1.08)))], gap=.35)
+B('T01', [(0, P('tenlev_01', 45, 50, (1.0, 1.06))), ('This autumn', V('THN', 126.0, crop='1500:844:120:60', f=(45, 35), slate='Dutch television · autumn 2026', acc='risk')), (4.4, P('ronnassr_17', 50, 9, (1.0, 1.07))), ('so nobody', V('THN', 187.1, f=(50, 35))), ('But the year', P('tenlev_00', 45, 12, (1.0, 1.07))), ('after a', V('THG', 14.0, f=(42, 35), slate='London · August 2025')), ('a reporter', V('THG', 26.0, f=(45, 35))), (15.6, P('ron21_19', 50, 12, (1.0, 1.08)))], gap=.35)
 SB(TENH, [(0, V('THG', base=76.15, z=(1.0, 1.04), f=(42, 35), lt=['Erik ten Hag', 'Stamford Bridge · 8 August 2025 · original audio'])), (2.75, V('THG', base=76.15, z=(1.1, 1.16), f=(45, 32)))],
    [[0, 1.45, '“For me, it’s no problem.'], [1.45, 3.1, LM % 'He was never the problem' + ','], [3.1, 5.9, 'and I think that’s the past.”']], tail=.9)
 SC1 = t

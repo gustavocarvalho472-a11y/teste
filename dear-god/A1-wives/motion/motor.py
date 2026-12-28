@@ -40,6 +40,7 @@ def face(fam, w):
         f = [g for g in GOTHAM if alvo.lower() in g.lower() and 'ital' not in g.lower()]
         if f: return skia.Typeface.MakeFromFile(f[0])
     base = skia.Typeface.MakeFromFile(S + f'font/{fam}.ttf')
+    if fam == 'GR': return base
     args = skia.FontArguments(); VP = skia.FontArguments.VariationPosition; co = VP.Coordinates([VP.Coordinate(int.from_bytes(b'wght', 'big'), float(w))])
     args.setVariationDesignPosition(VP(co)); return base.makeClone(args)
 def font(size, w=700, fam='M'):

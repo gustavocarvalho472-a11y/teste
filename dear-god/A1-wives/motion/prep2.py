@@ -1,0 +1,5 @@
+import prep; from prep import *
+IM2=[('ruinas','CMA_150353',(.01,.01,.99,.99),'noite',1.05),('diluvio','MET_12569',(.02,.02,.98,.98),'lapis',.85),('agar1','MET_435962',(.02,.02,.98,.98),None,1),('agar2','MET_441229',(.01,.01,.99,.99),None,1),('cadeia','CMA_108404',(.03,.03,.97,.915),'sangue',1.0),('miguel','CMA_130334',(.03,.03,.97,.97),'velino',1.3),('diluvio2','MET_336284',(.02,.02,.98,.98),'sangue',1.3),('taca','CMA_156773',(.15,.45,.85,.72),None,1),('arca','CMA_157088',(.02,.03,.98,.96),'velino',1.2),('fuseli','CMA_131789',(.05,.06,.95,.93),'ouro',1.1),('expulsa','MET_340194',(.02,.02,.98,.98),'sangue',1.1),('miguel2','CMA_104620',(.03,.02,.97,.98),'sangue',1.4),('ruinas2','CMA_135483',(.02,.02,.98,.98),'noite',.9)]
+VD2=[('v_lamp','lampada',1,7,None,1,1),('v_vulcao','vulcao1',1,7,None,1,1),('v_mar2','mar2',0,7,'lapis',.85,1),('v_forja','fogo2',0,6,None,1,1),('v_ceu','nuvem3',0,7,'ouro',1.1,1),('v_duna','mulher2',0,6,'noite',.8,1)]
+if __name__=='__main__':
+    with cf.ProcessPoolExecutor(4) as e: list(e.map(im,IM2)); print(list(e.map(vd,VD2)))

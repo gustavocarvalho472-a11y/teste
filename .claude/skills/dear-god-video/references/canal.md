@@ -6,7 +6,7 @@ Duas séries em ordem alternada (A1, B1, A2, B2…), todas com o mesmo visual, p
 
 | # | Título | Capa | Chama o próximo com | Situação |
 |---|---|---|---|---|
-| A1 | What Happened to the Wives of the Fallen Angels? | THEIR WIVES | "The flood should have ended them. It didn't." → B4 | pronto, com Short |
+| A1 | What Happened to the Wives of the Fallen Angels? | SHE BECAME THIS | "The flood should have ended them. It didn't." → B4 | pronto, com Short, capa e textos entregues |
 | A2 | Adam Died at 930. What Happened to Eve? | WHERE IS EVE? | "Eve had daughters. One of them married a murderer." → B2 | |
 | A3 | What Happened to Mary Magdalene After the Resurrection? | SHE VANISHED | "She disappeared. The men who condemned Him did not." → A4 | |
 | A4 | What Happened to the Men Who Condemned Jesus? | THEY PAID? | | |
@@ -24,4 +24,6 @@ Se o próximo ainda não existe, a fala promete o tema e o link entra quando ele
 ## Lições
 - A1: a primeira versão tinha fundo cinza e texto parado, e foi refeita. O que virou o jogo: textura, estátuas, letra que cresce com a voz.
 - A1 Short: marrom sobre marrom sumiu no celular, e um texto encostou na borda. Conferir contraste na folha das duas línguas.
+- A1 capa: a versão escolhida foi gerada pelo usuário no ChatGPT com um prompt nosso, usando quadros do vídeo como referência. Venceu a capa feita em código. Ver "Capa" em `entrega.md`.
+- A1: a capa mostra a mulher-pássaro, e o vídeo só chega nela aos 6:43. O usuário preferiu não mexer no vídeo pronto. No próximo, decida a capa antes e mostre a imagem dela no primeiro minuto.
 - A1: o Whisper pula o começo quando a voz entra colada; por isso o alinhamento é feito cena por cena.

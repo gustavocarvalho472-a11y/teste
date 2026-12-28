@@ -4,7 +4,7 @@ import numpy as np
 import skia
 
 S = '/tmp/claude-0/s/512832457736/scratchpad/'
-W, H, FPS = 1920, 1080, 24
+W, H, FPS = (1080, 1920, 24) if os.environ.get('VIDEO_VERT') else (1920, 1080, 24)
 INK, NIGHT, LAPIS, BLUE = '#0C0506', '#0E1338', '#1B2A8C', '#4F74E8'
 OX, VERM, GOLD, FOIL, IVORY = '#4A0C16', '#EE4420', '#F5B53C', '#FFE6A3', '#FBF1DC'
 LANG = os.environ.get('VIDEO_LANG', 'en')
@@ -143,7 +143,7 @@ def selo(c, tipo, x, y, p=1., al='l', s=1.):
 def gray(n):
     a = np.asarray(__import__('PIL.Image', fromlist=['x']).open(S + f'cache/{n}.png').convert('L')); return skia.Image.fromarray(np.dstack([a, a, a, np.full_like(a, 255)]).copy(), colorType=skia.kRGBA_8888_ColorType)
 def textura(c, n, a, blend):
-    p = skia.Paint(); p.setAlphaf(a); p.setBlendMode(blend); c.drawImage(gray(n), 0, 0, SAMP, p)
+    p = skia.Paint(); p.setAlphaf(a); p.setBlendMode(blend); c.save(); H > W and (c.translate(W, 0), c.rotate(90)); c.drawImage(gray(n), 0, 0, SAMP, p); c.restore()
 def acabamento(c, t, k):
     textura(c, 'fibra', .30, skia.BlendMode.kSoftLight); textura(c, f'grao{(k // 2) % 6}', .55, skia.BlendMode.kOverlay)
     x = W * (.5 + .55 * math.sin(t * .21)); c.drawRect(skia.Rect.MakeWH(W, H), P(VERM, 1, shader=rad((x, -120), 900, [('#FF7A30', .10), ('#FF7A30', 0)]), blend=skia.BlendMode.kScreen))

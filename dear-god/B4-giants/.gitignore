@@ -3,7 +3,7 @@ cache
 out/
 seg/
 conferir/
-voz/**/*.wav
-voz/**/*.mp3
-voz/*.wav
-voz/*.mp3
+**/voz/**/*.wav
+**/voz/**/*.mp3
+**/voz/**/*.flac
+arte/

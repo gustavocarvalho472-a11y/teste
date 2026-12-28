@@ -1,13 +1,17 @@
 # Voz e som
 
 ## Voz
-**Inglês (a que vai ao ar): vidIQ, Brian** `nPczCjzI2devNBz1zQrb`, grave e calmo. Citações na segunda voz: Lily `pFZP5JQG7iQjIQuC4Bku` (aceita `[whispers]`), Sarah `EXAVITQu4vr4xnSDxMaL`, Matilda `XrExE9yKIg1WjnnlVkGX`.
+**Inglês (a que vai ao ar), duas opções aprovadas:**
+- **Kokoro, Michael** (`dg P kokoro en`), grátis. O usuário ouviu e escolheu para o B4. O motor já aplica corpo, presença e um pouco de sala. Citações em `bf_emma`; para trocar, `VOZ_EN = ('am_michael', 'bf_emma')` no `roteiro.py`. É o padrão quando não há créditos.
+- **vidIQ, Brian** `nPczCjzI2devNBz1zQrb`, grave e calmo, usado no A1. Mais natural, mas gasta créditos: siga os passos abaixo.
+
+**Com o Brian:** Citações na segunda voz: Lily `pFZP5JQG7iQjIQuC4Bku` (aceita `[whispers]`), Sarah `EXAVITQu4vr4xnSDxMaL`, Matilda `XrExE9yKIg1WjnnlVkGX`.
 
 1. `dg P falas` grava `P/voz/dialogo.json` e mostra o custo.
 2. **O modo `dialogue` é o mais barato:** 1 crédito por 100 caracteres. Um roteiro de 10 min sai por 85 a 95. Exige pelo menos duas vozes e aceita 100 falas por pedido; por isso as citações ficam em `OUTRA_VOZ`.
 3. Veja o saldo (`vidiq_balance`, grátis) e peça o preço com `quoteOnly: true`. Com 20 créditos ou mais, escreva "Isso custa N créditos da vidIQ. Posso seguir?" e **espere**. Só chame depois do sim, com `maxCredits` igual ao preço.
 4. Salve o JSON do resultado em arquivo e rode `dg P cortar resultado.json` (segundo lote: acrescente o número da primeira cena).
-5. Sem crédito: `dg P kokoro en` só como rascunho. A voz grátis não está no nível do canal; diga isso ao usuário em vez de entregar com ela.
+5. Sem crédito, ou se o usuário preferir: Michael, sem esperar.
 
 Pontue para o ouvido: vírgula respira, ponto derruba o tom, reticências seguram. Número por extenso. Nome estranho: teste a grafia numa fala curta.
 

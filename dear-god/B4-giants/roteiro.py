@@ -103,3 +103,4 @@ R = [
  (8, "*Why*? | That's the next one.", '*Por quê*? | Esse é o próximo.', 'tela final com espaço para o próximo vídeo', 'Tela final', 'impacto final'),
 ]
 PAUSA = {6: 2., 7: .5, 14: 1.2, len(R) - 1: 12.5}
+JUNTA = {('pt', 2): (14,), ('pt', 10): (5,), ('pt', 44): (10, 19), ('pt', 69): (6,), ('pt', 76): (15,)}   # dois-pontos que em inglês são vírgula

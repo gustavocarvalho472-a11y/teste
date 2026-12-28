@@ -5,6 +5,7 @@
 import sys, os, re, json, glob, subprocess, difflib, concurrent.futures as cf, numpy as np, soundfile as sf
 S = os.path.join(os.environ['DGV'], ''); sys.path.insert(0, S); from roteiro import R; import roteiro as RT
 TTS = os.environ.get('KOKORO_DIR', os.path.expanduser('~/tts')); OUTRA = set(getattr(RT, 'OUTRA_VOZ', ()))   # cenas faladas pela segunda voz
+CALOR = 'highpass=f=60,bass=g=3:f=120,treble=g=-1.5:f=7500,equalizer=f=3000:t=q:w=1.2:g=1.5,acompressor=threshold=-20dB:ratio=3:attack=8:release=140:makeup=2,aecho=0.9:0.5:23|41:0.05|0.03'   # corpo e presença para a voz grátis
 limpa = lambda t: re.sub(r'\s+', ' ', t.replace('*', '').replace('|', ' ')).strip()
 def falas():
     t = [{'speakerName': 'Quote' if i in OUTRA else 'Narrator', 'text': limpa(r[1])} for i, r in enumerate(R)]; n = sum(len(x['text']) for x in t)
@@ -26,14 +27,15 @@ def kokoro(l, a=0, b=None):
     from kokoro_onnx import Kokoro
     k = Kokoro(TTS + '/kokoro-v1.0.onnx', TTS + '/voices-v1.0.bin'); os.makedirs(S + f'voz/{l}', exist_ok=True); b = len(R) if b is None else int(b)
     for i in range(int(a), b):
-        out = []; v = {'pt': ('pm_alex', 'pf_dora'), 'en': ('am_michael', 'bf_emma')}[l][i in OUTRA]
+        out = []; v = {'pt': ('pm_alex', 'pf_dora'), 'en': getattr(RT, 'VOZ_EN', ('am_michael', 'bf_emma'))}[l][i in OUTRA]
         for s in [x.strip() for x in R[i][1 if l == 'en' else 2].replace('*', '').rstrip('| ').split('|') if x.strip()]:
             if l == 'pt':
                 for p, q in FALA_PT.items(): s = s.replace(p, q)
                 w, sr = k.create(_fix(k.tokenizer.phonemize(s, 'pt-br')), voice=v, speed=.94, is_phonemes=True)
-            else: w, sr = k.create(s, voice=v, speed=.95, lang='en-us')
+            else: w, sr = k.create(s, voice=v, speed=.9, lang='en-gb' if v[0] == 'b' else 'en-us')
             z = np.where(abs(w) > .01)[0]; out += [w[max(0, z[0] - 1200):z[-1] + 2400], np.zeros(int(.42 * sr))]
         sf.write(S + f'voz/{l}/{i:03d}.wav', np.concatenate(out[:-1]), sr)
+        if l == 'en': g = S + f'voz/en/{i:03d}'; subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-y', '-i', g + '.wav', '-af', CALOR, '-ar', '44100', g + '_.wav'], check=True); os.replace(g + '_.wav', g + '.wav')
     print('voz', l, a, b)
 def alinhar(l):
     n = len(R); q = -(-n // min(3, n)); os.makedirs(S + f'voz/{l}2', exist_ok=True)

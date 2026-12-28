@@ -57,6 +57,22 @@ Em `exemplo/A1`: `cenas1.py` tem 0 a 14, `cenas2.py` 15 a 39, `cenas3.py` 40 a 7
 | Emoção, imagem calma | 24, 46, 59, 66, 69, 71 |
 | Tela final | 74 |
 
+## O que o B4 acrescentou
+O B4 inteiro está em `dear-god/B4-giants/` no repositório (86 cenas em `cenas1.py` a `cenas4.py`). As peças abaixo moram em `b4.py`: copie esse arquivo para o vídeo novo e importe `from b4 import *`.
+
+| Quero… | Peça ou cena |
+|---|---|
+| Água viva, com a estátua saindo dela | `agua(c, t, y)`, `gig(…)`, cena 1; olho aceso com `olho(…)` |
+| Gente em silhueta: fila andando, tremendo, um contra três | `homem`, `duna`, `yduna`, cenas 2, 41, 75 |
+| Grego com acento e hebraico gravado na pedra | `antigo(c, s, x, y, tam, 'hebraico')`, cenas 42 e 48 |
+| Página com uma linha arrancada; duas colunas, uma com tarja | cenas 4, 45, 48 |
+| Lista numerada de teorias, cada uma com cor própria | cenas 15 a 25 |
+| Mesma imagem que volta com outro sentido | cenas 33 e 74 (três irmãos), 37 e 66 |
+| Texto por cima da imagem que continua legível | `faixa(…)` em `cenas2.py` |
+| Nome atrás do busto, com contorno onde a cabeça cobre | `calebe_(…)` em `cenas2.py` |
+| Palavra que vira pó | `po(…)` em `cenas4.py`, cena 80 |
+| Régua de altura, comparação de tamanhos | cenas 52 e 53 |
+
 ## Arte
 - `obras.py` do modelo explica o formato. O acervo (`toolkit/acervo.json`) já traz estátuas `m_*` mulheres, `a_*` anjos, `g_*` gigantes e homens, `s_*` sereias, e gravuras.
 - Busque pelo que o museu cataloga, em inglês: "marble head bearded man", "Moses", "deluge", "Palmyra funerary relief". Rosto inteiro, luz lateral e fundo liso recortam melhor.

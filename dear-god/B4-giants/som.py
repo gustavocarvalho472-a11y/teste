@@ -1,14 +1,139 @@
-"""O som segue o roteiro: K(cena, k) = palavra-chave, S(cena, n) = frase, I[cena] = corte. Efeitos primeiro, música depois."""
+"""B4 · som do vídeo inteiro. Leia junto com o roteiro: cada efeito cai na palavra; cada virada da história muda o acorde."""
 from somlib import *
-# ── efeitos: o impacto cai NA palavra
-cortes(mudas={2, 4}); hit(K(0), .5); ad(boom(4, 66, 28), K(0), .4); ad(ruido(4, 120, 1700, .16), .1, .10)
-ad(sobe(1.5), K(1) - 1.5, .16); hit(K(1), .75); capitulo(2)
-tiques(I[3] + .1, 12); [ad(tique(900 - 40 * j), S(3, 1) + .2 + j * .06, .05) for j in range(10)]; hit(K(3), .5)
-ad(papel(), I[4], .14); hit(K(4), .34); hit(K(5), .5); ad(sobe(1.2), S(5, 1) - 1.2, .16); hit(S(5, 1), .7)
+L_ = lambda en, pt: en if lg == 'en' else pt
+Z = lambda i: I.get(i + 1, T)                                   # fim da cena
+agua = lambda a, b, k=.10: ad(ruido(max(1.5, b - a), 120, 1700, .16), a, k)
+vento = lambda a, b, k=.07: ad(ruido(max(1.5, b - a), 200, 1400, .12), a, k)
+sino = lambda t, m=74, k=.11, d=3.: ad(bell(m, d), t, k)
+golpe = lambda t, k=.6: (ad(pedra(.9), t - .02, .13), hit(t, k), ad(boom(3., 70, 27), t, .30))   # pedra que bate
+toque = lambda t, k=.30, m=43: ad(timpani(mtof(m), 1.8, .9), t, k)
+# ══ EFEITOS ══
+cortes(mudas={4, 6, 7, 9, 13, 14, 15, 28, 31, 40, 42, 48, 51, 59, 64, 68, 70, 77, 78, 85})
+for i, _ in ((7, 1), (15, 2), (31, 3), (42, 4), (51, 5), (59, 6), (68, 7)): capitulo(i)
+# abertura
+agua(0, I[2], .13); hit(K(0), .58); ad(boom(4.5, 62, 25), K(0), .42)
+for j in range(3): toque(S(1, j) + .05, .24 + .05 * j)
+ad(sobe(1.4), K(1) - 1.4, .17); hit(K(1), .82); ad(boom(4.5, 60, 24), K(1), .5); ad(pedra(2.2), K(1) - .5, .16)
+hit(K(2), .42); hit(K(2, 1), .55); vento(I[2], I[3], .08)
+ad(lp(risco(1.4), 1100), S(3, 1), .12); ad(pedra(1.2), K(3), .12); hit(K(3), .5); ad(papel(), I[4] + .1, .15); riscado(K(4) - .15, .8, .15); hit(K(4), .5)
+hit(K(5), .4); tiques(S(5, 3), 22, .055, 1500, .035); ad(sobe(1.2), K(5, 1) - 1.2, .12); hit(K(5, 1), .55)
+ad(sobe(2.), I[6] - 2., .17); golpe(I[6] + .04, .55); ad(sobe(1.1), K(6) - 1.1, .17); hit(K(6), .85); ad(boom(5, 62, 24), K(6), .5); agua(I[6], I[7], .09)
+# I  after that
+ad(papel(), K(7) - .3, .14); hit(K(8), .5); ad(papel(), I[8] + .05, .14); hit(K(9), .62)
+[ad(tique(420), S(10, 1) + .3 + j * .34, .10) for j in range(3)]; tiques(S(10, 2) + .1, 13, .09, 900, .05); hit(K(10), .36)
+sino(K(11), 65); sino(K(11, 1), 62, .15); agua(I[12] - .4, I[13] + .4, .17); ad(sobe(1.5), I[12] - 1.2, .12); hit(K(12), .42)
+tiques(I[13] + .2, 8, .11, 700, .07); hit(K(13), .72); ad(sobe(1.6), K(14) - 1.6, .16); golpe(K(14), .7)
+# II  quatro travessias
+[(toque(S(15, 1) - .1 + j * .16 - .3, .20 + .03 * j, 41 + j)) for j in range(4)]; hit(K(15), .4); hit(K(15, 1), .5)
+def numero(i, n, k=.55): hit(I[i] + L_(.45, .45), k); ad(papel(), I[i] + .1, .12)
+for i, n in ((16, 1), (20, 2), (23, 3), (25, 4)): numero(i, n)
+hit(K(16), .5); agua(I[16], Z(18), .10); ad(ruido(Z(18) - I[16], 900, 6500, .3), I[16], .035); ad(lp(risco(1.6), 900), W(17, 'sat', 'sentou') if lg == 'en' else S(17, 1) + .2, .13); hit(W(17, 'og', 'ogue'), .5); hit(K(17), .34)
+[ad(nm(lp(boom(.5, 210, 90), 700)), W(18, 'cut', 'abriu') + j * .22, .26) for j in range(3)]; ad(papel(), K(18) - .1, .10); carimbo(S(19, 1) + .5); hit(K(19), .4)
+hit(K(20), .52); cor(S(20, 2), Z(20) + .4, .12) if 0 else None; carimbo(W(21, 'never', 'nunca')); [toque(S(21, 2) + .15 + j * .24, .2) for j in range(3)]; hit(K(21), .45)
+ad(papel(), S(22, 1), .15); ad(sobe(1.), K(22) - 1., .11); hit(K(22), .5)
+hit(K(23), .45); ad(whoosh(1.1, False), S(23, 2) + .4, .13); ad(whoosh(1.1, False), S(23, 2) + 1.4, .11); ad(lp(risco(1.1), 800), K(24) - .4, .12); ad(corrente(), K(24, 1) - .35, .24); hit(K(24, 1), .5); riscado(Z(24) - 1.4, .3); riscado(Z(24) - 1.0, .3)
+hit(K(25), .4); golpe(W(25, 'died', 'morreram'), .4); ad(sobe(1.2), K(25, 1) - 1.2, .13); hit(K(25, 1), .55); ad(bowed(33, 3., .8, .5), K(25, 1), .16)
+vento(I[26], Z(26), .13); ad(ruido(Z(26) - I[26], 60, 260, .2), I[26], .14); ad(choir([49, 50, 56], Z(26) - I[26] + .5), I[26], .10); hit(K(26), .32)
+ad(papel(), I[27] + .1, .13); [ad(tique(520), S(27, 1) + .15 + j * .12, .13) for j in range(9)]; hit(K(27), .36); hit(K(28), .5)
+carimbo(W(29, 'most', 'maioria')); hit(S(29, 1) + .15, .45); ad(whoosh(1.4, False), S(29, 3) + .2, .12); hit(K(29), .55)
+[toque(I[30] + .1 + j * .09, .14, 45 + j) for j in range(4)]; ad(tique(1100), K(30), .16); ad(tique(1600), K(30) + .06, .12); hit(K(30, 1), .42)
+# III  doze homens
+[toque(I[31] + .5 + j * .5, .13) for j in range(5)]; hit(K(31), .4); [ad(tique(260), S(31, 1) + .1 + j * .07, .08) for j in range(12)]
+[ad(nm(lp(papel(), 1500)), I[32] + .2 + j * .42, .10, (-.3, .3)[j % 2]) for j in range(9)]; hit(W(32, 'forty', 'quarenta'), .4); hit(K(32), .32)
+for n in (1, 2, 3): golpe(S(33, n) + .02, .62)
+sino(K(33), 69, .12); [sino(S(34, n), m, .09, 2.) for n, m in ((1, 72), (2, 74), (3, 69))]; hit(K(35), .78); ad(sobe(1.), K(35) - 1., .16)
+ad(sobe(max(1.2, Z(36) - K(36) + .3)), K(36) - .2, .16); hit(S(37, 0) + .1, .4); hit(K(37), .55); riscado(W(37, 'anymore', 'anaque') + .05, .5, .15); ad(sobe(1.1), K(37, 1) - 1.1, .19); hit(K(37, 1), .9); ad(boom(4.5, 58, 23), K(37, 1), .5); ad(pedra(2.), K(37, 1) - .3, .15)
+hit(K(38), .32); hit(K(39), .55); hit(K(40), .4); vento(I[41], Z(41), .10); ad(ruido(S(41, 1) - I[41] + .5, 900, 6500, .3), I[41], .05); hit(K(41), .45)
+# IV  uma palavra
+ad(pedra(1.4), K(42) - .7, .20); hit(K(42), .5); hit(K(42, 1), .4); toque(I[43] + .2, .24); toque(S(43, 1) + .2, .28); agua(W(43, 'flood', 'dilúvio') - .2, W(43, 'flood', 'dilúvio') + 1.6, .11); hit(K(43), .42)
+hit(W(44, 'everybody', 'todos'), .4); [sino(S(44, n) + .1, m, .11, 2.4) for n, m in ((1, 74), (2, 72), (3, 69))]
+ad(papel(), I[45] + .1, .13); ad(sobe(.9), K(45) - .95, .14); hit(K(45) + .02, .62); hit(K(46), .55); ad(lp(risco(.9), 3000), K(46, 1) - .8, .10); hit(K(46, 1), .42)
+ad(bowed(62, 3.4, .5, .3), S(47, 1), .11); hit(K(47), .3); hit(W(47, 'wrong', 'errado') - .5, .5); hit(K(48), .45); ad(papel(), S(48, 1), .14); ad(papel(), S(48, 1) + .15, .12); ad(whoosh(.5, True), S(48, 2), .12); hit(K(48, 1), .72)
+ad(tique(180), K(49) - .02, .3); hit(K(49), .5); riscado(W(50, 'jumped', 'pulado') - .1, .7, .11); ad(papel(), S(50, 1), .14); hit(W(50, 'crack', 'rachadura') - .02, .62); ad(hp(pedra(.5), 900), W(50, 'crack', 'rachadura') - .1, .22)
+# V  a cama
+hit(K(51, 1), .92); ad(boom(4.5, 60, 24), K(51, 1), .5); tiques(I[52] + .1, 20, .05, 1200, .045); ad(forja(), W(52, 'iron', 'ferro'), .16); ad(forja(), K(52, 1), .10); hit(K(52, 1), .52); carimbo(S(52, 2) + .1)
+tiques(I[53] + .05, 11, .07, 1000, .05); hit(I[53] + .5, .34); hit(S(53, 1) + .5, .34); carimbo(K(53, 1)); hit(K(53, 1), .4); ad(papel(), I[54] + .1, .13)
+ad(ruido(Z(54) - W(54, 'warns', 'avisa'), 1500, 7000, .5), W(54, 'warns', 'avisa') - .2, .06); [ad(whoosh(.35, j % 2 == 0), W(54, 'hiding', 'escondidos') - .2 + j * .3, .08, (-.5, .5)[j % 2]) for j in range(3)]; toque(S(54, 1) + .2, .26); hit(K(54), .72); ad(boom(3.5, 60, 25), K(54), .3)
+hit(K(55), .4); ad(papel(), I[56] + .1, .12); ad(papel(), S(56, 1), .2); golpe(W(56, 'two', 'dois'), .5)
+for t_ in (I[57] + .35, S(57, 2) + .3): toque(t_, .26, 40)
+for t_ in (S(57, 1) + .7, S(57, 3) + 1.2): carimbo(t_)
+vento(I[58], S(58, 1), .10); carimbo(K(58) + .15); carimbo(K(58) + .4)
+# VI  o outro lado
+hit(K(59), .34); [(ad(whoosh(.35, True), W(59, 'never', 'nunca') + .1 + j * .28, .10), ad(nm(lp(boom(.7, 120, 50), 500)), W(59, 'never', 'nunca') + .25 + j * .28, .3)) for j in range(4)]
+agua(I[60] - .3, Z(61) + .3, .13); [ad(lp(risco(.9), 700), I[60] + .3 + j * 1.1, .10) for j in range(2)]; ad(sobe(1.5), K(60) - 1.5, .19); hit(K(60), .88); ad(boom(5, 60, 23), K(60), .52); ad(pedra(2.4), K(60) - .3, .18)
+[toque(S(61, n) + .1, .24) for n in (0, 1, 2)]; ad(sobe(1.4), S(61, 3) + .1, .12); hit(K(61), .5); ad(boom(4, 58, 23), K(61, 1), .45); hit(K(61, 1), .62)
+hit(K(62), .55); vento(S(62, 1), Z(62), .12); hit(K(62, 1), .5); hit(W(63, 'jericho', 'jericó'), .36); hit(K(63), .42); ad(pedra(1.6), S(63, 3) - .1, .19); hit(K(63, 1), .45)
+hit(K(64, 1), .4); agua(S(65, 1) - .2, S(65, 2), .17); hit(K(65), .6); [ad(tique(700 - 90 * j), W(65, 'before', 'antes') + j * .3, .14) for j in range(3)]; ad(whoosh(.9, True), W(65, 'before', 'antes') - .1, .12); hit(K(65, 1), .45)
+hit(K(66), .4); ad(pedra(1.3), S(66, 1) - .1, .16); hit(K(66, 1), .5); ad(papel(), I[67] + .1, .12); hit(K(67), .5)
+# VII  o monte
+hit(K(68), .78); hit(W(69, 'forty', 'quarenta'), .36); [ad(nm(lp(pedra(.35), 1600)), S(69, 1) + .4 + j * .13, .12 + .008 * j, (-.4, .4)[j % 2]) for j in range(9)]; hit(K(69), .62); vento(S(69, 2), Z(69), .13); hit(K(69, 1), .45)
+hit(K(70), .5); [ad(nm(hp(lp(risco(.16), 3800), 500)), S(70, 2) + (K(70, 1) - S(70, 2) + .15) * j / 40, .075, (-.35, .35)[j % 2]) for j in range(40)]; hit(K(70, 1), .45)
+[riscado(W(71, 'divided', 'dividida') - .35 + j * .17, .25, .10) for j in range(3)]; tiques(S(71, 1), 16, max(.03, (K(71) - S(71, 1)) / 17), 1400, .06); hit(K(71), .62); hit(W(71, 'valley', 'vale'), .3)
+hit(K(72), .5); hit(K(72, 1), .36); hit(K(73), .46); vento(I[73], Z(73), .10); ad(pedra(2.2), S(73, 1), .19); ad(sobe(1.2), K(73, 1) - 1.2, .15); hit(K(73, 1), .66)
+ad(papel(), I[74] + .1, .13)
+for n in (1, 2, 3): golpe(S(74, n) + .02, .66)
+hit(K(75), .42); ad(sobe(1.8), K(75, 1) - 1.8, .2); hit(K(75, 1), 1.); ad(boom(6, 64, 22), K(75, 1), .62); [golpe(K(75, 1) + .45 + j * .22, .5) for j in range(3)]; ad(cymbal_swell(2.4), K(75, 1) - 2.2, .10)
+hit(W(76, 'small', 'pequenos'), .36); hit(K(76), .4); hit(K(76, 1), .5); hit(K(77), .42); hit(K(77, 1), .6)
+# VIII  resposta honesta e gancho
+golpe(I[78] + .04, .4); ad(sobe(1.1), K(78) - 1.1, .15); hit(K(78), .72); agua(I[78], S(78, 1), .09); hit(W(78, 'short', 'curta'), .36)
+sino(W(79, 'tall', 'alta') - .1, 74); sino(S(79, 2) + .3, 71); sino(S(79, 3) + .1, 67); hit(K(79, 1), .3); hit(K(80), .52); ad(ruido(2.4, 2500, 9000, .8), S(80, 2) + .1, .08); hit(K(80, 1), .4)
+hit(K(81), .5); [hit(S(81, n) + .05, .46 + .03 * n) for n in range(1, 6)]; [ad(tique(700 + 120 * j), I[81] + (S(81, 5) - I[81]) + 2.2 + j * .06, .09) for j in range(5)]
+ad(whoosh(.6, False), W(82, 'numbers', 'números') - .35, .11); ad(whoosh(.6, True), W(82, 'joshua', 'josué') - .35, .11); hit(K(82), .42)
+hit(W(83, 'og', 'ogue'), .5); golpe(W(83, 'og', 'ogue') + .55, .4); agua(S(83, 2), Z(83), .13); hit(K(83), .52)
+hit(K(84), .42); ad(pedra(max(1.4, K(84, 1) - S(84, 2) + .5)), S(84, 2) + .1, .24); golpe(K(84, 1) + .05, .7); ad(sobe(1.), I[85] - 1., .16); hit(K(85), .95); ad(boom(5.5, 60, 23), K(85), .55)
 musica()
-# ── música: tensão em menor → pulso no capítulo → coração na citação → abre no fim
-cama(0, I[2], [(D, m_), (Bb, M_), (G_, m_)], 4, .25, .85); ost(I[1], K(1) - .3, [(D, m_)], .8)
-add(nm(pad_chord(D, m_, 5, .6)), I[2], .26); add(nm(choir([50, 57, 62, 65], 4.6)), I[2], .14)
-cama(I[3], I[4], [(D, m_), (Bb, M_)], 4, .4); ost(I[3], I[4] - .4, [(D, m_), (Bb, M_)]); cor(I[4], I[5], .16); cama(I[4], I[5], [(G_, m_)], 5, .2, .7)
-f = S(5, 1); cama(f, T - 1.8, [(D, m_), (Bb, M_), (F_, M_), (C_, M_)], 4, .45, 1.15); ost(f, T - 2, [(D, m_), (Bb, M_), (F_, M_), (C_, M_)], 1.2); marcha(f, T - 2.2, 38, .16)
+# ══ MÚSICA ══
+AB, EB, B_ = 8, 3, 11
+# abertura: ré menor, água funda
+cama(0, I[3], [(D, m_), (Bb, M_), (G_, m_), (D, m_)], 5, .22, .85); cor(I[2], I[3], .16); pia(1.2, I[2] - .6, [74, 72, 69, 65], .08)
+cama(I[3], I[5], [(G_, m_), (EB, M_), (A2, M_)], 5, .28, .85); ost(S(3, 1), K(4), [(G_, m_), (EB, M_)], .7)
+cama(I[5], I[6] - .3, [(Bb, M_), (F_, M_), (G_, m_), (A2, M_)], 4, .3, .9); pia(I[5] + .2, I[6] - 1.6, [70, 74, 77, 76, 74, 69], .09); ost(S(5, 3), I[6] - .4, [(G_, m_), (A2, M_)], .7)
+add(nm(pad_chord(D, m_, 6, .6)), I[6], .30); add(nm(choir([50, 57, 62, 65, 69], 5.6)), I[6], .17); add(nm(piano(38, 5, .9)), I[6], .18)
+# I
+cama(I[7], I[9] - .1, [(D, m_), (Bb, M_), (F_, M_), (C_, M_)], 4, .4, .95); ost(I[7] + 1, I[9] - .4, [(D, m_), (Bb, M_), (F_, M_), (C_, M_)])
+cama(I[10], I[12], [(G_, m_), (D, m_), (Bb, M_), (A2, M_)], 5, .22, .8); pia(I[11], S(11, 1), [70, 74], .10, .5, 5); pia(S(11, 1), I[12] - .8, [69, 65, 62, 61], .09)
+cama(I[12], I[13] - .1, [(Bb, M_), (G_, m_), (A2, M_)], 4, .4, 1.05); marcha(I[12] + .2, I[13] - .6, 34, .13); cama(I[13] + .1, I[15] - .5, [(D, m_), (A2, M_)], 4, .3, .85); cor(I[14], I[15], .12)
+# II: cada teoria tem a sua cor
+cama(I[15], I[16], [(G_, m_), (EB, M_), (C_, m_), (D, M_)], 4, .4); ost(I[15] + 1.2, I[16] - .5, [(G_, m_), (EB, M_)], .9)
+cama(I[16], I[19], [(G_, m_), (C_, m_), (EB, M_), (D, M_)], 4.5, .35, .95); ost(I[17], I[19] - .4, [(G_, m_), (C_, m_)], .75, .3); cama(I[19], I[20], [(EB, M_), (Bb, M_), (F_, M_)], 4, .25, .7); pia(I[19] + .2, I[20] - 1, [75, 74, 70, 67], .08)
+cama(I[20], I[22], [(C_, m_), (AB, M_), (F_, m_), (G_, M_)], 4.5, .35, .95); cor(S(20, 2), I[21], .16); cama(I[22], I[23], [(D, m_), (Bb, M_), (G_, m_), (A2, M_)], 4, .28, .85); pia(I[22] + .3, I[23] - 1.4, [69, 74, 72, 69, 65, 62], .08)
+cama(I[23], I[25], [(E_, m_), (C_, M_), (A2, m_), (B_, M_)], 4.5, .4); ost(I[23] + .4, K(24, 1) - .2, [(E_, m_), (C_, M_), (A2, m_)], .85)
+cama(I[25], I[26], [(G_, m_), (EB, M_)], 5, .15, .85); add(nm(bowed(31, max(3, Z(25) - I[25]), .6, .15)), I[25], .09); cama(I[26], I[27], [(AB, m_), (G_, m_)], 5, .12, .85); cama(I[27], I[28], [(C_, m_), (G_, m_)], 4.5, .22, .8); cor(I[28], S(29, 1), .18)
+cama(I[29], I[30], [(EB, M_), (C_, m_), (G_, m_), (D, M_)], 4.5, .28, .85); cama(I[30], I[31] - .3, [(Bb, M_), (F_, M_), (G_, m_), (A2, M_)], 4, .3, .8); pia(I[30] + .3, I[31] - 1.4, [74, 77, 76, 72, 69], .07)
+# III: marcha, o relato que cresce, o gafanhoto
+cama(I[31], I[33], [(D, m_), (D, m_), (F_, M_), (C_, M_)], 4, .4); marcha(I[31] + .3, I[33] - .4, 38, .15); ost(I[32], I[33] - .4, [(D, m_), (F_, M_)], .75)
+cama(I[33], S(33, 4), [(D, m_), (Bb, M_)], 4, .25, .85); cama(S(33, 4), I[35], [(G_, m_), (D, m_), (A2, M_)], 4, .25, .75); pia(I[34] + .2, I[35] - .8, [74, 72, 70, 69], .07)
+coro(K(35) - .05, [57, 62, 66, 69], 4.4, .19); cama(K(35), I[36], [(D, M_)], 4, .45, .9)
+cama(I[36], K(37, 1), [(G_, m_), (EB, M_), (C_, m_), (A2, M_)], 3.5, .45, 1.1); ost(K(36) - .1, K(37, 1) - .2, [(G_, m_), (EB, M_), (C_, m_), (A2, M_)], 1.15); marcha(S(37, 0), K(37, 1) - .6, 36, .17, 1.4); coro(K(37, 1), [50, 57, 62, 65], 3.6, .20)
+cama(I[38], I[39], [(Bb, M_), (G_, m_)], 5, .15, .75); add(nm(bowed(50, 6., .6, .3)), I[38], .09); add(nm(piano(62, 5, .5)), I[39] + .1, .11); cor(I[40], I[41], .15); cama(S(41, 1), I[42] - .4, [(D, m_), (Bb, M_), (A2, M_)], 4, .18, .8); pia(S(41, 1), I[42] - 1.2, [65, 62, 61, 57], .08)
+# IV: investigação em dó menor
+cama(I[42], I[44], [(C_, m_), (AB, M_), (F_, m_), (G_, M_)], 4.5, .38, .95); ost(S(42, 1), I[44] - .4, [(C_, m_), (AB, M_), (F_, m_), (G_, M_)], .85); cama(I[44], I[45], [(AB, M_), (EB, M_), (Bb, M_)], 5, .25, .75); cama(I[45], S(45, 2) - .4, [(F_, m_), (G_, M_)], 4, .3, .85); ost(I[45], S(45, 2) - .5, [(F_, m_), (G_, M_)], .7)
+cama(I[46], I[48], [(C_, m_), (F_, m_), (AB, M_), (G_, M_)], 4.5, .38, 1.); ost(I[47], K(47) + .6, [(AB, M_), (G_, M_)], .9); cama(I[48], S(48, 2) - .3, [(EB, M_), (AB, M_), (F_, m_), (G_, M_)], 4, .3, .85); ost(S(48, 1), S(48, 2) - .3, [(F_, m_), (G_, M_)], .7)
+cama(I[49], I[50], [(C_, m_)], 4, .3, .8); cama(I[50], S(50, 3), [(AB, M_), (EB, M_), (F_, m_), (G_, M_)], 4, .22, .75); pia(I[50] + .3, S(50, 3) - .8, [72, 75, 74, 70, 67, 68], .07); cama(S(50, 3), I[51] - .4, [(C_, m_)], 4, .3, .8)
+# V: medidas, tambor
+cama(I[51], K(51, 1) - .3, [(E_, m_), (B_, M_)], 4, .35, .9); cama(I[52], I[54], [(E_, m_), (C_, M_), (G_, M_), (D, M_)], 4, .4); ost(I[52], I[54] - .4, [(E_, m_), (C_, M_), (G_, M_), (D, M_)], .85)
+cama(I[54], I[55], [(E_, m_), (F_, M_), (E_, m_)], 4.5, .28, .95); marcha(W(54, 'warns', 'avisa'), K(54) - .5, 40, .15, 1.5); cama(I[55], I[57], [(A2, m_), (E_, m_), (B_, M_)], 4.5, .22, .75)
+cama(I[57], I[59] - .3, [(E_, m_), (C_, M_), (A2, m_), (B_, M_)], 4, .4, .95); ost(I[57] + .2, S(58, 0), [(E_, m_), (C_, M_), (A2, m_)], .85); pia(I[58] + .2, I[59] - 1.2, [71, 69, 67, 64], .08)
+# VI: a virada da pergunta, a palavra, Raabe
+cama(I[59], S(59, 1), [(A2, m_), (F_, M_)], 4, .4); add(nm(piano(57, 5, .6)), S(59, 1), .12); cama(I[60], K(60) + .1, [(F_, M_), (E_, M_)], 3, .4, 1.05); ost(I[60], K(60) - .2, [(F_, M_), (E_, M_)], 1.05); coro(K(60), [45, 52, 57, 60, 64], 5., .26); cama(K(60), I[61], [(A2, m_)], 4, .5, 1.1)
+cama(I[61] + .2, I[62] - .2, [(A2, m_), (D, m_), (F_, M_), (E_, M_)], 4, .35, 1.); marcha(I[61] + .3, S(61, 3), 33, .14, 1.6); ost(S(61, 3), K(61, 1) - .2, [(F_, M_), (E_, M_)], 1.); cama(S(62, 1), I[63], [(D, m_), (A2, m_)], 5, .15, .8); pia(S(62, 1) + .2, I[63] - 1, [69, 65, 64, 62, 57], .08)
+cama(I[63], S(63, 3), [(F_, M_), (C_, M_), (A2, m_), (G_, M_)], 4.5, .25, .8); pia(I[63] + .3, S(63, 2) - .5, [69, 72, 76, 74, 72], .08); cama(S(63, 3), I[64], [(F_, M_)], 4, .4, .95)
+cama(I[64], I[65], [(D, m_), (A2, m_), (F_, M_)], 4, .18, .85); add(nm(strings([57, 62, 65, 69], 6., .4)), I[64], .10); cama(S(65, 1), I[66], [(C_, M_), (G_, M_), (A2, m_)], 4, .35, .95); coro(K(65), [52, 57, 60, 64], 3.8, .15); ost(S(65, 2), I[66] - .3, [(A2, m_), (G_, M_)], .7)
+cama(I[66], S(66, 1), [(A2, m_)], 4, .25, .8); cama(S(66, 1), I[67], [(F_, M_), (A2, M_)], 4, .45, 1.); cama(I[67], S(67, 3), [(D, m_), (Bb, M_), (F_, M_), (C_, M_)], 4.5, .2, .8); pia(S(67, 1), S(67, 3) - .6, [69, 72, 74, 77, 76], .08); luz(S(67, 3), 5, 5.2, .26)
+# VII: Calebe. ré menor até a queda; depois, ré maior
+cama(I[68], K(68), [(D, m_), (Bb, M_)], 4, .3, .9); coro(K(68) - .05, [50, 57, 62, 66, 69], 3.6, .19); cama(I[69], S(69, 2), [(D, m_), (G_, m_), (A2, M_)], 3.5, .35, .95); ost(S(69, 1), S(69, 2) - .2, [(G_, m_), (A2, M_)], 1.)
+cama(S(69, 2), I[70] - .2, [(Bb, M_), (F_, M_), (G_, m_)], 4.5, .2, .8); pia(S(69, 2) + .2, I[70] - .8, [74, 72, 69, 70, 65, 62], .10); add(nm(piano(50, 6, .5)), S(70, 1), .12); add(nm(bowed(38, max(4, Z(70) - S(70, 2)), .6, .2)), S(70, 2), .08)
+cama(I[71], I[72], [(F_, M_), (C_, M_), (D, m_), (Bb, M_)], 4, .3, .85); pia(I[71] + .3, S(71, 1) - .5, [65, 69, 72, 74], .08); pia(S(71, 2), I[72] - .6, [77, 74, 72, 69], .09)
+cama(I[72], I[73], [(G_, m_), (Bb, M_), (F_, M_), (A2, M_)], 3.6, .5, 1.05); ost(I[72] + .3, I[73] - .3, [(G_, m_), (Bb, M_), (F_, M_), (A2, M_)], .95)
+cama(I[73], I[74], [(D, m_), (Bb, M_), (A2, M_)], 3.4, .4, 1.); marcha(I[73] + .2, I[74] - .4, 38, .18, 1.5); cama(I[74], S(74, 1) - .2, [(G_, m_), (A2, M_)], 3.4, .25, .85); cama(S(74, 1), I[75], [(D, m_)], 4, .25, .85); cor(I[75], S(75, 2), .18, 1.); ost(S(75, 1), K(75, 1) - .15, [(G_, m_), (A2, M_)], 1.1, .22); cama(S(75, 1), K(75, 1), [(G_, m_), (A2, M_)], 3, .4, 1.)
+luz(K(75, 1), 2, 7., .36); add(nm(strings([50, 57, 62, 66, 69, 74], 6.4, .6)), K(75, 1), .18); add(nm(piano(38, 6, .9)), K(75, 1), .20)
+cama(I[76] + .3, S(76, 2), [(G_, M_), (D, M_), (B_, m_), (A2, M_)], 3.6, .25, .8); pia(I[76] + .4, S(76, 2) - .4, [74, 71, 69, 66, 67], .08); luz(K(76, 1) - .1, 2, 5., .28); cama(S(76, 2), K(76, 1), [(G_, M_), (A2, M_)], 3, .4, .9)
+cama(I[77], S(77, 1), [(B_, m_), (E_, m_)], 4, .22, .8); add(nm(piano(66, 5, .5)), S(77, 1), .11); luz(K(77, 1) - .05, 7, 4.6, .26)
+# VIII: tema volta, resposta, gancho
+add(nm(pad_chord(D, m_, 5, .6)), I[78], .28); add(nm(choir([50, 57, 62, 65, 69], 4.8)), I[78], .16); cama(I[79], I[80], [(Bb, M_), (F_, M_), (G_, m_), (D, m_), (A2, M_)], 4.2, .28, .85); pia(I[79] + .4, I[80] - 1.4, [74, 72, 70, 69, 65, 67, 64], .06)
+cama(I[80], I[81], [(D, m_), (Bb, M_), (G_, m_), (A2, M_)], 4, .3, .95); add(nm(bowed(38, 5, .7, .3)), I[80], .11); cama(I[81], I[82], [(G_, m_), (Bb, M_), (F_, M_), (A2, M_)], 3.6, .4, .95); ost(S(81, 1), I[82] - .4, [(G_, m_), (Bb, M_), (F_, M_), (A2, M_)], .85)
+cama(I[82], I[83], [(Bb, M_), (F_, M_), (D, M_)], 4, .32, .85); pia(I[82] + .3, I[83] - 1, [70, 74, 77, 74, 78], .09)
+cama(I[83], I[84], [(G_, m_), (EB, M_), (C_, m_), (D, M_)], 4, .35, .95); add(nm(bowed(31, 5, .7, .2)), I[83], .10); ost(S(83, 1), K(83) - .1, [(EB, M_), (C_, m_)], .8)
+cama(I[84], S(84, 2), [(EB, M_), (Bb, M_)], 4, .4, 1.); coro(I[84] + .2, [55, 58, 63, 67, 70], 5.4, .16); cama(S(84, 2), I[85] - .2, [(C_, m_)], 4, .2, .9); f = S(85, 1) - .1; coro(K(85), [43, 50, 55, 58, 62], 4., .22)
+cama(f, T - 1.8, [(G_, m_), (EB, M_), (Bb, M_), (D, M_)], 3.6, .45, 1.2); ost(f, T - 2., [(G_, m_), (EB, M_), (Bb, M_), (D, M_)], 1.2); marcha(f, T - 2.2, 31, .17)
 mixa()

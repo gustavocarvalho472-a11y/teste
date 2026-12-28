@@ -28,7 +28,7 @@ CHAPTERS
 1:47 Chapter Two: Four Ways Across
 4:11 Chapter Three: Twelve Men
 5:34 Chapter Four: One Word
-7:01 Chapter Five: The Bed
+7:02 Chapter Five: The Bed
 8:18 Chapter Six: The Other Side of the Wall
 9:41 Chapter Seven: The Mountain
 11:04 What we really know

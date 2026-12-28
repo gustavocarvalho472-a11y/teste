@@ -1,0 +1,13 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Barlow;font-weight:700;src:url(node_modules/@fontsource/barlow-condensed/files/barlow-condensed-latin-700-normal.woff2)}
+@font-face{font-family:Barlow;font-weight:800;src:url(node_modules/@fontsource/barlow-condensed/files/barlow-condensed-latin-800-normal.woff2)}
+@font-face{font-family:Barlow;font-weight:900;src:url(node_modules/@fontsource/barlow-condensed/files/barlow-condensed-latin-900-normal.woff2)}
+@font-face{font-family:Barlow;font-style:italic;font-weight:800;src:url(node_modules/@fontsource/barlow-condensed/files/barlow-condensed-latin-800-italic.woff2)}
+@font-face{font-family:Mono;font-weight:500;src:url(fonts/ibm-plex-mono-latin-500-normal.woff2)}
+*{margin:0;padding:0;box-sizing:border-box}html,body{width:1920px;height:1080px;overflow:hidden;background:#05070c;color:#fff}
+.p{position:absolute;inset:0;overflow:hidden}.im{position:absolute;max-width:none}
+</style></head><body><div id="r" style="position:absolute;inset:0"></div><script src="quote.js"></script><script src="film.js"></script><script src="news.js"></script><script src="timeline.js"></script><script>
+window.DUR = TL.END; window.T0 = 0;
+window.render = async T => { const i = TL.shots.findIndex(s => T >= s.a - 1e-6 && T < s.b - 1e-6); if (i < 0) return; const s = TL.shots[i], el = document.getElementById('r'), n = document.createElement('div');
+  n.style.cssText = 'position:absolute;inset:0'; n.innerHTML = C[s.type](s, T - s.a, (T - s.a) / (s.b - s.a)); await Promise.all([...n.querySelectorAll('img')].map(x => x.decode().catch(() => {}))); el.replaceChildren(n); };
+</script></body></html>

@@ -19,5 +19,5 @@ R = [
  (0, 'He waited *forty-five years*.', 'Ele esperou *quarenta e cinco anos*.'),
  (0, 'And at eighty-five, he went back and drove them *out*. ||', 'E com oitenta e cinco, voltou e *expulsou* todos eles. ||'),
  (0, 'So what brought the giants back: *blood*, or *fear*?', 'Então o que trouxe os gigantes de volta: *sangue*, ou *medo*?'),
- (0, '*Subscribe*, | because the next video is about the *grave* God *hid*.', 'Se *inscreva*, | porque o próximo vídeo é sobre o *túmulo* que Deus *escondeu*.'),
+ (0, '*Subscribe*, | because the next video is about the *grave* God kept *hidden*.', 'Se *inscreva*, | porque o próximo vídeo é sobre o *túmulo* que Deus *escondeu*.'),
 ]

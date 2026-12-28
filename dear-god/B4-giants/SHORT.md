@@ -1,6 +1,6 @@
 # Short: "The flood killed the giants"
 
-Final fechado: chamada para se inscrever ("Subscribe, because the next video is about the grave God hid"), a música resolve o acorde e se apaga, e a imagem se dissolve no primeiro quadro. Se o YouTube repetir, o recomeço não pula.
+Final fechado: chamada para se inscrever ("Subscribe, because the next video is about the grave God kept hidden"), a música resolve o acorde e se apaga, e a imagem se dissolve no primeiro quadro. Se o YouTube repetir, o recomeço não pula.
 
 ## Título
 ```

@@ -1,6 +1,6 @@
 # Haaland Can Only Join Real Madrid If Vini Jr Leaves
 
-**Status (28/12/2026):** roteiro v1 em português enviado para validação. Nada narrado. Projeto: `video-production/vini-haaland/` (mídia fora do git).
+**Status (28/12/2026):** o dono mandou a manchete da ESPN (28/12: "Real Madrid believe Barcelona more likely to sign Haaland") e o roteiro foi refeito: **vale a v2, no fim do arquivo**, aguardando ok. Nada narrado. Projeto: `video-production/vini-haaland/` (mídia fora do git).
 **Título:** Haaland Can Only Join Real Madrid If Vini Jr Leaves (PT: O Haaland só vai para o Real Madrid se o Vini sair)
 **Thumb:** Vini | Haaland, três palavras: VINI FOR HAALAND?
 **Publicar:** 1 ou 2 de janeiro de 2027 (janela espanhola abre dia 2; Getafe no dia 3).
@@ -92,3 +92,57 @@ N|O Haaland só vai para o Real Madrid se o Vini sair. E quem abre essa porta é
 
 ### TELA FINAL
 N|Você venderia o Vini para ter o Haaland? Me conta aqui embaixo e se inscreve para a gente ver juntos quem estava certo. E para entender como o Vinícius foi parar no banco, o próximo vídeo é este.
+
+## v2 — com a notícia de 27/12 (para validação)
+**Título recomendado:** Real Madrid Think They're Losing Haaland to Barcelona (PT: O Real Madrid acha que está perdendo o Haaland para o Barcelona)
+**Alternativo:** Real Madrid's Plan Was Vini Out, Haaland In. It's Falling Apart.
+**Thumb:** Haaland com a camisa do Barcelona, Florentino atrás, duas palavras: LOST HIM? (mesma linguagem da "THEIR FEAR", 3,1 mil)
+**Publicar:** 29 ou 30/12, enquanto a notícia é nova.
+**Tese:** o Real pode ficar sem o Haaland e com um Vini que ele mesmo desvalorizou.
+
+### Fatos novos
+| Fato | Fonte | Situação |
+|---|---|---|
+| Real acredita que o Haaland tem mais chance de ir para o Barcelona; motivo principal: quase impossível juntar com o Mbappé, que gosta de jogar de centroavante; segundo motivo: custo | Diario Sport (jornal de Barcelona), via Barca Universal 27/12, Yahoo, ESPN 28/12 | relato, lido no Barca Universal; a página da ESPN não abre daqui |
+| Barcelona na frente; boa relação com a agente Rafaela Pimenta; amigos no elenco (Raphinha, Yamal) | TEAMtalk via 7msport 27/12; Barca Universal | relato |
+| O Barcelona hoje não consegue pagar: ao menos €150 mi + salário de cerca de €30 mi | idem, SPORT | relato |
+| City diz ter tirado todas as cláusulas de saída em 01/2025 | 7msport/TEAMtalk | relato |
+
+### ABERTURA
+F|FLO
+N|Esse é o Florentino Pérez, presidente do Real Madrid, em maio, sem querer falar do Haaland. Nesta semana, a imprensa espanhola conta o que o clube dele pensa agora: que o Haaland está mais perto do Barcelona.
+N|E esse plano já tinha um preço. Para o Haaland entrar no time, alguém precisava sair, e o nome que aparece é o do Vinícius, que terminou o ano no banco.
+N|O detalhe é que os dois são amigos. Em julho, o Vinícius chama o Haaland para as férias dele no Brasil e escreve: "estamos te esperando, Erling". Em dezembro, perguntam ao Haaland quem ele convidaria para a ceia de Natal, e o primeiro nome que ele fala é Vini Jr.
+N|Então, por que o Real Madrid acha que está perdendo o Haaland? São três motivos. Um joga no time, outro mora em Barcelona, e o terceiro é um contrato que o próprio Real assinou em agosto.
+
+### 1 · O PLANO  (igual à v1; o último trecho muda)
+N|Se essa fonte estiver certa, a temporada do Vinícius é um teste para ver se o Real Madrid consegue viver sem ele. Só que o plano começa a travar dentro do próprio vestiário.
+
+### 2 · MOTIVO UM: O MBAPPÉ
+N|O Haaland não joga na vaga do Vinícius. Ele joga no meio do ataque, onde hoje está o Mbappé. No papel, é simples: o Haaland fica no meio e o Mbappé vai para a esquerda, no lugar que era do Vinícius.
+N|O jornal que deu a notícia, o Diario Sport, diz que dentro do Real já se duvida disso. O Mbappé gosta de jogar no meio, e colocar os dois juntos seria quase impossível. E ainda tem o Diomande, que levou quatro meses para ganhar a esquerda e perderia o lugar. O Mourinho já ouve essa pergunta toda semana.
+F|MOU
+
+### 3 · MANCHESTER  (igual à v1)
+
+### 4 · MOTIVO DOIS: O BARCELONA
+F|ROM
+N|O outro clube é o Barcelona. A agente do Haaland se dá bem com o presidente, e ele é amigo do Raphinha e do Lamine Yamal. O site inglês TEAMtalk diz que o Barcelona está na frente.
+N|Aqui eu preciso avisar uma coisa: o Diario Sport é um jornal de Barcelona, e essa notícia agrada a torcida de lá. E o Barcelona tem um problema maior que o do Real, que é dinheiro. A conta começa em 150 milhões de euros, mais um salário que ele hoje não consegue pagar.
+N|Então ninguém ganhou ainda. Mas se o Haaland escapar, o Real Madrid vai olhar para o próprio banco.
+
+### 5 · O PREÇO  (igual à v1, começando em "O preço do Vinícius está caindo")
+
+### 6 · MOTIVO TRÊS: O CONTRATO
+N|O terceiro motivo é o próprio Vinícius. Para o plano andar, ele precisa querer ir embora. (segue igual à v1: VIN1, VIN2, inscrição)
+
+### VEREDITO
+N|Então, o Real Madrid está perdendo o Haaland? Hoje, sim, é o que se publica, e pelos três motivos. O Mbappé não quer sair do meio, o Barcelona chegou mais perto, e o Vinícius tem contrato até 2032. Sem o sim dele, ninguém vende.
+N|O que eu acho é que o erro não é querer o Haaland. É deixar o Vinícius perder valor no banco enquanto espera por ele. O Real Madrid pode chegar ao fim da temporada sem o Haaland, com o Vinícius valendo menos e com o Vinícius magoado.
+N|E aí vai ter de pedir ajuda para o jogador que disse isto em outubro.
+F|VIN2 (só o fim: "por isso renovei por mais seis anos")
+N|O Real Madrid acha que está perdendo o Haaland. Se não tomar cuidado, perde os dois.
+
+### TELA FINAL
+N|Haaland no Barcelona ou no Real Madrid? Me conta aqui embaixo e se inscreve para a gente ver juntos. E para entender como o Vinícius foi parar no banco, o próximo vídeo é este.
+

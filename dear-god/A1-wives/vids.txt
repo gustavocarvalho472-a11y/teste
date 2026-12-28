@@ -1,0 +1,13 @@
+nuvem1 https://videos.pexels.com/video-files/13310119/13310119-hd_1920_1080_30fps.mp4
+nuvem2 https://videos.pexels.com/video-files/6508285/6508285-hd_1920_1080_30fps.mp4
+nuvem3 https://videos.pexels.com/video-files/6250002/6250002-hd_1920_1080_25fps.mp4
+mar1 https://videos.pexels.com/video-files/11287848/11287848-hd_1920_1080_24fps.mp4
+mar2 https://videos.pexels.com/video-files/40200251/17176110_1920_1080_25fps.mp4
+fogo1 https://videos.pexels.com/video-files/35117150/14877324_1920_1080_60fps.mp4
+fogo2 https://videos.pexels.com/video-files/5846301/5846301-hd_1920_1080_25fps.mp4
+vulcao1 https://videos.pexels.com/video-files/35495263/15036889_1920_1080_60fps.mp4
+vulcao2 https://videos.pexels.com/video-files/20217377/20217377-hd_1920_1080_25fps.mp4
+mulher1 https://videos.pexels.com/video-files/5973755/5973755-hd_1920_1080_25fps.mp4
+mulher2 https://videos.pexels.com/video-files/29869528/12824208_1920_1080_30fps.mp4
+mulher3 https://videos.pexels.com/video-files/9881928/9881928-hd_2048_1080_25fps.mp4
+lampada https://videos.pexels.com/video-files/32540543/13877365_1920_1080_30fps.mp4

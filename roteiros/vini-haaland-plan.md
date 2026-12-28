@@ -15,7 +15,7 @@
 | FLO | Florentino, El Chiringuito/laSexta, 13/05/2026: "¿Haaland no es posible ficharle?" "No lo sé." "¿Te gusta Haaland?" "Yo en eso no opino" | flo_26 (nH8Twsg-thk) | 243–251 | 1080p, tarja embaixo |
 | MOU | Mourinho, 19/12/2026: "Si juega Vinicius me preguntáis por qué no juega Arda. Si juegan Arda y Vinicius, por qué no juega Yan Diomande. El Real Madrid es así, no tiene un único jugador normal" | as_vini (Yx3mRP3ciNI); original SbfVINbQwWs | 42–60 | usar o original limpo |
 | MAR | Maresca, véspera do Barcelona, 12/2026: "[He] is happy, very happy to stay with us and we are very happy with him" | mar_bar (6uS28BVerUI) | 438–446 | painel UEFA |
-| ESPN | comentarista norueguês da ESPN FC (31/10/2026; entrevistou o pai do Haaland no mesmo dia): "The worst thing that can happen to the best players of Manchester City is that they're going to play for Barcelona or Real Madrid" | espn_haa (avUBs_TRYe4) | 127–134 | conferir o nome antes de pôr a tarja |
+| ESPN | comentarista da ESPN FC (por volta de 31/10/2026; tinha falado com o pai do Haaland naquele dia): "The worst thing that can happen to the best players of Manchester City is that they're going to play for Barcelona or Real Madrid" | espn_haa (avUBs_TRYe4) | 127–134 | conferir o nome antes de pôr a tarja |
 | ROM | Fabrizio Romano, 14/12/2026: "the relationship between Erling Haaland's camp and Real Madrid is also very good. So both clubs have been looking at Erling Haaland for a long time" | rom_1214 (xl0ofM3GLzE) | 129–139 | 1080p |
 | VIN1 | Vini, ABtalks, 12/2026 (em português): "Eu era apenas uma criança… tinha que trabalhar duro para fazer valer a pena os 45 milhões que o Real pagou por mim… muitos riram de mim… hoje também passo por um momento difícil, onde não comecei bem a temporada, mas as coisas vêm e vão" | abt (4nwoRd9p56A) | 2005–2035 | baixou em 360p: buscar versão melhor |
 | VIN2 | Vini, Roma, 14/10/2026: "Sé que no estoy en mi mejor versión, pero he tenido momentos peores… muchos han dudado de mí, siempre he dado la cara por este club, por eso he renovado seis años más" | vini_roma (V2ymOOztvgs) | 133–148 | cortar logos |
@@ -43,17 +43,17 @@
 F|FLO
 N|Esse é o Florentino Pérez, presidente do Real Madrid, em maio, dizendo que não tem opinião sobre o Haaland. Em dezembro, um jornal espanhol conta que ele tem um plano: contratar o Haaland no fim da temporada e, para abrir espaço, vender o Vinícius.
 N|Os dois são amigos. Em julho, o Vinícius chama o Haaland para as férias dele no Brasil e escreve: "estamos te esperando, Erling". Agora, em dezembro, perguntam ao Haaland quem ele convidaria para a ceia de Natal, e o primeiro nome que ele fala é Vini Jr.
-N|Pelo que se conta em Madri, o Haaland só vai para o Real Madrid se o Vini sair. Eu fui ver quem tem a palavra final, e é a pessoa de quem menos se fala nessa história.
+N|Pelo que se conta em Madri, o Haaland só vai para o Real Madrid se o Vini sair. Eu fui ver quem tem a palavra final, e a resposta está num contrato assinado em agosto.
 
 ### 1 · O PLANO
 N|O plano aparece no jornal The Objective, no dia 14 de dezembro. Seis dias depois, o Defensa Central, um site que cobre o Real todos os dias, publica a mesma condição: o Florentino só tenta o Haaland, ou o Olise, do Bayern, se o Vinícius for embora. É relato de imprensa. O clube não confirma nada, e ninguém fala em janeiro, fala-se no fim da temporada.
 N|No último vídeo, eu mostrei que o Real anunciou o Diomande no mesmo dia em que renovou com o Vinícius, e disse que não tinha achado prova de que o clube já quisesse ele fora. Continuo sem prova. Mas agora existe uma fonte dizendo isso, e a frase no jornal é esta.
 C|"Esse plano já estava na cabeça do Florentino quando contrataram o Diomande."
-N|Se essa fonte estiver certa, a temporada do Vinícius é um teste para ver se o Real Madrid consegue viver sem ele. E para passar no teste falta resolver uma conta que quase todo mundo faz errado.
+N|Se essa fonte estiver certa, a temporada do Vinícius é um teste para ver se o Real Madrid consegue viver sem ele. E tem uma conta nesse plano que engana à primeira vista.
 
 ### 2 · A CONTA
 N|O Haaland não joga na vaga do Vinícius. Ele joga no meio do ataque, onde hoje está o Mbappé. Então, com o Haaland no time, quem vai para a esquerda é o Mbappé.
-N|Olha o que isso faz com o Diomande. Ele levou quatro meses para tirar o Vinícius da ponta esquerda, e perderia o lugar para um jogador que já está no elenco. Teria de voltar para a direita e brigar com o Güler. E o Mourinho já reclama de ter gente demais.
+N|Olha o que isso faz com o Diomande. Ele levou quatro meses para tirar o Vinícius da ponta esquerda, e perderia o lugar para um jogador que já está no elenco. Teria de voltar para a direita e brigar com o Güler. E o Mourinho já ouve essa pergunta toda semana.
 F|MOU
 N|Tem também o salário. O Defensa Central fala em 25 milhões de euros por ano para o Vinícius, e diz que o clube não quer somar outro contrato desse tamanho com ele no elenco. Por isso ele é a primeira peça a mexer. Só que três coisas precisam acontecer antes, e a primeira nem é em Madri.
 
@@ -61,7 +61,7 @@ N|Tem também o salário. O Defensa Central fala em 25 milhões de euros por ano
 N|Em setembro, uma comissão independente considera o Manchester City culpado de quebrar as regras financeiras da Premier League. O City recorre. A resposta do recurso é esperada até 20 de janeiro. Se o clube perder, a punição sai em outra audiência, provavelmente a partir de fevereiro.
 N|O jornal diz que o plano só é possível com essa punição, porque hoje o Haaland não tem por que sair. O City é o segundo da liga, ele já fez 16 gols, tem contrato até 2034, e o clube garante que não existe cláusula de saída. O técnico dele diz isto.
 F|MAR
-N|E se o castigo for pesado? Na ESPN, um comentarista norueguês que tinha acabado de entrevistar o pai do Haaland responde assim.
+N|E se o castigo for pesado? Na ESPN, um comentarista que tinha acabado de entrevistar o pai do Haaland responde assim.
 F|ESPN
 
 ### 4 · O PREÇO

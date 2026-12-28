@@ -16,7 +16,7 @@ hit(K(9), .72); [ad(pedra(.8), q(9, 'three', 'três') - .1 + j * .1, .13) for j 
 hit(q(11, 'eighty-five', 'oitenta'), .42); ad(sobe(1.3), ex - 1.3, .2); hit(ex, .92); ad(boom(4.5, 64, 23), ex, .55); [ad(pedra(1.1), ex + .35 + j * .2, .2) for j in range(3)]
 for s_, p_ in (('blood', 'sangue'), ('fear', 'medo')): carimbo(q(12, s_, p_)); hit(q(12, s_, p_), .4)
 clique = TP.te(13, 0) + .28 + J[13]; gr = q(13, 'hid', 'escondeu'); hit(K(13), .5); ad(tique(900), K(13) - .05, .14); ad(tique(1900), clique, .22); [ad(bell(m, 2.6), clique + .05 + .1 * j, .13) for j, m in enumerate((86, 90))]
-hit(q(13, 'grave', 'túmulo'), .5); ad(pedra(1.4), q(13, 'god', 'deus') - .1, .17); hit(gr, .72); ad(boom(3.4, 64, 25), gr, .5); agua(T - 1.6, T + .5, .08)
+hit(q(13, 'grave', 'túmulo'), .5); ad(pedra(1.4), q(13, 'god', 'deus') - .1, .17); fala = TP.TI[13] + TP.VOZ[13]['dur'] - .10; hit(fala, .62); ad(boom(3.2, 64, 25), fala, .46)   # o impacto entra depois da última palavra, para não cobrir o "d" de hid; agua(T - 1.6, T + .5, .08)
 musica()
 D0 = 2
 def pad(a, b, pc, ql, k=.17, br=.4): x = pad_chord(pc, ql, b - a + .5, br); x = x * env_ar(len(x), .12, .7); add(nm(x), a, k)
@@ -33,5 +33,5 @@ add(nm(choir([57, 62, 66, 69], 2.6)), K(9), .2); seg(J[9] + .1, J[11], [(D0, 'M'
 add(nm(pad_chord(D0, 'M', 3.4, .8)), ex, .30); add(nm(choir([62, 66, 69, 74, 78], 3.2)), ex, .26); add(nm(strings([50, 57, 62, 66, 69], 3., .7)), ex, .18)
 seg(J[12], J[13], [(11, 'm'), (G_, 'M')], .14, .35, .8)
 # final fechado: sol, lá e o ré maior que resolve e se apaga antes do último quadro
-seg(J[13], gr - .05, [(G_, 'M'), (A2, 'M')], .16, .42, .9); pad(gr - .05, T - .5, D0, 'M', .24, .6); add(nm(choir([62, 66, 69, 74], 2.6)), gr, .19); add(nm(strings([50, 57, 62, 66, 69], 2.6, .5)), gr, .15); add(nm(piano(38, 3, .8)), gr, .16); [add(nm(piano(m, 2.4, .5)), gr + .35 + .26 * n, .085, .2 * (-1) ** n) for n, m in enumerate((74, 78, 81, 86))]
+gr = fala; seg(J[13], gr - .05, [(G_, 'M'), (A2, 'M')], .16, .42, .9); pad(gr - .05, T - .5, D0, 'M', .24, .6); add(nm(choir([62, 66, 69, 74], 2.6)), gr, .19); add(nm(strings([50, 57, 62, 66, 69], 2.6, .5)), gr, .15); add(nm(piano(38, 3, .8)), gr, .16); [add(nm(piano(m, 2.4, .5)), gr + .35 + .26 * n, .085, .2 * (-1) ** n) for n, m in enumerate((74, 78, 81, 86))]
 mixa()

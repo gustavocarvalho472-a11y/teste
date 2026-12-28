@@ -1,6 +1,7 @@
-# Short em laço: a última fala deixa a frase aberta e a PRIMEIRA fala a completa. Uma cena por ideia, 1 a 3 s cada.
-# "And before you answer, remember:" → "The flood killed the giants."
+# Short com final fechado: chamada para se inscrever, acorde que resolve e a imagem volta com calma ao primeiro quadro (o recomeço não pula).
 LACO = True
+FECHA = True          # a música termina dentro do vídeo; nada de som cortado no último quadro
+PAUSA = {13: 2.3}     # tempo do botão na tela depois da fala
 NOME = 'B4'
 OUTRA_VOZ = set()
 INICIO = 0.
@@ -18,5 +19,5 @@ R = [
  (0, 'He waited *forty-five years*.', 'Ele esperou *quarenta e cinco anos*.'),
  (0, 'And at eighty-five, he went back and drove them *out*. ||', 'E com oitenta e cinco, voltou e *expulsou* todos eles. ||'),
  (0, 'So what brought the giants back: *blood*, or *fear*?', 'Então o que trouxe os gigantes de volta: *sangue*, ou *medo*?'),
- (0, 'And before you answer, | *remember*:', 'E antes de responder, | *lembra*:'),
+ (0, '*Subscribe*, | because the next video is about the *grave* God *hid*.', 'Se *inscreva*, | porque o próximo vídeo é sobre o *túmulo* que Deus *escondeu*.'),
 ]

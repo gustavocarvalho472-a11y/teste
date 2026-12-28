@@ -14,7 +14,7 @@ Fale com o usuário em português do Brasil, curto e direto. O vídeo é em ingl
 ## O que entregar, sempre
 1. Vídeo longo em inglês, para postar.
 2. O mesmo vídeo em português, para conferir.
-3. Short em laço, nas duas línguas.
+3. Short nas duas línguas, com final fechado e chamada para se inscrever.
 4. Capa (2 ou 3 versões para teste A/B) e legenda `.srt` em inglês.
 5. Título, descrição, tags e comentário fixado, **cada um no seu bloco de código**.
 

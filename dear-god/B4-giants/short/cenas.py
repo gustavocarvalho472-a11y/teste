@@ -1,4 +1,4 @@
-"""B4 · Short em laço (14 cenas), 1080×1920. A última cena desenha o MESMO fundo da primeira com u = t − d: na emenda a imagem não pula."""
+"""B4 · Short em laço (14 cenas), 1080×1920. O fim é fechado (inscreva-se + próximo vídeo) e a imagem se dissolve no MESMO fundo da primeira, com u = t − d: o recomeço não pula."""
 import os, sys
 sys.path.insert(1, os.path.join(os.environ['DGV'], '..'))
 from b4 import *
@@ -58,6 +58,15 @@ def s12(c, t, d):
         q = back(pr(t, t0 - .08, .4))
         if q > 0: c.save(); c.translate(X0, y); c.rotate(-2 if y < 900 else 2); c.scale(q, q); r_ = skia.Rect.MakeXYWH(-440, -150, 880, 300); c.save(); c.translate(0, 22); c.drawRoundRect(r_, 44, 44, P('#2A0806', .55, 0, 26)); c.restore(); c.drawRoundRect(r_, 44, 44, P(co)); text(c, s, 0, 70, fit(s, 210, 900, -.03, 780), 900, ti, 'c', -.03, mode='none'); c.restore()
     text(c, L('or', 'ou'), X0, 978, 84, 600, IVORY, 'c', fam='G', p=pr(t, b2 - .35, .3)); peq(c, L('comment one word', 'comente uma palavra'), X0, 1385, t, b2 + .15, 66, 700, IVORY, 'c', sh=1.3)
+def sino_(c, x, y, s, rot, cor):   # ícone de sininho
+    c.save(); c.translate(x, y); c.rotate(rot); c.scale(s, s); p = skia.Path(); p.moveTo(-34, 26); p.cubicTo(-22, 12, -26, -8, -24, -18); p.cubicTo(-20, -44, 20, -44, 24, -18); p.cubicTo(26, -8, 22, 12, 34, 26); p.close(); c.drawPath(p, P(cor)); c.drawCircle(0, -42, 7, P(cor)); c.drawArc(skia.Rect.MakeXYWH(-12, 20, 24, 24), 0, 180, True, P(cor)); c.restore()
 def s13(c, t, d):
-    u = t - d; r = tk(13); hbg(c, u); fill(c, '#0A0203', .82 * (1 - cub(pr(t, r - .05, d - r)))); peq(c, L('and before', 'e antes'), X0, 480, t, 0, 92, 300, al='c', sh=1, sai=r - .15); pal(c, L('YOU ANSWER', 'DE RESPONDER'), X0, 680, 200, 960, t, kw(13, 'answer', 'responder') - .2, 'c', sh=1.1, sai=r - .15); pal(c, L('REMEMBER:', 'LEMBRA:'), X0, 660, 240, 960, t, r, 'c', foil=True, sh=1.2, sai=d - .16)
+    k, g, h = tk(13), tk(13, 1), tk(13, 2); cl_ = te(13, 0) + .28; sai = d - .95; v = 1 - cub(pr(t, sai, .45)); z = 1.04 + .025 * t
+    cover(c, img('moises'), (0, 0, W, H), z, .5, .12); fill(c, '#0A0416', .18); shade(c, 'b', .95, '#0A0416', .72); poeira(c, t, 40, a=.5)
+    q = back(pr(t, k - .12, .42)); ap = math.sin(math.pi * pr(t, cl_ - .06, .24)); s = L('SUBSCRIBE', 'INSCREVA-SE')
+    if q > 0 and v > 0:
+        c.saveLayerAlpha(None, int(255 * v)); c.save(); c.translate(X0, 715); w = 930; o = pr(t, cl_, .6); o > 0 and c.drawRoundRect(skia.Rect.MakeXYWH(-w / 2 - 70 * o, -120 - 70 * o, w + 140 * o, 240 + 140 * o), 120 + 70 * o, 120 + 70 * o, P(FOIL, .8 * (1 - o), 9)); e = q * (1 - .07 * ap); c.scale(e, e); r = skia.Rect.MakeXYWH(-w / 2, -120, w, 240)
+        c.drawRoundRect(r.makeOffset(0, 22), 120, 120, P(INK, .6, 0, 26)); c.drawRoundRect(r, 120, 120, P('#E1261C', 1, shader=lin((0, -120), (0, 120), ['#F2422F', '#C4160F']))); zz = fit(s, 128, 900, -.01, 640); text(c, s, -375, zz * .36, zz, 900, IVORY, tr=-.01, mode='none'); sino_(c, 365, 8, 1.35, 20 * math.sin((t - cl_) * 26) * (1 - pr(t, cl_, 1.1)) if t > cl_ else 0, IVORY); c.restore(); c.restore()
+    n = kw(13, 'next', 'próximo'); peq(c, L('the next video:', 'o próximo vídeo:'), X0, 945, t, n - .1, 72, 500, al='c', sh=1.2, sai=sai); pal(c, L('THE GRAVE', 'O TÚMULO'), X0, 1115, 190, 900, t, g - .12, 'c', foil=True, sh=1.3, sai=sai); s2 = L('GOD HID', 'QUE DEUS ESCONDEU'); pal(c, s2, X0, L(1310, 1255), 220, 900, t, kw(13, 'god', 'deus') - .05, 'c', sh=1.3, sai=sai)
+    f = cub(pr(t, d - .85, .8)); f > 0 and (c.saveLayerAlpha(None, int(255 * f)), hbg(c, t - d), c.restore())   # volta ao fundo do primeiro quadro
 CENAS = [s0, s1, s2, s3, s4, s5, s6, s7, s8, s9, s10, s11, s12, s13]

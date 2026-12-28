@@ -67,15 +67,17 @@ def salas():
     ir = N_(1.1) * np.exp(-tt(1.1) * 7); ir = hp(lp(ir, 5000), 250); ir /= np.sqrt((ir ** 2).sum()); IR = []
     for _ in (0, 1): x = nm(lp(N_(3.), 5200)) * np.exp(-tt(3.) * 2.1); IR.append(x / np.sqrt((x ** 2).sum()))
     return ir, IR
+FECHA = bool(getattr(TP.RT, 'FECHA', False))   # Short que termina de verdade: o som se apaga no fim em vez de dar a volta
 def mixa(baixa=None, mus=1.05):
     """junta voz + música + efeitos; a música abaixa sozinha sob a voz. Alvo impresso: cama 8 a 10 dB abaixo da voz."""
     baixa = (.62 if LACO else .55) if baixa is None else baixa; mu = (Y.L.copy(), Y.R.copy()); m_ = int(round(T * SR)); n = int(TT * SR); vz = np.zeros(n + SR)
     for i in range(N_CENAS): a = voz_eq(f'{TP.S}voz/{lg}2/{i:03d}.flac'); k = int(TP.TI[i] * SR); vz[k:k + len(a)] += a[:len(vz) - k]
-    vz = vz[:n]; volta = lambda x: x[:m_] + np.pad(x[m_:], (0, max(0, 2 * m_ - n)))[:m_] if LACO else x   # o que passa do fim cai no começo
+    vz = vz[:n]; volta = lambda x: x[:m_] + np.pad(x[m_:], (0, max(0, 2 * m_ - n)))[:m_] if LACO and not FECHA else x[:m_] if LACO else x   # o que passa do fim cai no começo
     base = np.tile(vz[:m_], 2)[:n] if LACO else vz; sp = lp(np.clip(np.sqrt(lp(base ** 2, 5).clip(0)) / .05, 0, 1), 3).clip(0, 1)[:m_ if LACO else n]; ir, IR = salas(); out = []
     for c in (0, 1):
         m, f = mu[c][:n], _fx[c][:n]; out.append(volta(vz + fftconvolve(vz, ir)[:n] * .06) + volta(m * .8 + fftconvolve(m, IR[c])[:n] * .5) * (1 - baixa * sp) * mus + volta(f * .95 + fftconvolve(f, IR[c])[:n] * .28) * (1 - .25 * sp))
     o = np.stack(out, 1); fo = int(1.2 * SR)
-    if not LACO: o[-fo:] *= np.linspace(1, 0, fo)[:, None]
+    if FECHA: fo = int(1.1 * SR)
+    if not LACO or FECHA: o[-fo:] *= np.linspace(1, 0, fo)[:, None]
     o = np.tanh(o * 1.1) / 1.1; os.makedirs(TP.S + 'seg', exist_ok=True); sf.write(f'{TP.S}seg/mix_{lg}.wav', o, SR); s = sp > .6; vz = vz[:len(o)]; e = o[:, 0] - vz
     print(lg, 'voz', round(r_(vz[s]), 1), 'cama sob a voz', round(r_(e[s]), 1), 'pico', round(np.abs(o).max(), 2), 'dur', round(T, 1)); print('cama por cena (dB):', ' '.join(f"{i}:{r_(e[int(I[i] * SR):int(I.get(i + 1, T) * SR)]):.0f}" for i in range(N_CENAS)))

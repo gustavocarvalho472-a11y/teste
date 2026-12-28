@@ -2,7 +2,16 @@
 
 Pedido do usuário: gatilho forte logo no início, e um fim que parece o começo, "aquela sensação de não acabar".
 
-## Como o laço funciona
+## Como terminar (o padrão agora)
+No B4 o usuário viu o Short em laço puro no chat, onde ele não repete, e achou que "acabou com corte seco". Pediu para rever o final e **sempre chamar para se inscrever**. O padrão é:
+1. Pergunta que pede uma palavra no comentário.
+2. **"Subscribe, because the next video is about …"**: o motivo é o próximo tema, nunca só "inscreva-se". Botão vermelho grande com sininho, que "clica" na hora da fala.
+3. Uns 2,3 s de botão na tela com a música **resolvendo** em acorde maior e se apagando.
+4. Nos últimos 0,8 s a imagem se dissolve no fundo do primeiro quadro, então o recomeço continua sem pulo.
+
+No `roteiro.py`: `LACO = True`, `FECHA = True`, `PAUSA = {última: 2.3}`. A cena modelo é `s13` em `dear-god/B4-giants/short/cenas.py`.
+
+## Laço puro (só se ele pedir)
 A **última** fala fica aberta e a **primeira** a completa:
 > …and the next time you open Genesis six, remember: → *Two hundred women married fallen angels.*
 

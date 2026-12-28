@@ -1,6 +1,6 @@
-# Short em laço: "The flood killed the giants"
+# Short: "The flood killed the giants"
 
-A última fala ("...remember:") completa a primeira ("The flood killed the giants."), por isso o vídeo recomeça sem parecer que acabou.
+Final fechado: chamada para se inscrever ("Subscribe, because the next video is about the grave God hid"), a música resolve o acorde e se apaga, e a imagem se dissolve no primeiro quadro. Se o YouTube repetir, o recomeço não pula.
 
 ## Título
 ```

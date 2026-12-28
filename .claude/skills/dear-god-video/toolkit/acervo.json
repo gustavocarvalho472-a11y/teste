@@ -1,0 +1,568 @@
+{
+"m_palmira": {
+"id": "MET_322367",
+"url": "https://images.metmuseum.org/CRDImages/an/original/DT11851.jpg",
+"tipo": "estatua",
+"titulo": "Funerary relief",
+"data": "ca. 50–150"
+},
+"m_palmira2": {
+"id": "MET_322379",
+"url": "https://images.metmuseum.org/CRDImages/an/original/DP-12984-001.jpg",
+"tipo": "estatua",
+"titulo": "Funerary relief",
+"data": "ca. 150–200"
+},
+"m_rosto": {
+"id": "MET_253057",
+"url": "https://images.metmuseum.org/CRDImages/gr/original/DP202855.jpg",
+"tipo": "estatua",
+"titulo": "Marble head of a woman",
+"data": "1st–2nd century CE"
+},
+"m_retrato": {
+"id": "MET_252919",
+"url": "https://images.metmuseum.org/CRDImages/gr/original/DP331293.jpg",
+"tipo": "estatua",
+"titulo": "Marble portrait of a young woman",
+"data": "ca. 98–117 CE"
+},
+"m_velada": {
+"id": "MET_250655",
+"url": "https://images.metmuseum.org/CRDImages/gr/original/DP114257.jpg",
+"tipo": "estatua",
+"titulo": "Marble head of a woman",
+"data": "3rd–1st century BCE"
+},
+"m_ouro": {
+"id": "MET_254639",
+"url": "https://images.metmuseum.org/CRDImages/gr/original/DP333715.jpg",
+"tipo": "estatua",
+"titulo": "Marble head of a woman",
+"data": "ca. 150 CE"
+},
+"m_severa": {
+"id": "MET_256778",
+"url": "https://images.metmuseum.org/CRDImages/gr/original/DP333689.jpg",
+"tipo": "estatua",
+"titulo": "Marble head of a woman",
+"data": "ca. 110–120 CE"
+},
+"a_asas": {
+"id": "MET_468265",
+"url": "https://images.metmuseum.org/CRDImages/md/original/DP166821.jpg",
+"tipo": "estatua",
+"titulo": "Relief with Half Figure of an Angel",
+"data": "ca. 1430–35"
+},
+"a_perfil": {
+"id": "MET_477221",
+"url": "https://images.metmuseum.org/CRDImages/md/original/DP137376.jpg",
+"tipo": "estatua",
+"titulo": "Head of an Angel",
+"data": "ca. 1250"
+},
+"a_cabelo": {
+"id": "MET_469927",
+"url": "https://images.metmuseum.org/CRDImages/cl/original/DP102908.jpg",
+"tipo": "estatua",
+"titulo": "Head of an Angel (?)",
+"data": "ca. 1250"
+},
+"a_manto": {
+"id": "MET_464371",
+"url": "https://images.metmuseum.org/CRDImages/md/original/DP351526.jpg",
+"tipo": "estatua",
+"titulo": "Angel of the Annunciation",
+"data": "ca. 1370–90"
+},
+"g_barba": {
+"id": "MET_255420",
+"url": "https://images.metmuseum.org/CRDImages/gr/original/DP261228.jpg",
+"tipo": "estatua",
+"titulo": "Marble head of a bearded man from a herm",
+"data": "ca. 450–425 BCE"
+},
+"g_colosso": {
+"id": "MET_251114",
+"url": "https://images.metmuseum.org/CRDImages/gr/original/DP337500.jpg",
+"tipo": "estatua",
+"titulo": "Colossal marble head of the emperor Augustus",
+"data": "ca. 14–30 CE"
+},
+"s_sereia": {
+"id": "MET_257513",
+"url": "https://images.metmuseum.org/CRDImages/gr/original/DT4671.jpg",
+"tipo": "estatua",
+"titulo": "Terracotta statuette of a siren",
+"data": "ca. 550–500 BCE"
+},
+"m_chora": {
+"id": "MET_472319",
+"url": "https://images.metmuseum.org/CRDImages/cl/original/sf177288.jpg",
+"tipo": "estatua",
+"titulo": "Mourning Woman",
+"data": "16th century"
+},
+"m_pranto": {
+"id": "CMA_113887",
+"url": "https://openaccess-cdn.clevelandart.org/1933.172/1933.172_print.jpg",
+"tipo": "estatua",
+"titulo": "Head of a Weeping Woman",
+"data": "1–200 CE"
+},
+"m_erodida": {
+"id": "MET_257623",
+"url": "https://images.metmuseum.org/CRDImages/gr/original/DP143038.jpg",
+"tipo": "estatua",
+"titulo": "Marble head of a veiled goddess",
+"data": "late 4th or 3rd century BCE"
+},
+"s_sereia2": {
+"id": "CMA_109558",
+"url": "https://openaccess-cdn.clevelandart.org/1928.193/1928.193_print.jpg",
+"tipo": "estatua",
+"titulo": "Siren-Shaped Perfume Flask",
+"data": "600–480 BCE"
+},
+"s_ave": {
+"id": "MET_256250",
+"url": "https://images.metmuseum.org/CRDImages/gr/original/DP-12758-003.jpg",
+"tipo": "estatua",
+"titulo": "Bronze statuette of a siren",
+"data": "ca. 500 BCE"
+},
+"s_espelho": {
+"id": "CMA_143266",
+"url": "https://openaccess-cdn.clevelandart.org/1967.204/1967.204_print.jpg",
+"tipo": "estatua",
+"titulo": "Mirror Support: Siren",
+"data": "c. 475 BCE"
+},
+"a_miguel": {
+"id": "MET_467434",
+"url": "https://images.metmuseum.org/CRDImages/md/original/sf31-33-3s1.jpg",
+"tipo": "estatua",
+"titulo": "Angel",
+"data": "ca. 1460–80"
+},
+"a_ajoelha": {
+"id": "CMA_142361",
+"url": "https://openaccess-cdn.clevelandart.org/1966.18/1966.18_print.jpg",
+"tipo": "estatua",
+"titulo": "Kneeling Angel",
+"data": "c. 1760"
+},
+"g_davi": {
+"id": "CMA_142294",
+"url": "https://openaccess-cdn.clevelandart.org/1966.126/1966.126_print.jpg",
+"tipo": "estatua",
+"titulo": "David Victorious over Goliath",
+"data": "1722"
+},
+"queda": {
+"id": "MET_340194",
+"url": "https://images.metmuseum.org/CRDImages/dp/original/DP802861.jpg",
+"tipo": "gravura",
+"titulo": "Saint Michael Expelling the Fallen Angels",
+"data": "16th century",
+"corte": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"rampa": "noite",
+"gama": 1.25
+},
+"durer": {
+"id": "CMA_104620",
+"url": "https://openaccess-cdn.clevelandart.org/1922.94.13/1922.94.13_print.jpg",
+"tipo": "gravura",
+"titulo": "Revelation of St. John: St. Michael fighting the Dragon",
+"data": "1511",
+"corte": [
+0.04,
+0.03,
+0.96,
+0.97
+],
+"rampa": "sangue",
+"gama": 1.5
+},
+"titulo": {
+"id": "CMA_131789",
+"url": "https://openaccess-cdn.clevelandart.org/1954.365/1954.365_print.jpg",
+"tipo": "gravura",
+"titulo": "Satan Starts from the Touch of Ithuriel's Spear",
+"data": "1776",
+"corte": [
+0.05,
+0.05,
+0.95,
+0.95
+],
+"rampa": "sangue",
+"gama": 1.35
+},
+"gigante": {
+"id": "MET_334002",
+"url": "https://images.metmuseum.org/CRDImages/dp/original/DP819677.jpg",
+"tipo": "gravura",
+"titulo": "Seated Giant",
+"data": "by 1818 (possibly 1814–18)",
+"corte": [
+0.08,
+0.06,
+0.92,
+0.88
+],
+"rampa": "ouro",
+"gama": 1.1
+},
+"folha1": {
+"id": "CMA_160940",
+"url": "https://openaccess-cdn.clevelandart.org/1999.212/1999.212_print.jpg",
+"tipo": "gravura",
+"titulo": "Single Leaf from a Gospel Book with a  Portrait of Saint Luke",
+"data": "c. 1440–80",
+"corte": [
+0.06,
+0.05,
+0.94,
+0.95
+],
+"rampa": null,
+"gama": 1.0
+},
+"folha2": {
+"id": "MET_477148",
+"url": "https://images.metmuseum.org/CRDImages/md/original/DP136082.jpg",
+"tipo": "gravura",
+"titulo": "Double-Sided Gospel Leaf",
+"data": "first half 14th century",
+"corte": [
+0.06,
+0.05,
+0.94,
+0.95
+],
+"rampa": null,
+"gama": 1.0
+},
+"evangelho": {
+"id": "MET_317618",
+"url": "https://images.metmuseum.org/CRDImages/ao/original/DP109439.jpg",
+"tipo": "gravura",
+"titulo": "Book of the Gospels",
+"data": "late 14th–early 15th century",
+"corte": [
+0.02,
+0.02,
+0.8,
+0.98
+],
+"rampa": null,
+"gama": 1.0
+},
+"noe": {
+"id": "CMA_146416",
+"url": "https://openaccess-cdn.clevelandart.org/1972.119/1972.119_print.jpg",
+"tipo": "gravura",
+"titulo": "Noah:  The Eve of the Deluge",
+"data": "1848",
+"corte": [
+0.01,
+0.01,
+0.99,
+0.99
+],
+"rampa": null,
+"gama": 1.0
+},
+"martin": {
+"id": "MET_355546",
+"url": "https://images.metmuseum.org/CRDImages/dp/original/DP821098.jpg",
+"tipo": "gravura",
+"titulo": "Joshua Commanding the Sun to Stand Still Upon Gibeon (Joshua: 10: 12–14)",
+"data": "ca. 1822",
+"corte": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"rampa": "noite",
+"gama": 1.2
+},
+"alado": {
+"id": "MET_375910",
+"url": "https://images.metmuseum.org/CRDImages/dp/original/DP817359.jpg",
+"tipo": "gravura",
+"titulo": "Winged Figure Flying Through Clouds, from Bell's \"Poets\"",
+"data": "1790",
+"corte": [
+0.12,
+0.26,
+0.88,
+0.74
+],
+"rampa": "noite",
+"gama": 1.3
+},
+"enoque": {
+"id": "MET_426771",
+"url": "https://images.metmuseum.org/CRDImages/dp/original/DP830186.jpg",
+"tipo": "gravura",
+"titulo": "Enoch",
+"data": "1806–7",
+"corte": [
+0.04,
+0.05,
+0.96,
+0.93
+],
+"rampa": "sangue",
+"gama": 1.35
+},
+"quatro": {
+"id": "MET_388123",
+"url": "https://images.metmuseum.org/CRDImages/dp/original/DP816916.jpg",
+"tipo": "gravura",
+"titulo": "The Four Avenging Angels, from \"The Apocalypse\"",
+"data": "1498",
+"corte": [
+0.04,
+0.03,
+0.96,
+0.97
+],
+"rampa": "velino",
+"gama": 1.3
+},
+"chora": {
+"id": "MET_335048",
+"url": "https://images.metmuseum.org/CRDImages/dp/original/DP800097.jpg",
+"tipo": "gravura",
+"titulo": "Weeping Woman Kneeling, Seen from Behind",
+"data": "ca. 1634–38",
+"corte": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"rampa": "lapis",
+"gama": 1.2
+},
+"paraiso": {
+"id": "MET_334091",
+"url": "https://images.metmuseum.org/CRDImages/dp/original/DP-13532-001.jpg",
+"tipo": "gravura",
+"titulo": "The Paradise Lost of John Milton with Illustrations by John Martin",
+"data": "1846",
+"corte": [
+0.13,
+0.17,
+0.87,
+0.83
+],
+"rampa": "lapis",
+"gama": 1.0
+},
+"ruinas": {
+"id": "CMA_150353",
+"url": "https://openaccess-cdn.clevelandart.org/1981.13/1981.13_print.jpg",
+"tipo": "gravura",
+"titulo": "Ruins of an Ancient City",
+"data": "c. 1810–20",
+"corte": [
+0.01,
+0.01,
+0.99,
+0.99
+],
+"rampa": "noite",
+"gama": 1.05
+},
+"diluvio": {
+"id": "MET_12569",
+"url": "https://images.metmuseum.org/CRDImages/ad/original/ap09.14.jpg",
+"tipo": "gravura",
+"titulo": "The Deluge towards Its Close",
+"data": "ca. 1813",
+"corte": [
+0.02,
+0.02,
+0.98,
+0.98
+],
+"rampa": "lapis",
+"gama": 0.85
+},
+"agar1": {
+"id": "MET_435962",
+"url": "https://images.metmuseum.org/CRDImages/ep/original/DT2013.jpg",
+"tipo": "gravura",
+"titulo": "Hagar in the Wilderness",
+"data": "1835",
+"corte": [
+0.02,
+0.02,
+0.98,
+0.98
+],
+"rampa": null,
+"gama": 1.0
+},
+"agar2": {
+"id": "MET_441229",
+"url": "https://images.metmuseum.org/CRDImages/ep/original/DP244873.jpg",
+"tipo": "gravura",
+"titulo": "Hagar and the Angel",
+"data": "ca. 1657",
+"corte": [
+0.01,
+0.01,
+0.99,
+0.99
+],
+"rampa": null,
+"gama": 1.0
+},
+"cadeia": {
+"id": "CMA_108404",
+"url": "https://openaccess-cdn.clevelandart.org/1926.140.9/1926.140.9_print.jpg",
+"tipo": "gravura",
+"titulo": "And I Saw an Angel Coming Down from Heaven, Having the Key of the Bottomless Pit and a Great Chain in His Hand",
+"data": "1899",
+"corte": [
+0.03,
+0.03,
+0.97,
+0.915
+],
+"rampa": "sangue",
+"gama": 1.0
+},
+"miguel": {
+"id": "CMA_130334",
+"url": "https://openaccess-cdn.clevelandart.org/1952.99/1952.99_print.jpg",
+"tipo": "gravura",
+"titulo": "The Archangel Michael Piercing the Dragon",
+"data": "c. 1475",
+"corte": [
+0.03,
+0.03,
+0.97,
+0.97
+],
+"rampa": "velino",
+"gama": 1.3
+},
+"diluvio2": {
+"id": "MET_336284",
+"url": "https://images.metmuseum.org/CRDImages/dp/original/DT203410.jpg",
+"tipo": "gravura",
+"titulo": "The Deluge",
+"data": "1544",
+"corte": [
+0.02,
+0.02,
+0.98,
+0.98
+],
+"rampa": "sangue",
+"gama": 1.3
+},
+"taca": {
+"id": "CMA_156773",
+"url": "https://openaccess-cdn.clevelandart.org/1992.368/1992.368_print.jpg",
+"tipo": "gravura",
+"titulo": "Black-Figure Band Skyphos (Drinking Cup): Sirens, Stags, and Panthers",
+"data": "c. 540 BCE",
+"corte": [
+0.15,
+0.45,
+0.85,
+0.72
+],
+"rampa": null,
+"gama": 1.0
+},
+"arca": {
+"id": "CMA_157088",
+"url": "https://openaccess-cdn.clevelandart.org/1993.222/1993.222_print.jpg",
+"tipo": "gravura",
+"titulo": "Noah and the Animals Entering the Ark",
+"data": "1650–55",
+"corte": [
+0.02,
+0.03,
+0.98,
+0.96
+],
+"rampa": "velino",
+"gama": 1.2
+},
+"fuseli": {
+"id": "CMA_131789",
+"url": "https://openaccess-cdn.clevelandart.org/1954.365/1954.365_print.jpg",
+"tipo": "gravura",
+"titulo": "Satan Starts from the Touch of Ithuriel's Spear",
+"data": "1776",
+"corte": [
+0.05,
+0.06,
+0.95,
+0.93
+],
+"rampa": "ouro",
+"gama": 1.1
+},
+"expulsa": {
+"id": "MET_340194",
+"url": "https://images.metmuseum.org/CRDImages/dp/original/DP802861.jpg",
+"tipo": "gravura",
+"titulo": "Saint Michael Expelling the Fallen Angels",
+"data": "16th century",
+"corte": [
+0.02,
+0.02,
+0.98,
+0.98
+],
+"rampa": "sangue",
+"gama": 1.1
+},
+"miguel2": {
+"id": "CMA_104620",
+"url": "https://openaccess-cdn.clevelandart.org/1922.94.13/1922.94.13_print.jpg",
+"tipo": "gravura",
+"titulo": "Revelation of St. John: St. Michael fighting the Dragon",
+"data": "1511",
+"corte": [
+0.03,
+0.02,
+0.97,
+0.98
+],
+"rampa": "sangue",
+"gama": 1.4
+},
+"ruinas2": {
+"id": "CMA_135483",
+"url": "https://openaccess-cdn.clevelandart.org/1958.472/1958.472_print.jpg",
+"tipo": "gravura",
+"titulo": "Ruins in a Rocky Landscape",
+"data": "c. 1640",
+"corte": [
+0.02,
+0.02,
+0.98,
+0.98
+],
+"rampa": "noite",
+"gama": 0.9
+}
+}

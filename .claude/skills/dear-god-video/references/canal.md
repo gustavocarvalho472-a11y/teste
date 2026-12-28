@@ -1,0 +1,27 @@
+# Canal
+
+**Dear God**, @DEARGOD1212, em inglês. Público: quem lê a Bíblia e gosta das partes que a pregação pula. Régua de qualidade combinada com o usuário: o canal brasileiro "Abra a Bíblia!".
+
+Duas séries em ordem alternada (A1, B1, A2, B2…), todas com o mesmo visual, para o teste medir o tema e não a edição. Frequência importa, mas nunca à custa da qualidade.
+
+| # | Título | Capa | Chama o próximo com | Situação |
+|---|---|---|---|---|
+| A1 | What Happened to the Wives of the Fallen Angels? | THEIR WIVES | "The flood should have ended them. It didn't." → B4 | pronto, com Short |
+| A2 | Adam Died at 930. What Happened to Eve? | WHERE IS EVE? | "Eve had daughters. One of them married a murderer." → B2 | |
+| A3 | What Happened to Mary Magdalene After the Resurrection? | SHE VANISHED | "She disappeared. The men who condemned Him did not." → A4 | |
+| A4 | What Happened to the Men Who Condemned Jesus? | THEY PAID? | | |
+| A5 | What Happened to Bathsheba After David Died? | AFTER DAVID | | |
+| B1 | Why Did God Hide the Body of Moses? | NO GRAVE | | |
+| B2 | Who Was Cain's Wife? The Answer Is in Genesis | ONLY 4 PEOPLE? | "But go back one page. Who was God talking to?" → B3 | |
+| B3 | "Let Us Make Man": Who Was God Talking To? | WHO IS "US"? | | |
+| B4 | The Flood Killed the Giants. Why Did They Come Back? | THEY RETURNED | | **prometido no fim do A1** |
+| B5 | The Book of Enoch Says 200 Angels Fell, And Names Their Leaders | 200 FELL | | |
+
+Se o próximo ainda não existe, a fala promete o tema e o link entra quando ele sair. O modelo de partida (`dg P novo`) já é um esboço do B4.
+
+**Ler o resultado com 3 dias no ar:** CTR abaixo de 2,5% com muita impressão → trocar capa e título · saída antes de 0:30 → refazer o gancho · um vídeo com o dobro dos outros → mais 2 do mesmo tema · pouca impressão → ainda não dá para julgar.
+
+## Lições
+- A1: a primeira versão tinha fundo cinza e texto parado, e foi refeita. O que virou o jogo: textura, estátuas, letra que cresce com a voz.
+- A1 Short: marrom sobre marrom sumiu no celular, e um texto encostou na borda. Conferir contraste na folha das duas línguas.
+- A1: o Whisper pula o começo quando a voz entra colada; por isso o alinhamento é feito cena por cena.

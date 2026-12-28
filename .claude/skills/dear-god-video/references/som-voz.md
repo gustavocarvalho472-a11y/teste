@@ -1,0 +1,35 @@
+# Voz e som
+
+## Voz
+**Inglês (a que vai ao ar): vidIQ, Brian** `nPczCjzI2devNBz1zQrb`, grave e calmo. Citações na segunda voz: Lily `pFZP5JQG7iQjIQuC4Bku` (aceita `[whispers]`), Sarah `EXAVITQu4vr4xnSDxMaL`, Matilda `XrExE9yKIg1WjnnlVkGX`.
+
+1. `dg P falas` grava `P/voz/dialogo.json` e mostra o custo.
+2. **O modo `dialogue` é o mais barato:** 1 crédito por 100 caracteres. Um roteiro de 10 min sai por 85 a 95. Exige pelo menos duas vozes e aceita 100 falas por pedido; por isso as citações ficam em `OUTRA_VOZ`.
+3. Veja o saldo (`vidiq_balance`, grátis) e peça o preço com `quoteOnly: true`. Com 20 créditos ou mais, escreva "Isso custa N créditos da vidIQ. Posso seguir?" e **espere**. Só chame depois do sim, com `maxCredits` igual ao preço.
+4. Salve o JSON do resultado em arquivo e rode `dg P cortar resultado.json` (segundo lote: acrescente o número da primeira cena).
+5. Sem crédito: `dg P kokoro en` só como rascunho. A voz grátis não está no nível do canal; diga isso ao usuário em vez de entregar com ela.
+
+Pontue para o ouvido: vírgula respira, ponto derruba o tom, reticências seguram. Número por extenso. Nome estranho: teste a grafia numa fala curta.
+
+**Português (conferência): Kokoro**, grátis, `pm_alex` e `pf_dora`. Uma palavra torta aqui não é problema.
+
+`dg P alinhar LÍNGUA` descobre o tempo de cada palavra e coloca as pausas do `|`. Ele imprime as cenas em que ouviu algo diferente do roteiro: número e nome próprio são normais; palavra trocada é erro de voz, e a fala precisa ser refeita.
+
+Se o texto mudar depois da voz, refaça a voz daquela cena e alinhe de novo. O motor para com um aviso quando os dois não batem.
+
+## Som
+`som.py` tem duas partes, separadas por `musica()`, e termina em `mixa()`. Endereços no tempo: `K(cena, k)` palavra-chave, `S(cena, n)` frase, `W(cena, en, pt)` palavra, `I[cena]` corte.
+
+**Efeitos:** `hit(t, força)` impacto (.35 leve, .55 médio, .8 só na revelação) · `ad(sobe(1.5), t-1.5, .16)` cresce até o impacto · `ad(boom(), t, .4)` · `capitulo(i)` · `cortes(mudas={…})` · `ad(papel(), t, .15)` · `riscado(t)` · `carimbo(t)` · `tiques(t, n)` · `ad(corrente(), t, .12)` · `ad(forja(), t, .09)` · `ad(pedra(), t, .07)` · `ad(bell(81, 3), t, .09)` · `ad(ruido(dur, 120, 1700), t, .1)` mar; `(200, 1400)` vento; `(900, 6500)` fogo.
+
+**Música:** `cama(a, b, acordes, seg)` · `ost(a, b, acordes)` cordas que andam · `cor(a, b)` coração · `pia(a, b, notas)` · `marcha(a, b)` · `coro(t, notas)` · `luz(t)` virada para o maior. Acorde = `(D, m_)`, `(Bb, M_)`…
+
+Como o A1 usou, e funcionou:
+- Um tom por capítulo; menor na tensão, **maior só na revelação e no consolo**. Se tudo for grandioso, nada é.
+- Silêncio quase total antes da frase mais forte (cenas 50 e 58). Tirar a música é o efeito mais barato.
+- Ostinato quando a história anda, coração na dúvida, piano sozinho na emoção.
+- Impacto na palavra, nunca no corte: o corte leva um sopro.
+- Na saída, a cama fica 6 a 12 dB abaixo da voz (`mixa` imprime). Acima disso, a voz perde.
+- Volume final −14 LUFS, automático.
+
+`exemplo/A1/som.py` mostra os 75 trechos ligados ao roteiro.

@@ -1,0 +1,39 @@
+#!/usr/bin/env bash
+# dg — roda uma etapa do vídeo.  uso: dg PASTA ETAPA [en|pt] [argumentos]
+#   novo                       cria a pasta do vídeo a partir do modelo (com short/ dentro)
+#   arte busca folha.png "q1" "q2" | arte prepara | arte folha x.png
+#   falas                      custo e JSON da voz      | cortar resultado.json [n]
+#   kokoro pt|en               voz grátis               | alinhar en|pt
+#   quadros en|pt x.png 3 4:.5 | cenas en|pt x.png [cenas]     (cenas = um quadro no fim de cada frase)
+#   som en|pt | render en|pt | junta en|pt | legenda en|pt | capitulos en|pt | confere en|pt
+#   capa                       miniaturas em out/
+#   tudo en|pt [cenas]         som + render + junta + legenda + confere (rode em segundo plano). Com cenas: refaz só os pedaços delas
+# caminho relativo cai dentro de PASTA: use conferir/x.png
+set -euo pipefail
+main() {
+K="$(cd "$(dirname "$(readlink -f "$0")")" && pwd)"
+[ $# -ge 2 ] || { sed -n 2,12p "$0"; exit 1; }
+P="$1"; E="$2"; shift 2
+if [ "$E" = novo ]; then
+  [ -e "$P/roteiro.py" ] && { echo "$P já existe"; exit 1; }
+  mkdir -p "$P" && cp -r "$K/modelo/." "$P/" && mkdir -p "$P"/{cache,out,voz,conferir} "$P"/short/{out,voz,conferir} && ln -sfn ../cache "$P/short/cache" && echo "criado: $P"; exit 0
+fi
+P="$(cd "$P" && pwd)"; mkdir -p "$P/cache" "$P/out" "$P/conferir"
+export DGV="$P" PYTHONPATH="$K/toolkit:$P" PYTHONDONTWRITEBYTECODE=1 OMP_NUM_THREADS="${OMP_NUM_THREADS:-2}"
+grep -qE '^LACO *= *True' "$P/roteiro.py" 2>/dev/null && export VIDEO_VERT=1
+T="$K/toolkit"; cd "$P"
+lang() { case "${1:-}" in en|pt) export VIDEO_LANG="$1";; *) echo "falta a língua: en ou pt"; exit 1;; esac; }
+case "$E" in
+  arte|voz) python3 "$T/$E.py" "$@";;
+  falas|cortar|kokoro|alinhar) python3 "$T/voz.py" "$E" "$@";;
+  quadros) lang "${1:-}"; shift; python3 "$T/render.py" quadros "$@";;
+  cenas) lang "${1:-}"; shift; python3 "$T/render.py" folha "$@";;
+  som) lang "${1:-}"; python3 som.py;;
+  render) lang "${1:-}"; shift; python3 "$T/render.py" tudo "$@";;
+  junta|legenda|capitulos|confere) lang "${1:-}"; python3 "$T/entrega.py" "$E";;
+  capa) python3 capa.py;;
+  tudo) lang "${1:-}"; shift; python3 som.py & s=$!; python3 "$T/render.py" tudo "$@"; wait $s; for e in junta legenda confere; do python3 "$T/entrega.py" $e; done; echo FIM "$VIDEO_LANG";;
+  *) echo "etapa desconhecida: $E"; exit 1;;
+esac
+}
+main "$@"; exit $?

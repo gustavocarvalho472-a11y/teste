@@ -1,0 +1,74 @@
+# Visual
+
+## Cena
+```python
+from pecas import *
+def c12(c, t, d):          # c = tela, t = segundos desde o corte, d = duração da cena
+    k = tk(12)             # quando a palavra-chave é dita
+    fundo(c, 'vermelho', t, 1.1)
+    pal(c, L('GIANTS', 'GIGANTES'), 960, 560, 420, 1700, t, k, 'c')
+    est(c, 'g_colosso', 960, 1500, 1130)
+CENAS = [c0, …, c12]       # na ordem do roteiro
+```
+Tela 1920×1080 (Short: 1080×1920). `L(en, pt)` escolhe a língua.
+
+**Tempo, sempre da voz:** `ts(i, n)` início da frase n · `te(i, n)` fim · `tk(i, k)` palavra-chave k · `kw(i, 'word', 'palavra', n)` qualquer palavra (n = ocorrência) · `OFF[i]` início da fala. Segundo escrito à mão quebra na outra língua.
+
+**Curvas:** `pr(t, t0, dur)` progresso 0 a 1 · `expo` chega rápido e assenta · `cub` suave · `back` passa do ponto e volta · `mix(a, b, p)`.
+
+## Peças
+| Peça | Uso |
+|---|---|
+| `pal(c, s, x, y, tam, larg_max, t, t0, al, cor, foil=, sai=)` | palavra gigante que nasce fina e engrossa em t0; `y` é a linha de base |
+| `peq(c, s, x, y, t, t0, tam, peso)` | linha de apoio |
+| `dz(c, t, i, n, x, y, tam, larg)` | a frase n falada, palavra a palavra (tipografia cinética) |
+| `verso(c, t, i, 0, len(VOZ[i]['words']), x, y, tam, larg)` | citação serifada que acende com a voz |
+| `fonte(c, t, 'GENESIS 6:4', 'B', x, y)`, `selo(c, 'E', x, y, p)` | referência e selo: B, E, H, T |
+| `capa(c, t, n, artigo, título, sub, fundo, cor, estátua)` | cartela de capítulo |
+| `tela_final(c, t, pergunta, estátua)` | moldura do próximo vídeo |
+| `est(c, nome, x, base, altura, escuro=, corte=, esp=)` | estátua recortada; `corte=.8` esconde pedestal; `esp` espelha |
+| `papel(c, nome, x, y, w, h, giro, p)` | obra em papel rasgado |
+| `pint(c, nome, t)`, `cover`, `video(c, nome, t)` | imagem e vídeo em tela cheia |
+| `corta` pincelada · `risco` círculo à mão · `carimbo` · `grava` texto na pedra · `icone` · `cartela` cartão · `pontos`, `grade` · `elo` corrente · `janela` divide a tela | |
+| `fundo`, `glow`, `shade(c, lado, força)`, `rays`, `poeira`, `feixe`, `arcos`, `halo`, `rule` | atmosfera |
+
+Fundos: `brasa vinho noite areia oxido indigo pedra papel vermelho`. O acabamento (grão, fibra, vinheta, luz) entra sozinho em todo quadro.
+
+**Cores:** INK #0C0506, IVORY #FBF1DC (texto), VERM #EE4420 (choque), GOLD #F5B53C e `foil=True` (revelação), OX #4A0C16, LAPIS #1B2A8C, FOIL #FFE6A3. Fundo escuro pede IVORY; fundo claro (areia, papel, pedra) pede #2A0A08 ou #7E1210.
+
+## Que cena do A1 abrir para cada ideia
+Em `exemplo/A1`: `cenas1.py` tem 0 a 14, `cenas2.py` 15 a 39, `cenas3.py` 40 a 74.
+
+| Quero… | Cena |
+|---|---|
+| Abrir o vídeo: vídeo, corte seco, palavra caindo | 0, 1 |
+| Número que se forma com pontos | 2, 34, 39 |
+| Lista que enche e deixa um vazio | 3, 4, 13, 21, 23, 36 |
+| Cartela de título e de capítulo | 6, 67; 7, 15, 30, 40, 47, 61 |
+| Versículo ou citação | 8, 37, 41, 44, 51, 57 |
+| Três palavras, uma por corte, cada vez maior | 9, 45 |
+| Dois lados em disputa | 10, 14, 20, 43, 56, 63, 72 |
+| Mapa, diagrama, linha do tempo | 15, 17, 19, 42 |
+| Quatro personagens em colunas | 31 a 35 |
+| Escala: algo cresce até sair do quadro, ou encolhe | 26, 28 |
+| Lista que se apaga até o preto | 48, 50 |
+| Revelação grande | 51, 62, 70 |
+| Comparar letras de duas línguas | 64 |
+| Emoção, imagem calma | 24, 46, 59, 66, 69, 71 |
+| Tela final | 74 |
+
+## Arte
+- `obras.py` do modelo explica o formato. O acervo (`toolkit/acervo.json`) já traz estátuas `m_*` mulheres, `a_*` anjos, `g_*` gigantes e homens, `s_*` sereias, e gravuras.
+- Busque pelo que o museu cataloga, em inglês: "marble head bearded man", "Moses", "deluge", "Palmyra funerary relief". Rosto inteiro, luz lateral e fundo liso recortam melhor.
+- Gravura aceita rampa de cor (`noite sangue lapis ouro velino`), que faz obras de séculos diferentes parecerem do mesmo filme.
+- Vídeos: Pexels, com crédito na descrição. `vidiq_find_broll` acha links e custa 1 crédito por busca. Uns 10 por vídeo longo bastam: vídeo, imagem e motion alternados.
+- **Não repita as protagonistas do A1** (m_rosto, a_perfil, s_espelho) como rosto principal de outro vídeo: cada um precisa do seu.
+
+## Ritmo
+- Algo muda a cada 2 a 4 s: corte, palavra, luz ou objeto. Nunca só o texto trocando.
+- Alterne escala (rosto enorme, depois ponto pequeno), claro e escuro, cheio e vazio.
+- O vazio é recurso: depois de três cenas cheias, uma palavra no preto pesa mais.
+- Palavra atrás da estátua dá profundidade, desde que ela ainda se leia.
+
+## O que olhar na folha
+Texto cortado ou encostado na borda (deixe 60 px) · rosto em cima da palavra a ponto de não se ler · duas palavras no mesmo lugar · marrom sobre marrom, vinho sobre preto · pedestal ou suporte de museu aparecendo · frase que não some quando a próxima entra · cena parecida com a anterior. Miniatura de 512 px que não se lê é celular que não se lê.

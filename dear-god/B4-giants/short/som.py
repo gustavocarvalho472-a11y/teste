@@ -4,6 +4,7 @@ w = [[TP.TI[i] + a, TP.TI[i] + b, x] for i in range(N_CENAS) for a, b, x in TP.V
 def q(i, en_, pt_, n=0):   # instante de uma palavra dentro da cena i
     a = (en_ if lg == 'en' else pt_).lower(); return [TP.TI[i] + x[0] for x in TP.VOZ[i]['words'] if x[2].lower().strip('.,?:').startswith(a)][n]
 agua = lambda a, b, k=.12: ad(ruido(max(1.5, b - a), 120, 1700, .16), a, k)
+ex = q(11, 'drove', 'expulsou')   # a virada: os três caem
 # efeitos
 hit(.03, .72); ad(boom(3, 80, 30), .03, .5); hit(q(0, 'killed', 'matou'), .5); hit(q(0, 'giants', 'gigantes'), .62); agua(0, J[1], .13); ad(sobe(1.5), T - 1.5, .22); ad(cymbal_swell(1.8), T - 1.75, .09)
 for i in range(1, N_CENAS): ad(corte() if i % 2 else papel(), J[i] - .2, .10, rg.uniform(-.4, .4))
@@ -12,7 +13,7 @@ hit(K(1), .66); ad(boom(3, 64, 26), K(1), .42); [ad(tique(420), TP.TI[2] + .25 +
 carimbo(K(6) + .15); hit(K(6), .4); agua(J[7], q(7, 'mouths', 'boca') - .2, .15); hit(K(7), .5); ad(whoosh(.6, True), q(7, 'mouths', 'boca') - .8, .13); hit(K(7, 1), .5)
 hit(q(8, 'moses', 'moisés'), .4); ad(risco(.4), K(8) - .05, .13); hit(K(8), .5); ad(whoosh(.7, False), K(8), .12)
 hit(K(9), .72); [ad(pedra(.8), q(9, 'three', 'três') - .1 + j * .1, .13) for j in range(3)]; tiques(J[10] + .1, 22, .055, 1400, .05); hit(K(10), .5)
-hit(q(11, 'eighty-five', 'oitenta'), .42); ad(sobe(1.3), K(11) - 1.3, .2); hit(K(11), .92); ad(boom(4.5, 64, 23), K(11), .55); [ad(pedra(1.1), K(11) + .35 + j * .2, .2) for j in range(3)]
+hit(q(11, 'eighty-five', 'oitenta'), .42); ad(sobe(1.3), ex - 1.3, .2); hit(ex, .92); ad(boom(4.5, 64, 23), ex, .55); [ad(pedra(1.1), ex + .35 + j * .2, .2) for j in range(3)]
 for s_, p_ in (('blood', 'sangue'), ('fear', 'medo')): carimbo(q(12, s_, p_)); hit(q(12, s_, p_), .4)
 hit(q(13, 'answer', 'responder'), .36); hit(K(13), .55)
 musica()
@@ -27,7 +28,7 @@ seg(0, J[2], [(D0, 'm'), (Bb, 'M')], .18, .5, 1.15); add(nm(choir([50, 57, 62, 6
 seg(J[2], K(2, 1) - .1, [(G_, 'm')], .15, .35, .7); seg(J[3], K(5) - .12, [(G_, 'm'), (Bb, 'M'), (A2, 'M')], .17, .45, 1.1); [add(nm(timpani(mtof(38), .9, .9)), J[3] + .1 + .48 * i, .11) for i in range(int((K(5) - .5 - J[3]) / .48))]
 add(nm(strings([50, 57, 62, 65, 74], 2.4, .8)), K(5), .22); add(nm(choir([50, 57, 62, 65, 69], 2.8)), K(5), .22)
 seg(J[6] + .1, J[8], [(D0, 'm'), (Bb, 'M'), (A2, 'M')], .15, .4, .85); pad(J[8], K(8) - .1, G_, 'm', .13, .3); add(nm(bowed(50, 2.6, .6, .3)), J[8], .08)
-add(nm(choir([57, 62, 66, 69], 2.6)), K(9), .2); seg(J[9] + .1, J[11], [(D0, 'M'), (Bb, 'M')], .17, .45, 1.); seg(J[11], K(11) - .1, [(G_, 'm'), (A2, 'M')], .18, .5, 1.25)
-add(nm(pad_chord(D0, 'M', 3.4, .8)), K(11), .30); add(nm(choir([62, 66, 69, 74, 78], 3.2)), K(11), .26); add(nm(strings([50, 57, 62, 66, 69], 3., .7)), K(11), .18)
+add(nm(choir([57, 62, 66, 69], 2.6)), K(9), .2); seg(J[9] + .1, J[11], [(D0, 'M'), (Bb, 'M')], .17, .45, 1.); seg(J[11], ex - .1, [(G_, 'm'), (A2, 'M')], .18, .5, 1.25)
+add(nm(pad_chord(D0, 'M', 3.4, .8)), ex, .30); add(nm(choir([62, 66, 69, 74, 78], 3.2)), ex, .26); add(nm(strings([50, 57, 62, 66, 69], 3., .7)), ex, .18)
 seg(J[12], J[13], [(B2, 'm') if 0 else (11, 'm'), (G_, 'M')], .14, .35, .8); seg(J[13], T, [(E_, 'm'), (A2, 'M')], .17, .45, 1.15); [add(nm(timpani(mtof(33), .9, .9)), T - 1.92 + .48 * i, .10 + .04 * i) for i in range(4)]
 mixa()

@@ -23,6 +23,12 @@ def cortar(res, a0=0):
     print(f'cenas {a0} a {a0 + n - 1} prontas em voz/en · o roteiro tem {len(R)} cenas')
 def _fix(ph): ph = ph.replace('ə', '').replace('æ', 'ɐ').replace('y', 'i'); return ph.replace('aɪ', 'aj').replace('eɪ', 'ej').replace('oɪ', 'oj')   # vogais brasileiras
 FALA_PT = {'Enoque': 'Enóqui', **getattr(RT, 'FALA_PT', {})}   # como escrever para a voz pronunciar certo
+# nomes bíblicos que o Kokoro lê errado em inglês: som que ele daria → som certo. Um vídeo pode somar os seus com FALA_EN = {'som errado': 'som certo'} no roteiro.py
+NOMES_EN = {'kˈælɛb': 'kˈeɪləb', 'kˈænɑːn': 'kˈeɪnən', 'ˈænækɪmz': 'ˈænəkˌɪmz', 'ˈænækɪm': 'ˈænəkˌɪm', 'ˈænæk': 'ˈeɪnæk', 'ˈæhɪmən': 'əhˈaɪmən', 'ʃˈɛʃaɪ': 'ʃˈiːʃaɪ', 'bˈæʃən': 'bˈeɪʃən', 'ɹˈæhæb': 'ɹˈeɪhæb', 'ɹˈeɪmɛsᵻz': 'ɹˈæmᵻsˌiːz', 'dʒˈɑːʃjuːə': 'dʒˈɑːʃuːə', 'dʒˈɑːʃjuːɚ': 'dʒˈɑːʃuːə'}
+def som_en(k, s, lang):
+    ph = k.tokenizer.phonemize(s, lang)
+    for a, b in {**NOMES_EN, **getattr(RT, 'FALA_EN', {})}.items(): ph = ph.replace(a, b)
+    return ph
 def kokoro(l, a=0, b=None):
     from kokoro_onnx import Kokoro
     k = Kokoro(TTS + '/kokoro-v1.0.onnx', TTS + '/voices-v1.0.bin'); os.makedirs(S + f'voz/{l}', exist_ok=True); b = len(R) if b is None else int(b)
@@ -32,7 +38,7 @@ def kokoro(l, a=0, b=None):
             if l == 'pt':
                 for p, q in FALA_PT.items(): s = s.replace(p, q)
                 w, sr = k.create(_fix(k.tokenizer.phonemize(s, 'pt-br')), voice=v, speed=.94, is_phonemes=True)
-            else: w, sr = k.create(s, voice=v, speed=.9, lang='en-gb' if v[0] == 'b' else 'en-us')
+            else: w, sr = k.create(som_en(k, s, 'en-gb' if v[0] == 'b' else 'en-us'), voice=v, speed=.9, is_phonemes=True)
             z = np.where(abs(w) > .01)[0]; out += [w[max(0, z[0] - 1200):z[-1] + 2400], np.zeros(int(.42 * sr))]
         sf.write(S + f'voz/{l}/{i:03d}.wav', np.concatenate(out[:-1]), sr)
         if l == 'en': g = S + f'voz/en/{i:03d}'; subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-y', '-i', g + '.wav', '-af', CALOR, '-ar', '44100', g + '_.wav'], check=True); os.replace(g + '_.wav', g + '.wav')

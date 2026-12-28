@@ -6,6 +6,7 @@ NOME = 'B4'
 CAPITULOS = {0: ('The question', 'A pergunta'), 1: ('Chapter One: After That', 'Capítulo Um: E Também Depois'), 2: ('Chapter Two: Four Ways Across', 'Capítulo Dois: Quatro Travessias'), 3: ('Chapter Three: Twelve Men', 'Capítulo Três: Doze Homens'), 4: ('Chapter Four: One Word', 'Capítulo Quatro: Uma Palavra'), 5: ('Chapter Five: The Bed', 'Capítulo Cinco: A Cama'), 6: ('Chapter Six: The Other Side of the Wall', 'Capítulo Seis: O Outro Lado do Muro'), 7: ('Chapter Seven: The Mountain', 'Capítulo Sete: O Monte'), 8: ('What we really know', 'O que sabemos de verdade')}
 OUTRA_VOZ = {26, 64}   # espíritos (sussurro) e Raabe
 FALA_PT = {'Enoque': 'Enóqui'}
+FALA_EN = {'bˌaɪts lˈaɪv': 'bˌaɪts lˈɪv'}   # "the Moabites live there": verbo, não adjetivo
 R = [
  (0, 'Everything outside the ark *died*. ||', 'Tudo o que ficou fora da arca *morreu*. ||', 'VIDEO mar escuro; gravura do dilúvio afunda', 'Imagem cheia', 'grave longo, mar'),
  (0, 'The birds. The cattle. The people. | And the *giants*. ||', 'As aves. O gado. As pessoas. | E os *gigantes*. ||', 'cabeça colossal de pedra sobe da água, um olho âmbar aceso, homem minúsculo na frente (imagem da capa)', 'Palavra atrás da estátua', 'três toques, impacto'),

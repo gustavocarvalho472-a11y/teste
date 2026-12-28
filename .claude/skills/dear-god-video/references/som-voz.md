@@ -13,6 +13,8 @@
 4. Salve o JSON do resultado em arquivo e rode `dg P cortar resultado.json` (segundo lote: acrescente o número da primeira cena).
 5. Sem crédito, ou se o usuário preferir: Michael, sem esperar.
 
+**Nomes na voz grátis:** o Kokoro lê nome bíblico em inglês pela regra comum e erra (dizia "Cál-eb" em vez de "Kêi-leb"). `NOMES_EN` em `toolkit/voz.py` já corrige Caleb, Canaan, Anak, Bashan, Rahab, Ahiman, Sheshai, Ramesses e Joshua. Em roteiro novo, imprima o som de cada nome e das palavras de duas leituras (live, read, lead, wound) com `voz.som_en(k, frase, 'en-us')` **antes de renderizar** e some as correções em `FALA_EN` no `roteiro.py`. A transcrição não acusa esse erro.
+
 Pontue para o ouvido: vírgula respira, ponto derruba o tom, reticências seguram. Número por extenso. Nome estranho: teste a grafia numa fala curta.
 
 **Português (conferência): Kokoro**, grátis, `pm_alex` e `pf_dora`. Uma palavra torta aqui não é problema.

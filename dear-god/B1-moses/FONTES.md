@@ -1,0 +1,18 @@
+# B1 — De onde vem cada afirmação
+- Morte, idade, olhos, endereço: Deuteronômio 34:1-10 (KJV). Hebraico "ele o sepultou"; grego (Septuaginta) "eles o sepultaram"; algumas traduções "foi sepultado".
+- "Pela boca do Senhor" lido como beijo: Talmude, Bava Batra 17a.
+- O pedido e o não: Deuteronômio 3:23-28 e 32:48-52; a rocha: Números 20:7-13; Arão: Números 20:23-29; Miriã: Números 20:1.
+- Soldados que viam o túmulo no lugar errado: Talmude, Sotá 13b-14a. Primeiro e último ato de bondade (rabino Simlai): Sotá 14a.
+- Bete-Peor: Números 25:1-9; Salmo 106:28 ("sacrifícios dos mortos").
+- Santuário de Nabi Musa, perto de Jericó: inscrição do sultão Baybars, 1269.
+- Briga pelo corpo: Judas 9. Origem no livro: Orígenes, De Principiis 3.2.1 ("Ascension of Moses").
+- Manuscrito: palimpsesto latino do século VI, Biblioteca Ambrosiana, Milão, publicado por Ceriani em 1861; incompleto. Discute-se se é o mesmo livro.
+- Três acusações: escólio grego a Judas 9 (Bodleian, Arch. E 5.9), em M. R. James, The Lost Apocrypha of the Old Testament, 1920. A do assassinato também está na Vida de Moisés eslava.
+- "Para que fizessem dele um deus": Palaea Historica (bizantina), no mesmo James.
+- Moisés escreveu a própria morte por medo: Josefo, Antiguidades 4.8.48.
+- Egípcio na areia: Êxodo 2:12. "O Senhor te repreenda" e a roupa limpa: Zacarias 3:1-4.
+- Serpente de bronze: Números 21:8-9; Neustã: 2 Reis 18:4.
+- Túmulos conhecidos: Abraão, Gênesis 23 e 25:9; José, Êxodo 13:19 e Josué 24:32; Davi, Atos 2:29. Filhos que enterram: Gênesis 25:9 e 35:29. Filhos de Moisés: Êxodo 18:3-4.
+- Amigo, face a face: Êxodo 33:11.
+- Transfiguração: Mateus 17:1-4; "exodos": Lucas 9:31. Tabor é tradição, os Evangelhos não dão o nome.
+- Gancho de Eva: Gênesis 5:5.

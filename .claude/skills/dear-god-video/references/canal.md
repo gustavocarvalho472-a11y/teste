@@ -11,7 +11,7 @@ Duas séries em ordem alternada (A1, B1, A2, B2…), todas com o mesmo visual, p
 | A3 | What Happened to Mary Magdalene After the Resurrection? | SHE VANISHED | "She disappeared. The men who condemned Him did not." → A4 | |
 | A4 | What Happened to the Men Who Condemned Jesus? | THEY PAID? | | |
 | A5 | What Happened to Bathsheba After David Died? | AFTER DAVID | | |
-| B1 | Why Did God Hide the Body of Moses? | NO GRAVE | | **prometido no fim do B4: é o próximo** |
+| B1 | Why Did God Hide the Body of Moses? | SATAN WANTED IT (reserva: NO GRAVE) | "There's one more grave missing… What happened to Eve?" → A2 | roteiro pronto, esperando aprovação |
 | B2 | Who Was Cain's Wife? The Answer Is in Genesis | ONLY 4 PEOPLE? | "But go back one page. Who was God talking to?" → B3 | |
 | B3 | "Let Us Make Man": Who Was God Talking To? | WHO IS "US"? | | |
 | B4 | The Flood Killed the Giants. Why Did They Come Back? | STILL HERE | "God hid the grave. Why?" → B1 | pronto, com Short, capas e textos entregues (voz Kokoro Michael) |

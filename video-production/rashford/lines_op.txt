@@ -1,4 +1,5 @@
-OP1|Vital is the goalkeeping coach. He is sixty-three. The player is Marcus Rashford.
-OP2|That's January, twenty twenty-five. And this is Rashford last Sunday.
-OP3|His first goal for Manchester United in seven hundred and fifty-six days. It helps lift them out of the bottom three, two days after they'd spent Christmas in last place. Amorim has already been sacked. Bayern Munich are asking about Rashford for January, and now it's United who can't afford to lose him.
-OP4|So who was right, the manager or the player? Because Rashford gave his side of it too, on camera, in August twenty twenty-five. The headlines called it an attack on the club.
+OP1|That's Rúben Amorim, the Manchester United manager. Vital is his goalkeeping coach. He's sixty-three. And the player is Marcus Rashford, at this club since he was seven, with a hundred and thirty-eight goals.
+OPB|It's January, twenty twenty-five. Rashford hasn't played for six weeks, and after a win at Fulham, a reporter asks if there's a way back.
+OP2|A week later, Rashford is out on loan. He goes to Aston Villa, then to Barcelona, and neither club buys him. Now, this is last Sunday.
+OP3|His first goal for Manchester United in seven hundred and fifty-six days, in the win that takes them out of the bottom three. Amorim has been sacked since then. Bayern Munich are asking about Rashford for January, and now it's United who can't afford to lose him.
+OP4|So who was right, the manager or the player? Rashford gave his side of it too, on camera, in August twenty twenty-five. The headlines called it an attack on the club.

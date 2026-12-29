@@ -4,9 +4,9 @@ import json, os, subprocess, hashlib, re, sys
 import numpy as np
 from PIL import Image
 ROOT = os.path.dirname(os.path.abspath(__file__)); os.chdir(ROOT); CHECK = bool(os.environ.get('CHECK'))
-R = 'assets/real/'; SRC = {k: R + v + '.mp4' for k, v in dict(AMS='amo_sky', AMV='amo_vital', FOR='h_for', TRI='ras_trif').items()}
-CROP = dict(AMS='1500:844:180:120', AMV='1420:799:150:40', FOR='1300:731:480:206', TRI='1500:844:330:30')
-TV = {'FOR'}      # broadcast feed: muted, never more than 3 s per take
+R = 'assets/real/'; SRC = {k: R + v + '.mp4' for k, v in dict(AMS='amo_sky', AMV='amo_vital', FOR='h_for', TRI='ras_trif', PL='gol_pl', VIL='vil', BAR='bar').items()}
+CROP = dict(AMS='1500:844:180:120', AMV='1420:799:150:40', FOR='1300:731:480:206', TRI='1500:844:330:30', PL='1560:878:180:120', VIL='1600:900:160:0', BAR='1400:788:340:112')
+TV = {'FOR', 'PL', 'VIL', 'BAR'}      # broadcast feed: muted, never more than 3 s per take
 SHARP = {}
 DUR = json.load(open('assets/vo/durations.json')); AL = json.load(open('build/align.json')); TXT = dict(l.strip().split('|', 1) for l in open(os.environ.get('LINES', 'lines.txt')) if '|' in l)
 def wavdur(f): return float(subprocess.check_output(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f]))
@@ -89,16 +89,18 @@ CH('Opening')
 Q1 = cut('AMO1', 'AMS', [(396.2, 397.72), (397.85, 399.48), (400.2, 400.86), (401.44, 403.28)], gap=.08)
 SB(Q1, [(0, V('AMS', 396.2, z=(1.0, 1.04), f=(.52, .38))), (1.55, P('vital_10', .5, .22, (1.0, 1.06), chip=['Jorge Vital', 'goalkeeping coach, 63', .1])), (3.25, P('rasbench_11', .62, .3, (1.0, 1.06))), (4.7, V('AMS', 402.0, z=(1.12, 1.16), f=(.52, .34)))],
    [[0, 1.6, '“I will put *Vital*'], [1.6, 3.3, 'before I put a player'], [3.3, 6.3, 'that doesn’t give *the maximum every day.”*']], tail=.15)
-B('OP1', [(0, P('vital_00', .45, .16, (1.0, 1.06), q=[Q('Goalkeeping coach', ('63 years old', 1), at=(.15, 1.3), size=104)])), ('The player is', P('rasbench_05', .5, .14, (1.0, 1.08)))], gap=.12)
+B('OP1', [(0, P('amorim_11', .5, .2, (1.0, 1.06), chip=['Rúben Amorim', 'Manchester United manager', .1])), ('Vital is', P('vital_00', .45, .16, (1.0, 1.06), q=[Q('Goalkeeping coach', ('63 years old', 1), at=(.15, 1.45), size=104)])),
+          ('And the player is', P('thumb_a', .5, .4, (1.0, 1.07))), ('at this club', V('PL', 33.9, f=(.5, .4), z=(1.0, 1.04))), ('with a hundred', V('PL', 366.0, f=(.5, .4), z=(1.0, 1.05), q=[Q('138 goals', ('for Man United', 1), at=(.1, .7), size=112)]))], gap=.12)
+B('OPB', [(0, P('rasbench_10', .5, .22, (1.0, 1.06), big=dict(w='JANUARY 2025', at=.1, y=800, fs=150))), ("Rashford hasn't", P('rasbench_07', .5, .2, (1.0, 1.06))), ('and after a win', V('AMV', 1.3, crop='1700:956:0:100', z=(1.0, 1.0), f=(.5, .5), chip=['Fulham 0–1 Man United', '26 January 2025', .2]))], gap=.1)
 SRC['AMQ'] = 'assets/real/amo_q.wav'; Q2 = cut('AMOQ', 'AMQ', [(.0, 5.25)], lvl=-19)
-SB(Q2, [(0, V('AMV', 384.2, z=(1.0, 1.03), f=(.5, .36), chip=['Fulham 0–1 Man United', '26 January 2025', .1])), (2.75, V('AMS', 346.6, z=(1.12, 1.18), f=(.5, .34)))], [[0, 2.75, '“Is there *any way back* for Marcus Rashford?'], [2.75, 5.6, 'He hasn’t played for your team for *11 games.”*']], tail=.12)
+SB(Q2, [(0, V('AMV', 384.2, z=(1.0, 1.03), f=(.5, .36))), (2.75, V('AMS', 346.6, z=(1.12, 1.18), f=(.5, .34)))], [[0, 2.75, '“Is there *any way back* for Marcus Rashford?'], [2.75, 5.6, 'He hasn’t played for your team for *11 games.”*']], tail=.12)
 Q3 = cut('AMO2', 'AMS', [(352.45, 354.95), (358.2, 359.9), (372.0, 375.05)], gap=.12)
 SB(Q3, [(0, V('AMS', 352.45, z=(1.0, 1.02), f=(.53, .36))), (2.62, V('AMS', 358.2, z=(1.06, 1.1), f=(.52, .36))), (4.44, V('AMS', 372.0, z=(1.16, 1.22), f=(.5, .34)))], [[0, 2.62, '“It’s always the same reason.'], [2.62, 4.44, 'The reason is *the training.*'], [4.44, 7.9, 'If things don’t change, *I will not change.”*']], tail=.1)
 Q4 = cut('AMO3', 'AMV', [(448.25, 449.1)]); SB(Q4, [(0, V('AMV', 448.6, z=(1.0, 1.0), crop='1900:1069:10:5'))], [[0, 1.0, '“Thank you.”']], tail=2.1)
-B('OP2', [(0, P('rasbench_10', .5, .22, (1.0, 1.06), big=dict(w='JANUARY 2025', at=.1, y=800, fs=150))), ('And this is', V('FOR', 291.35, crop='1400:788:260:206', f=(.6, .35), z=(1.0, 1.08)))], gap=.5)
-B('OP3', [(0, V('FOR', 350.7, crop='1300:731:380:206', f=(.55, .3), z=(1.0, 1.06), q=[Q('First United goal', ('in 756 days', 1), at=(.2, .9), size=112)])), (2.7, V('FOR', 357.2, f=(.55, .35))), ('It helps lift', V('FOR', 337.6, crop='1500:844:330:206', f=(.6, .45), z=(1.0, 1.04))), (7.5, V('FOR', 303.35, crop='1300:731:560:206', f=(.5, .4))), ('Amorim has already', P('amorim_16', .5, .2, (1.0, 1.06), bw=1, big=dict(w='SACKED', at=.45, y=880, fs=190))),
-          ('Bayern Munich are', P('ras27_06', .5, .16, (1.0, 1.06))), ("and now it's United", V('FOR', 324.5, f=(.5, .4)))], gap=.3)
-B('OP4', [(0, SPL(lab(P('amorim_14', .5, .3), 'Amorim?', '', .15), lab(P('ras27_05', .55, .2), 'Rashford?', '', .7), d=[-60, -60], date=['Who was right?', '', .05, 70, 52])), ('Because Rashford gave', V('TRI', 2064.0, z=(1.0, 1.05), f=(.5, .34), chip=['The Rest Is Football', 'August 2025', .3])), ('on camera', V('TRI', 2144.0, crop='1500:844:60:108', z=(1.0, 1.05), f=(.5, .34))), ('The headlines called', P('rasbench_04', .45, .2, (1.0, 1.08)))], gap=.8)
+B('OP2', [(0, P('rasbench_09', .5, .3, (1.0, 1.08), big=dict(w='A WEEK LATER', at=.05, y=800, fs=150))), ('He goes to', V('VIL', 60.35, f=(.5, .3), z=(1.0, 1.04), q=[Q('Aston Villa', at=(.1, .7), size=112)])), ('then to Barcelona', V('BAR', 512.15, f=(.5, .02), z=(1.0, 1.04), q=[Q('Barcelona', at=(.1, .7), size=112)])), ('and neither', P('rasbench_13', .5, .2, (1.0, 1.06))), ('Now, this is', V('FOR', 291.35, crop='1400:788:260:206', f=(.6, .35), z=(1.0, 1.08)))], gap=.5)
+B('OP3', [(0, V('FOR', 350.7, crop='1300:731:380:206', f=(.55, .3), z=(1.0, 1.06), q=[Q('First United goal', ('in 756 days', 1), at=(.2, .9), size=112)])), (2.7, V('FOR', 357.2, f=(.55, .35))), ('in the win', V('FOR', 337.6, crop='1500:844:330:206', f=(.6, .45), z=(1.0, 1.04))), (6.2, V('FOR', 303.35, crop='1300:731:560:206', f=(.5, .4))), ('Amorim has been', P('amorim_16', .5, .2, (1.0, 1.06), bw=1, big=dict(w='SACKED', at=.45, y=880, fs=190))),
+          ('Bayern Munich are', P('ras27_06', .5, .16, (1.0, 1.06))), (13.72, V('FOR', 324.5, f=(.5, .4)))], gap=.3)
+B('OP4', [(0, SPL(lab(P('amorim_14', .5, .3), 'Amorim?', '', .15), lab(P('ras27_05', .55, .2), 'Rashford?', '', .7), d=[-60, -60], date=['Who was right?', '', .05, 70, 52])), ('Rashford gave', V('TRI', 2064.0, z=(1.0, 1.05), f=(.5, .34), chip=['The Rest Is Football', 'August 2025', .3])), ('on camera', V('TRI', 2144.0, crop='1500:844:60:108', z=(1.0, 1.05), f=(.5, .34))), ('The headlines called', P('rasbench_04', .45, .2, (1.0, 1.08)))], gap=.8)
 # ---- crowd beds under the muted broadcast shots, never under a real voice
 NAT = [(e['at'], e['at'] + wavdur(e['f'])) for e in audio if e['kind'] == 'nat']; BED = 'assets/vo/bed_bernabeu.wav'
 if not os.path.exists(BED): subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', '../ronaldo-united/assets/real/ron_newcastle_fan.mp4', '-ss', '57', '-t', '60', '-vn', '-af', 'highpass=f=150,lowpass=f=7000', '-ar', '48000', '-ac', '2', BED], check=True)

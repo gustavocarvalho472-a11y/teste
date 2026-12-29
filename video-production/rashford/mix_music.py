@@ -6,7 +6,7 @@ A = json.load(open(os.environ.get('AUDIO', 'build/audio.json'))); FINAL = os.env
 M = '../assets/music/'
 at = lambda f: next(e['at'] for e in A['events'] if e['f'].endswith(f))
 
-segs = [('drone', 0.0, at('OP2.mp3') + 1.9, .30), ('beat', at('OP2.mp3') + 1.7, at('OP4.mp3') - .5, .26), ('drone', at('OP4.mp3') - .4, END - .8, .30)]
+segs = [('drone', 0.0, at('OP2.mp3') + 7.2, .30), ('beat', at('OP2.mp3') + 7.0, at('OP4.mp3') - .5, .26), ('drone', at('OP4.mp3') - .4, END - .8, .30)]
 subprocess.run(['python3', 'mix.py', VOICE], check=True)
 ins, fl = ['-i', VOICE], []
 for i, (tr, a, b, vol) in enumerate(segs):

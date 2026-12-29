@@ -42,17 +42,29 @@ Lances: h_for (United 2–0 Forest, melhores momentos do clube).
 
 > Frase cortada por falta de prova: "quase todo mundo leu como amargura". O que existe são manchetes chamando de ataque (Sports Illustrated "savages", Sports Mole "accuses", Outlook "criticizes").
 
-## Roteiro PT, versão 2 (29/12/2026): duelo "quem estava certo?"
-Mudou a pedido do dono: abertura com a frase de impacto, depois a pergunta do repórter e a resposta inteira; regras de engajamento do canal aplicadas (cena + virada + pergunta antes de 1 min, passado só como prova da pergunta, placar na tela, voz real a cada 20–40 s, uma resposta prometida e entregue no fim). A abertura já existe em vídeo (`video-production/rashford/out/prova-abertura-rashford.mp4`, 1:02, fora do git).
+## Título e thumb (29/12/2026, aguardando escolha do dono)
+| | Título | Thumb |
+|---|---|---|
+| A (recomendada) | Amorim Said He'd Pick a 63-Year-Old Over Rashford. Was He Right? | HIM (Vital) / NOT HIM (Rashford), Amorim no meio com as mãos abertas (quadro da própria coletiva) |
+| B | Man United Tried to Get Rid of Rashford. Now They Need Him. | UNWANTED, Rashford gritando no gol de domingo, Amorim atrás em vermelho |
+| C | Rashford vs Amorim: We Finally Know Who Was Right | WHO WAS RIGHT?, os dois lado a lado |
 
-**1. Abertura (0:00–1:02, pronta)**
+Referências no YouTube: Sky "he'd rather put goalkeeping coach on the bench" 494 mil; Keane e Rooney sobre a mesma fala 386 mil; futpul "Ruben Amorim Was Right All Along" 50,7 mil em 5 dias. Arquivos: `video-production/rashford/thumb/thumb_{a,b,c}.html`.
+Fatos novos conferidos: 426 jogos e 138 gols (site do United e PA), no clube desde os sete anos (PA), empréstimo ao Villa em 02/02/2025, uma semana depois da coletiva.
+Lances novos: `gol_pl` (izeNu929LUc), `vil` (wwBJc5O9GKA), `bar` (6TdzD8HZq5M; não usar os lances de Champions, por causa da UEFA).
+
+## Roteiro PT, versão 2 (29/12/2026): duelo "quem estava certo?"
+Mudou a pedido do dono: abertura com a frase de impacto, depois a pergunta do repórter e a resposta inteira; regras de engajamento do canal aplicadas (cena + virada + pergunta antes de 1 min, passado só como prova da pergunta, placar na tela, voz real a cada 20–40 s, uma resposta prometida e entregue no fim). A abertura já existe em vídeo (`video-production/rashford/out/prova-abertura-rashford-v2.mp4`, 1:20, fora do git).
+
+**1. Abertura (0:00–1:20, versão 2 pronta em vídeo, com mais contexto a pedido do dono)**
 AMORIM: "Eu coloco o Vital antes de colocar um jogador que não dá o máximo todos os dias."
-O Vital é o treinador de goleiros. Ele tem 63 anos. O jogador é o Marcus Rashford.
+Esse é o Rúben Amorim, técnico do Manchester United. O Vital é o treinador de goleiros dele. Tem 63 anos. E o jogador é o Marcus Rashford, que está nesse clube desde os sete anos e tem 138 gols. [a thumb A aparece em "o jogador é o Rashford"; gols dele pelo United]
+É janeiro de 2025. O Rashford não joga há seis semanas e, depois de uma vitória sobre o Fulham, um repórter pergunta se existe caminho de volta. [Amorim entrando na sala]
 REPÓRTER: "Existe algum caminho de volta para o Marcus Rashford? Ele não joga pelo seu time há 11 jogos."
 AMORIM: "É sempre a mesma razão. A razão é o treino. Se as coisas não mudam, eu não vou mudar. Obrigado." [levanta e sai]
-Isso é janeiro de 2025. E esse é o Rashford no domingo passado. [gol]
-É o primeiro gol dele pelo Manchester United em 756 dias. Ajuda a tirar o time da zona de rebaixamento, dois dias depois de um Natal em último lugar. O Amorim já foi demitido. O Bayern de Munique está perguntando pelo Rashford para janeiro, e agora é o United que não pode perder ele.
-Então quem estava certo, o técnico ou o jogador? Porque o Rashford também deu a versão dele, diante de uma câmera, em agosto de 2025. As manchetes chamaram aquilo de ataque ao clube.
+Uma semana depois, o Rashford sai emprestado. Vai para o Aston Villa, depois para o Barcelona, e nenhum dos dois compra. E esse é ele no domingo passado. [gol]
+O primeiro gol dele pelo Manchester United em 756 dias, na vitória que tira o time da zona de rebaixamento. De lá para cá, o Amorim foi demitido. O Bayern de Munique está perguntando pelo Rashford para janeiro, e agora é o United que não pode perder ele.
+Então quem estava certo, o técnico ou o jogador? O Rashford também deu a versão dele, diante de uma câmera, em agosto de 2025. As manchetes chamaram aquilo de ataque ao clube.
 
 **2. Ponto para o Amorim**
 Duas semanas atrás, essa pergunta parecia fácil. No dia 13 de dezembro, o United perde do Crystal Palace. Horas depois, o Rashford é fotografado numa boate em Londres. No domingo seguinte, contra o Arsenal, ele perde duas chances, o United perde de 3 a 2 e chega ao Natal em último.

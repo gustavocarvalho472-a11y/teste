@@ -1,0 +1,16 @@
+assets/
+out/
+build/
+node_modules/
+__pycache__/
+*.mp4
+*.wav
+*.png
+*.jpg
+thumb/cut/
+thumb/pinsrc/
+thumb/fonts/
+node_modules
+fonts
+thumb/package/
+timeline.js

@@ -83,6 +83,7 @@ Resumo de tudo o que foi aprendido na primeira conversa de produção (vídeos d
 - O dono costuma fazer a própria thumb. Quando ela chega, **a abertura muda para ela**: o que está escrito na thumb é dito nos primeiros 10 segundos, de preferência na voz real de quem falou.
 - A linguagem gráfica do vídeo sai da thumb (divisão de tela, cor de destaque, tipo de letra). No vídeo do Vini, pincelada vermelha e faixa de luz no lugar do verde-limão.
 - O título conta o que a thumb não diz, e a pergunta do vídeo liga os dois.
+- **Gosto do dono (29/12/2026, Rashford):** entre três thumbs ele escolheu os dois personagens frente a frente com uma pergunta embaixo e pediu "mais polêmico": rosto gritando, faixa vermelha, pergunta que acusa alguém. Modelo em `video-production/rashford/thumb/mk.py`.
 - Conferir na thumb: a frase bate com o áudio original? O nome do canal está certo?
 - Mandar uma prova curta da abertura, só com falas reais, antes de narrar.
 - **Fato antigo no título leva o tempo junto** ("4 months later"). O dono achou que a renovação do Vini, de agosto, era de dezembro; se ele se confundiu, o público também se confunde.

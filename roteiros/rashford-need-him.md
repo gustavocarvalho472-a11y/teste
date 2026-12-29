@@ -49,6 +49,17 @@ Lances: h_for (United 2–0 Forest, melhores momentos do clube).
 | B | Man United Tried to Get Rid of Rashford. Now They Need Him. | UNWANTED, Rashford gritando no gol de domingo, Amorim atrás em vermelho |
 | C | Rashford vs Amorim: We Finally Know Who Was Right | WHO WAS RIGHT?, os dois lado a lado |
 
+O dono escolheu o formato da C (os dois frente a frente) e pediu "mais polêmico". Novas versões, com os dois gritando um para o outro (`thumb/mk.py`):
+
+| | Título | Thumb |
+|---|---|---|
+| **E (recomendada)** | Amorim Said He'd Pick a 63-Year-Old Over Rashford. Look at United Now. | WHO RUINED UNITED? |
+| D | Amorim vs Rashford: Two Years Later, We Know Who Was Right | DROPPED / SACKED |
+
+Se for a E: a pergunta da abertura vira "Então quem estragou o Manchester United, o técnico ou o jogador?", a thumb aparece nesse momento e o veredito responde (texto abaixo). Descartado: "LAZY?" (o Amorim nunca disse isso, e a palavra é um estereótipo contra jogador negro na cobertura inglesa).
+
+Veredito da versão E: "Então, quem estragou o United? O Amorim tinha razão sobre o treino, e a boate mostra que o Rashford ainda dá motivo para cobrança. O Rashford tinha razão sobre o clube. [RAS5] O United escutou só um dos dois. Ficou com o técnico, mandou o jogador embora e, onze meses depois, demitiu o técnico também. Para mim, quem estragou o United foi quem escolheu os dois e largou os dois no meio do caminho. E agora esse clube precisa do Rashford para não cair."
+
 Referências no YouTube: Sky "he'd rather put goalkeeping coach on the bench" 494 mil; Keane e Rooney sobre a mesma fala 386 mil; futpul "Ruben Amorim Was Right All Along" 50,7 mil em 5 dias. Arquivos: `video-production/rashford/thumb/thumb_{a,b,c}.html`.
 Fatos novos conferidos: 426 jogos e 138 gols (site do United e PA), no clube desde os sete anos (PA), empréstimo ao Villa em 02/02/2025, uma semana depois da coletiva.
 Lances novos: `gol_pl` (izeNu929LUc), `vil` (wwBJc5O9GKA), `bar` (6TdzD8HZq5M; não usar os lances de Champions, por causa da UEFA).

@@ -144,6 +144,7 @@ O dono pediu uma chamada que ajude a crescer inscritos. O que foi montado:
 - **O começo tem de explicar o conceito como para quem nunca ouviu falar**, com as palavras do título e a imagem da thumb. Se o dono precisa perguntar "vc tá comparando o quê com o quê?", o público também não entendeu.
 - Modelo aprovado: quem saiu → quem entrou no lugar (nomes na tela, um a um) → o número dele → "então eu somei…" (título dito em voz alta) → a thumb animada na tela, tudo em 25 s.
 - **Fala real solta fica vaga.** "I feel betrayed" sozinha não diz traído por quem. Usar a troca inteira: pergunta do entrevistador, resposta e a frase forte no fim (10 s corridos), com corte para quem é citado.
+- **Abertura com fala: impacto, depois a pergunta (pedido do dono em 29/12/2026, Rashford).** A frase forte entra no segundo 0; logo em seguida uma frase diz de quem se fala, e aí vem a pergunta do repórter com a resposta corrida. Pergunta com áudio fraco: limpar o som, legendar pela transcrição oficial e pôr jogo e data no canto. Prova de 1 min no chat antes de narrar o resto.
 - **Número que coincide com outro número famoso precisa de aviso** (145 no Al-Nassr e 145 no United): dizer o clube e o período no placar e na descrição.
 - Placar de canto com rótulo em linguagem comum: "Ronaldo alone 145 | His 4 replacements ?".
 

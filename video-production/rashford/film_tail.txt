@@ -1,0 +1,35 @@
+# ---- crowd beds under the muted broadcast shots, never under a real voice
+NAT = [(e['at'], e['at'] + wavdur(e['f'])) for e in audio if e['kind'] == 'nat']; BED = 'assets/vo/bed_bernabeu.wav'
+if not os.path.exists(BED): subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', '../ronaldo-united/assets/real/ron_newcastle_fan.mp4', '-ss', '57', '-t', '60', '-vn', '-af', 'highpass=f=150,lowpass=f=7000', '-ar', '48000', '-ac', '2', BED], check=True)
+n = 0
+for s in shots:
+    if s['type'] == 'v' and s.get('_k') in TV and not any(a < s['b'] and s['a'] < b for a, b in NAT):
+        d = round(s['b'] - s['a'], 2); f = f'assets/vo/amb_{n % 9}_{d}.wav'
+        if not os.path.exists(f) and not CHECK: subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', str(6 * (n % 9)), '-t', str(d), '-i', BED, '-af', f'volume=-9dB,afade=t=in:d=0.15,afade=t=out:st={max(0, d - .4):.2f}:d=0.4', f], check=True)
+        audio.append(dict(f=f, at=s['a'], kind='amb')); n += 1
+fx = lambda f, at: audio.append(dict(f=f'../ronaldo-united/assets/sfx/{f}.wav', at=round(max(0, at), 3), kind='sfx'))
+for s in shots:
+    if s['type'] in ('split', 'pitch', 'panes', 'record', 'cta', 'end') or s['type'] == 'news' and not s.get('still'): fx('whoosh', s['a'] - .15)
+    if s.get('big'): fx('hit', s['a'] + s['big'].get('at', .08) + .08)
+    if s.get('date') and s['type'] == 'v': fx('hit', s['a'] + .15)
+    if s['type'] == 'panes': [fx('hit', s['a'] + o['at'] + o.get('dl', .5)) for o in s['items']]
+    if s['type'] == 'record': fx('hit', s['a'] + s['n1']); fx('boom', s['a'] + s['n2'])
+    if s['type'] == 'wall': [fx('hit', s['a'] + o['at'] + .05) for o in s['items']]
+    if s['type'] == 'price': fx('whoosh', s['a'] + s['a2']); fx('boom', s['a'] + s['a2'] + 1.1)
+    if s['type'] == 'qs': [fx('hit', s['a'] + q[2]) for q in s['qs'] if q[2] is not None]
+    if s['type'] == 'cta': fx('hit', s['a'] + s['click'])
+audio.sort(key=lambda e: e['at'])
+TLD = dict(END=round(t, 3), shots=shots, score=globals().get('SCORE', [])); imgs = re.findall(r'"((?:[^"]*assets/pin|build)/[^"]+\.jpg)"', json.dumps(shots)); miss = [i for i in set(imgs) if not os.path.exists(i)]
+L_ = [s['b'] - s['a'] for s in shots[:-1]]; print('shots', len(shots), 'end', round(t, 1), 'avg', round(sum(L_) / len(L_), 2)); print(CHS)
+print('\n'.join(ERR)); print('repeats:', {i: imgs.count(i) for i in set(imgs) if imgs.count(i) > 1}, '\nmissing:', miss, '\nlong:', [(round(s['a'], 1), s['type'], round(s['b'] - s['a'], 1)) for s in shots[:-1] if s['b'] - s['a'] > 4.3])
+if not CHECK:
+    from concurrent.futures import ThreadPoolExecutor
+    def ex(j):
+        src, ss, n_s, vf, out = j
+        if os.path.exists(out) and os.listdir(out): return
+        os.makedirs(out, exist_ok=True); subprocess.run(['ffmpeg', '-v', 'error', '-y', '-threads', '1', '-ss', str(ss), '-t', str(round(n_s, 2)), '-i', SRC[src], '-vf', vf, '-q:v', '3', f'{out}/%03d.jpg'], check=True)
+    with ThreadPoolExecutor(4) as p: list(p.map(ex, JOBS))
+    for s in shots:
+        for o in [s] + [s[k] for k in ('L', 'R', 'L2', 'R2') if k in s]:
+            if o.get('seq'): o['n'] = len(os.listdir('assets/seq/' + o['seq']))
+    json.dump(TLD, open('build/timeline.json', 'w')); open('timeline.js', 'w').write('window.TL = ' + json.dumps(TLD) + ';'); json.dump(dict(END=round(t, 3), events=audio, chapters=CHS), open('build/audio.json', 'w'), indent=0); print('written')

@@ -12,7 +12,7 @@ def pauses(f):
             if i-s>=8: r.append((s*.01,i*.01))
             s=None
     return r
-for l in open('lines_op.txt'):
+for l in open('lines.txt'):
     if '|' not in l: continue
     i,t = l.strip().split('|',1); d = D[i]; ps = [p for p in pauses(f'assets/vo/{i}.mp3') if .15 < p[0] and p[1] < d-.05]
     marks = [(m.end(), 2 if m.group()[0] in '.?!' else 1) for m in re.finditer(r'[.?!,:;]\s+', t)]; n=len(t); an=[(0,0.0)]

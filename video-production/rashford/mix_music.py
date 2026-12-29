@@ -6,7 +6,8 @@ A = json.load(open(os.environ.get('AUDIO', 'build/audio.json'))); FINAL = os.env
 M = '../assets/music/'
 at = lambda f: next(e['at'] for e in A['events'] if e['f'].endswith(f))
 
-segs = [('drone', 0.0, at('OP2.mp3') + 7.2, .30), ('beat', at('OP2.mp3') + 7.0, at('OP4.mp3') - .5, .26), ('drone', at('OP4.mp3') - .4, END - .8, .30)]
+G = next((e['at'] for e in A['events'] if e['f'].endswith('crowd.wav')), None)   # the goal: music stops, only the crowd
+segs = [('drone', 0.0, at('OP2.mp3') + 7.2, .30), ('beat', at('OP2.mp3') + 7.0, at('OP4.mp3') - .5, .26), ('drone', at('OP4.mp3') - .4, C[1], .30), ('beat', C[1], C[2], .24), ('drone', C[2], C[3], .28), ('beat', C[3], G - .2, .24), ('finale', at('NEV1.wav'), C[4], .25), ('beat', C[4], C[5], .24), ('finale', C[5], C[6], .27), ('beat', C[6], END - 1.0, .26)]
 subprocess.run(['python3', 'mix.py', VOICE], check=True)
 ins, fl = ['-i', VOICE], []
 for i, (tr, a, b, vol) in enumerate(segs):

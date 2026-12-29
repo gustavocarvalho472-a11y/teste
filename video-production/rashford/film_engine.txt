@@ -1,0 +1,77 @@
+DUR = json.load(open('assets/vo/durations.json')); AL = json.load(open('build/align.json')); TXT = dict(l.strip().split('|', 1) for l in open(os.environ.get('LINES', 'lines.txt')) if '|' in l)
+def wavdur(f): return float(subprocess.check_output(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f]))
+def cut(name, src, segs, gap=.2, fi=.03, fo=.08, lvl=-19.5):
+    """segs = [(start, end), ...] of the source, joined with a short pause, levelled to the narration"""
+    out = f'assets/vo/{name}.wav'; tag = json.dumps([src, segs, gap, fi, fo, lvl, 1]); meta = out + '.json'
+    if os.path.exists(out) and os.path.exists(meta) and open(meta).read() == tag: return out
+    xs = []
+    for a, b in segs:
+        x = np.frombuffer(subprocess.check_output(['ffmpeg', '-v', 'error', '-ss', str(a), '-t', str(round(b - a, 3)), '-i', SRC[src], '-vn', '-ac', '1', '-ar', '48000', '-af', 'highpass=f=80', '-f', 'f32le', '-']), np.float32).copy()
+        n, m = int(fi * 48000), int(fo * 48000); x[:n] *= np.linspace(0, 1, n); x[-m:] *= np.linspace(1, 0, m); xs += [x, np.zeros(int(gap * 48000), np.float32)]
+    x = np.concatenate(xs[:-1]); fr = np.sqrt(np.mean(x[:len(x) // 960 * 960].reshape(-1, 960) ** 2, 1)); act = fr[fr > fr.max() * .12]
+    x = np.clip(np.tanh(x * (10 ** (lvl / 20) / np.sqrt(np.mean(act ** 2)))), -.95, .95)
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'f32le', '-ar', '48000', '-ac', '1', '-i', '-', '-ac', '2', out], input=x.astype(np.float32).tobytes(), check=True); open(meta, 'w').write(tag); return out
+shots, audio, used, ERR, JOBS = [], [], set(), [], []; t = 0.0
+SIZE = {k: subprocess.check_output(['ffprobe', '-v', 'error', '-select_streams', 'v', '-show_entries', 'stream=width,height', '-of', 'csv=p=0', f], text=True).strip().strip(',') for k, f in SRC.items()}
+OK = {}
+for k, f in SRC.items():
+    j = f'build/sc_{os.path.basename(f)[:-4]}.json'
+    if os.path.exists(j): d = json.load(open(j)); c = [0] + d['cuts'] + [d['dur']]; OK[k] = [(a + .04, b - .04) for a, b in zip(c, c[1:]) if b - a > .3]
+    else: OK[k] = [(0, wavdur(f))]
+for k in ('AMS', 'AMV', 'TRI', 'KEA', 'NEV', 'RIO', 'POC'): OK[k] = [(0, wavdur(SRC[k]))]
+CALLBACK = False
+def take(src, ss, d, crop=None, flip=False, slow=1):
+    if src in TV and d > 3.03: ERR.append(f'{t:7.2f} {src} {ss}: broadcast longer than 3 s ({d:.2f})')
+    w = next((w for w in OK[src] if w[0] - .05 <= ss < w[1]), None)
+    if not w: ERR.append(f'{t:7.2f} {src} {ss}: on a cut {[(round(a,1),round(b,1)) for a,b in OK[src] if abs(a - ss) < 8]}'); w = (ss, ss + d)
+    if ss + d / slow > w[1] + .1: ERR.append(f'{t:7.2f} {src} {ss}+{d / slow:.2f} runs past the shot (ends {w[1]:.2f})')
+    n_s = min(d / slow + .1, w[1] - ss) if slow == 1 else d / slow + .05; key = f'{src}_{ss}_{round(n_s, 2)}'
+    for k in used:
+        s2, a2, d2 = k.split('_'); a2, d2 = float(a2), float(d2)
+        if not CALLBACK and s2 == src and ss < a2 + d2 - .2 and a2 < ss + n_s - .2: ERR.append(f'{t:7.2f} take repeated: {key} vs {k}')
+    used.add(key); _c = (crop or CROP[src]).split(':'); vf = (f'scale=1920:1080:flags=lanczos,' if SIZE[src] != '1920,1080' else '') + f'crop={crop or CROP[src]},scale={1920 if int(_c[0]) / int(_c[1]) > 1.5 else 1400}:-2:flags=lanczos{SHARP.get(src, "")}{",hflip" if flip else ""}' + (f',setpts={slow}*PTS,minterpolate=fps=25:mi_mode=mci:mc_mode=aobmc' if slow != 1 else '') + ',fps=25'
+    name = 'v_' + hashlib.md5((key + vf).encode()).hexdigest()[:9]; JOBS.append((src, ss, n_s, vf, f'assets/seq/{name}')); return name
+def IT(spec, d):
+    """resolve one picture spec for a shot of d seconds"""
+    p = dict(spec)
+    if 'vsrc' in p: p['_k'] = p['vsrc']; p['_ss'] = p['ss']; p['seq'] = take(p.pop('vsrc'), p.pop('ss'), d - p.get('at', 0), p.pop('crop', None), p.pop('flip', False), p.pop('slow', 1)); p['n'] = 1
+    return p
+def place(spec, a, b):
+    s = dict(spec); d = b - a
+    if s['type'] in ('v', 'qs'): s = IT(s, d)
+    for k in ('L', 'R', 'L2', 'R2'):
+        if k in s: s[k] = IT(s[k], d)
+    shots.append(dict(a=round(a, 3), b=round(b, 3), **s))
+def W(bid, snip):
+    if not isinstance(snip, str): return snip
+    c = TXT[bid].index(snip); A = AL[bid]
+    for (c0, s0), (c1, s1) in zip(A, A[1:]):
+        if c0 <= c <= c1: return s0 if c == c0 else round(s0 + (s1 - s0) * (c - c0) / (c1 - c0), 2)
+def B(bid, parts, gap=.35):
+    global t
+    d = DUR[bid]; audio.append(dict(f=f'assets/vo/{bid}.mp3', at=round(t, 3), kind='vo')); span = d + gap; P_ = [(W(bid, s), sp) for s, sp in parts]
+    for i, (s, sp) in enumerate(P_):
+        e = P_[i + 1][0] if i + 1 < len(P_) else span; assert e > s + .3, (bid, i, s, e); place(sp(s) if callable(sp) else sp, t + s, t + e)
+    t += span
+def SB(wav, parts, subs=(), tail=.3, **k):
+    """real voice: parts = [(start, spec)], spec['base'] = second of the source that plays at the start of the sound"""
+    global t
+    d = wavdur(wav); audio.append(dict(f=wav, at=round(t, 3), kind='nat')); span = d + tail
+    for i, (s, sp) in enumerate(parts):
+        e = parts[i + 1][0] if i + 1 < len(parts) else span; sp = dict(sp)
+        if 'base' in sp: sp['ss'] = round(sp.pop('base') + s, 2)
+        for k_ in ('L', 'R'):
+            if k_ in sp and 'base' in sp[k_]: sp[k_] = dict(sp[k_]); sp[k_]['ss'] = round(sp[k_].pop('base') + s, 2)
+        sp['subs'] = [[round(x - s, 2), round(y - s, 2), z] for x, y, z in subs if y - s > .02 and x - s < e - s]; place(sp, t + s, t + e)
+    t += span
+DIRS = ['assets/pin', '../vini-haaland/assets/pin', '../ronaldo-united/assets/pin', '../mu-unthinkable/assets/pin']
+def P(img, x=.5, y=.3, z=(1.0, 1.06), **k):
+    f = next((f'{d}/{img}.jpg' for d in DIRS if os.path.exists(f'{d}/{img}.jpg')), None); assert f, img
+    w, h = Image.open(f).size; return dict(type='v', img=f, ar=round(w / h, 4), f=[x, y], z=list(z), **k)
+def V(src, ss=0, z=(1.0, 1.05), f=(.5, .4), **k): return dict(type='v', vsrc=src, ss=ss, z=list(z), f=list(f), **k)
+def Q(*lines, at=(.1, .35), size=104, **k): return dict(lines=[list(l) if isinstance(l, tuple) else [l] for l in lines], at=list(at), size=size, seed=k.pop('seed', 7), **k)
+def SPL(L, R, **k): return dict(type='split', L=L, R=R, **k)
+def lab(spec, a, b, at0=.15, **k): return dict(spec, lab=[a, b], at0=at0, **k)
+CHS = {}
+def CH(n): CHS[n] = round(t, 3)
+E = lambda b, s: W(b, s)

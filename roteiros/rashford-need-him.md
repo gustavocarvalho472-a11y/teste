@@ -1,6 +1,8 @@
-# Man United Tried to Get Rid of Rashford. Now They Need Him.
+# Who Ruined United? (Amorim x Rashford)
 
-Aguardando validação do dono (roteiro em PT enviado no chat em 29/12/2026). Publicar em 31/12/2026, depois de United x Sunderland (30/12, 19h30 GMT), com o resultado no veredito.
+Aprovado pelo dono em 29/12/2026 com a thumb WHO RUINED UNITED? e montado no mesmo dia (6:49, falta a frase do Sunderland). Narração final em inglês: `video-production/rashford/lines.txt`; cortes das falas: `cuts_voz.py`; kit: `rashford-publicacao.md`.
+
+**Corrigido antes de narrar:** os oito jogos sem gol nem assistência foram sob o Carrick, ANTES da lesão no quadril; depois da volta são 2 assistências e 1 gol em 3 jogos (Palace, Arsenal, Forest); Pochettino disse que nenhuma regra foi quebrada na noite da boate; o Barcelona não exerceu a opção depois de contratar o Anthony Gordon. Publicar em 31/12/2026, depois de United x Sunderland (30/12, 19h30 GMT), com o resultado no veredito.
 
 **Tese:** o United achou que o problema ia embora junto com o Rashford. Em agosto de 2025 ele já tinha dito o que estava errado (direção que muda toda hora, plano que não existe). Saíram ele, o Amorim e o Carrick, e o clube passou o Natal em último.
 **Emoção:** injustiça com culpa dos dois lados. **Posição do narrador:** ao lado do Rashford contra o clube, assumindo a boate e as lesões.

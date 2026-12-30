@@ -2,31 +2,34 @@
 uso: python3 gerar.py semana-01.json saida/ --biblia pt_acf.json"""
 import argparse, datetime as dt, json
 from pathlib import Path
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont
 
-W, H, M = 1080, 1350, 110
+W, H = 1080, 1350
+# As medidas abaixo sao do quadro 3:4 da grade do perfil (1080x1440). O post e 4:5,
+# que a grade amplia por 1440/1350; dividir por Z faz a miniatura sair no tamanho certo.
+Z = 1440 / 1350
 SERIF = "/usr/share/fonts/truetype/liberation/LiberationSerif-Regular.ttf"
-INTER = "/usr/share/fonts/opentype/inter/Inter-%s.otf"
-# fundo, texto, fonte, tamanho, intensidade da textura
+HELV = "/usr/share/fonts/opentype/urw-base35/NimbusSans-Regular.otf"
+HELV_B = "/usr/share/fonts/opentype/urw-base35/NimbusSans-Bold.otf"
+SS = 4  # superamostragem
+# fundo, texto, fonte, tamanho, entrelinha, margem, textura, afinar traco (fracao do corpo)
 ESTILOS = {
-    "cafe":     ("#29231f", "#ece6dc", SERIF, 54, 9),
-    "noite":    ("#161d2b", "#e4e8f0", SERIF, 54, 9),
-    "creme":    ("#e9e1d2", "#2b2520", SERIF, 56, 7),
-    "branco":   ("#ffffff", "#141414", INTER % "Light", 66, 0),
-    "preto":    ("#000000", "#f4f4f4", INTER % "Light", 62, 0),
-    "vermelho": ("#cf3a3c", "#140606", INTER % "Bold", 54, 12),
+    "cafe":     ("#27221e", "#f3efea", SERIF, 50, 56, 116, 2, 0),
+    "branco":   ("#ffffff", "#000000", HELV, 98, 119, 66, 0, 0.008),
+    "preto":    ("#000000", "#ffffff", HELV, 67, 96, 101, 0, 0.008),
+    "vermelho": ("#cf3a3c", "#140000", HELV_B, 48, 58, 109, 3, 0),
 }
 LIVROS = {"is": "Isaías", "sl": "Salmos", "js": "Josué", "1pe": "1 Pedro", "mt": "Mateus"}
 TAGS = ["#fé #Deus #Jesus", "#oração #fé #Deus", "#Jesus #esperança #fé", "#Bíblia #fé #Deus"]
 
 
-def quebrar(d, texto, fonte, larg):
+def quebrar(texto, fonte, larg):
     linhas = []
     for par in texto.split("\n"):
         atual = ""
         for pal in par.split(" "):
             teste = (atual + " " + pal).strip()
-            if atual and d.textlength(teste, font=fonte) > larg:
+            if atual and fonte.getlength(teste) > larg:
                 linhas.append(atual)
                 atual = pal
             else:
@@ -36,27 +39,50 @@ def quebrar(d, texto, fonte, larg):
 
 
 def desenhar(texto, estilo, pos, destino, rodape=None):
-    fundo, cor, arq, tam, ruido = ESTILOS[estilo]
+    fundo, cor, arq, tam, entre, marg, ruido, fino = ESTILOS[estilo]
+    if estilo in ("cafe", "vermelho"):  # nesses o texto corre em linha longa
+        texto = " ".join(texto.split())
+    if rodape:
+        texto += "\n\n" + rodape
+    larg = 1080 - 2 * marg + 40
+    f = ImageFont.truetype(arq, 1000)
+    while True:
+        linhas = quebrar(texto, f, larg * 1000 / tam)
+        if len(linhas) * entre <= 760:
+            break
+        tam, entre = tam * 0.96, entre * 0.96
+    # evita palavra sozinha na ultima linha: estreita sem criar linha nova
+    alvo = larg
+    while len(linhas) > 1 and " " not in linhas[-1] and estilo in ("cafe", "vermelho") and alvo > 300:
+        alvo -= 15
+        nova = quebrar(texto, f, alvo * 1000 / tam)
+        if len(nova) > len(linhas):
+            break
+        linhas = nova
+    total = len(linhas) * entre
+    y = {"alto": 430, "meio": (1440 - total) / 2, "baixo": 1050 - total + entre}[pos]
+    x = marg
+    if estilo == "vermelho":
+        x = (1080 - max(f.getlength(l) for l in linhas) * tam / 1000) / 2
+    k = SS / Z
+    masc = Image.new("L", (W * SS, H * SS), 0)
+    d = ImageDraw.Draw(masc)
+    fonte = ImageFont.truetype(arq, tam * k)
+    for i, ln in enumerate(linhas):
+        d.text((((x - 540) / Z + 540) * SS, (y + i * entre) * k), ln, font=fonte, fill=255)
+    if fino:
+        cx = masc.getbbox()  # so a area do texto, o filtro e lento
+        cx = (cx[0] - 9, cx[1] - 9, cx[2] + 9, cx[3] + 9)
+        masc.paste(masc.crop(cx).filter(ImageFilter.MinFilter(2 * round(tam * k * fino) + 1)), cx[:2])
+    masc = masc.resize((W, H), Image.LANCZOS)
     img = Image.new("RGB", (W, H), fundo)
     if ruido:
-        g = Image.effect_noise((W, H), ruido * 2).convert("L")
-        img = Image.blend(img, Image.merge("RGB", [g] * 3), 0.05)
-    d = ImageDraw.Draw(img)
-    while True:
-        f = ImageFont.truetype(arq, tam)
-        linhas = quebrar(d, texto, f, W - 2 * M)
-        alt = int(tam * 1.34)
-        if len(linhas) * alt <= H * 0.6:
-            break
-        tam -= 2
-    total = len(linhas) * alt + (90 if rodape else 0)
-    y = {"alto": 300, "meio": (H - total) // 2, "baixo": H - 300 - total}[pos]
-    for ln in linhas:
-        d.text((M, y), ln, font=f, fill=cor)
-        y += alt
-    if rodape:
-        d.text((M, y + 40), rodape, font=ImageFont.truetype(INTER % "Regular", 32), fill=cor)
-    img.save(destino, quality=92, subsampling=0)
+        g = Image.effect_noise((W, H), 40).filter(ImageFilter.GaussianBlur(0.7))
+        r = [c.point(lambda v: v) for c in img.split()]
+        r = [ImageChops.add(c, g.point(lambda v: int((v - 128) * ruido / 14) + 128), 1, -128) for c in r]
+        img = Image.merge("RGB", r)
+    img.paste(Image.new("RGB", (W, H), cor), (0, 0), masc)
+    img.save(destino, quality=95, subsampling=0)
 
 
 def main():

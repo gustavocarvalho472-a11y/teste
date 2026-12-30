@@ -6,4 +6,4 @@
     python3 gerar.py semana-01.json saida --biblia pt_acf.json
 
 O texto dos versículos vem do arquivo da Bíblia (ACF, github.com/thiagobodruk/bible), nunca é digitado à mão.
-Precisa de Pillow e das fontes Inter e Liberation Serif.
+Precisa de Pillow e das fontes Liberation Serif e Nimbus Sans (`apt install fonts-urw-base35`).

@@ -36,6 +36,8 @@ Como o A1 usou, e funcionou:
 - Ostinato quando a história anda, coração na dúvida, piano sozinho na emoção.
 - Impacto na palavra, nunca no corte: o corte leva um sopro.
 - Na saída, a cama fica 6 a 12 dB abaixo da voz (`mixa` imprime). Acima disso, a voz perde.
+- Short tem mais efeito por segundo, e a cama sobe sozinha. No Short, feche com `mixa(.72, .85, .72)` (abaixa mais sob a voz, música e efeitos menores): dá 4,5 a 5 dB abaixo da voz, a dosagem dos Shorts aprovados. Com `mixa()` puro, os dois do B1 ficaram a menos de 2,5 dB.
+- Mudou só o som? `dg P/short som en` e `dg P/short junta en`, sem refazer a imagem. Confira só depois que o `junta` acabar.
 - Volume final −14 LUFS, automático.
 - **Antes de sintetizar, `dg P checa en` e `dg P checa pt`:** em segundos, apontam palavra que não existe na outra língua, frase fora do lugar e música curta demais.
 - **Tema com letras (B1):** cada palavra-guia do hebraico tem uma nota (tsafan ré, peh mi, avar fá, yada lá). Ela toca toda vez que a palavra aparece, e as quatro só soam juntas na revelação.

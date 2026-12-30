@@ -88,8 +88,8 @@ def solta():
     global _fx
     _fx = None; Y.L = Y.R = np.zeros(1, np.float32)
 remixa = mixa_blocos   # `python3 -c "from somlib import *; remixa()"`: outra dosagem sem sintetizar de novo
-def mixa(baixa=None, mus=1.05):
-    """junta voz + música + efeitos; a música abaixa sozinha sob a voz. Alvo impresso: cama 8 a 10 dB abaixo da voz."""
+def mixa(baixa=None, mus=1.05, efe=1.):
+    """junta voz + música + efeitos; a música abaixa sozinha sob a voz. `efe` dosa os efeitos (só no Short). Alvo impresso: cama 8 a 10 dB abaixo da voz; no Short, 5 a 7."""
     baixa = (.62 if LACO else .55) if baixa is None else baixa
     if not LACO: return mixa_blocos(baixa, mus)
     mu = (Y.L.copy(), Y.R.copy()); m_ = int(round(T * SR)); n = int(TT * SR); vz = np.zeros(n + SR)
@@ -97,7 +97,7 @@ def mixa(baixa=None, mus=1.05):
     vz = vz[:n]; volta = lambda x: x[:m_] + np.pad(x[m_:], (0, max(0, 2 * m_ - n)))[:m_] if LACO and not FECHA else x[:m_] if LACO else x   # o que passa do fim cai no começo
     base = np.tile(vz[:m_], 2)[:n] if LACO else vz; sp = lp(np.clip(np.sqrt(lp(base ** 2, 5).clip(0)) / .05, 0, 1), 3).clip(0, 1)[:m_ if LACO else n]; ir, IR = salas(); out = []
     for c in (0, 1):
-        m, f = mu[c][:n], _fx[c][:n]; out.append(volta(vz + fftconvolve(vz, ir)[:n] * .06) + volta(m * .8 + fftconvolve(m, IR[c])[:n] * .5) * (1 - baixa * sp) * mus + volta(f * .95 + fftconvolve(f, IR[c])[:n] * .28) * (1 - .25 * sp))
+        m, f = mu[c][:n], _fx[c][:n] * efe; out.append(volta(vz + fftconvolve(vz, ir)[:n] * .06) + volta(m * .8 + fftconvolve(m, IR[c])[:n] * .5) * (1 - baixa * sp) * mus + volta(f * .95 + fftconvolve(f, IR[c])[:n] * .28) * (1 - .25 * sp))
     o = np.stack(out, 1); fo = int(1.2 * SR)
     if FECHA: fo = int(1.1 * SR)
     if not LACO or FECHA: o[-fo:] *= np.linspace(1, 0, fo)[:, None]

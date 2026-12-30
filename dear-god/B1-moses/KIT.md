@@ -67,14 +67,32 @@ Before this video, why did you think God hid the grave of Moses?
 Give me your number, and tell me which Hebrew word stayed with you 👇
 ```
 
-## Short (inglês)
+## Short 1 (inglês): o diabo no tribunal
 Título:
 ```
-God Buried Moses. Then the Devil Came for the Body.
+The Devil Had 3 Charges Against Moses. One Was True.
 ```
 Descrição:
 ```
-✝️ God buried Moses Himself, and nobody has ever found the grave. Punishment, or protection? Comment one word. The full story is on the channel. #Moses #Bible #Shorts
+✝️ What does the devil want with a dead man? Give me your guess in one word. The full story is on the channel. The fight is in Jude 9; the three charges come from old notes in the margins of that letter. #Moses #Bible #Shorts
+```
+Comentário fixado:
+```
+One word: what did the devil want with the body of Moses? 👇 The answer is in the full video.
+```
+
+## Short 2 (inglês): o túmulo que muda de lugar
+Título:
+```
+Rome Went Looking for the Grave of Moses. It Moved.
+```
+Descrição:
+```
+✝️ From the top they saw it at the bottom. From the bottom they saw it at the top. It's an old legend from the Talmud (Sotah 13b-14a), but what comes next is in the Bible. Who was God hiding Moses from? #Moses #Bible #Shorts
+```
+Comentário fixado:
+```
+Who was God hiding Moses from? One word 👇 The answer is in the full video.
 ```
 
 ## Capa: prompt para o ChatGPT (anexe a capa "SATAN WANTED IT" que mandei)
@@ -109,4 +127,5 @@ Keep everything the same. Only fix this:
 - Legenda: suba `B1_en.srt` em Legendas > Inglês > Enviar arquivo > Com marcação de tempo.
 - Tela final (últimos 12 s): vídeo no retângulo da esquerda (o dos gigantes, até o próximo sair) e botão de inscrição no círculo da direita.
 - Volte ao vídeo dos gigantes e aponte a tela final e o comentário fixado para este: ele termina prometendo este tema.
-- No Short, em "Vídeo relacionado", escolha o vídeo longo.
+- Nos dois Shorts, em "Vídeo relacionado", escolha o vídeo longo. É o que transforma a curiosidade em visualização dele, porque nenhum dos dois dá a resposta.
+- Ordem: vídeo longo primeiro, Short 1 no mesmo dia, Short 2 no dia seguinte.

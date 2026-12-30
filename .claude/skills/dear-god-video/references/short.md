@@ -28,6 +28,18 @@ Três coisas escondem a emenda, e o motor cuida delas quando `roteiro.py` tem `L
 - Peça uma palavra no comentário antes da última fala, nunca depois.
 - O Short não resolve tudo: a resposta completa mora no vídeo longo ("Vídeo relacionado" no Studio).
 
+## Short de curiosidade (pedido do usuário no B1)
+Ele pediu "2 shorts, as partes mais curiosas, com uma edição que gere muita curiosidade". Um Short que resume o vídeo entrega a resposta e ninguém precisa do longo. Faça **dois por vídeo**, cada um com **uma** parte estranha, e termine numa pergunta aberta. Modelos: `dear-god/B1-moses/short1` e `short2`.
+
+- **Mostre o que falta.** Três cartas lacradas no alto, abertas uma por vez (`carta_`, `fila`): quem viu duas espera a terceira.
+- **Tarja que só sai na palavra falada** (`tarja`): o nome escondido no versículo, a palavra "LIAR", a dica final.
+- **Uma imagem impossível num mundo só:** o penhasco com a câmera que cai e sobe atrás da luz que foge (`penhasco`, `tumulo`, `romano`). O formato vertical vira parte da história.
+- **Tela partida** para dois lados que se contradizem (`_duplo`, `seta`).
+- **Preto e silêncio antes da virada** ("and that one was… TRUE").
+- Dê uma dica, nunca a resposta. O final tem o botão de inscrição e o cartaz do vídeo longo com play (`fim`, `cartaz`).
+- `VEL_EN, VEL_PT = .98, 1.02` no `roteiro.py` deixa a fala mais viva. 40 s de fala é o teto.
+- Silhueta preta de objeto comprido pode parecer outra coisa: acenda ou desenhe de novo.
+
 ## Fazer
 Trabalhe em `P/short`, com os mesmos comandos: `dg P/short falas`, `kokoro pt`, `cortar`, `alinhar`, `cenas`, `tudo`. A arte é a mesma pasta do vídeo longo. São perto de 6 créditos de voz no modo diálogo: ainda assim, avise o custo.
 

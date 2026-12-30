@@ -15,7 +15,8 @@ z=lambda *a,**k: np.zeros(100)
 tempos=[]
 def ad(x,t,k=0,pan=0): tempos.append(('ad',t))
 def add(x,t,k=0,pan=0): tempos.append(('add',t))
-for n in 'boom soco papel risco pedra tique sobe corte forja corrente ruido whoosh bell piano timpani choir bowed strings pad_chord lp hp nm heartbeat env_ar'.split(): ns[n]=z
+for n in 'boom soco papel risco pedra tique sobe corte forja corrente ruido whoosh bell piano timpani choir bowed strings pad_chord heartbeat env_ar'.split(): ns[n]=z
+ns.update(lp=lambda x,*a: x, hp=lambda x,*a: x, nm=lambda x,k=1.: x)   # filtros devolvem o próprio som, do mesmo tamanho
 ns['ad']=ad; ns['add']=add; ns['musica']=lambda:None; ns['mixa']=lambda *a:None
 def dur(nome):
     def g(a,b,*r,**k):

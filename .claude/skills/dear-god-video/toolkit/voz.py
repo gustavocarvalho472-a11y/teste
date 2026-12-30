@@ -41,8 +41,8 @@ def kokoro(l, a=0, b=None):
         for s in [x.strip() for x in corrida(R[i][1 if l == 'en' else 2].replace('*', '').rstrip('| ')).split('|') if x.strip()]:
             if l == 'pt':
                 for p, q in FALA_PT.items(): s = s.replace(p, q)
-                w, sr = k.create(_fix(k.tokenizer.phonemize(s, 'pt-br')), voice=v, speed=.94, is_phonemes=True)
-            else: w, sr = k.create(som_en(k, s, 'en-gb' if v[0] == 'b' else 'en-us'), voice=v, speed=.9, is_phonemes=True)
+                w, sr = k.create(_fix(k.tokenizer.phonemize(s, 'pt-br')), voice=v, speed=getattr(RT, 'VEL_PT', .94), is_phonemes=True)
+            else: w, sr = k.create(som_en(k, s, 'en-gb' if v[0] == 'b' else 'en-us'), voice=v, speed=getattr(RT, 'VEL_EN', .9), is_phonemes=True)
             z = np.where(abs(w) > .01)[0]; out += [w[max(0, z[0] - 1200):z[-1] + 2400], np.zeros(int(.42 * sr))]
         sf.write(S + f'voz/{l}/{i:03d}.wav', np.concatenate(out[:-1]), sr)
         if l == 'en': g = S + f'voz/en/{i:03d}'; subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-y', '-i', g + '.wav', '-af', CALOR, '-ar', '44100', g + '_.wav'], check=True); os.replace(g + '_.wav', g + '.wav')

@@ -21,13 +21,13 @@ def pal(c, s, x, y, size, maxw, t, t0, al='l', color=IVORY, sh=.9, de=1.55, w0=2
     o = cub(pr(t, sai, .3)) if sai else 0; z = fit(s, size, w1, tr, maxw); text(c, s, x, y, z * mix(de, 1 + vivo * max(0, t - t0), cl(q) if de > 1 else q) * (1 - .2 * o), mix(w0, w1, cl(q)), color, al, tr, a=cl(q * 2) * (1 - o) * a, sh=sh, mode='none', foil=foil); return z
 def peq(c, s, x, y, t, t0, size=50, w_=300, color=IVORY, al='l', fam='M', tr=0., sai=None, sh=.6):
     text(c, s, x, y, size, w_, color, al, tr, a=1 - (cub(pr(t, sai, .3)) if sai else 0), sh=sh, fam=fam, p=pr(t, t0, .5))
-ROM = {n: (r, 'CHAPTER ' + a, 'CAPÍTULO ' + b) for n, r, a, b in ((1, 'I', 'ONE', 'UM'), (2, 'II', 'TWO', 'DOIS'), (3, 'III', 'THREE', 'TRÊS'), (4, 'IV', 'FOUR', 'QUATRO'), (5, 'V', 'FIVE', 'CINCO'), (6, 'VI', 'SIX', 'SEIS'), (7, 'VII', 'SEVEN', 'SETE'), (8, 'VIII', 'EIGHT', 'OITO'))}
-def capa(c, t, n, art, tit, sub, bg='brasa', esc='#1A0708', nome=None):
+ROM = {n: (r, 'CHAPTER ' + a, 'CAPÍTULO ' + b) for n, r, a, b in ((1, 'I', 'ONE', 'UM'), (2, 'II', 'TWO', 'DOIS'), (3, 'III', 'THREE', 'TRÊS'), (4, 'IV', 'FOUR', 'QUATRO'), (5, 'V', 'FIVE', 'CINCO'), (6, 'VI', 'SIX', 'SEIS'), (7, 'VII', 'SEVEN', 'SETE'), (8, 'VIII', 'EIGHT', 'OITO'), (9, 'IX', 'NINE', 'NOVE'), (10, 'X', 'TEN', 'DEZ'))}
+def capa(c, t, n, art, tit, sub, bg='brasa', esc='#1A0708', nome=None, maxt=850):
     """cartela de capítulo: numeral serifado sobre meio círculo, estátua dentro"""
     fundo(c, bg, t, 1.1); arcos(c, 1290, 540, 420, t, IVORY, .55, p=expo(pr(t, .05, .9))); q = expo(pr(t, .05, .9)); c.save(); c.clipRect(skia.Rect.MakeLTRB(1290, 0, W, H)); c.drawCircle(1290, 540, 420 * q, P(esc)); c.restore()
     shade(c, 'l', .6, k=.6); nome and est(c, nome[0], nome[1] + 40 * (1 - q), nome[2], nome[3] * (1 + .012 * t), a=q)
     r = ROM[n]; text(c, r[0], 1290, 775 if len(r[0]) < 3 else 740, (720 if len(r[0]) == 1 else 560 if len(r[0]) == 2 else 480) * mix(1.3, 1, expo(pr(t, 0, .8))), 780, IVORY, 'c', sh=1, fam='G', mode='none', a=pr(t, 0, .2)); None
-    text(c, L(r[1], r[2]), 130, 330, 34, 600, tr=.22, p=pr(t, .1, .5)); text(c, art, 126, 480, 150, 200, p=pr(t, .15, .6), tr=-.02); text(c, tit, 122, 660, fit(tit, 212, 900, -.04, 850), mix(300, 900, cub(pr(t, .25, .8))), IVORY, p=pr(t, .25, .6), sh=.9, tr=-.04)
+    text(c, L(r[1], r[2]), 130, 330, 34, 600, tr=.22, p=pr(t, .1, .5)); text(c, art, 126, 480, fit(art, 150, 200, -.02, maxt + 10), 200, p=pr(t, .15, .6), tr=-.02); text(c, tit, 122, 660, fit(tit, 165 if set(tit[:9]) & set('ÃÁÉÍÓÚÂÊÔÕ') else 212, 900, -.04, maxt), mix(300, 900, cub(pr(t, .25, .8))), IVORY, p=pr(t, .25, .6), sh=.9, tr=-.04)
     text(c, sub, 128, 780, 64, 500, FOIL, fam='G', p=pr(t, .6, .5)); rule(c, 130, 430, 825, pr(t, .7, .7), IVORY, 4)
 def pontos(c, t, xs, h, a=.5, r=9, p=None):
     for i, (x, y) in enumerate(xs):

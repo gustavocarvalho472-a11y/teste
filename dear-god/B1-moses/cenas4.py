@@ -116,7 +116,7 @@ def c63(c, t, d):
     indigo(c, t); monteR(c, t); dn = cub(pr(t, s, 1.6)); v = (t > s + .3); r = 5
     for j in range(r): x = mix(960 - 60 + j * 34, 1540 + j * 62, dn) if True else 0; homem(c, x, ymR(x) + 6 if x < 1660 else 1004, 120, '#04050F' if dn < .3 else '#1A2050', passo=t * 6 if 0 < dn < 1 else None, caj=j % 2 == 0)
     A, B = (330, 1000), (960, 330); gx, gy = A if t < s + 1.1 else B; g = pr(t, kw(63, 'see', 'viam') - .1, .5) if t < s + 1.1 else pr(t, z - .3, .4); f = 1 - pr(t, s + .4, .5) if t < s + 1.1 else 1; g and f and (glow(c, gx, gy - 40, 260, '#FFB347', .8 * f), c.drawRoundRect(skia.Rect.MakeXYWH(gx - 42, gy - 100 * expo(g), 84, 100 * expo(g)), 40, 40, P(GOLD, f)))
-    t < s + .6 and pal(c, L('DOWN BELOW', 'LÁ EMBAIXO'), 110, 760, 130, 760, t, kw(63, 'below', 'baixo') - .05, sh=1.3, sai=s + .3); pal(c, L('UP ABOVE', 'LÁ EM CIMA'), 1810, 330, 170, 740, t, z, 'r', VERM, sh=1.3)
+    t < s + .6 and pal(c, L('DOWN BELOW', 'LÁ EMBAIXO'), 110, 760, 130, 760, t, kw(63, 'below', 'embaixo') - .05, sh=1.3, sai=s + .3); pal(c, L('UP ABOVE', 'LÁ EM CIMA'), 1810, 330, 170, 740, t, z, 'r', VERM, sh=1.3)
 def c64(c, t, d):
     e, k, z = ts(64, 1) - .1, tk(64), tk(64, 1); fundo(c, 'areia' if t < e else 'brasa', t, 1.13)
     if t < e:

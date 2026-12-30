@@ -47,6 +47,8 @@ Escreva `P/cenas.py`, uma função por linha do roteiro, com os tempos vindos da
 Escreva `P/som.py` lendo o roteiro ao lado: impacto na palavra-chave, música que muda de acorde quando a história vira.
 
 ### 7. Render e conferência
+Antes, `dg P checa en` e `dg P checa pt`: em segundos ele acha deixa que não existe na narração, o erro que derruba o render no meio.
+
 `dg P tudo en` e `dg P tudo pt` **em segundo plano**. Ele faz som, imagem, montagem, legenda e conferência. Dez minutos de vídeo levam perto de 30 min por língua em 4 núcleos, então rode uma língua de cada vez e use a espera para o Short, a capa e os textos. Se mudar só o desenho de uma cena depois, `dg P tudo en 34 35` refaz os pedaços das cenas 34 e 35 e aproveita o resto.
 
 Leia a saída de `confere` inteira e olhe a folha de quadros. Você não ouve nem assiste; isso é o que substitui os olhos e os ouvidos.

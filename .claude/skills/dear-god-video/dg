@@ -6,7 +6,7 @@
 #   falas                      custo e JSON da voz      | cortar resultado.json [n]
 #   kokoro pt|en               voz grátis               | alinhar en|pt
 #   quadros en|pt x.png 3 4:.5 | cenas en|pt x.png [cenas]     (cenas = um quadro no fim de cada frase)
-#   meio en|pt x.png a b [2.4] quadros a cada 2,4 s dentro das cenas a..b: acha momento vazio | checa en|pt  confere o som.py em segundos
+#   meio en|pt x.png a b [2.4] quadros a cada 2,4 s dentro das cenas a..b: acha momento vazio | checa en|pt  confere as deixas das cenas e o som.py em segundos
 #   remixa en|pt               refaz só a mixagem do vídeo longo (as pistas ficam em seg/)
 #   som en|pt | render en|pt | junta en|pt | legenda en|pt | capitulos en|pt | confere en|pt
 #   capa                       miniaturas em out/
@@ -37,7 +37,7 @@ l, a, b, p = sys.argv[1], int(sys.argv[2]), int(sys.argv[3]), float(sys.argv[4])
 for i in range(a, b + 1): d = w[str(i)]['dur']; n = max(1, round(d / p)); print(*[f'{i}:{(k + .45) * d / n:.2f}s' for k in range(n)], end=' ')
 PY
   );;
-  checa) lang "${1:-}"; python3 "$T/checa_som.py";;
+  checa) lang "${1:-}"; python3 "$T/checa_deixas.py"; python3 "$T/checa_som.py";;
   som) lang "${1:-}"; python3 som.py;;
   remixa) lang "${1:-}"; python3 -c 'from somlib import *; remixa()';;
   render) lang "${1:-}"; shift; python3 "$T/render.py" tudo "$@";;

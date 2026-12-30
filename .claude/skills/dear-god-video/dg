@@ -6,6 +6,8 @@
 #   falas                      custo e JSON da voz      | cortar resultado.json [n]
 #   kokoro pt|en               voz grátis               | alinhar en|pt
 #   quadros en|pt x.png 3 4:.5 | cenas en|pt x.png [cenas]     (cenas = um quadro no fim de cada frase)
+#   meio en|pt x.png a b [2.4] quadros a cada 2,4 s dentro das cenas a..b: acha momento vazio | checa en|pt  confere o som.py em segundos
+#   remixa en|pt               refaz só a mixagem do vídeo longo (as pistas ficam em seg/)
 #   som en|pt | render en|pt | junta en|pt | legenda en|pt | capitulos en|pt | confere en|pt
 #   capa                       miniaturas em out/
 #   tudo en|pt [cenas]         som + render + junta + legenda + confere (rode em segundo plano). Com cenas: refaz só os pedaços delas
@@ -13,7 +15,7 @@
 set -euo pipefail
 main() {
 K="$(cd "$(dirname "$(readlink -f "$0")")" && pwd)"
-[ $# -ge 2 ] || { sed -n 2,13p "$0"; exit 1; }
+[ $# -ge 2 ] || { sed -n 2,15p "$0"; exit 1; }
 P="$1"; E="$2"; shift 2
 if [ "$E" = novo ]; then
   [ -e "$P/roteiro.py" ] && { echo "$P já existe"; exit 1; }
@@ -29,7 +31,15 @@ case "$E" in
   falas|cortar|kokoro|alinhar) python3 "$T/voz.py" "$E" "$@";;
   quadros) lang "${1:-}"; shift; python3 "$T/render.py" quadros "$@";;
   cenas) lang "${1:-}"; shift; python3 "$T/render.py" folha "$@";;
+  meio) lang "${1:-}"; o="$2"; python3 "$T/render.py" quadros "$o" $(python3 - "$VIDEO_LANG" "$3" "$4" "${5:-2.4}" <<'PY'
+import json, sys
+l, a, b, p = sys.argv[1], int(sys.argv[2]), int(sys.argv[3]), float(sys.argv[4]); w = json.load(open(f'voz/{l}/words.json'))
+for i in range(a, b + 1): d = w[str(i)]['dur']; n = max(1, round(d / p)); print(*[f'{i}:{(k + .45) * d / n:.2f}s' for k in range(n)], end=' ')
+PY
+  );;
+  checa) lang "${1:-}"; python3 "$T/checa_som.py";;
   som) lang "${1:-}"; python3 som.py;;
+  remixa) lang "${1:-}"; python3 -c 'from somlib import *; remixa()';;
   render) lang "${1:-}"; shift; python3 "$T/render.py" tudo "$@";;
   junta|legenda|capitulos|confere) lang "${1:-}"; python3 "$T/entrega.py" "$E";;
   capa) python3 capa.py;;

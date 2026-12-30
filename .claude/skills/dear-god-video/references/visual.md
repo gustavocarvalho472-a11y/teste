@@ -73,6 +73,24 @@ O B4 inteiro está em `dear-god/B4-giants/` no repositório (86 cenas em `cenas1
 | Palavra que vira pó | `po(…)` em `cenas4.py`, cena 80 |
 | Régua de altura, comparação de tamanhos | cenas 52 e 53 |
 
+## O que o B1 acrescentou (vídeo de 30 min, 137 cenas)
+Está em `dear-god/B1-moses/`. As peças moram em `b1.py` (desenho) e `extra.py` (imagens derivadas das gravuras, feitas uma vez para o `cache/`). Copie as que servirem.
+
+| Quero… | Peça ou cena |
+|---|---|
+| Mapa em relevo com câmera, rio e alfinete | `mapa`, `cam_mix`, `ponto`, `alfinete`, `nome`; cenas 2, 65, 120 e 125. Perto da borda, `mapa` espelha a imagem para não abrir buraco |
+| Mão de sombra e mão de luz a partir da mesma gravura | `negra(…)` e `deluz(…)` em `extra.py`; `mao_`, `fig(c, 'x_mao2', …)`. A `mao_d` crua acaba num pulso cortado: use `x_mao2`, com o braço saindo pela borda |
+| Corpo em linho sobre a rocha, sem nada mórbido | `corpo(c, x, y, w)`, `abismo`; cenas 3, 100 e as capas |
+| Gente de luz, multidão ajoelhada, serpente, balança, véu, tumba | `deluz_`, `multidao`, `serp`, `balanca`, `veu_`, `tumba` |
+| Resumo do vídeo em quadros lado a lado | `_quadro(…)`, cena 110 |
+
+- **Vídeo longo tem buraco no meio da cena.** A folha `cenas` só mostra o fim de cada frase. Rode também `dg P meio en conferir/x.png a b`: se nada muda por mais de 2 s, entra uma palavra ou uma imagem da própria fala. No B1 foram 5 cenas.
+- Acento de maiúscula em português (É, Ú, Ó) sobe e encosta na linha de cima: dê 40 px a mais ou diminua a linha.
+- Texto desenhado antes de `shade` sai apagado: sombra primeiro, letra depois.
+- O fundo `indigo` tem um clarão no alto à esquerda. Texto marfim ali pede `shade` no canto.
+- Aspas grandes do `verso` precisam de margem: com x menor que 150 elas invadem o texto de cima.
+- Grego com acento em Montserrat falha: `font/grego.ttf` do B1 é um recorte só com as letras usadas.
+
 ## Hebraico que se monta e se desmonta
 O usuário pediu: "na edição você coloca o texto hebraico, vai destrinchando". A peça está em `toolkit/hebraico.py` (`from hebraico import *`) e os exemplos em `dear-god/B1-moses/cenas_heb.py`. Ela posiciona vogais e pontos certo, coisa que `antigo` não faz.
 

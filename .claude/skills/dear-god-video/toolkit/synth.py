@@ -33,9 +33,9 @@ def setup(total):
     TOTAL = total
     N = int(total * SR) + 2 * SR
     rng = np.random.default_rng(2024)
-    L = np.zeros(N)
-    R = np.zeros(N)
-    DUCK = np.ones(N)  # sidechain suave para silêncios dramáticos
+    L = np.zeros(N, np.float32)   # float32: meia hora de som em 330 MB por pista
+    R = np.zeros(N, np.float32)
+    DUCK = None
 
 
 def mtof(m):
@@ -248,8 +248,8 @@ def melody(pc, q, t0, dur, kind="A", vel=0.7, oct_up=0, bright=0.5, ens=1, gain=
 def master(path):
     """Aplica ducking, reverb, fade final e normalização; grava WAV estéreo 16-bit."""
     global L, R
-    L *= DUCK
-    R *= DUCK
+    if DUCK is not None: L *= DUCK
+    if DUCK is not None: R *= DUCK
     ir_n = int(3.4 * SR)
     tt = np.arange(ir_n) / SR
     irs = []

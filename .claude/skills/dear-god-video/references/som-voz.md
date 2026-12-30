@@ -37,5 +37,8 @@ Como o A1 usou, e funcionou:
 - Impacto na palavra, nunca no corte: o corte leva um sopro.
 - Na saída, a cama fica 6 a 12 dB abaixo da voz (`mixa` imprime). Acima disso, a voz perde.
 - Volume final −14 LUFS, automático.
+- **Antes de sintetizar, `dg P checa en` e `dg P checa pt`:** em segundos, apontam palavra que não existe na outra língua, frase fora do lugar e música curta demais.
+- **Tema com letras (B1):** cada palavra-guia do hebraico tem uma nota (tsafan ré, peh mi, avar fá, yada lá). Ela toca toda vez que a palavra aparece, e as quatro só soam juntas na revelação.
+- **Vídeo longo:** a mixagem anda em trechos de 1 min e as pistas ficam em `seg/pista_*.npy`. Para mudar só a dosagem, `dg P remixa en`; não precisa sintetizar de novo. A síntese de 30 min leva perto de 10 min por língua.
 
 `exemplo/A1/som.py` mostra os 75 trechos ligados ao roteiro.

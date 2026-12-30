@@ -68,9 +68,31 @@ def salas():
     for _ in (0, 1): x = nm(lp(N_(3.), 5200)) * np.exp(-tt(3.) * 2.1); IR.append(x / np.sqrt((x ** 2).sum()))
     return ir, IR
 FECHA = bool(getattr(TP.RT, 'FECHA', False))   # Short que termina de verdade: o som se apaga no fim em vez de dar a volta
+def mistura(vz, m, f, IRS, baixa, mus):   # um trecho: voz + música (que abaixa sob a voz) + efeitos, com as salas; devolve estéreo e o quanto há de voz
+    sp = lp(np.clip(np.sqrt(lp(vz ** 2, 5).clip(0)) / .05, 0, 1), 3).clip(0, 1); ir, IR = IRS; n = len(vz); s = fftconvolve(vz, ir)[:n] * .06
+    return np.stack([vz + s + (m[c] * .8 + fftconvolve(m[c], IR[c])[:n] * .5) * (1 - baixa * sp) * mus + (f[c] * .95 + fftconvolve(f[c], IR[c])[:n] * .28) * (1 - .25 * sp) for c in (0, 1)], 1), sp
+def mixa_blocos(baixa=.55, mus=1.05, bl=60, antes=8, depois=4):
+    """vídeo longo: as pistas vão para o disco e a mixagem anda em trechos de 1 min com sobra dos dois lados. `remixa()` refaz só este passo."""
+    os.makedirs(TP.S + 'seg', exist_ok=True); p = [f'{TP.S}seg/pista_{lg}_{k}.npy' for k in range(4)]
+    if _fx is not None: [np.save(a, x.astype(np.float32)) for a, x in zip(p, (Y.L, Y.R, *_fx))]; solta()
+    P_ = [np.load(a, mmap_mode='r') for a in p]; n = int(TT * SR); vz = np.zeros(n + SR, np.float32); IRS = salas()
+    for i in range(N_CENAS): a = voz_eq(f'{TP.S}voz/{lg}2/{i:03d}.flac'); k = int(TP.TI[i] * SR); vz[k:k + len(a)] += a[:len(vz) - k].astype(np.float32)
+    vz = vz[:n]; fo = int(1.2 * SR); pico = 0.; sv = se = ns = 0.; ec = np.zeros(N_CENAS); nc = np.zeros(N_CENAS); ini = np.array([I[i] for i in range(N_CENAS)]) * SR
+    with sf.SoundFile(f'{TP.S}seg/mix_{lg}.wav', 'w', SR, 2, 'PCM_16') as w:
+        for a in range(0, n, bl * SR):
+            b = min(n, a + bl * SR); a0, b0 = max(0, a - antes * SR), min(n, b + depois * SR); g = lambda x: np.asarray(x[a0:b0], float); o, sp = mistura(g(vz), (g(P_[0]), g(P_[1])), (g(P_[2]), g(P_[3])), IRS, baixa, mus); o, sp = o[a - a0:b - a0], sp[a - a0:b - a0]; v = np.asarray(vz[a:b], float)
+            if b > n - fo: r = np.clip((n - np.arange(a, b)) / fo, 0, 1); o *= r[:, None]
+            o = np.tanh(o * 1.1) / 1.1; w.write(o); pico = max(pico, np.abs(o).max()); e = o[:, 0] - v; s = sp > .6; sv += (v[s] ** 2).sum(); se += (e[s] ** 2).sum(); ns += s.sum(); q = np.searchsorted(ini, np.arange(a, b), 'right') - 1; ec += np.bincount(q.clip(0), e ** 2, N_CENAS); nc += np.bincount(q.clip(0), None, N_CENAS)
+    db = lambda x: 10 * np.log10(x + 1e-18); print(lg, 'voz', round(db(sv / ns), 1), 'cama sob a voz', round(db(se / ns), 1), 'pico', round(pico, 2), 'dur', round(T, 1)); print('cama por cena (dB):', ' '.join(f'{i}:{db(x / max(1, m)):.0f}' for i, (x, m) in enumerate(zip(ec, nc))))
+def solta():
+    global _fx
+    _fx = None; Y.L = Y.R = np.zeros(1, np.float32)
+remixa = mixa_blocos   # `python3 -c "from somlib import *; remixa()"`: outra dosagem sem sintetizar de novo
 def mixa(baixa=None, mus=1.05):
     """junta voz + música + efeitos; a música abaixa sozinha sob a voz. Alvo impresso: cama 8 a 10 dB abaixo da voz."""
-    baixa = (.62 if LACO else .55) if baixa is None else baixa; mu = (Y.L.copy(), Y.R.copy()); m_ = int(round(T * SR)); n = int(TT * SR); vz = np.zeros(n + SR)
+    baixa = (.62 if LACO else .55) if baixa is None else baixa
+    if not LACO: return mixa_blocos(baixa, mus)
+    mu = (Y.L.copy(), Y.R.copy()); m_ = int(round(T * SR)); n = int(TT * SR); vz = np.zeros(n + SR)
     for i in range(N_CENAS): a = voz_eq(f'{TP.S}voz/{lg}2/{i:03d}.flac'); k = int(TP.TI[i] * SR); vz[k:k + len(a)] += a[:len(vz) - k]
     vz = vz[:n]; volta = lambda x: x[:m_] + np.pad(x[m_:], (0, max(0, 2 * m_ - n)))[:m_] if LACO and not FECHA else x[:m_] if LACO else x   # o que passa do fim cai no começo
     base = np.tile(vz[:m_], 2)[:n] if LACO else vz; sp = lp(np.clip(np.sqrt(lp(base ** 2, 5).clip(0)) / .05, 0, 1), 3).clip(0, 1)[:m_ if LACO else n]; ir, IR = salas(); out = []

@@ -7,3 +7,10 @@
 
 O texto dos versículos vem do arquivo da Bíblia (ACF, github.com/thiagobodruk/bible), nunca é digitado à mão.
 Precisa de Pillow e das fontes Liberation Serif e Nimbus Sans (`apt install fonts-urw-base35`).
+
+## Reels
+
+    python3 reels.py reels-01.json saida-reels
+
+Vídeos estáticos de 7 s, sem som: a música é escolhida no aplicativo do Instagram.
+A fonte em `fontes/` é a Source Serif 4 (licença SIL OFL 1.1).

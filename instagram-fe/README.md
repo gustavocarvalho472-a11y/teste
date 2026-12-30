@@ -17,7 +17,8 @@ A fonte em `fontes/` é a Source Serif 4 (licença SIL OFL 1.1).
 
 ## Virada e fila
 
-    node virada.js saida-virada
+    node colagem.js saida-colagem
 
-Carrossel de ano novo em ilustração vetorial própria. `fila.json` traz os posts de imagem com data, hora e legenda.
-A fonte Crimson Text também usa a licença SIL OFL 1.1.
+Carrossel de ano novo em colagem. `fila.json` traz os posts de imagem com data, hora e legenda.
+As fotos recortadas em `colagem/` vêm do Burst (Shopify), com uso comercial liberado.
+As fontes Inter Tight e Pinyon Script usam a licença SIL OFL 1.1.

@@ -14,3 +14,10 @@ Precisa de Pillow e das fontes Liberation Serif e Nimbus Sans (`apt install font
 
 Vídeos estáticos de 7 s, sem som: a música é escolhida no aplicativo do Instagram.
 A fonte em `fontes/` é a Source Serif 4 (licença SIL OFL 1.1).
+
+## Virada e fila
+
+    node virada.js saida-virada
+
+Carrossel de ano novo em ilustração vetorial própria. `fila.json` traz os posts de imagem com data, hora e legenda.
+A fonte Crimson Text também usa a licença SIL OFL 1.1.

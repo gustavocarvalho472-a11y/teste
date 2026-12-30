@@ -7,7 +7,7 @@ NOME = 'B1'
 TITULO = 'Por que Deus escondeu o corpo de Moisés?'
 FLUI = True   # a voz lê a frase inteira; só || faz pausa
 CAPITULOS = {0: ('The question', 'A pergunta'), 1: ('Sixteen Hebrew Words', 'Dezesseis palavras em hebraico'), 2: ('The Child Somebody Hid', 'O menino que alguém escondeu'), 3: ('The Day Moses Was Told No', 'O dia em que Moisés ouviu um não'), 4: ('The Mountain', 'O monte'), 5: ('The Fight Over the Body', 'A briga pelo corpo'), 6: ('What the Devil Wanted', 'O que o diabo queria'), 7: ('The Funeral', 'O enterro'), 8: ('The Other Side of the River', 'O outro lado do rio'), 9: ('So Why Did God Hide Him?', 'Então, por que Deus escondeu?')}
-FALA_PT = {}
+FALA_PT = {'vayyikbor': 'vaicbór', 'Vayyikbor': 'Vaicbór', 'yada': 'iadá', 'taman': 'tamán', 'Avarim': 'Avarím', 'karan': 'karán', 'nachash nechoshet': 'narrách nerróchet', 'vayyit\'abber': 'vaitabér'}
 FALA_EN = {'vˈeɪjɪkbɚ': 'vˌɑjikbˈɔːɹ', 'jˈɑːdə': 'jɑdˈɑː', 'tsˈæfən': 'tsɑfˈɑːn', 'tˈɛvə': 'teɪvˈɑː', 'mˈɑːʃeɪ': 'moʊʃˈɛ', 'vˈeɪjæk': 'vɑjˈɑːk', 'tˈæmən': 'tɑmˈɑːn', 'ˈævɑːɹɹɪm': 'ɑvɑɹˈiːm', 'ˈævɑːɹ': 'ɑvˈɑːɹ', 'ˈɛbɹə': 'ɛbɹˈɑː', 'vˈeɪjɪtˌæbɚ': 'vˌɑjitɑbˈɛɹ', 'ˈæl pˈaɪ ˈædənˌaɪ': 'ˌɑl pˈiː ˌɑdoʊnˈaɪ', 'sˈeɪtən ɪz æn ˈɔːɹ': 'sɑtˈɑːn ɪz æn ˈɔːɹ', 'lɛsˈɪtnoʊ': 'ləsitnˈoʊ', 'nˈætʃæʃ nˈɛtʃɑːʃɪt': 'nɑxˈɑːʃ nəxˈoʊʃɛt', 'ɹˈɛə': 'ɹˈeɪə', 'jɛhˈɑːʃjuːə': 'jəhoʊʃˈuːə', 'jˈɛshjuːə': 'jəʃˈuːə', 'tˈæbɚ': 'tˈeɪbɚ'}   # hebraico falado; Tabor só aqui, em geral estragaria 'tabernacle'
 R = [
  # ---------------------------------------------------------------- 0

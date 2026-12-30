@@ -39,10 +39,22 @@ marcus rashford, rashford, ruben amorim, manchester united, man utd, pochettino,
 Who ruined United: Amorim, Rashford, or the people above them? 👇
 ```
 
-## Atualizar depois do jogo de 30/12
-- Frase do resultado no veredito.
-- "United are one point above the bottom three" e "17th" (bloco Stay or go).
-- "Right now, it's one" (contagem), "two assists and a goal in three games" e "last Sunday" (continua certo até 02/01).
+## Publicado
+No ar desde a madrugada de 30/12/2026 (https://youtu.be/KZ-qIeLpkwI), antes do jogo do Sunderland. O dono usou o título **Amorim Preferred a 63-Year-Old to Rashford. Now Look at United** e uma thumb feita por ele (os dois em preto e branco, de perfil, gritando; RUINED em amarelo; Old Trafford ao fundo). 107 visualizações em 20 h. A versão com a frase do jogo não foi renderizada: o YouTube não troca o arquivo de um vídeo publicado.
+
+**Contagem prometida:** 2 gols (Forest 27/12, Sunderland 30/12). United 2-0 Sunderland: Rashford aos 2 min, passe dele para o Bruno aos 67; United em 15º, 17 pontos, 4 acima da zona; gol ou passe nos últimos 4 jogos (theScore, GOAL, TNT Sports). Próximo jogo: Brighton, sábado 02/01.
+
+### Atualização para o comentário fixado
+```
+UPDATE, 30 December: Man United 2-0 Sunderland. Rashford scored after two minutes and set up Bruno's goal. The count is now 2, and United are up to 15th.
+
+So who ruined United: Amorim, Rashford, or the people above them? 👇
+```
+
+### Linha para pôr no começo da descrição
+```
+Update (30 December): Rashford scored again in the 2-0 win over Sunderland. The count is now 2.
+```
 
 ## Notas
 - Subir como **não listado** e esperar a verificação de direitos: há lances de TV de até 3 s (Premier League, La Liga) sem o som da transmissão, e cerca de 25 s de fala do estúdio e do podcast da Sky.

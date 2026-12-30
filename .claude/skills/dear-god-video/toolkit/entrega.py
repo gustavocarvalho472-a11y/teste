@@ -8,11 +8,11 @@ NOME = getattr(RT, 'NOME', 'video') + ('_short' if LACO else ''); F = S + f'out/
 FF = ['ffmpeg', '-nostdin', '-y', '-v', 'error']
 def log(*a): return subprocess.run(['ffmpeg', '-nostdin', '-hide_banner', *a, '-f', 'null', '-'], capture_output=True, text=True).stderr
 def junta():
-    v, a = S + f'seg/mudo_{LANG}.mp4', S + f'seg/mix_{LANG}.wav'; kb = int(min(max(2300 if LANG == 'en' else 1300, min(5600 if LACO else 5000, 150e6 * 8 / FIM / 1000 - 260)), 503e6 * 8 / FIM / 1000 - 200))   # até ~150 MB nos vídeos de até 8 min; nos longos vale o piso, senão o grão vira borrão; e nunca acima de 480 MiB, porque o chat recusa arquivo de mais de 500 MiB
+    v, a = S + f'seg/mudo_{LANG}.mp4', S + f'seg/mix_{LANG}.wav'; kb = int(min(max(2300 if LANG == 'en' else 1300, min(5600 if LACO else 5000, 150e6 * 8 / FIM / 1000 - 260)), 388e6 * 8 / FIM / 1000 - 200))   # até ~150 MB nos vídeos de até 8 min; nos longos vale o piso, senão o grão vira borrão; e nunca acima de 370 MiB: o chat recusou 480 dizendo que o limite era 400
     if LACO:   # ganho fixo: normalização dinâmica deixaria o volume diferente nas duas pontas do laço
         g = -14 - float(re.findall(r'I:\s+(-?[\d.]+) LUFS', log('-stream_loop', '2', '-i', a, '-af', 'ebur128'))[-1]); af = f'volume={g:.2f}dB,alimiter=limit=0.84:level=false'
     else: af = 'loudnorm=I=-14:TP=-1.5:LRA=11'
-    subprocess.run(FF + ['-i', v, '-i', a, '-map', '0:v', '-map', '1:a', '-vf', 'hqdn3d=1:1:4:4', '-c:v', 'libx264', '-preset', 'medium' if LANG == 'en' else 'veryfast', '-b:v', f'{kb}k', '-maxrate', f'{kb * 2}k', '-bufsize', f'{kb * 3}k', '-pix_fmt', 'yuv420p', '-af', af, '-ar', '48000', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', F], check=True); print('VÍDEO PRONTO', F, os.path.getsize(F) // 10 ** 6, 'MB')
+    subprocess.run(FF + ['-i', v, '-i', a, '-map', '0:v', '-map', '1:a', '-vf', 'hqdn3d=1:1:4:4', '-c:v', 'libx264', '-preset', ('slow' if FIM > 900 else 'medium') if LANG == 'en' else 'veryfast', '-b:v', f'{kb}k', '-maxrate', f'{kb * 2}k', '-bufsize', f'{kb * 3}k', '-pix_fmt', 'yuv420p', '-af', af, '-ar', '48000', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', F], check=True); print('VÍDEO PRONTO', F, os.path.getsize(F) // 10 ** 6, 'MB')
 def legenda():
     f = lambda t: f'{int(t // 3600):02d}:{int(t // 60 % 60):02d}:{int(t % 60):02d},{int(t * 1000 % 1000):03d}'; o = []; nao = 'the a an of and in to or that who what at by from o os as de da do das dos e em um uma que com no na por para se'.split()
     for i in range(N):

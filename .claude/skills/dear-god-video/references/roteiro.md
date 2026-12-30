@@ -61,7 +61,7 @@ Siga a estrutura, nunca as frases dele: repetir texto de outro canal põe a mone
 
 ## Formato do arquivo
 ```python
-(capítulo, EN, PT, ideia de imagem, tipo de cena, som)
+(capítulo, EN, PT, ideia de imagem, tipo de cena, som[, hebraico])
 ```
 - Uma linha = uma cena, de 5 a 15 s. Um vídeo de 15 min tem perto de 85.
 - `FLUI = True` (padrão): `|` troca a frase **na tela** e a voz segue sem parar; `||` é a única pausa. Use `|` à vontade para o texto acompanhar a fala. Sem `FLUI`, a voz corta a cada `|`, como no A1 e no B4.
@@ -73,3 +73,10 @@ Siga a estrutura, nunca as frases dele: repetir texto de outro canal põe a mone
 - O português é adaptado para soar falado, não traduzido palavra por palavra.
 
 Antes de mostrar ao usuário, rode `dg P falas` (tamanho, custo e ritmo) e `dg P leitura` (página com o texto corrido para ele ler no celular). Mande junto uma prova em áudio dos primeiros 2 ou 3 minutos nas duas línguas (`dg P kokoro en 0 16`): travado se descobre ouvindo. Confira: cada promessa foi paga? a resposta do título está lá, com fonte? dá para cortar 10%?
+
+## Hebraico no roteiro (B1)
+- Escolha 3 ou 4 palavras-guia que atravessam a história e voltam com outro sentido. É isso que segura meia hora; palavra solta é curiosidade.
+- Confira a forma exata no texto massorético (npm `morphhb`, CC-BY, com lema por palavra) antes de dizer "só aparece aqui" ou "é a mesma palavra". Se os dicionários separam duas raízes parecidas, diga isso na narração.
+- No `roteiro.py`, a 7ª coluna opcional é o hebraico daquela cena: `[(palavra, como se lê, en, pt)]`. Ela vira `HEB` e aparece como cartão no `ROTEIRO.html`.
+- Pronúncia: a voz inglesa lê hebraico errado. Liste o som que ela daria com `k.tokenizer.phonemize` e corrija em `FALA_EN` (exemplos no B1).
+- Duração: 4.700 palavras em inglês com o Michael dão perto de 30 minutos.

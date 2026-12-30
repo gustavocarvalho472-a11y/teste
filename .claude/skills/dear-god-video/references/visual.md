@@ -64,7 +64,7 @@ O B4 inteiro está em `dear-god/B4-giants/` no repositório (86 cenas em `cenas1
 |---|---|
 | Água viva, com a estátua saindo dela | `agua(c, t, y)`, `gig(…)`, cena 1; olho aceso com `olho(…)` |
 | Gente em silhueta: fila andando, tremendo, um contra três | `homem`, `duna`, `yduna`, cenas 2, 41, 75 |
-| Grego com acento e hebraico gravado na pedra | `antigo(c, s, x, y, tam, 'hebraico')`, cenas 42 e 48 |
+| Grego com acento | `antigo(c, s, x, y, tam, 'grego')`. Para hebraico, use `hebraico.py`, abaixo |
 | Página com uma linha arrancada; duas colunas, uma com tarja | cenas 4, 45, 48 |
 | Lista numerada de teorias, cada uma com cor própria | cenas 15 a 25 |
 | Mesma imagem que volta com outro sentido | cenas 33 e 74 (três irmãos), 37 e 66 |
@@ -72,6 +72,20 @@ O B4 inteiro está em `dear-god/B4-giants/` no repositório (86 cenas em `cenas1
 | Nome atrás do busto, com contorno onde a cabeça cobre | `calebe_(…)` em `cenas2.py` |
 | Palavra que vira pó | `po(…)` em `cenas4.py`, cena 80 |
 | Régua de altura, comparação de tamanhos | cenas 52 e 53 |
+
+## Hebraico que se monta e se desmonta
+O usuário pediu: "na edição você coloca o texto hebraico, vai destrinchando". A peça está em `toolkit/hebraico.py` (`from hebraico import *`) e os exemplos em `dear-god/B1-moses/cenas_heb.py`. Ela posiciona vogais e pontos certo, coisa que `antigo` não faz.
+
+| Quero… | Peça | Exemplo |
+|---|---|---|
+| Palavra que se escreve, contorno e depois tinta | `heb(c, s, x, y, tam, p=pr(t, t0, 1.2), foil=True)` | todas |
+| Abrir a palavra em pedaços com o significado embaixo | `desmonta(...)`, ou `heb(vaos=…, cores=…)` + `rotulo(...)` | `h_enterrou` |
+| Versículo inteiro acendendo da direita para a esquerda | `hverso(c, t, versiculo, tempos, xr, y, tam, maxw)` | `h_verso` |
+| Raiz que muda de palavra: as letras viajam | `heb` devolve a caixa de cada letra | `h_eco` |
+| A palavra vira objeto (ponte, muro) | `h_atravessar`, `h_muro` | |
+| Palavras-guia do vídeo no rodapé | `fio4(c, t, n, t0)`; troque `GUIA` em cada vídeo | `h_atravessar` |
+
+Regras: letra 0 é a da direita. A palavra em português ou inglês fica do lado oposto, com pelo menos 40 px de folga. Uma palavra hebraica por ideia, sempre com o som e o sentido juntos: quem assiste não lê hebraico, ele **vê** a letra se mexer. A mesma raiz tem a mesma cor e a mesma nota musical no vídeo inteiro.
 
 ## Arte
 - `obras.py` do modelo explica o formato. O acervo (`toolkit/acervo.json`) já traz estátuas `m_*` mulheres, `a_*` anjos, `g_*` gigantes e homens, `s_*` sereias, e gravuras.

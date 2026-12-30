@@ -31,5 +31,6 @@ Se o próximo ainda não existe, a fala promete o tema e o link entra quando ele
 - B4: a tese apareceu quando a pergunta virou do avesso: não "como os gigantes atravessaram a água", e sim "por que dez homens os trouxeram de volta". Procure essa virada antes de escrever.
 - B4: pedir um número de 1 a 5 no começo ("keep count") e cobrar no fim dá motivo para ficar e comentário fácil.
 - B1: o usuário achou o primeiro roteiro travado, com cara de IA (frases curtas em sequência). O que resolveu: frase que respira, conversa com quem ouve, e o hebraico destrinchado na tela. Ele aprovou os 30 min depois de ver uma amostra de 80 s; em vídeo longo, mostre a amostra antes de renderizar tudo.
+- B1 capa: a versão do ChatGPT com o rosto grande de Moisés, a mão em brasa e o fio de luz ficou muito mais forte que a nossa, de corpo inteiro. O briefing que funcionou: contexto, emoção, o instante antes do toque, o que evitar, prompt. A letra saiu estreita, tipo Impact; no próximo prompt, peça "wide geometric sans like Gotham Ultra, not condensed".
 - B1: render de 30 min leva perto de 1h50 por língua em 4 núcleos, e a montagem final mais 20 min. Não rode outra coisa pesada junto.
 - B4: `kw(…, 'e')` em português também acha "é"; use palavra única. Figura preta sobre fundo escuro some na capa: acenda a silhueta.

@@ -125,7 +125,7 @@ Keep everything the same. Only fix this:
 ## Na hora de postar
 - Público: "não é conteúdo para crianças". Categoria: Educação. Idioma do vídeo: inglês.
 - Legenda: suba `B1_en.srt` em Legendas > Inglês > Enviar arquivo > Com marcação de tempo.
-- Tela final (últimos 12 s): vídeo no retângulo da esquerda (o dos gigantes, até o próximo sair) e botão de inscrição no círculo da direita.
+- Tela final (últimos 11 s, a partir de 29:32): vídeo no retângulo da esquerda (o dos gigantes, até o próximo sair) e botão de inscrição no círculo da direita.
 - Volte ao vídeo dos gigantes e aponte a tela final e o comentário fixado para este: ele termina prometendo este tema.
 - Nos dois Shorts, em "Vídeo relacionado", escolha o vídeo longo. É o que transforma a curiosidade em visualização dele, porque nenhum dos dois dá a resposta.
 - Ordem: vídeo longo primeiro, Short 1 no mesmo dia, Short 2 no dia seguinte.

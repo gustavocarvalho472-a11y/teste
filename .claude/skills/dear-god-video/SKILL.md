@@ -18,7 +18,7 @@ Fale com o usuário em português do Brasil, curto e direto. O vídeo é em ingl
 4. Capa (2 ou 3 versões para teste A/B) e legenda `.srt` em inglês.
 5. Título, descrição, tags e comentário fixado, **cada um no seu bloco de código**.
 
-Os vídeos vão **no chat**, com SendUserFile: ele compartilha dali direto no YouTube. Arquivo de 160 MB já passou.
+Os vídeos vão **no chat**, com SendUserFile: ele compartilha dali direto no YouTube. O limite do chat é 500 MiB por arquivo; o `junta` já para em 480.
 
 ## Caminho
 

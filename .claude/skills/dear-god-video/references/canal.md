@@ -11,7 +11,7 @@ Duas séries em ordem alternada (A1, B1, A2, B2…), todas com o mesmo visual, p
 | A3 | What Happened to Mary Magdalene After the Resurrection? | SHE VANISHED | "She disappeared. The men who condemned Him did not." → A4 | |
 | A4 | What Happened to the Men Who Condemned Jesus? | THEY PAID? | | |
 | A5 | What Happened to Bathsheba After David Died? | AFTER DAVID | | |
-| B1 | Why Did God Hide the Body of Moses? | SATAN WANTED IT (reserva: NO GRAVE) | "There's another grave missing in the Bible… What happened to Eve?" → A2 | roteiro de 30 min com hebraico na tela (o usuário pediu mais fundo e mais versículos), com amostra de 80 s, esperando aprovação |
+| B1 | Why Did God Hide the Body of Moses? | SATAN WANTED IT (reserva: NO GRAVE) | "There's another grave missing in the Bible… What happened to Eve?" → A2 | pronto: 30 min com hebraico na tela, dois Shorts de curiosidade, capas e textos entregues |
 | B2 | Who Was Cain's Wife? The Answer Is in Genesis | ONLY 4 PEOPLE? | "But go back one page. Who was God talking to?" → B3 | |
 | B3 | "Let Us Make Man": Who Was God Talking To? | WHO IS "US"? | | |
 | B4 | The Flood Killed the Giants. Why Did They Come Back? | STILL HERE | "God hid the grave. Why?" → B1 | pronto, com Short, capas e textos entregues (voz Kokoro Michael) |
@@ -30,4 +30,6 @@ Se o próximo ainda não existe, a fala promete o tema e o link entra quando ele
 - B4: a voz foi a grátis (Kokoro, Michael), escolhida pelo usuário depois de ouvir um teste com tratamento de corpo e presença. Custo zero de voz.
 - B4: a tese apareceu quando a pergunta virou do avesso: não "como os gigantes atravessaram a água", e sim "por que dez homens os trouxeram de volta". Procure essa virada antes de escrever.
 - B4: pedir um número de 1 a 5 no começo ("keep count") e cobrar no fim dá motivo para ficar e comentário fácil.
+- B1: o usuário achou o primeiro roteiro travado, com cara de IA (frases curtas em sequência). O que resolveu: frase que respira, conversa com quem ouve, e o hebraico destrinchado na tela. Ele aprovou os 30 min depois de ver uma amostra de 80 s; em vídeo longo, mostre a amostra antes de renderizar tudo.
+- B1: render de 30 min leva perto de 1h50 por língua em 4 núcleos, e a montagem final mais 20 min. Não rode outra coisa pesada junto.
 - B4: `kw(…, 'e')` em português também acha "é"; use palavra única. Figura preta sobre fundo escuro some na capa: acenda a silhueta.

@@ -8,7 +8,7 @@ NOME = getattr(RT, 'NOME', 'video') + ('_short' if LACO else ''); F = S + f'out/
 FF = ['ffmpeg', '-nostdin', '-y', '-v', 'error']
 def log(*a): return subprocess.run(['ffmpeg', '-nostdin', '-hide_banner', *a, '-f', 'null', '-'], capture_output=True, text=True).stderr
 def junta():
-    v, a = S + f'seg/mudo_{LANG}.mp4', S + f'seg/mix_{LANG}.wav'; kb = int(max(2300 if LANG == 'en' else 1300, min(5600 if LACO else 5000, 150e6 * 8 / FIM / 1000 - 260)))   # até ~150 MB nos vídeos de até 8 min; nos longos vale o piso (30 min = ~550 MB em inglês), senão o grão vira borrão
+    v, a = S + f'seg/mudo_{LANG}.mp4', S + f'seg/mix_{LANG}.wav'; kb = int(min(max(2300 if LANG == 'en' else 1300, min(5600 if LACO else 5000, 150e6 * 8 / FIM / 1000 - 260)), 503e6 * 8 / FIM / 1000 - 200))   # até ~150 MB nos vídeos de até 8 min; nos longos vale o piso, senão o grão vira borrão; e nunca acima de 480 MiB, porque o chat recusa arquivo de mais de 500 MiB
     if LACO:   # ganho fixo: normalização dinâmica deixaria o volume diferente nas duas pontas do laço
         g = -14 - float(re.findall(r'I:\s+(-?[\d.]+) LUFS', log('-stream_loop', '2', '-i', a, '-af', 'ebur128'))[-1]); af = f'volume={g:.2f}dB,alimiter=limit=0.84:level=false'
     else: af = 'loudnorm=I=-14:TP=-1.5:LRA=11'

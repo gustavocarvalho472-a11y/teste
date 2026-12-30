@@ -88,6 +88,7 @@ def c73(c, t, d):
     fundo(c, 'vermelho', t, 1.14); shade(c, 'b', .5, '#3A0608', .5); peq(c, L('like a prosecutor walking into court', 'como um promotor entrando no tribunal'), 960, 960, t, kw(73, 'prosecutor', 'promotor') - .2, 62, 400, al='c', fam='G', sh=1.2)
     for j in range(3): t0 = z - .15 + j * .2; q = pr(t, t0, .2); q > 0 and (c.save(), c.translate(460 + j * 500, 620), c.scale(mix(1.8, 1, expo(q)), mix(1.8, 1, expo(q))), text(c, 'I' * (j + 1), 0, 120, 480, 900, IVORY, 'c', .02, a=cl(q * 2), sh=1.2, mode='none'), c.restore())
     pal(c, L('THREE CHARGES', 'TRÊS ACUSAÇÕES'), 960, 200, 130, 1600, t, z - .1, 'c', sh=1.2)
+    t < z and (peq(c, L('the devil came with', 'o diabo chegou com'), 960, 170, t, kw(73, 'devil', 'diabo') - .3, 84, 300, al='c', sh=1.3, sai=z - .25), c.save(), c.translate(960, 640), est(c, 'bes', 0, 560, 860, escuro=.35, a=pr(t, e, .5) * (1 - pr(t, z - .35, .3))), c.restore())
 def c74(c, t, d):
     k = tk(74); fundo(c, 'noite', t, 1.13); glow(c, 1400, 760, 800, '#C2410C', .5); q = expo(pr(t, .1, 1.2)); text(c, '1', 90, 900, 900, 900, VERM, sh=1.2, a=pr(t, .05, .2), mode='none'); mao_(c, 1430, 1500 - 160 * q - 10 * t, 1330, rot=-6 + 2 * math.sin(t)); peq(c, L('the body belongs to me', 'o corpo é meu'), 720, 210, t, kw(74, 'body', 'corpo') - .1, 84, 400, fam='G', sh=1.4); peq(c, L('because I’m the lord of', 'porque eu sou o senhor da'), 720, 330, t, kw(74, 'lord', 'senhor') - .3, 58, 300, sh=1.4); pal(c, L('MATTER', 'MATÉRIA'), 700, 560, 240, 1100, t, k, sh=1.4)
 def c75(c, t, d):
@@ -166,7 +167,7 @@ def c86(c, t, d):
 def c87(c, t, d):
     e, k, z = ts(87, 1) - .1, tk(87), tk(87, 1); 
     if t < e:
-        fundo(c, 'vinho', t, 1.13); h1, h2 = kw(87, 'nachash', 'nachash') - .15, kw(87, 'nechoshet', 'nechoshet') - .15; fr = GOLD; heb(c, 'נָחָשׁ', 1250, 420, 330, 720, cor=IVORY, cores={0: fr, 1: fr, 2: fr}, sh=1, p=pr(t, h1, .8)); heb(c, 'נְחֹשֶׁת', 1250, 840, 330, 720, cor=IVORY, cores={0: fr, 1: fr, 2: fr}, sh=1, p=pr(t, h2, .8)); pal(c, 'NACHASH', 120, 330, 130, 700, t, h1 + .05, color=FOIL); peq(c, L('snake', 'cobra'), 126, 430, t, kw(87, 'snake', 'cobra'), 78, 400, fam='G'); pal(c, 'NECHOSHET', 120, 750, 130, 700, t, h2 + .05, color=FOIL); peq(c, 'bronze', 126, 850, t, kw(87, 'bronze', 'bronze'), 78, 400, fam='G'); return
+        fundo(c, 'vinho', t, 1.13); peq(c, L('in Hebrew it even', 'em hebraico chega a'), 960, 360, t, .1, 84, 300, al='c', sai=kw(87, 'nachash', 'nachash') - .4); pal(c, L('RHYMES', 'RIMAR'), 960, 680, 330, 1600, t, k, 'c', foil=True, sh=1.2, sai=kw(87, 'nachash', 'nachash') - .4); h1, h2 = kw(87, 'nachash', 'nachash') - .15, kw(87, 'nechoshet', 'nechoshet') - .15; fr = GOLD; heb(c, 'נָחָשׁ', 1250, 420, 330, 720, cor=IVORY, cores={0: fr, 1: fr, 2: fr}, sh=1, p=pr(t, h1, .8)); heb(c, 'נְחֹשֶׁת', 1250, 840, 330, 720, cor=IVORY, cores={0: fr, 1: fr, 2: fr}, sh=1, p=pr(t, h2, .8)); pal(c, 'NACHASH', 120, 330, 130, 700, t, h1 + .05, color=FOIL); peq(c, L('snake', 'cobra'), 126, 430, t, kw(87, 'snake', 'cobra'), 78, 400, fam='G'); pal(c, 'NECHOSHET', 120, 750, 130, 700, t, h2 + .05, color=FOIL); peq(c, 'bronze', 126, 850, t, kw(87, 'bronze', 'bronze'), 78, 400, fam='G'); return
     q = pr(t, z - .8, 1.2); fundo(c, 'oxido', t, 1.13); serp(c, 1660, 1000, 760, t, 1, ('#E0A050', '#8A5020', '#2A1206')); shade(c, 'l', .6); shade(c, 'b', .5); text(c, '+' + str(conta(0, 500, q)), 104, 700, 520, 900, IVORY, tr=-.05, sh=1.2, foil=True, a=pr(t, z - .9, .2), mode='none'); peq(c, L('it did its job', 'cumpriu o papel dela'), 116, 220, t, e, 66, 400, fam='G', sh=1.4); peq(c, L('years go by', 'anos se passam'), 116, 840, t, z + .3, 90, 600, sh=1.4)
 def c88(c, t, d):
     k = tk(88); a = kw(88, 'finds', 'descobre') - .2; fundo(c, 'brasa', t, 1.14); escurece(c, .3)
@@ -202,11 +203,11 @@ def c92(c, t, d):
         else: pal(c, 'PEOR', 104, 420, 270, 860, t, kw(92, 'peor', 'peor') - .05, sh=1.4); peq(c, L('where Israel had already', 'onde Israel já tinha'), 116, 560, t, k - .9, 58, 300, sh=1.4); pal(c, L('FALLEN', 'CAÍDO'), 104, 780, 220, 860, t, k, color=VERM, sh=1.4)
         return
     if t < e:
-        fundo(c, 'vinho', t, 1.13); escurece(c, .25); ap = pr(t, n + .2, 1.7); 
+        fundo(c, 'vinho', t, 1.13); escurece(c, .25); ap = pr(t, n + .2, 1.7);
         for j in range(60):
             for m in range(20):
                 v = ((j * 37 + m * 91) % 1200) / 1200; on = v > ap; x, y = 60 + j * 30.6, 70 + m * 30; c.drawCircle(x, y, 7 if on else 5, P('#FFB347' if on else '#5A1A14', .95 if on else .6))
-        shade(c, 'b', .9, k=.55); pal(c, mil(24000), 100, 1000, 330, 1200, t, n, sh=1.3); peq(c, L('people die', 'pessoas morrem'), 1810, 990, t, kw(92, 'die', 'morrem') - .1, 72, 400, al='r', fam='G', sh=1.4); return
+        shade(c, 'b', .9, k=.55); peq(c, L('Numbers 25', 'Números 25'), 116, 790, t, b + .1, 66, 400, FOIL, fam='G', sh=1.4, sai=n - .35); pal(c, L('THE GOD OF PEOR', 'O DEUS DE PEOR'), 104, 960, 150, 1500, t, kw(92, 'god', 'deus') - .1, sh=1.4, sai=n - .35); pal(c, mil(24000), 100, 1000, 330, 1200, t, n, sh=1.3); peq(c, L('people die', 'pessoas morrem'), 1810, 990, t, kw(92, 'die', 'pessoas') - .1, 72, 400, al='r', fam='G', sh=1.4); return
     u = t - e; fundo(c, 'papel', t, 1.12); heb(c, 'זִבְחֵי מֵתִים', 1700, 380, 290, 700, cor='#7E1210', al='r', p=pr(t, e + .1, 1.)); peq(c, 'zivchei metim', 200, 330, t, e + .3, 72, 400, '#2A0A08', sh=0, fam='G'); s = SEG[92][3]; w = VOZ[92]['words']; i0 = next(j for j in range(s[0], s[1]) if w[j][2].lower().strip('"“').startswith(L('ate', 'comeram'))); verso(c, t, 92, i0, s[1], 200, 650, 130, 1500, lh=1.3, aspas=False); fonte(c, u, L('PSALM 106:28', 'SALMO 106:28'), 'B', 200, 1000)
 def c93(c, t, d):
     a, e, k = ts(93, 1) - .1, ts(93, 2) - .1, tk(93); g = kw(93, 'greatest', 'maior'); v_ = kw(93, 'valley', 'vale') - .1; ac = kw(93, 'across', 'frente') - .1; fundo(c, 'noite', t, 1.13); ceu(c, t); s = serra(t, 560, .6); m = skia.Path(s); m.lineTo(W, H); m.lineTo(0, H); m.close(); c.drawPath(m, P('#1A0A06')); duna(c, 740, '#120604', 1.2, 26)

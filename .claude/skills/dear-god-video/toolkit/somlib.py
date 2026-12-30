@@ -2,7 +2,7 @@
 Ordem num som.py: from somlib import * → efeitos presos às palavras → musica() → camas/ostinatos → mixa()"""
 import os, subprocess, numpy as np, soundfile as sf, synth as Y
 from synth import *
-from scipy.signal import fftconvolve
+from scipy.signal import oaconvolve as fftconvolve   # por blocos: mesmo resultado e pouca memória, que um vídeo de 30 min não cabe na FFT inteira
 import tempo as TP
 # no laço (LACO) sobram 6 s para as caudas do som, que voltam para o começo
 SR = 44100; T = TP.FIM; LACO = TP.LACO; TT = T + 6 if LACO else T; Y.setup(TT); lg = TP.LANG; I = TP.INI; SEG = TP.SEG; N_CENAS = TP.N

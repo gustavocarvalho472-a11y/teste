@@ -13,6 +13,12 @@
 4. Salve o JSON do resultado em arquivo e rode `dg P cortar resultado.json` (segundo lote: acrescente o número da primeira cena).
 5. Sem crédito, ou se o usuário preferir: Michael, sem esperar.
 
+**Cartesia (`sonic-3.6`), em teste no B1.** Host `api.cartesia.ai`; a chave fica guardada no ambiente e entra sozinha, sem cabeçalho nosso. Custa 1 crédito por caractere. Plano grátis: 20 mil créditos, 2 pedidos por vez e **sem uso comercial**; para publicar é preciso o Pro (US$ 5, 100 mil). As mais próximas do Brian entre 168 vozes, medindo timbre, altura e variação de tom:
+- Romeo `f688c0a6-dddd-48ba-8246-c099d494a162`: altura, brilho e expressão mais perto dele.
+- Connor `92c41dd4-04aa-45de-8504-a92b40cb8818`: firme, um pouco menos expressivo.
+- Edric `921034a2-aace-4ef7-87b1-b9bc455c9a15`: timbre mais parecido na medida, porém mais escuro; numa das duas gravações a transcrição acusou "Moses" repetido.
+Elas falam rápido (perto de 185 palavras por minuto contra 157 do Brian) e `speed: 0.85` quase não muda. O que funcionou foi `rubberband=tempo=0.93:formant=preserved` no ffmpeg. As amostras do catálogo baixam por `api.cartesia.ai/files/…`, não por `files.cartesia.ai`.
+
 **Nomes na voz grátis:** o Kokoro lê nome bíblico em inglês pela regra comum e erra (dizia "Cál-eb" em vez de "Kêi-leb"). `NOMES_EN` em `toolkit/voz.py` já corrige Caleb, Canaan, Anak, Beth-peor, Zechariah, Nehushtan, Origen, Bashan, Rahab, Ahiman, Sheshai, Ramesses e Joshua. Em roteiro novo, imprima o som de cada nome e das palavras de duas leituras (live, read, lead, wound) com `voz.som_en(k, frase, 'en-us')` **antes de renderizar** e some as correções em `FALA_EN` no `roteiro.py`. A transcrição não acusa esse erro.
 
 Pontue para o ouvido: vírgula respira, ponto derruba o tom, reticências seguram. Número por extenso. Nome estranho: teste a grafia numa fala curta.

@@ -4,6 +4,7 @@
 #   arte busca folha.png "q1" "q2" | arte prepara | arte folha x.png
 #   leitura                    ROTEIRO.html, o texto corrido para ele aprovar
 #   falas                      custo e JSON da voz      | cortar resultado.json [n]
+#   cartesia [custo|ritmo]     voz inglesa paga (sonic-3.6), retoma de onde parou
 #   kokoro pt|en               voz grátis               | alinhar en|pt
 #   quadros en|pt x.png 3 4:.5 | cenas en|pt x.png [cenas]     (cenas = um quadro no fim de cada frase)
 #   meio en|pt x.png a b [2.4] quadros a cada 2,4 s dentro das cenas a..b: acha momento vazio | checa en|pt  confere as deixas das cenas e o som.py em segundos
@@ -29,6 +30,7 @@ lang() { case "${1:-}" in en|pt) export VIDEO_LANG="$1";; *) echo "falta a líng
 case "$E" in
   arte|voz|leitura) python3 "$T/$E.py" "$@";;
   falas|cortar|kokoro|alinhar) python3 "$T/voz.py" "$E" "$@";;
+  cartesia) if [ $# = 0 ]; then python3 "$T/voz_cartesia.py" en; else python3 "$T/voz_cartesia.py" "$@"; fi;;
   quadros) lang "${1:-}"; shift; python3 "$T/render.py" quadros "$@";;
   cenas) lang "${1:-}"; shift; python3 "$T/render.py" folha "$@";;
   meio) lang "${1:-}"; o="$2"; python3 "$T/render.py" quadros "$o" $(python3 - "$VIDEO_LANG" "$3" "$4" "${5:-2.4}" <<'PY'

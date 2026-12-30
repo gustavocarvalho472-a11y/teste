@@ -9,6 +9,13 @@ FLUI = True   # a voz lê a frase inteira; só || faz pausa
 CAPITULOS = {0: ('The question', 'A pergunta'), 1: ('Sixteen Hebrew Words', 'Dezesseis palavras em hebraico'), 2: ('The Child Somebody Hid', 'O menino que alguém escondeu'), 3: ('The Day Moses Was Told No', 'O dia em que Moisés ouviu um não'), 4: ('The Mountain', 'O monte'), 5: ('The Fight Over the Body', 'A briga pelo corpo'), 6: ('What the Devil Wanted', 'O que o diabo queria'), 7: ('The Funeral', 'O enterro'), 8: ('The Other Side of the River', 'O outro lado do rio'), 9: ('So Why Did God Hide Him?', 'Então, por que Deus escondeu?')}
 FALA_PT = {'vayyikbor': 'vaicbór', 'Vayyikbor': 'Vaicbór', 'yada': 'iadá', 'taman': 'tamán', 'Avarim': 'Avarím', 'karan': 'karán', 'nachash nechoshet': 'narrách nerróchet', 'vayyit\'abber': 'vaitabér'}
 FALA_EN = {'vˈeɪjɪkbɚ': 'vˌɑjikbˈɔːɹ', 'jˈɑːdə': 'jɑdˈɑː', 'tsˈæfən': 'tsɑfˈɑːn', 'tˈɛvə': 'teɪvˈɑː', 'mˈɑːʃeɪ': 'moʊʃˈɛ', 'vˈeɪjæk': 'vɑjˈɑːk', 'tˈæmən': 'tɑmˈɑːn', 'ˈævɑːɹɹɪm': 'ɑvɑɹˈiːm', 'ˈævɑːɹ': 'ɑvˈɑːɹ', 'ˈɛbɹə': 'ɛbɹˈɑː', 'vˈeɪjɪtˌæbɚ': 'vˌɑjitɑbˈɛɹ', 'ˈæl pˈaɪ ˈædənˌaɪ': 'ˌɑl pˈiː ˌɑdoʊnˈaɪ', 'sˈeɪtən ɪz æn ˈɔːɹ': 'sɑtˈɑːn ɪz æn ˈɔːɹ', 'lɛsˈɪtnoʊ': 'ləsitnˈoʊ', 'nˈætʃæʃ nˈɛtʃɑːʃɪt': 'nɑxˈɑːʃ nəxˈoʊʃɛt', 'ɹˈɛə': 'ɹˈeɪə', 'jɛhˈɑːʃjuːə': 'jəhoʊʃˈuːə', 'jˈɛshjuːə': 'jəʃˈuːə', 'tˈæbɚ': 'tˈeɪbɚ'}   # hebraico falado; Tabor só aqui, em geral estragaria 'tabernacle'
+# voz do vídeo em inglês: Cartesia, Romeo; citações com Julia (a versão com o Michael ficou em cache/voz_michael)
+CARTESIA = ('f688c0a6-dddd-48ba-8246-c099d494a162', '273f9ef7-9fc2-4def-88bb-ab108c6249ca')
+RITMO = .90   # perto do ritmo do Michael, já aprovado
+DIZ_EN = {'shew': 'show'}
+SOM_EN = {'vayyikbor': 'v|ɑ|j|i|k|ˈ|b|ɔ|ɹ', 'yada': 'j|ɑ|ˈ|d|ɑ', 'tsafan': 't|s|ɑ|ˈ|f|ɑ|n', 'tevah': 't|eɪ|ˈ|v|ɑ', 'Mosheh': 'm|oʊ|ˈ|ʃ|ɛ', 'vayyak': 'v|ɑ|ˈ|j|ɑ|k', 'taman': 't|ɑ|ˈ|m|ɑ|n', 'Avarim': 'ɑ|v|ɑ|ˈ|ɹ|i|m', 'avar': 'ɑ|ˈ|v|ɑ|ɹ', "e'brah": 'ɛ|ˈ|b|ɹ|ɑ', "vayyit'abber": 'v|ɑ|j|i|t|ɑ|ˈ|b|ɛ|ɹ', 'al pi Adonai': 'ɑ|l|ˈ|p|i|ˌ|ɑ|d|oʊ|ˈ|n|aɪ', 'lesitno': 'l|ə|s|i|t|ˈ|n|oʊ', 'nachash': 'n|ɑ|ˈ|h|ɑ|ʃ', 'nechoshet': 'n|ə|ˈ|h|oʊ|ʃ|ɛ|t', "re'a": 'ˈ|ɹ|eɪ|ə', 'Yehoshua': 'j|ə|h|oʊ|ˈ|ʃ|u|ə', 'Yeshua': 'j|ə|ˈ|ʃ|u|ə', 'Tabor': 'ˈ|t|eɪ|b|ɝ', 'peh': 'ˈ|p|eɪ', 'karan': 'k|ɑ|ˈ|ɹ|ɑ|n', 'keren': 'ˈ|k|ɛ|ɹ|ɛ|n', 'Simlai': 's|ɪ|m|ˈ|l|aɪ'}   # hebraico por som
+SOM_CENA = {78: {'satan': 's|ɑ|ˈ|t|ɑ|n'}}   # nesta cena é a palavra hebraica, não o nome
+
 R = [
  # ---------------------------------------------------------------- 0
  (0, 'In the last chapter of Deuteronomy, Moses climbs a mountain alone, looks out over the land he spent *forty years* walking toward, and dies right there.',

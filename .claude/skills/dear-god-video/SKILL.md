@@ -37,7 +37,7 @@ Leia `references/roteiro.md` e escreva `P/roteiro.py` nas duas línguas, em fras
 Leia `references/visual.md`. Procure obras com `dg P arte busca conferir/obras.png "consulta" …`, olhe a folha, preencha `P/obras.py` e rode `dg P arte prepara`. Há 50 obras testadas no acervo.
 
 ### 4. Voz
-Leia `references/som-voz.md`. Português: `dg P kokoro pt` (grátis). Inglês: `dg P kokoro en`, voz Michael, grátis e aprovada pelo usuário no B4. A alternativa é a vidIQ, voz Brian, usada no A1: `dg P falas` calcula o custo e, **com 20 créditos ou mais, diga o total e espere o sim.** Depois `dg P alinhar en` e `dg P alinhar pt`.
+Leia `references/som-voz.md`. Português: `dg P kokoro pt` (grátis). Inglês: `dg P cartesia`, voz Romeo, paga por caractere (`dg P cartesia custo` diz quanto). Sem crédito, `dg P kokoro en`, voz Michael, grátis e aprovada no B4. Outra opção é a vidIQ, voz Brian, usada no A1: `dg P falas` calcula o custo e, **com 20 créditos ou mais, diga o total e espere o sim.** Depois `dg P alinhar en` e `dg P alinhar pt`.
 
 ### 5. Cenas
 Escreva `P/cenas.py`, uma função por linha do roteiro, com os tempos vindos da voz. Trabalhe em blocos de 8 a 12 cenas e confira cada bloco **nas duas línguas**:

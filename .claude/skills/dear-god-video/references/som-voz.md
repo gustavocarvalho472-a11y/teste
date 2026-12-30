@@ -13,11 +13,17 @@
 4. Salve o JSON do resultado em arquivo e rode `dg P cortar resultado.json` (segundo lote: acrescente o número da primeira cena).
 5. Sem crédito, ou se o usuário preferir: Michael, sem esperar.
 
-**Cartesia (`sonic-3.6`), em teste no B1.** Host `api.cartesia.ai`; a chave fica guardada no ambiente e entra sozinha, sem cabeçalho nosso. Custa 1 crédito por caractere. Plano grátis: 20 mil créditos, 2 pedidos por vez e **sem uso comercial**; para publicar é preciso o Pro (US$ 5, 100 mil). As mais próximas do Brian entre 168 vozes, medindo timbre, altura e variação de tom:
-- Romeo `f688c0a6-dddd-48ba-8246-c099d494a162`: altura, brilho e expressão mais perto dele.
-- Connor `92c41dd4-04aa-45de-8504-a92b40cb8818`: firme, um pouco menos expressivo.
-- Edric `921034a2-aace-4ef7-87b1-b9bc455c9a15`: timbre mais parecido na medida, porém mais escuro; numa das duas gravações a transcrição acusou "Moses" repetido.
-Elas falam rápido (perto de 185 palavras por minuto contra 157 do Brian) e `speed: 0.85` quase não muda. O que funcionou foi `rubberband=tempo=0.93:formant=preserved` no ffmpeg. As amostras do catálogo baixam por `api.cartesia.ai/files/…`, não por `files.cartesia.ai`.
+**Cartesia (`sonic-3.6`), a voz inglesa do B1 em diante: Romeo.** `dg P cartesia custo` mostra o preço sem gastar; `dg P cartesia` grava e, se o crédito acabar, para com aviso e continua dali na próxima vez. Depois é o caminho normal: `alinhar en`, `checa en`, `tudo en`. No `roteiro.py`:
+```
+CARTESIA = ('f688c0a6-dddd-48ba-8246-c099d494a162', '273f9ef7-9fc2-4def-88bb-ab108c6249ca')   # Romeo narra, Julia lê as citações
+RITMO = .90; DIZ_EN = {'shew': 'show'}; SOM_EN = {'vayyak': 'v|ɑ|ˈ|j|ɑ|k'}   # hebraico por som, senão ela lê como inglês
+```
+- Custa 1 crédito por caractere: 30 minutos ≈ 25 mil. O plano grátis dá 20 mil, 2 pedidos por vez e não permite uso comercial; o Pro (US$ 5) dá 100 mil com licença.
+- A chave fica no ambiente (`request_credential`, host `api.cartesia.ai`, cabeçalho `X-API-Key`) e entra sozinha. Nunca em arquivo nem no comando.
+- Grava em blocos até o respiro `||`, porque cena por cena a entonação recomeça a cada corte. A gravação crua fica em `voz/en_cru`; mudar `RITMO` e rodar `dg P cartesia ritmo` não gasta nada.
+- Ela fala rápido (perto de 185 palavras por minuto) e o `speed` da API quase não muda; quem acerta é o `RITMO`. Também grava mais baixo que o Kokoro, e a citação saía 5 dB acima do narrador; o motor nivela sozinho.
+- Reservas testadas: Connor (firme) e Edric (mais escuro). O Brian do A1 é do ElevenLabs e não existe aqui.
+- As amostras do catálogo baixam por `api.cartesia.ai/files/…`, não por `files.cartesia.ai`.
 
 **Nomes na voz grátis:** o Kokoro lê nome bíblico em inglês pela regra comum e erra (dizia "Cál-eb" em vez de "Kêi-leb"). `NOMES_EN` em `toolkit/voz.py` já corrige Caleb, Canaan, Anak, Beth-peor, Zechariah, Nehushtan, Origen, Bashan, Rahab, Ahiman, Sheshai, Ramesses e Joshua. Em roteiro novo, imprima o som de cada nome e das palavras de duas leituras (live, read, lead, wound) com `voz.som_en(k, frase, 'en-us')` **antes de renderizar** e some as correções em `FALA_EN` no `roteiro.py`. A transcrição não acusa esse erro.
 

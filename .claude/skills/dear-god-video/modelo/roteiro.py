@@ -1,6 +1,7 @@
 # Uma linha por cena: (capítulo, EN, PT, ideia de imagem, tipo de cena, som)
-# |  = pausa curta e quebra de frase    || = pausa longa    *x* = palavra-chave (cresce na tela, 1 ou 2 por cena, marcada nas DUAS línguas)
+# |  = troca de frase na tela    || = pausa    *x* = palavra-chave (cresce na tela, 1 ou 2 por cena, marcada nas DUAS línguas)
 NOME = 'modelo'
+FLUI = True   # a voz lê a frase inteira; '|' só troca o texto na tela, '||' é pausa
 CAPITULOS = {0: ('The question', 'A pergunta'), 1: ('Chapter One: After That', 'Capítulo Um: Depois Disso'), 9: ('Next', 'A seguir')}
 OUTRA_VOZ = {4}          # cenas de citação, lidas pela segunda voz
 PAUSA = {2: 1.6, 5: 12.}  # respiro em segundos depois da cena, quando a imagem precisa de tempo (a última = tela final)

@@ -17,13 +17,37 @@ Duração: 10 a 16 minutos, 1.500 a 2.400 palavras em inglês (a voz faz perto d
 | pergunta | Pede uma palavra no comentário: A ou B | "Sirens, or peaceful?" |
 | gancho | Abre o próximo vídeo e deixa 12 s de tela final | "The flood should have ended them. It didn't." |
 
+## Como a frase corre (o que mais importa para a voz)
+O primeiro roteiro de Moisés foi recusado por estar "travado, com cara de IA": frase curta, ponto, frase curta, ponto. Na narração isso vira soluço. A régua agora são três roteiros do "Abra a Bíblia!", medidos palavra por palavra:
+
+| | Ele | Recusado | Refeito |
+|---|---|---|---|
+| Palavras por frase, em média | 10 a 12 | 7,6 | 14 |
+| Frases de até 4 palavras | 9 a 15% | 25% | 5 a 7% |
+| Frases de 15 ou mais | 19 a 28% | 7% | 40% |
+
+- **Uma ideia puxa a outra dentro da frase:** porque, só que, mas, então, aí, até que, e. "He goes up on his own two feet, knowing he's not coming down, because God had already told him."
+- **Conte, não anuncie.** Quem fez o quê, onde, em ordem, como numa conversa. Nada de manchete atrás de manchete, "It's not X. It's Y." em série, nem efeito dramático em toda linha.
+- **A frase curta é rara**, e por isso pesa: uma depois de um trecho longo, nunca três seguidas.
+- **Versículo e explicação juntos:** apresenta em meia frase, lê, e diz na hora o que aquilo quer dizer.
+- **Leia só o português, sem parar.** Se tropeçar ou soar como legenda de post, junte as frases. `dg P falas` mostra os números acima.
+
+### Estrutura dele, para seguir com as nossas palavras
+1. **Entra direto numa página da Bíblia** e conta três ou quatro fatos ligados, até a contradição aparecer sozinha. A pergunta do título fecha o primeiro minuto.
+2. **Diz por onde a resposta passa** com três coisas concretas (uma rocha, um livro, uma cobra), sem entregar.
+3. **Volta ao começo:** "para entender o túmulo, a gente precisa voltar um pouco".
+4. **"Guarde isso", e minutos depois "lembra do…?"** Três ou quatro vezes por vídeo. É o gancho principal dele.
+5. **Primeiro pedido de inscrição entre 1:00 e 3:15**, em uma frase: quem é a pessoa que gosta disto + inscreva-se. Volta para a história na mesma respiração, com um motivo para ficar.
+6. **Pergunta para os comentários entre 40% e 75%**, sobre o que ele acabou de contar, e emenda na parte mais forte.
+7. **Fecho:** repete a pergunta e responde com honestidade, diz o que fica para a vida, convida a abrir a Bíblia em dois ou três capítulos, pede inscrição e sininho, e abre o próximo vídeo.
+
+Siga a estrutura, nunca as frases dele: repetir texto de outro canal põe a monetização em risco.
+
 ## O que segura
 - **Promessa que volta.** Plante 3 ou 4 coisas cedo e pague cada uma minutos depois. Anote o par "plantou em / pagou em".
 - **Trocar a pergunta no meio.** Quando a primeira já está respondida, nasce uma melhor: não "o que houve", mas "por que ninguém perguntou".
 - **Defender o outro lado** com nome e fonte antes de responder. Quem discorda continua assistindo.
-- **Curta depois de longa.** "Two hundred women walk into the story, and it doesn't tell us one name." Ponto. "Not one."
 - **Imagem simples para ideia difícil:** duas palavras gregas a poucas letras de distância.
-- **Pedido de inscrição** uma vez, perto de 40%, logo antes de uma virada, e ligado ao motivo de quem assiste.
 - **Outro vídeo citado** só quando a dúvida nasce dele, e sempre entendível para quem chegou agora.
 
 ## Vetos
@@ -39,8 +63,8 @@ Duração: 10 a 16 minutos, 1.500 a 2.400 palavras em inglês (a voz faz perto d
 ```python
 (capítulo, EN, PT, ideia de imagem, tipo de cena, som)
 ```
-- Uma linha = uma cena, de 3 a 10 s. Um vídeo de 10 min tem perto de 75.
-- `|` pausa e quebra de frase. `||` pausa longa, para a frase pesar.
+- Uma linha = uma cena, de 5 a 15 s. Um vídeo de 15 min tem perto de 85.
+- `FLUI = True` (padrão): `|` troca a frase **na tela** e a voz segue sem parar; `||` é a única pausa. Use `|` à vontade para o texto acompanhar a fala. Sem `FLUI`, a voz corta a cada `|`, como no A1 e no B4.
 - `*palavra*` é o que cresce na tela e puxa o impacto do som. Uma por cena, duas no máximo, **as mesmas nas duas línguas e no mesmo número de frases**: as cenas usam "frase 2" e "palavra-chave 0" para as duas.
 - As colunas 4 a 6 decidem a direção antes de programar. Varie o tipo: nunca duas cenas seguidas com a mesma solução.
 - `PAUSA = {cena: segundos}` dá tempo à imagem depois da fala. A última cena leva 12 a 13 s de tela final.
@@ -48,4 +72,4 @@ Duração: 10 a 16 minutos, 1.500 a 2.400 palavras em inglês (a voz faz perto d
 - `OUTRA_VOZ` = cenas de citação, lidas pela segunda voz. `FALA_PT = {'Enoque': 'Enóqui'}` ensina pronúncia ao Kokoro.
 - O português é adaptado para soar falado, não traduzido palavra por palavra.
 
-Antes de mostrar ao usuário, rode `dg P falas` (tamanho e custo) e confira: cada promessa foi paga? a resposta do título está lá, com fonte? dá para cortar 10%?
+Antes de mostrar ao usuário, rode `dg P falas` (tamanho, custo e ritmo) e `dg P leitura` (página com o texto corrido para ele ler no celular). Mande junto uma prova em áudio dos primeiros 2 ou 3 minutos nas duas línguas (`dg P kokoro en 0 16`): travado se descobre ouvindo. Confira: cada promessa foi paga? a resposta do título está lá, com fonte? dá para cortar 10%?

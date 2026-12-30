@@ -6,11 +6,15 @@ import sys, os, re, json, glob, subprocess, difflib, concurrent.futures as cf, n
 S = os.path.join(os.environ['DGV'], ''); sys.path.insert(0, S); from roteiro import R; import roteiro as RT
 TTS = os.environ.get('KOKORO_DIR', os.path.expanduser('~/tts')); OUTRA = set(getattr(RT, 'OUTRA_VOZ', ()))   # cenas faladas pela segunda voz
 CALOR = 'highpass=f=60,bass=g=3:f=120,treble=g=-1.5:f=7500,equalizer=f=3000:t=q:w=1.2:g=1.5,acompressor=threshold=-20dB:ratio=3:attack=8:release=140:makeup=2,aecho=0.9:0.5:23|41:0.05|0.03'   # corpo e presença para a voz grátis
+corrida = lambda t: t.replace('||', '\0').replace('|', ' ').replace('\0', '|') if getattr(RT, 'FLUI', 0) else t.replace('||', '|')   # FLUI = True no roteiro: '|' só troca a frase na tela e a voz segue; '||' continua sendo pausa
 limpa = lambda t: re.sub(r'\s+', ' ', t.replace('*', '').replace('|', ' ')).strip()
 def falas():
     t = [{'speakerName': 'Quote' if i in OUTRA else 'Narrator', 'text': limpa(r[1])} for i, r in enumerate(R)]; n = sum(len(x['text']) for x in t)
     json.dump({'speakers': [{'name': 'Narrator', 'voiceId': 'nPczCjzI2devNBz1zQrb'}, {'name': 'Quote', 'voiceId': 'pFZP5JQG7iQjIQuC4Bku'}], 'turns': t}, open(S + 'voz/dialogo.json', 'w'), indent=1); pal_ = sum(len(x['text'].split()) for x in t)
     print(f"{len(t)} cenas · {pal_} palavras · {n} caracteres · ~{pal_ / 152:.1f} min\ndiálogo: ~{-(-n // 100)} créditos (1 por 100 caracteres) · narração comum: ~{-(-n // 1000) * 14} créditos\nJSON em voz/dialogo.json (máx. 100 falas por áudio; precisa de pelo menos uma fala de cada voz)")
+    for l, k in (('EN', 1), ('PT', 2)):   # ritmo: a régua está em references/roteiro.md
+        L = [len(re.findall(r"[\w'’-]+", f)) for f in re.split(r'(?<=[.?!])["”]?\s+', ' '.join(limpa(r[k]) for r in R)) if re.search(r'\w', f)]; c = sum(x <= 4 for x in L) / len(L)
+        print(f"ritmo {l}: {sum(L) / len(L):.1f} palavras por frase · {c:.0%} com até 4 · {sum(x >= 15 for x in L) / len(L):.0%} com 15 ou mais" + ('  ← TRAVADO: junte as frases curtas' if c > .16 or sum(L) / len(L) < 9.5 else ''))
 def cortar(res, a0=0):
     """res = arquivo com o JSON que a vidIQ devolveu (vidiq_job_poll). Entende diálogo (turns: um áudio só, que é cortado aqui) e scriptLines (lines: um áudio por fala). a0 = número da primeira cena desse lote."""
     os.makedirs(S + 'voz/en', exist_ok=True); d = json.load(open(res)); d = d.get('result') or d; a0 = int(a0); pega = lambda u, f: subprocess.run(['curl', '-sSfL', '--retry', '3', '-o', f, u], check=True)
@@ -24,7 +28,7 @@ def cortar(res, a0=0):
 def _fix(ph): ph = ph.replace('ə', '').replace('æ', 'ɐ').replace('y', 'i'); return ph.replace('aɪ', 'aj').replace('eɪ', 'ej').replace('oɪ', 'oj')   # vogais brasileiras
 FALA_PT = {'Enoque': 'Enóqui', **getattr(RT, 'FALA_PT', {})}   # como escrever para a voz pronunciar certo
 # nomes bíblicos que o Kokoro lê errado em inglês: som que ele daria → som certo. Um vídeo pode somar os seus com FALA_EN = {'som errado': 'som certo'} no roteiro.py
-NOMES_EN = {'kˈælɛb': 'kˈeɪləb', 'kˈænɑːn': 'kˈeɪnən', 'ˈænækɪmz': 'ˈænəkˌɪmz', 'ˈænækɪm': 'ˈænəkˌɪm', 'ˈænæk': 'ˈeɪnæk', 'ˈæhɪmən': 'əhˈaɪmən', 'ʃˈɛʃaɪ': 'ʃˈiːʃaɪ', 'bˈæʃən': 'bˈeɪʃən', 'ɹˈæhæb': 'ɹˈeɪhæb', 'ɹˈeɪmɛsᵻz': 'ɹˈæmᵻsˌiːz', 'dʒˈɑːʃjuːə': 'dʒˈɑːʃuːə', 'dʒˈɑːʃjuːɚ': 'dʒˈɑːʃuːə'}
+NOMES_EN = {'bˈɛθpɪˈɔːɹ': 'bˌɛθpˈiːɔːɹ', 'zˌɛtʃɑːɹɹˈaɪə': 'zˌɛkəɹˈaɪə', 'nˈɛhʌʃtən': 'nəhˈʊʃtən', 'ˈɔːɹaɪdʒən': 'ˈɔːɹᵻdʒən', 'kˈælɛb': 'kˈeɪləb', 'kˈænɑːn': 'kˈeɪnən', 'ˈænækɪmz': 'ˈænəkˌɪmz', 'ˈænækɪm': 'ˈænəkˌɪm', 'ˈænæk': 'ˈeɪnæk', 'ˈæhɪmən': 'əhˈaɪmən', 'ʃˈɛʃaɪ': 'ʃˈiːʃaɪ', 'bˈæʃən': 'bˈeɪʃən', 'ɹˈæhæb': 'ɹˈeɪhæb', 'ɹˈeɪmɛsᵻz': 'ɹˈæmᵻsˌiːz', 'dʒˈɑːʃjuːə': 'dʒˈɑːʃuːə', 'dʒˈɑːʃjuːɚ': 'dʒˈɑːʃuːə'}
 def som_en(k, s, lang):
     ph = k.tokenizer.phonemize(s, lang)
     for a, b in {**NOMES_EN, **getattr(RT, 'FALA_EN', {})}.items(): ph = ph.replace(a, b)
@@ -34,7 +38,7 @@ def kokoro(l, a=0, b=None):
     k = Kokoro(TTS + '/kokoro-v1.0.onnx', TTS + '/voices-v1.0.bin'); os.makedirs(S + f'voz/{l}', exist_ok=True); b = len(R) if b is None else int(b)
     for i in range(int(a), b):
         out = []; v = {'pt': ('pm_alex', 'pf_dora'), 'en': getattr(RT, 'VOZ_EN', ('am_michael', 'bf_emma'))}[l][i in OUTRA]
-        for s in [x.strip() for x in R[i][1 if l == 'en' else 2].replace('*', '').rstrip('| ').split('|') if x.strip()]:
+        for s in [x.strip() for x in corrida(R[i][1 if l == 'en' else 2].replace('*', '').rstrip('| ')).split('|') if x.strip()]:
             if l == 'pt':
                 for p, q in FALA_PT.items(): s = s.replace(p, q)
                 w, sr = k.create(_fix(k.tokenizer.phonemize(s, 'pt-br')), voice=v, speed=.94, is_phonemes=True)
@@ -57,7 +61,7 @@ def _al(l, a, b):
     for i in range(int(a), int(b)):
         f = sorted(glob.glob(S + f'voz/{l}/{i:03d}.*'))[0]; g = lambda sr: np.frombuffer(subprocess.check_output(['ffmpeg', '-nostdin', '-v', 'error', '-i', f, '-ac', '1', '-ar', str(sr), '-f', 'f32le', '-']), np.float32); x, y = g(SR), g(16000)
         T, P = [], set()
-        for w in R[i][1 if l == 'en' else 2].replace('*', '').replace('||', '|').strip(' |').split():
+        for w in corrida(R[i][1 if l == 'en' else 2].replace('*', '')).strip(' |').split():
             if w == '|': P.add(len(T))
             elif T and not nz(w): T[-1] += ' ' + w
             else: T.append(w)

@@ -31,7 +31,7 @@ Leia `references/canal.md` (fila de vídeos, títulos, o que já saiu). Defina *
 Confira os fatos nas fontes antes de escrever: texto bíblico (KJV, domínio público), 1 Enoque, Josefo, comentaristas. Guarde referência e versículo exatos. O público corrige erro nos comentários, e a honestidade sobre o que é Bíblia e o que é tradição é parte da marca.
 
 ### 2. Roteiro
-Leia `references/roteiro.md` e escreva `P/roteiro.py` nas duas línguas. **Mostre o roteiro ao usuário antes de produzir**, porque mudar frase depois custa voz, alinhamento e render. Se ele já disse "pode fazer, dê o seu melhor", mostre e siga sem esperar.
+Leia `references/roteiro.md` e escreva `P/roteiro.py` nas duas línguas, em frases que correm como conversa: ele já recusou um roteiro por estar "travado", cheio de frase curta. **Mostre o roteiro ao usuário antes de produzir**, porque mudar frase depois custa voz, alinhamento e render. Se ele já disse "pode fazer, dê o seu melhor", mostre e siga sem esperar.
 
 ### 3. Arte
 Leia `references/visual.md`. Procure obras com `dg P arte busca conferir/obras.png "consulta" …`, olhe a folha, preencha `P/obras.py` e rode `dg P arte prepara`. Há 50 obras testadas no acervo.

@@ -19,7 +19,7 @@ for i in range(N):
     fora = set(getattr(RT, 'JUNTA', {}).get((LANG, i), ())); cut += list(getattr(RT, 'CORTA', {}).get((LANG, i), ()))   # ajustes finos: índice da palavra
     cut = sorted(set([0] + [k for k in cut if 0 < k < len(T) and k not in fora] + [len(T)])); SEG[i] = list(zip(cut, cut[1:])); KEY[i] = ks
     if VOZ: assert len(T) == len(VOZ[i]['words']), (LANG, i, 'roteiro mudou depois da voz? rode alinhar de novo')
-PAUSA = {i: ((.45, .16) if LACO else (1.05, .55))[not R[i][1].rstrip().endswith('||')] for i in range(N)}; PAUSA.update(getattr(RT, 'PAUSA', {}))   # respiro depois de cada cena (s)
+PAUSA = {i: ((.45, .16) if LACO else (.85, .42) if getattr(RT, 'FLUI', 0) else (1.05, .55))[not R[i][1].rstrip().endswith('||')] for i in range(N)}; PAUSA.update(getattr(RT, 'PAUSA', {}))   # respiro depois de cada cena (s)
 TI, INI, OFF, a_ = {}, {}, {}, getattr(RT, 'INICIO', .03 if LACO else .45)
 for i in range(N if VOZ else 0): TI[i] = a_; INI[i] = 0. if i == 0 else a_ - .12; OFF[i] = TI[i] - INI[i]; a_ += VOZ[i]['dur'] + PAUSA[i]
 FIM = math.ceil(a_ * FPS - 1e-6) / FPS   # múltiplo exato de quadro

@@ -2,6 +2,7 @@
 # dg — roda uma etapa do vídeo.  uso: dg PASTA ETAPA [en|pt] [argumentos]
 #   novo                       cria a pasta do vídeo a partir do modelo (com short/ dentro)
 #   arte busca folha.png "q1" "q2" | arte prepara | arte folha x.png
+#   leitura                    ROTEIRO.html, o texto corrido para ele aprovar
 #   falas                      custo e JSON da voz      | cortar resultado.json [n]
 #   kokoro pt|en               voz grátis               | alinhar en|pt
 #   quadros en|pt x.png 3 4:.5 | cenas en|pt x.png [cenas]     (cenas = um quadro no fim de cada frase)
@@ -12,7 +13,7 @@
 set -euo pipefail
 main() {
 K="$(cd "$(dirname "$(readlink -f "$0")")" && pwd)"
-[ $# -ge 2 ] || { sed -n 2,12p "$0"; exit 1; }
+[ $# -ge 2 ] || { sed -n 2,13p "$0"; exit 1; }
 P="$1"; E="$2"; shift 2
 if [ "$E" = novo ]; then
   [ -e "$P/roteiro.py" ] && { echo "$P já existe"; exit 1; }
@@ -24,7 +25,7 @@ grep -qE '^LACO *= *True' "$P/roteiro.py" 2>/dev/null && export VIDEO_VERT=1
 T="$K/toolkit"; cd "$P"
 lang() { case "${1:-}" in en|pt) export VIDEO_LANG="$1";; *) echo "falta a língua: en ou pt"; exit 1;; esac; }
 case "$E" in
-  arte|voz) python3 "$T/$E.py" "$@";;
+  arte|voz|leitura) python3 "$T/$E.py" "$@";;
   falas|cortar|kokoro|alinhar) python3 "$T/voz.py" "$E" "$@";;
   quadros) lang "${1:-}"; shift; python3 "$T/render.py" quadros "$@";;
   cenas) lang "${1:-}"; shift; python3 "$T/render.py" folha "$@";;

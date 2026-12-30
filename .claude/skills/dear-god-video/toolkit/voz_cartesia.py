@@ -16,8 +16,8 @@ def blocos(mx=900):
     B, b = [], []
     for i, r in enumerate(R):
         if b and (i in OUTRA or b[-1] in OUTRA or r[0] != R[b[-1]][0] or EMO.get(i) != EMO.get(b[-1])): B.append(b); b = []
-        b.append(i)
-        if r[1].rstrip().endswith('||') or sum(len(R[k][1]) for k in b) > mx: B.append(b); b = []
+        b.append(i)   # Short vai inteiro num pedido só: frase curta gravada sozinha sai sem ligação com a anterior
+        if r[1].rstrip().endswith('||') and not getattr(RT, 'LACO', False) or sum(len(R[k][1]) for k in b) > mx: B.append(b); b = []
     return B + ([b] if b else [])
 def fala(i):
     t = limpa(R[i][1])

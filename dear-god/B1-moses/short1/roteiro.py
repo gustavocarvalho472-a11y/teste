@@ -6,6 +6,8 @@ PAUSA = {10: 2.4}
 VEL_EN, VEL_PT = .98, 1.02   # Short pede fala um pouco mais viva que o vídeo longo
 NOME = 'B1_1'
 OUTRA_VOZ = set()
+CARTESIA = ('f688c0a6-dddd-48ba-8246-c099d494a162', '273f9ef7-9fc2-4def-88bb-ab108c6249ca')   # Romeo, a voz do vídeo longo
+RITMO = .97
 INICIO = 0.
 R = [
  (0, 'The *devil* once fought an angel over a dead *body*. ||', 'O *diabo* já brigou com um anjo por um *corpo* morto. ||'),

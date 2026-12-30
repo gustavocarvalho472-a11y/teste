@@ -6,6 +6,8 @@ PAUSA = {10: 2.4}
 VEL_EN, VEL_PT = .98, 1.02   # Short pede fala um pouco mais viva que o vídeo longo
 NOME = 'B1_2'
 OUTRA_VOZ = set()
+CARTESIA = ('f688c0a6-dddd-48ba-8246-c099d494a162', '273f9ef7-9fc2-4def-88bb-ab108c6249ca')   # Romeo, a voz do vídeo longo
+RITMO = .97
 INICIO = 0.
 R = [
  (0, '*Rome* once sent soldiers to find the *grave* of Moses. | And what they saw makes no *sense*. ||', '*Roma* já mandou soldados procurar o *túmulo* de Moisés. | E o que eles viram não faz *sentido*. ||'),

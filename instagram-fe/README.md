@@ -22,3 +22,8 @@ A fonte em `fontes/` é a Source Serif 4 (licença SIL OFL 1.1).
 Carrossel de ano novo em colagem. `fila.json` traz os posts de imagem com data, hora e legenda.
 As fotos recortadas em `colagem/` vêm do Burst (Shopify), com uso comercial liberado.
 As fontes Inter Tight e Pinyon Script usam a licença SIL OFL 1.1.
+
+    node pintura.js saida-pintura
+
+Versão em pintura digital do slide 1. A imagem de fundo foi gerada por IA; o texto é aplicado pelo script.
+As fontes Anton e Protest Revolution usam a licença SIL OFL 1.1.

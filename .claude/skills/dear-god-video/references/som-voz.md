@@ -48,11 +48,11 @@ Como o A1 usou, e funcionou:
 - Ostinato quando a história anda, coração na dúvida, piano sozinho na emoção.
 - Impacto na palavra, nunca no corte: o corte leva um sopro.
 - Na saída, a cama fica 6 a 12 dB abaixo da voz (`mixa` imprime). Acima disso, a voz perde.
-- Short tem mais efeito por segundo, e a cama sobe sozinha. No Short, feche com `mixa(.72, .85, .72)` (abaixa mais sob a voz, música e efeitos menores): dá 4,5 a 5 dB abaixo da voz, a dosagem dos Shorts aprovados. Com `mixa()` puro, os dois do B1 ficaram a menos de 2,5 dB.
+- Short tem mais efeito por segundo, e a cama sobe sozinha. No Short, feche com `mixa(.72, .85, .72)` (abaixa mais sob a voz, música e efeitos menores): dá 4,5 a 5 dB abaixo da voz, a dosagem dos Shorts aprovados. Com o Romeo, que é mais encorpado, use `mixa(.76, .72, .56)`: 5,2 a 6,6 dB. Com `mixa()` puro, os dois do B1 ficaram a menos de 2,5 dB.
 - Mudou só o som? `dg P/short som en` e `dg P/short junta en`, sem refazer a imagem. Confira só depois que o `junta` acabar.
 - Volume final −14 LUFS, automático.
 - **Antes de sintetizar, `dg P checa en` e `dg P checa pt`:** em segundos, apontam palavra que não existe na outra língua, frase fora do lugar e música curta demais.
 - **Tema com letras (B1):** cada palavra-guia do hebraico tem uma nota (tsafan ré, peh mi, avar fá, yada lá). Ela toca toda vez que a palavra aparece, e as quatro só soam juntas na revelação.
-- **Vídeo longo:** a mixagem anda em trechos de 1 min e as pistas ficam em `seg/pista_*.npy`. Para mudar só a dosagem, `dg P remixa en`; não precisa sintetizar de novo. A síntese de 30 min leva perto de 10 min por língua.
+- **Vídeo longo:** a mixagem anda em trechos de 1 min e as pistas ficam em `seg/pista_*.npy`. Para mudar só a dosagem, `remixa(baixa, mus)` do `somlib` (cerca de 1 min; `dg P remixa en` usa a dosagem padrão); não precisa sintetizar de novo. Com o Romeo, o longo ficou com `mixa(.66, .97)`: 9,2 dB abaixo da voz (o padrão deu 7,3). Se o vídeo já estiver montado, troque só o áudio com `-c:v copy` e o mesmo `loudnorm` da `junta`: 15 s em vez de 30 min. A síntese de 30 min leva perto de 10 min por língua.
 
 `exemplo/A1/som.py` mostra os 75 trechos ligados ao roteiro.

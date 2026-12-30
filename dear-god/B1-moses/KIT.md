@@ -24,15 +24,15 @@ In this video, when it's the Bible, we say it's the Bible. When it's an old trad
 
 CHAPTERS
 0:00 The question
-1:18 Chapter One: Sixteen Hebrew Words
-3:34 Chapter Two: The Child Somebody Hid
-6:14 Chapter Three: The Day Moses Was Told No
-9:58 Chapter Four: The Mountain
-13:52 Chapter Five: The Fight Over the Body
-17:40 Chapter Six: What the Devil Wanted
-20:27 Chapter Seven: The Funeral
-24:52 Chapter Eight: The Other Side of the River
-27:24 Chapter Nine: So Why Did God Hide Him?
+1:19 Chapter One: Sixteen Hebrew Words
+3:38 Chapter Two: The Child Somebody Hid
+6:21 Chapter Three: The Day Moses Was Told No
+10:08 Chapter Four: The Mountain
+14:13 Chapter Five: The Fight Over the Body
+18:02 Chapter Six: What the Devil Wanted
+20:48 Chapter Seven: The Funeral
+25:26 Chapter Eight: The Other Side of the River
+27:59 Chapter Nine: So Why Did God Hide Him?
 
 READ IT YOURSELF
 Tonight, in this order: Exodus 2, Deuteronomy 3:23-29, Deuteronomy 34, Matthew 17:1-8
@@ -125,7 +125,7 @@ Keep everything the same. Only fix this:
 ## Na hora de postar
 - Público: "não é conteúdo para crianças". Categoria: Educação. Idioma do vídeo: inglês.
 - Legenda: suba `B1_en.srt` em Legendas > Inglês > Enviar arquivo > Com marcação de tempo.
-- Tela final (últimos 11 s, a partir de 29:32): vídeo no retângulo da esquerda (o dos gigantes, até o próximo sair) e botão de inscrição no círculo da direita.
+- Tela final (últimos 11 s, a partir de 30:05): vídeo no retângulo da esquerda (o dos gigantes, até o próximo sair) e botão de inscrição no círculo da direita.
 - Volte ao vídeo dos gigantes e aponte a tela final e o comentário fixado para este: ele termina prometendo este tema.
 - Nos dois Shorts, em "Vídeo relacionado", escolha o vídeo longo. É o que transforma a curiosidade em visualização dele, porque nenhum dos dois dá a resposta.
 - Ordem: vídeo longo primeiro, Short 1 no mesmo dia, Short 2 no dia seguinte.

@@ -34,4 +34,4 @@ seg(J[6], J[7], [(G_, 'M'), (E_, 'm'), (A2, 'M')], .15, .45, .9); add(nm(pad_cho
 pad(J[8] + .1, K(8) - .1, D, 'm', .10, .25); cor(J[8] + .1, J[9], .13, .9); seg(K(8), J[9], [(Bb, 'M'), (A2, 'M')], .13, .35, .5)
 seg(J[9], e, [(G_, 'm'), (A2, 'M')], .14, .35, .8); pad(e, K(9, 1) - .05, E_, 'm', .11, .25); add(nm(choir([38, 45, 50, 53], 2.4)), K(9, 1), .18); seg(K(9, 1) + .1, J[10], [(D, 'm')], .13, .35, .7)
 g = fala; seg(J[10], g - .05, [(G_, 'M'), (A2, 'M')], .16, .42, .9); pad(g - .05, T - .5, D, 'M', .24, .6); add(nm(choir([62, 66, 69, 74], 2.6)), g, .19); add(nm(strings([50, 57, 62, 66, 69], 2.6, .5)), g, .15); add(nm(piano(38, 3, .8)), g, .16); [add(nm(piano(m, 2.4, .5)), g + .35 + .26 * n, .085, .2 * (-1) ** n) for n, m in enumerate((74, 78, 81, 86))]
-mixa(.72, .85, .72)
+mixa(.76, .72, .56)   # a voz da Cartesia tem mais pausa e pico; cama 2 dB mais baixa
